@@ -1,0 +1,70 @@
+{
+  "slug": "grok-places-more-ai-shopping-orders-than-chatgpt",
+  "date": "2026-11-29",
+  "time": "13:51",
+  "category": "xai",
+  "card": {
+    "en": "Grok places more AI shopping orders than ChatGPT",
+    "nl": "Grok plaatst meer AI-aankopen dan ChatGPT"
+  },
+  "image": "topics/ai-agent-screen.jpg",
+  "image_lock": true,
+  "images": [
+    "topics/ai-agent-screen.jpg",
+    "topics/grok-phone-cafe.jpg",
+    "topics/ai-agent-desk.jpg",
+    "topics/grok-2.jpg",
+    "lib/grok-screen-closeup.jpg",
+    "topics/grok-car-voice.jpg"
+  ],
+  "sources": [
+    {
+      "title": "Forter — Agentic orders, updated 29 November 2026",
+      "url": "https://ai.forter.com/agentic-bfcm"
+    },
+    {
+      "title": "Crypto Briefing — Grok AI agent orders in Cyber Week 2026",
+      "url": "https://cryptobriefing.com/grok-ai-agent-orders-cyber-week-2026/"
+    },
+    {
+      "title": "Zubiqo — xAI Grok hits 20% of Cyber Week AI shopping orders, behind Meta Muse, Forter data shows",
+      "url": "https://zubiqo.com/news/xai-grok-hits-20-of-cyber-week-ai-shopping-orders-behind-meta-muse-forter-data-shows-cw3s8x"
+    }
+  ],
+  "label": {
+    "style": "n",
+    "en": {"sub": "PAST CHATGPT", "text": "19%"},
+    "nl": {"sub": "VOORBIJ CHATGPT", "text": "19%"}
+  },
+  "gen_image": {
+    "prompt": "An illustration of a Tesla centre screen at night in a left-hand-drive car on the right side of the road, one glowing blue abstract voice-assistant orb and a small microphone icon, no readable text, no faces, no logos, no checkout page, dark cabin, city lights only as soft bokeh through the windscreen, the screen large and sharp in the horizontal centre, calm dark dashboard in the lower-left third",
+    "subject": "a Grok-style assistant on a Tesla centre screen: one glowing blue orb, the same kind of screen as the reference",
+    "refs": [
+      {"src": "lib/grok-screen-closeup.jpg"},
+      {"src": "lib/grok-screen-drive.jpg"}
+    ],
+    "profile": "editorial",
+    "category": "A",
+    "describe": "A glowing blue assistant orb on a Tesla centre screen at night, the same kind of screen as the reference, with no checkout page and no person shown",
+    "extra": [
+      {
+        "prompt": "A closer illustration of the same glowing blue assistant orb on a dark Tesla centre screen at night, no readable text, no faces, no logos, no checkout page, left-hand drive, calm darkness in the lower left",
+        "describe": "The same blue assistant orb, closer, on a dark screen"
+      },
+      {
+        "prompt": "The same blue assistant orb on a Tesla centre screen at dusk, left-hand-drive cabin on the right side of a quiet street, no readable text, no faces, no logos and no checkout page on the screen",
+        "describe": "The same assistant orb on the centre screen at dusk"
+      }
+    ]
+  },
+  "en": {
+    "title": "Grok places more AI shopping orders than ChatGPT",
+    "description": "From 22 to 28 November 2026, xAI's Grok accounted for 19% of AI shopping orders on Forter's merchant network and OpenAI's ChatGPT for 18%. Meta's Muse led with 53%, more than the two combined.",
+    "body": "<p>xAI's Grok placed a larger share of AI shopping orders than OpenAI's ChatGPT in the seven days from 22 to 28 November 2026. Fraud-prevention company Forter tracks those purchases on its merchant network and calls them agentic orders. An agentic order is a purchase an AI agent completes for a shopper, with no human clicking through checkout. Over those seven days Grok accounted for 19% of the agentic orders Forter counted, and ChatGPT for 18%. Meta's Muse placed 53%, more than Grok and ChatGPT combined. Instinct placed 6%.</p>\n<p>The gap between Grok and ChatGPT is a single percentage point, on the merchants of one fraud platform. The shares describe a checkout an agent finishes, which is a different purchase from one a person still completes by hand.</p>\n<h2>What counts as an agentic order?</h2>\n<p><strong>A purchase an AI agent completes, with no human clicking through checkout.</strong> Forter counts these orders at the merchants on its network and splits them by the agent that placed them. The shopper does not click through the store's payment screens. The agent does that, and Forter records the result as an agentic order. Crypto Briefing uses the same definition for the Cyber Week figures.</p>\n<p>A name for that checkout does not say whether the orders are still rare.</p>\n<h2>So how large is the jump from last year?</h2>\n<p><strong>From 26 to 29 November 2026, agentic orders were 113 times the level a year earlier.</strong> That window is Cyber Week as Forter has counted it. Forter measured the multiple on its merchant network, and Crypto Briefing reported the same 113-fold level for those dates.</p>\n<p>A multiple against last year says nothing about the dollars in one basket.</p>\n<h2>What is one of those orders worth?</h2>\n<p><strong>More than twice a purchase a person makes directly.</strong> The average agentic order is about $224. A direct purchase, one a person makes, averages $99. Forter's average is $224. Crypto Briefing's is $225. Either figure is more than twice the $99 a person spends when the person checks out.</p>\n<p>A higher average still does not name the agent that placed the order.</p>\n<h2>Which agent placed the orders?</h2>\n<p><strong>Meta's Muse placed 53%, xAI's Grok 19%, OpenAI's ChatGPT 18% and Instinct 6%.</strong> Those are shares of agentic orders on Forter's merchant network from 22 to 28 November 2026. Muse placed more than Grok and ChatGPT combined. Grok's 19% edged past ChatGPT's 18%. Crypto Briefing put Grok in a band of 19 to 20 percent, with ChatGPT at 18%, Muse at 53% and Instinct at 6%. Zubiqo reported the same Forter split, with Muse ahead of Grok.</p>\n<ul>\n<li><strong>Muse, from Meta:</strong> 53% of agentic orders.</li>\n<li><strong>Grok, from xAI:</strong> 19%.</li>\n<li><strong>ChatGPT, from OpenAI:</strong> 18%.</li>\n<li><strong>Instinct:</strong> 6%.</li>\n</ul>\n<p>The ranking is recent. Muse was not in the count a few months earlier.</p>\n<h2>So when did Muse show up?</h2>\n<p><strong>Meta's Muse launched in September 2026.</strong> The week Forter first detected it, starting 21 September 2026, agentic orders rose 229% from a month earlier. Forter's figures show that jump, and Crypto Briefing reports the same rise from those figures.</p>\n<p>A surge after the launch does not show how an agent pays the store.</p>\n<h2>How do the agents check out?</h2>\n<p><strong>Most agent orders go through the store's own web pages, not a dedicated checkout protocol.</strong> In the week of 16 November 2026, 80% went through store pages and 20% through a protocol. Grok, Muse and Instinct use the store pages. ChatGPT uses OpenAI's Agentic Commerce Protocol. Forter lists the checkout method for each agent, and Crypto Briefing confirms that 80% went through the store pages.</p>\n<p>The shares are the split on one fraud platform's merchant network, not the whole market, and the gap between Grok and ChatGPT is one percentage point.</p>"
+  },
+  "nl": {
+    "title": "Grok plaatst meer AI-aankopen dan ChatGPT",
+    "description": "Van 22 tot en met 28 november 2026 was Grok van xAI goed voor 19% van de AI-aankopen op het winkeliersnetwerk van Forter, en ChatGPT van OpenAI voor 18%. Muse van Meta ging aan kop met 53%, meer dan die twee samen.",
+    "body": "<p>Grok van xAI plaatste van 22 tot en met 28 november 2026 een groter deel van de AI-aankopen dan ChatGPT van OpenAI. Fraudebestrijder Forter houdt op het netwerk van zijn winkeliers bij wat het agentic orders noemt: aankopen die een AI-agent voor een klant afrondt, zonder dat een mens zelf door de kassa klikt. In die zeven dagen was Grok goed voor 19% van de bestellingen die Forter telde, en ChatGPT voor 18%. Muse van Meta plaatste 53%, meer dan Grok en ChatGPT samen. Instinct plaatste 6%.</p>\n<p>Tussen Grok en ChatGPT zit één procentpunt, bij de winkeliers van één fraudeplatform. De cijfers gaan over een kassa die een agent afmaakt, en dat is een andere aankoop dan een bestelling die een mens nog zelf afrondt.</p>\n<h2>Wat telt als zo'n bestelling?</h2>\n<p><strong>Een aankoop die een AI-agent afrondt, zonder dat een mens door de kassa klikt.</strong> Forter telt deze bestellingen bij de winkeliers op zijn netwerk en houdt per agent bij wie ze plaatste. De klant klikt niet zelf door de betaalschermen van de winkel. De agent doet dat, en Forter noteert de uitkomst als een agentic order. Crypto Briefing hanteert dezelfde omschrijving voor de cijfers van Cyber Week.</p>\n<p>Een naam voor die kassa zegt nog niet of de bestellingen zeldzaam blijven.</p>\n<h2>Dus hoe groot is de sprong sinds vorig jaar?</h2>\n<p><strong>Van 26 tot en met 29 november 2026 waren er 113 keer zoveel agent-bestellingen als een jaar eerder.</strong> Dat is het deel van Cyber Week dat Forter tot en met 29 november heeft geteld. Forter mat het veelvoud op zijn winkeliersnetwerk, en Crypto Briefing meldde hetzelfde niveau van 113 keer voor die dagen.</p>\n<p>Een veelvoud ten opzichte van vorig jaar zegt niets over het bedrag in één mandje.</p>\n<h2>Wat is één zo'n bestelling waard?</h2>\n<p><strong>Meer dan het dubbele van een aankoop die een mens zelf doet.</strong> Een gemiddelde bestelling van een agent is ongeveer 224 dollar. Een directe aankoop, door een persoon, komt gemiddeld op 99 dollar. Forter komt op 224 dollar, Crypto Briefing op 225 dollar. Beide liggen meer dan twee keer zo hoog als de 99 dollar die een mens uitgeeft als die zelf afrekent.</p>\n<p>Een hoger gemiddelde noemt nog niet welke agent de bestelling plaatste.</p>\n<h2>Welke agent plaatste de bestellingen?</h2>\n<p><strong>Muse van Meta plaatste 53%, Grok van xAI 19%, ChatGPT van OpenAI 18% en Instinct 6%.</strong> Dat zijn aandelen van de agent-bestellingen op het winkeliersnetwerk van Forter, van 22 tot en met 28 november 2026. Muse plaatste meer dan Grok en ChatGPT samen. De 19% van Grok lag net voor de 18% van ChatGPT. Crypto Briefing zette Grok in een band van 19 tot 20 procent, ChatGPT op 18%, Muse op 53% en Instinct op 6%. Zubiqo meldde dezelfde verdeling van Forter, met Muse voor Grok.</p>\n<ul>\n<li><strong>Muse, van Meta:</strong> 53% van de agent-bestellingen.</li>\n<li><strong>Grok, van xAI:</strong> 19%.</li>\n<li><strong>ChatGPT, van OpenAI:</strong> 18%.</li>\n<li><strong>Instinct:</strong> 6%.</li>\n</ul>\n<p>Die volgorde is nieuw. Een paar maanden eerder zat Muse nog niet in de telling.</p>\n<h2>Dus wanneer dook Muse op?</h2>\n<p><strong>Muse van Meta kwam in september 2026 uit.</strong> In de week waarin Forter het voor het eerst zag, vanaf 21 september 2026, stegen de agent-bestellingen met 229% ten opzichte van een maand eerder. De cijfers van Forter laten die sprong zien, en Crypto Briefing meldt dezelfde stijging uit die cijfers.</p>\n<p>Een sprong na de lancering laat niet zien hoe een agent de winkel betaalt.</p>\n<h2>Hoe rekenen de agents af?</h2>\n<p><strong>De meeste bestellingen lopen via de eigen pagina's van de winkel, niet via een apart kassaprotocol.</strong> In de week van 16 november 2026 ging 80% via winkelpagina's en 20% via een protocol. Grok, Muse en Instinct gebruiken de pagina's van de winkel. ChatGPT gebruikt het Agentic Commerce Protocol van OpenAI. Forter zet de kassamethode per agent op een rij, en Crypto Briefing bevestigt dat 80% via de winkelpagina's ging.</p>\n<p>De aandelen zijn de verdeling op het winkeliersnetwerk van één fraudeplatform, niet van de hele markt, en tussen Grok en ChatGPT zit één procentpunt.</p>"
+  }
+}

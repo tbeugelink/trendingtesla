@@ -1,0 +1,90 @@
+{
+  "slug": "iran-used-starlink-in-attacks-on-us-forces",
+  "date": "2026-11-29",
+  "time": "08:59",
+  "category": "starlink",
+  "also": [
+    "spacex"
+  ],
+  "layer": "starlink",
+  "topic": "starlink",
+  "card": {
+    "en": "Iran used Starlink in attacks on US forces",
+    "nl": "Iran zette Starlink in tegen Amerikaanse troepen"
+  },
+  "image": "topics/starlink-2.jpg",
+  "image_lock": true,
+  "images": [
+    "topics/starlink-2.jpg",
+    "topics/starlink-launch-stack.jpg",
+    "lib/starlink-satellites.jpg",
+    "topics/starlink-1.jpg",
+    "lib/starlink-dish-car.jpg"
+  ],
+  "sources": [
+    {
+      "title": "The Washington Post — Iran used Elon Musk's Starlink internet satellite system to attack US",
+      "url": "https://www.washingtonpost.com/national-security/2026/11/28/iran-used-elon-musks-starlink-internet-satellite-system-attack-us/"
+    },
+    {
+      "title": "CNBC — Iran used Elon Musk's Starlink in attacks on U.S. forces, Washington Post reports",
+      "url": "https://www.cnbc.com/2026/11/28/elon-musk-starlink-us-iran-war.html"
+    },
+    {
+      "title": "Fortune — Iran used SpaceX's Starlink to command its forces and oversee drone attacks, report says",
+      "url": "https://www.fortune.com/2026/11/28/iran-spacex-starlink-drone-attacks-elon-musk-pentagon-lucas/"
+    },
+    {
+      "title": "New York Post — Elon Musk furious that Iran used Starlink to attack US troops",
+      "url": "https://nypost.com/2026/11/28/world-news/elon-musk-furious-to-learn-that-iran-used-starlink-to-attack-us-troops-report/"
+    },
+    {
+      "title": "The Seattle Times — Iran used Elon Musk's Starlink to help wage attacks against U.S.",
+      "url": "https://www.seattletimes.com/nation-world/iran-used-elon-musks-starlink-to-help-wage-attacks-against-u-s/"
+    }
+  ],
+  "label": {
+    "style": "a",
+    "pal": "yr",
+    "en": {
+      "sub": "IRAN",
+      "text": "USED STARLINK"
+    },
+    "nl": {
+      "sub": "IRAN",
+      "text": "GEBRUIKTE STARLINK"
+    }
+  },
+  "gen_image": {
+    "prompt": "One flat Starlink satellite large and sharp in the horizontal centre, a single long solar array catching sunlight, a thin train of the same satellites receding behind it above the night side of Earth, deep blue Earth curve low in the frame, calm dark sky in the lower-left third, no people, no text, no flags, no weapons, no aircraft, no buildings",
+    "subject": "Starlink satellites: flat rectangular spacecraft, each with one long solar array, flying in a line",
+    "refs": [
+      {
+        "src": "lib/starlink-satellites.jpg"
+      }
+    ],
+    "profile": "editorial",
+    "category": "A",
+    "describe": "Starlink satellites above the night side of Earth. Not a photograph of the reported attacks or of any named person.",
+    "extra": [
+      {
+        "prompt": "Closer view of the same flat Starlink satellite and its single solar array, sunlight on the panel, the night-side curve of Earth below, empty dark space in the lower left, no text, no people, no flags, no weapons, no aircraft",
+        "describe": "The same Starlink satellite closer, above the night side of Earth"
+      },
+      {
+        "prompt": "The same train of flat Starlink satellites as small bright points crossing a clear twilight sky, one satellite still large at the centre with its solar array, empty dark ground in the lower left, no people, no vehicles, no text, no flags, no weapons",
+        "describe": "The same Starlink satellites crossing a twilight sky"
+      }
+    ]
+  },
+  "en": {
+    "title": "Iran used Starlink in attacks on US forces",
+    "description": "On 28 November 2026 The Washington Post reported, from anonymous sources, that Iran used SpaceX's Starlink to help attack U.S. forces in the first week of March 2026. The same reporting describes two unauthorized uses of the service and does not definitively say Starlink carried the 1 March strike in Kuwait.",
+    "body": "<p>The Washington Post reported on Saturday 28 November 2026 that Iran used SpaceX's Starlink satellite internet to help wage attacks on U.S. forces in the early days of the Iran war. The investigation places that use in the first week of March 2026, after the United States and Israel began striking Iran. CNBC and Fortune reported the same account. The Post's reporting rests on anonymous sources. The people who described the discussions inside SpaceX are not named. The pictures show Starlink satellites and a user terminal, not the attacks the reports describe.</p>\n<p>What the company itself concluded is known only through those unnamed accounts.</p>\n<h2>Who described what SpaceX concluded?</h2>\n<p><strong>Two people familiar with internal SpaceX discussions, who spoke anonymously.</strong> The Washington Post cites them. CNBC and the New York Post report the same sourcing. From those discussions, Musk's team concluded that Iran was exploiting Starlink. Musk was furious when he learned of two unauthorized uses of the service. The New York Post, the Post and CNBC all carry that reaction as part of the same anonymous account. None of the three names the two people.</p>\n<p>The reports describe two unauthorized uses. They give a specific account of the second.</p>\n<h2>What was the second unauthorized use?</h2>\n<p><strong>The U.S. military was flying one-way attack drones on Starshield, the militarized version of Starlink, but on a cheaper plan meant only for ground operations.</strong> One of the people familiar with the internal discussions is the source of that description. The Washington Post and CNBC both report it. Starshield is the militarized version of Starlink. The plan was a cheaper one, and it was meant only for ground operations. The flights were one-way attack drones. The point that person described is the difference between that plan and those flights.</p>\n<p>That second use is a U.S. military use of Starshield, as one person described it. A classified update, also described by one person, addressed Iran's use of the technology.</p>\n<h2>So what did a classified update tell Hegseth?</h2>\n<p><strong>A classified update on the war, given to Defense Secretary Pete Hegseth this summer, briefly described Iran's use of the technology for command and control of forces and for overseeing one-way attack drone operations.</strong> One person familiar with the update is the source of that description. The Washington Post reports it. The Seattle Times, in a syndication of the Post's investigation, and Fortune report it as well. The update was brief. It covered command and control of forces. It also covered oversight of one-way attack drone operations. The reports attribute those lines to one person familiar with the briefing given to Hegseth.</p>\n<p>The update, as these reports describe it, does not name one strike. One strike from the opening of the war is on the record separately, and the same reports draw a limit around it.</p>\n<h2>What happened in Port Shuaiba on 1 March 2026?</h2>\n<p><strong>On 1 March 2026 an Iranian drone strike hit a U.S. military facility in Port Shuaiba, Kuwait, killing six U.S. service members.</strong> Within hours, SpaceX imposed identity-verification requirements on Starlink for aircraft flying faster than 100 mph. The Seattle Times, publishing the Washington Post investigation, reports the strike and that verification step. The New York Post reports them too. The report does not definitively say that Starlink was used in that specific attack. The Pentagon has not released the findings of its investigation.</p>\n<p>The hours between the strike and the new rule are part of the account. They are not a finding that Starlink carried the attack on the facility in Port Shuaiba. Scrutiny of the service in war was already wider than that one site.</p>\n<h2>So where else has Starlink use drawn scrutiny?</h2>\n<p><strong>Starlink use in conflict zones and by sanctioned actors has drawn scrutiny amid the wars in Ukraine and Iran.</strong> CNBC and the Washington Post both report that. The same satellite internet service sits inside that scrutiny in both wars. The war in <a href=\"/himes-threatens-spacex-funding-over-ukraine-starshield/\">Ukraine</a> is the other conflict the reports name beside Iran.</p>\n<p>The investigation published on 28 November 2026 remains a report from anonymous sources. It says Iran used Starlink to help wage attacks on U.S. forces in the first week of March 2026, after the United States and Israel began striking Iran. It says Musk's team concluded that Iran was exploiting the service, and that he was furious at two unauthorized uses. It does not definitively tie Starlink to the strike in Port Shuaiba, and the Pentagon has not released the findings of its investigation.</p>"
+  },
+  "nl": {
+    "title": "Iran zette Starlink in tegen Amerikaanse troepen",
+    "description": "The Washington Post berichtte op 28 november 2026, op basis van anonieme bronnen, dat Iran Starlink van SpaceX gebruikte bij aanvallen op Amerikaanse troepen in de eerste week van maart 2026. Hetzelfde verslag beschrijft twee ongeoorloofde gebruiken van de dienst en zegt niet met zekerheid dat Starlink de aanval van 1 maart in Koeweit droeg.",
+    "body": "<p>The Washington Post berichtte op zaterdag 28 november 2026 dat Iran het satellietinternet Starlink van SpaceX heeft ingezet bij aanvallen op Amerikaanse troepen, in de eerste dagen van de oorlog met Iran. Volgens dat onderzoek viel het gebruik in de eerste week van maart 2026, nadat de Verenigde Staten en Israël waren begonnen Iran aan te vallen. Het verslag steunt op anonieme bronnen. CNBC en Fortune brachten hetzelfde verhaal. De mensen die de gesprekken binnen SpaceX beschreven, worden niet bij naam genoemd. De beelden tonen Starlink-satellieten en een gebruikersschotel, niet de aanvallen uit de berichten.</p>\n<p>Wat het bedrijf zelf concludeerde, is alleen bekend via die ongenoemde verslagen.</p>\n<h2>Wie beschreef wat SpaceX zelf concludeerde?</h2>\n<p><strong>Twee mensen die de interne gesprekken bij SpaceX kennen en anoniem spraken.</strong> The Washington Post baseert zich op hen. CNBC en de New York Post noemen dezelfde bronnen. Het team van Musk concludeerde daaruit dat Iran Starlink misbruikte. Musk was woedend toen hij hoorde dat de dienst twee keer ongeoorloofd was gebruikt. De New York Post, de Post en CNBC brengen die reactie alle drie als deel van hetzelfde anonieme verslag. Geen van de drie noemt de twee mensen.</p>\n<p>De berichten gaan over twee ongeoorloofde gebruiken. Het tweede beschrijven ze concreet.</p>\n<h2>Wat was het tweede ongeoorloofde gebruik?</h2>\n<p><strong>Het Amerikaanse leger vloog eenrichtingsaanvalsdrones via Starshield, de gemilitariseerde versie van Starlink, maar op een goedkoper abonnement dat alleen voor operaties op de grond was bedoeld.</strong> Eén van de mensen die de interne gesprekken kennen, is de bron van die beschrijving. The Washington Post en CNBC melden het allebei. Starshield is in die berichten de gemilitariseerde versie van Starlink. Het abonnement was goedkoper en alleen bedoeld voor werk op de grond. Wat erop vloog, waren eenrichtingsaanvalsdrones. Die persoon wijst op het verschil tussen dat abonnement en die vluchten.</p>\n<p>Dat tweede gebruik is een Amerikaans militair gebruik van Starshield, zoals één persoon het beschreef. Een gerubriceerde update, ook beschreven door één persoon, ging over het gebruik door Iran.</p>\n<h2>Dus wat stond er in de update voor Hegseth?</h2>\n<p><strong>Een gerubriceerde update over de oorlog, die minister van Defensie Pete Hegseth deze zomer kreeg, beschreef kort dat Iran de technologie gebruikte voor commando en controle over troepen en voor het toezicht op operaties met eenrichtingsaanvalsdrones.</strong> Eén persoon die de update kent, is de bron. The Washington Post meldt het. The Seattle Times, in de overname van het Post-onderzoek, en Fortune melden het ook. De update was kort. Hij ging over commando en controle over troepen. Hij ging ook over het toezicht op operaties met eenrichtingsaanvalsdrones. De berichten schrijven die zinnen toe aan één persoon die de briefing aan Hegseth kent.</p>\n<p>De update noemt, zoals deze berichten hem beschrijven, geen enkele aanval. Eén aanval uit het begin van de oorlog staat apart op schrift, en dezelfde berichten trekken daar een grens omheen.</p>\n<h2>Wat gebeurde er op 1 maart in Port Shuaiba?</h2>\n<p><strong>Op 1 maart 2026 trof een Iraanse droneaanval een Amerikaanse militaire installatie in Port Shuaiba, in Koeweit, waarbij zes Amerikaanse militairen om het leven kwamen.</strong> Binnen enkele uren stelde SpaceX voor Starlink een identiteitsverificatie verplicht voor vliegtuigen die sneller vlogen dan 100 mijl per uur. The Seattle Times meldt de aanval en die stap in de publicatie van het onderzoek van The Washington Post. De New York Post meldt ze ook. Het verslag zegt niet met zekerheid dat Starlink bij die specifieke aanval is gebruikt. Het Pentagon heeft de bevindingen van zijn onderzoek niet vrijgegeven.</p>\n<p>De uren tussen de aanval en de nieuwe regel horen bij het verslag. Ze zijn geen vaststelling dat Starlink de aanval op de installatie in Port Shuaiba heeft gedragen. De kritiek op de dienst in oorlogsgebied was al breder dan die ene plek.</p>\n<h2>Dus waar speelde die kritiek nog meer?</h2>\n<p><strong>Het gebruik van Starlink in conflictgebieden en door partijen die onder sancties vallen, trekt kritische aandacht tegen de achtergrond van de oorlogen in Oekraïne en Iran.</strong> CNBC en The Washington Post melden dat allebei. In beide oorlogen gaat het om dezelfde satellietinternetdienst. Naast Iran noemen de berichten de oorlog in <a href=\"/nl/himes-threatens-spacex-funding-over-ukraine-starshield/\">Oekraïne</a>.</p>\n<p>Het onderzoek van 28 november 2026 blijft een verslag op basis van anonieme bronnen. Het zegt dat Iran Starlink inzette bij aanvallen op Amerikaanse troepen in de eerste week van maart 2026, nadat de Verenigde Staten en Israël waren begonnen Iran aan te vallen. Het zegt dat het team van Musk concludeerde dat Iran de dienst misbruikte, en dat hij woedend was over twee ongeoorloofde gebruiken. Het koppelt Starlink niet met zekerheid aan de aanval in Port Shuaiba, en het Pentagon heeft de bevindingen van zijn onderzoek niet vrijgegeven.</p>"
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "slug": "tesla-fsd-v15-gets-tap-to-drive",
+  "date": "2026-11-29",
+  "time": "20:04",
+  "category": "fsd",
+  "layer": "tesla",
+  "topic": "fsd",
+  "card": {
+    "en": "Musk says Tesla FSD V15 gets tap-to-drive",
+    "nl": "Musk zegt dat Tesla FSD V15 tik-en-rijd krijgt"
+  },
+  "image": "topics/fsd.jpg",
+  "image_lock": true,
+  "images": [
+    "topics/fsd.jpg",
+    "lib/fsd-screen-city.jpg",
+    "lib/finger-tap-screen.jpg",
+    "lib/software-update-screen.jpg",
+    "topics/fsd-highway-sunset.jpg",
+    "lib/screen-modely.jpg"
+  ],
+  "credits": [
+    {
+      "credit": "TrendingTesla library images of a Tesla centre screen, a fingertip on that screen, a software update and a Model Y interior. Not a capture of the post on X",
+      "page": "https://trendingtesla.com/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Not a Tesla App — Tap to Drive, Tap to Park: Tesla FSD V15 Update Coming Soon",
+      "url": "https://www.notateslaapp.com/news/5102/tesla-fsd-v15-to-get-point-to-drive-in-upcoming-update"
+    },
+    {
+      "title": "EVXL — Tesla FSD V15 Gets Tap-to-Drive in a Week or Two, Musk Says",
+      "url": "https://evxl.co/2026/11/28/tesla-fsd-v15-point-to-drive-reality-view-week-or-two-musk/"
+    },
+    {
+      "title": "Benzinga — Elon Musk on a Tesla touchscreen drive-to-destination feature",
+      "url": "https://www.benzinga.com/markets/tech/26/11/63689769/elon-musk-tesla-touchscreen-drive-destination-feature"
+    }
+  ],
+  "label": {
+    "style": "a",
+    "en": {
+      "sub": "FSD V15",
+      "text": "POINT AND IT GOES"
+    },
+    "nl": {
+      "sub": "FSD V15",
+      "text": "WIJS EN HIJ RIJDT"
+    }
+  },
+  "gen_image": {
+    "prompt": "Inside a current left-hand-drive Tesla on a city street, driving on the right, dusk, the centre screen showing a simple driving visualisation of the road ahead with a few cars and no readable text, one fingertip pointing at a single spot on that screen, the driver's other hand on the steering wheel, the screen large and sharp in the horizontal centre, calm dark dashboard in the lower-left third, no logos, no licence plate, no readable signs, no face",
+    "subject": "a fingertip pointing at one spot on the FSD driving visualisation on a current Tesla centre screen, left-hand drive",
+    "refs": [
+      {
+        "src": "lib/fsd-screen-city.jpg"
+      },
+      {
+        "src": "lib/fsd-screen-highway.jpg"
+      }
+    ],
+    "profile": "editorial",
+    "category": "A",
+    "describe": "A fingertip points at one spot on the driving visualisation of a Tesla centre screen. The screen matches the reference: a blue path and nearby cars, left-hand drive, on the right side of the road.",
+    "extra": [
+      {
+        "prompt": "Closer view of the same Tesla centre screen at night in light rain, left-hand drive, right side of a wet city street, a fingertip touching one unmarked spot on the driving visualisation, no readable text, no logos, no face, calm darkness in the lower-left third",
+        "describe": "The same centre screen closer, a fingertip on one spot of the driving view, rain on the glass"
+      },
+      {
+        "prompt": "From the driver's seat of the same left-hand-drive Tesla at a parking-lot entrance at dusk, driving on the right, centre screen with the driving visualisation and a fingertip pointing at one open space among a few parked cars drawn simply on the screen, no readable text, no logos, no face, lower-left kept calm",
+        "describe": "The same screen, a fingertip pointing at one space in a simple parking-lot view"
+      }
+    ]
+  },
+  "en": {
+    "title": "Musk says Tesla FSD V15 gets tap-to-drive",
+    "description": "On the evening of 27 November 2026 Elon Musk wrote on X that pointing at a spot in Reality View, so the car drives there, is coming in a point release in a week or two. He named no build and no date, and FSD V15 remains supervised.",
+    "body": "<p>Elon Musk says a driver will be able to point at a spot on the screen in Reality View and have the car go there. He wrote that on X on the evening of 27 November 2026, at 10:06 p.m. US Eastern time, which is 28 November in UTC. The line was a reply to owner @BLKMDL3, who said he had driven over 1,000 miles on FSD V15 and still liked Reality View. His words were: \"The ability to point at a spot on the screen in reality view and have the car go there is coming out in a point release in a week or two.\" Musk named neither a build number nor an exact date.</p>\n<p>A week or two is the window he stated. The reply leaves open whether that point on the screen also chooses the parking space.</p>\n<h2>So does that point pick one parking space?</h2>\n<p><strong>Musk answered \"Yeah\" when Tesla commentator Sawyer Merritt said he expected it to.</strong> Merritt said he expected the feature to include choosing a specific parking space, the way Autopark already allows when the driver is driving manually. Musk's reply was the single word \"Yeah\". That word is his statement that the coming point release includes a chosen space.</p>\n<p>In V15 today, FSD still picks the individual space after that tap.</p>\n<h2>What does a tap in V15 do at the destination?</h2>\n<p><strong>Reality View highlights parking lots and street parking, a tap sends FSD to that choice, and FSD picks the individual space.</strong> This is how V15 works when the car reaches its destination. The driver taps one highlighted lot or one stretch of street parking. The individual space is the car's choice. Manual driving is the case where the space itself is on the screen. Autopark shows arrows over open spaces, and the driver taps one of those arrows.</p>\n<ul>\n<li><strong>With FSD, at the destination:</strong> Reality View highlights parking lots and street parking. A tap sends FSD there. FSD picks the space.</li>\n<li><strong>While driving manually:</strong> Autopark shows arrows over open spaces. The driver taps one space.</li>\n</ul>\n<p>Musk's \"Yeah\" accepts that the coming feature includes choosing a specific space, which is what manual Autopark already offers. The build that carries the change is unnamed.</p>\n<h2>So when does he say that point release arrives?</h2>\n<p><strong>In a week or two from the evening of 27 November, which points to roughly 4 to 11 December.</strong> Musk named no build number and no exact date. He did not say which point release.</p>\n<p>Separately, Musk has indicated a wide release of V15 in December, together with Tesla's Holiday Update. The wide release and the point release are two statements. The pointing ability has its own window, the week or two he named on 27 November.</p>\n<p>A date window leaves open which cars already have V15.</p>\n<h2>Who already has FSD V15?</h2>\n<p><strong>Tesla began rolling out FSD V15 on 21 November 2026, first to Model Y cars with AI4 hardware.</strong> That start is the <a href=\"/tesla-starts-rolling-out-fsd-v15-to-testers/\">rollout that began on 21 November 2026</a>. The pointing ability is the point release Musk says is still coming. A driver who already has V15 can use Reality View as it works in that version: highlighted parking lots and street parking at the destination, with FSD choosing the space.</p>\n<p>A car on V15 is still a supervised system, and the person in the driving seat has the road to watch.</p>\n<h2>Does the driver still have to watch the road?</h2>\n<p><strong>Yes. FSD V15 is still FSD (Supervised), and the driver must keep watching the road.</strong> Tesla's own name for it is Full Self-Driving (Supervised). Pointing at a spot on the screen tells the car where to go. A chosen parking space, the choice Musk accepted with \"Yeah\", tells it which space. The driver keeps watching the road either way. The week-or-two window still carries no build number and no exact date.</p>"
+  },
+  "nl": {
+    "title": "Musk zegt dat Tesla FSD V15 tik-en-rijd krijgt",
+    "description": "Op de avond van 27 november 2026 schreef Elon Musk op X dat het aanwijzen van een plek in Reality View, waarna de auto daarheen rijdt, in een puntrelease over een week of twee komt. Een build en een datum noemde hij niet, en FSD V15 blijft onder toezicht.",
+    "body": "<p>Elon Musk zegt dat een bestuurder straks een plek op het scherm in Reality View kan aanwijzen en dat de auto daarheen rijdt. Hij schreef dat op X, op de avond van 27 november 2026, om 22.06 uur Amerikaanse Eastern Time. In UTC is dat 28 november. Het bericht was een antwoord aan eigenaar @BLKMDL3, die schreef dat hij meer dan 1.000 mijl op FSD V15 had gereden en Reality View nog steeds goed vond. Musk formuleerde het zo: „The ability to point at a spot on the screen in reality view and have the car go there is coming out in a point release in a week or two.” Een buildnummer noemde hij niet, en een exacte datum evenmin.</p>\n<p>Een week of twee is het venster dat hij noemde. Of dat punt op het scherm ook de parkeerplek zelf kiest, liet het antwoord open.</p>\n<h2>Dus kiest dat punt ook een parkeerplek?</h2>\n<p><strong>Musk antwoordde „Yeah” toen Sawyer Merritt zei dat hij een specifieke parkeerplek verwachtte.</strong> Merritt is een commentator die Tesla volgt. Hij verwachtte dat de functie ook het kiezen van een specifieke parkeerplek zou omvatten, zoals Autopark dat al toelaat wanneer de bestuurder zelf rijdt. Het antwoord van Musk was het ene woord „Yeah”. Daarmee zegt hij dat je in die puntrelease zelf een plek kunt kiezen.</p>\n<p>In V15 zoals het nu is, kiest FSD na die tik nog steeds zelf de plek.</p>\n<h2>Wat doet een tik in V15 bij de bestemming?</h2>\n<p><strong>Reality View markeert parkeerterreinen en straatparkeren, een tik stuurt FSD daarheen, en FSD kiest de individuele plek.</strong> Zo werkt V15 wanneer de auto bij de bestemming aankomt. De bestuurder tikt één gemarkeerd terrein aan, of een stuk straatparkeren. De individuele plek kiest de auto. Zelf rijden is het geval waarin de plek zelf op het scherm staat. Autopark toont pijlen boven vrije plekken, en de bestuurder tikt één van die pijlen aan.</p>\n<ul>\n<li><strong>Met FSD, bij de bestemming:</strong> Reality View markeert parkeerterreinen en straatparkeren. Een tik stuurt FSD daarheen. FSD kiest de plek.</li>\n<li><strong>Als de bestuurder zelf rijdt:</strong> Autopark toont pijlen boven vrije plekken. De bestuurder tikt één plek aan.</li>\n</ul>\n<p>Met „Yeah” stemt Musk in dat de komende functie een specifieke plek laat kiezen, wat handmatig Autopark al biedt. Welke build die verandering brengt, noemde hij niet.</p>\n<h2>Dus wanneer zegt hij dat die puntrelease komt?</h2>\n<p><strong>In een week of twee na de avond van 27 november, wat wijst op grofweg 4 tot 11 december.</strong> Musk noemde geen buildnummer en geen exacte datum. Hij zei niet welke puntrelease.</p>\n<p>Los daarvan heeft hij een brede release van V15 in december aangegeven, samen met de Holiday Update van Tesla. De brede release en de puntrelease zijn twee uitspraken. Het aanwijzen heeft zijn eigen venster: de week of twee die hij op 27 november noemde.</p>\n<p>Een datumvenster laat open welke auto's V15 al hebben.</p>\n<h2>Wie heeft FSD V15 al?</h2>\n<p><strong>Tesla begon op 21 november 2026 met de uitrol van FSD V15, als eerste naar Model Y's met AI4-hardware.</strong> Dat begin is de <a href=\"/nl/tesla-starts-rolling-out-fsd-v15-to-testers/\">uitrol die op 21 november 2026 begon</a>. Het aanwijzen is de puntrelease waarvan Musk zegt dat die nog komt. Wie V15 al heeft, kan Reality View gebruiken zoals die versie nu werkt: gemarkeerde parkeerterreinen en straatparkeren bij de bestemming, waarbij FSD de plek kiest.</p>\n<p>V15 blijft een systeem onder toezicht, en de bestuurder moet de weg in de gaten houden.</p>\n<h2>Moet de bestuurder de weg in de gaten houden?</h2>\n<p><strong>Ja. FSD V15 is nog steeds FSD (Supervised), en de bestuurder moet de weg in de gaten houden.</strong> Tesla's eigen naam ervoor is Full Self-Driving (Supervised), volledig zelfrijden onder toezicht. Een plek op het scherm aanwijzen zegt de auto waar hij heen moet. Een gekozen parkeerplek, de keuze die Musk met „Yeah” aannam, zegt welke plek. De bestuurder houdt de weg in beide gevallen in de gaten. Op het venster van een week of twee staat nog geen buildnummer en geen exacte datum.</p>"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "slug": "tesla-warns-drivers-who-skip-the-supercharger-line",
+  "date": "2026-11-30",
+  "time": "19:58",
+  "category": "charging",
+  "layer": "tesla-energy",
+  "topic": "charging-network",
+  "card": {
+    "en": "Tesla warns drivers who skip the Supercharger line",
+    "nl": "Tesla waarschuwt voordringers bij de Supercharger"
+  },
+  "image": "topics/supercharger-5.jpg",
+  "image_lock": true,
+  "images": [
+    "topics/supercharger-5.jpg",
+    "lib/supercharger-v3.jpg",
+    "lib/connector-handle.jpg",
+    "lib/charge-port-us-plugged.jpg",
+    "lib/supercharger-row-night.jpg",
+    "topics/supercharger-2.jpg"
+  ],
+  "sources": [
+    {
+      "title": "Not a Tesla App — What happens if you cut in front of someone at a Supercharger queue",
+      "url": "https://www.notateslaapp.com/news/5105/what-happens-if-you-cut-in-front-of-someone-at-a-supercharger-queue"
+    },
+    {
+      "title": "Drive Tesla Canada — Tesla Supercharger waitlist queue-jumping warning",
+      "url": "https://driveteslacanada.ca/news/tesla-supercharger-waitlist-queue-jumping-warning/"
+    },
+    {
+      "title": "Tesla North — Tesla Supercharger waitlist line-skipping warning",
+      "url": "https://teslanorth.com/2026/11/30/tesla-supercharger-waitlist-line-skipping-warning/"
+    },
+    {
+      "title": "TechRadar — Tesla warns owners could face restricted access to busy Supercharger locations if they repeatedly skip the virtual queue",
+      "url": "https://www.techradar.com/vehicle-tech/self-driving-vehicles/tesla-warns-owners-could-face-restricted-access-to-busy-supercharger-locations-if-they-repeatedly-skip-the-virtual-queue"
+    }
+  ],
+  "label": {
+    "style": "n",
+    "en": {
+      "sub": "SKIP THE QUEUE",
+      "text": "ACCESS AT RISK"
+    },
+    "nl": {
+      "sub": "WACHTLIJST",
+      "text": "VOORDRINGEN"
+    }
+  },
+  "gen_image": {
+    "prompt": "Editorial illustration of a busy Tesla V3 Supercharger site at dusk, several white Teslas reversed into bays on the right side of the road, left-hand drive, one white post with a red inner frame at the head of each bay, black cables to the charge ports in the left rear lights, the nearest post large and sharp in the horizontal centre, calm empty pavement in the lower-left third, no readable text, no logo, no face, no licence plate, not a photograph of a phone notification or a confrontation",
+    "subject": "white and red V3 Supercharger posts, one at the head of each bay, with white Teslas reversed in",
+    "refs": [
+      {
+        "src": "lib/supercharger-v3.jpg"
+      }
+    ],
+    "profile": "editorial",
+    "category": "A",
+    "describe": "One V3 post at the head of each bay, white housing with a red inner frame, cars reversed in so the cable reaches the charge port in the left rear. Left-hand drive, right-hand traffic. An illustration of a busy site, not a photograph of a warning or a real queue.",
+    "extra": [
+      {
+        "prompt": "Closer editorial illustration of the same V3 Supercharger post, white with a red inner frame, black cable seated in the left-rear charge port of a white left-hand-drive Tesla at dusk, the plug large in the centre, calm pavement in the lower-left third, no readable text, no logo, no face, no licence plate",
+        "describe": "Closer view of the same V3 cable in the left-rear charge port"
+      },
+      {
+        "prompt": "A row of the same V3 Supercharger posts at dusk, white with red inner frames, three white left-hand-drive Teslas reversed into bays, traffic on the right, the nearest car large in the centre, calm empty pavement in the lower-left third, no readable text, no logo, no face, no licence plate",
+        "describe": "The same V3 posts with several cars plugged in at the bays"
+      }
+    ]
+  },
+  "en": {
+    "title": "Tesla warns drivers who skip the Supercharger line",
+    "description": "Tesla sends a Waitlist Required notice when a driver charges at a busy Supercharger without joining the virtual queue. The notice warns that repeated violations may result in restricted access to busy sites.",
+    "body": "<p>Tesla warns drivers who start charging at a busy Supercharger without joining the virtual queue that repeated violations may result in restricted access to busy Supercharger sites. The warning is a notification in the Tesla app titled \"Waitlist Required\". It is sent when a driver starts charging at a site that has the Waitlist feature without joining that queue. The message says the driver charged without joining the waitlist, and it says how many drivers were ahead. In the screenshot that has been shared, that number is one. The sentence on the notice reads \"Repeated violations may result in restricted access to busy Supercharger sites.\" Tesla owner @DennisCW_ posted that screenshot on X on 28 November 2026. Not a Tesla App reported the notice on 29 November, and Drive Tesla Canada, Tesla North and TechRadar reported it on 30 November. The notice names a consequence. The lines in the message are what a driver has to go on.</p>\n<h2>What does the notice tell the driver?</h2>\n<p><strong>That the driver charged without joining the waitlist, how many drivers were ahead, and that repeated violations may restrict access to busy sites.</strong> The title is \"Waitlist Required\". The text says the charge started without a place in the queue, then gives the number of drivers already waiting. The shared screenshot puts that number at one. After the count, Tesla shows the sentence \"Repeated violations may result in restricted access to busy Supercharger sites.\" Not a Tesla App, Drive Tesla Canada, Tesla North and TechRadar describe that same notice. The figure of one is the example in the screenshot from 28 November.</p>\n<p>The warning names restricted access to busy Supercharger sites. Tesla has not said what those words cover.</p>\n<h2>So what does restricted access mean?</h2>\n<p><strong>Tesla has not said what it means, how many violations trigger it, or how long it lasts.</strong> Not a Tesla App, Drive Tesla Canada, Tesla North and TechRadar each report that gap. The sentence in the app says repeated violations may result in restricted access, and it stops there. A driver cannot tell from the notice which skip counts, or what changes at a busy site afterwards.</p>\n<p>A limit in a message still has to meet the stall. These stalls let the charge start.</p>\n<h2>Does the charger stop a driver who skips the line?</h2>\n<p><strong>No. Charging out of turn still works, and the warning arrives after the fact.</strong> Superchargers do not physically stop someone from charging out of turn. Not a Tesla App, Drive Tesla Canada and TechRadar describe it as still essentially an honour system. A driver can take an open stall and start a session while other people wait in the virtual queue. The \"Waitlist Required\" notice follows in the Tesla app once that charge is already underway. The queue is a rule the driver is asked to follow before plugging in. The post does not apply it when the plug goes in.</p>\n<p>The queue holds when a driver joins it before taking a stall. That join sits in the car and in the app.</p>\n<h2>How do drivers join the waitlist?</h2>\n<p><strong>On the car's touchscreen or in the Tesla app. A driver of a non-Tesla EV joins through the app, and Tesla assigns a specific stall when the turn comes.</strong> Drive Tesla Canada and Tesla North both describe those paths. A Tesla driver joins from the touchscreen in the car or from the Tesla app. A driver of another electric car uses the Tesla app. When the turn arrives, Tesla assigns one specific stall. The notification is what Tesla sends when that join never happened and the charge started anyway, at a busy site where the Waitlist is on.</p>\n<p>Those steps exist where Tesla has switched the feature on. The sites in the reports are in the United States, and there are many more of them than the five where it started.</p>\n<h2>So where is the Waitlist on?</h2>\n<p><strong>Tesla launched it at five Supercharger locations in May 2026, and in November 2026 it covers about 300 sites in the United States.</strong> Not a Tesla App, Drive Tesla Canada, Tesla North and TechRadar all report both figures. Five locations in May 2026, then about 300 US sites in November 2026, ahead of Thanksgiving travel. The \"Waitlist Required\" notice belongs to a busy Supercharger that already runs the feature, when a driver charges there without joining the queue.</p>\n<p>A virtual queue is one measure on those sites. Over the holidays, the busiest of them have more running than a list on a screen.</p>\n<h2>What else is running at the busiest sites?</h2>\n<p><strong>The waitlist works alongside Tesla's AI-based wait-time forecasting, and Tesla has placed attendants at some of its busiest sites for the holidays.</strong> Not a Tesla App and TechRadar both report that pairing. The notice itself still arrives after a driver has already started charging without joining the queue. It gives the number of drivers who were ahead, one in the shared screenshot, and it warns that repeated violations may result in restricted access to busy Supercharger sites. What that restriction is, how many skips bring it on, and how long it lasts, Tesla has still not said.</p>"
+  },
+  "nl": {
+    "title": "Tesla waarschuwt voordringers bij de Supercharger",
+    "description": "Tesla stuurt de melding Waitlist Required als een rijder bij een drukke Supercharger laadt zonder in de virtuele wachtrij te staan. In die melding staat dat herhaalde overtredingen kunnen leiden tot beperkte toegang tot drukke locaties.",
+    "body": "<p>Tesla waarschuwt rijders die bij een drukke Supercharger beginnen te laden zonder in de virtuele wachtrij te staan: herhaalde overtredingen kunnen beperkte toegang tot drukke Supercharger-locaties opleveren. De waarschuwing is een melding in de Tesla-app met de titel \"Waitlist Required\". Die volgt zodra het laden start op een locatie waar de wachtlijst aan staat en de rijder zich niet heeft aangemeld. De melding zegt dat de rijder laadde zonder in de rij te staan, en hoeveel rijders er al voor stonden. Op het screenshot dat rondgaat is dat er één. De zin op de melding luidt: \"Repeated violations may result in restricted access to busy Supercharger sites.\" Tesla-eigenaar @DennisCW_ zette dat screenshot op 28 november 2026 op X. Not a Tesla App schreef er op 29 november over, Drive Tesla Canada, Tesla North en TechRadar op 30 november. De melding noemt een gevolg. Een rijder moet het doen met wat er in die tekst staat.</p>\n<h2>Wat vertelt de melding de rijder?</h2>\n<p><strong>Dat de rijder laadde zonder zich aan te melden, hoeveel mensen er voor stonden, en dat herhaaldelijk voordringen de toegang tot drukke locaties kan beperken.</strong> De titel is \"Waitlist Required\". In de tekst staat dat het laden begon zonder een plek in de wachtrij, en daarna het aantal rijders dat al wachtte. Op het gedeelde screenshot is dat aantal één. Na dat getal toont Tesla de zin \"Repeated violations may result in restricted access to busy Supercharger sites.\" Not a Tesla App, Drive Tesla Canada, Tesla North en TechRadar beschrijven diezelfde melding. Het getal één hoort bij het screenshot van 28 november.</p>\n<p>De waarschuwing noemt beperkte toegang tot drukke Supercharger-locaties. Tesla heeft niet gezegd wat die woorden inhouden.</p>\n<h2>Dus wat betekent beperkte toegang?</h2>\n<p><strong>Tesla heeft niet gezegd wat het betekent, na hoeveel overtredingen het ingaat, of hoe lang het duurt.</strong> Dat melden Not a Tesla App, Drive Tesla Canada, Tesla North en TechRadar alle vier. De zin in de app zegt dat herhaalde overtredingen kunnen uitkomen op beperkte toegang, en daar stopt het. Uit de melding zelf is niet af te lezen welke keer voordringen telt, en ook niet wat er daarna op een drukke locatie verandert.</p>\n<p>Die grens staat in een bericht. De laadpaal laat het laden gewoon starten.</p>\n<h2>Houdt de lader een voordringer tegen?</h2>\n<p><strong>Nee. Laden buiten de beurt werkt nog steeds, en de waarschuwing komt achteraf.</strong> Superchargers houden iemand niet fysiek tegen die buiten de beurt laadt. Not a Tesla App, Drive Tesla Canada en TechRadar beschrijven het als nog altijd een systeem op goed vertrouwen. Een rijder kan een vrije plek pakken en een sessie starten terwijl anderen in de virtuele wachtrij staan. De melding \"Waitlist Required\" volgt in de Tesla-app als dat laden al bezig is. De wachtrij is een regel waar een rijder zich aan hoort te houden voordat de stekker erin gaat. De paal past die regel niet toe op het moment van inpluggen.</p>\n<p>De wachtrij werkt pas als een rijder zich aanmeldt voordat hij een plek pakt. Dat aanmelden zit in de auto en in de app.</p>\n<h2>Hoe meld je je aan voor de wachtlijst?</h2>\n<p><strong>Op het scherm in de auto of in de Tesla-app. Een rijder van een andere elektrische auto doet mee via de app, en Tesla wijst een specifieke laadplek toe als de beurt er is.</strong> Drive Tesla Canada en Tesla North beschrijven allebei die routes. Een Tesla-rijder meldt zich aan via het touchscreen in de auto of via de Tesla-app. Wie een ander elektrisch merk rijdt, gebruikt de Tesla-app. Als de beurt er is, wijst Tesla één specifieke laadplek toe. De melding is wat Tesla stuurt wanneer die aanmelding er niet was en het laden toch startte, op een drukke locatie waar de wachtlijst aan staat.</p>\n<p>Die stappen zijn er waar Tesla de functie heeft aangezet. De locaties in de verslagen liggen in de Verenigde Staten, en het zijn er veel meer dan de vijf waarmee het begon.</p>\n<h2>Dus waar staat de wachtlijst aan?</h2>\n<p><strong>Tesla startte de wachtlijst in mei 2026 op vijf Supercharger-locaties, en in november 2026 draait die op ongeveer 300 locaties in de Verenigde Staten.</strong> Not a Tesla App, Drive Tesla Canada, Tesla North en TechRadar noemen alle vier dezelfde cijfers: vijf locaties in mei 2026, en ongeveer 300 Amerikaanse locaties in november 2026, vooruitlopend op de Thanksgiving-drukte. De melding \"Waitlist Required\" hoort bij een drukke Supercharger die de functie al draait, op het moment dat een rijder daar laadt zonder in de rij te staan. Voor rijders in Nederland is de wachtlijst op dit moment een functie in de Verenigde Staten.</p>\n<p>Een virtuele wachtrij is één maatregel op die locaties. In de feestdagen draait er op de drukste plekken meer dan een lijst op een scherm.</p>\n<h2>Wat draait er nog meer op de drukste locaties?</h2>\n<p><strong>De wachtlijst werkt naast Tesla's AI-voorspelling van de wachttijd, en Tesla heeft voor de feestdagen medewerkers neergezet op een deel van de drukste locaties.</strong> Not a Tesla App en TechRadar melden die combinatie allebei. De melding zelf komt pas binnen nadat een rijder al is gaan laden zonder zich aan te melden. Hij noemt hoeveel rijders er voor stonden, één op het gedeelde screenshot, en hij waarschuwt dat herhaalde overtredingen kunnen leiden tot beperkte toegang tot drukke Supercharger-locaties. Wat die beperking is, na hoeveel keer voordringen ze ingaat en hoe lang ze duurt, heeft Tesla nog steeds niet gezegd.</p>"
+  }
+}

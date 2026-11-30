@@ -1,0 +1,85 @@
+{
+  "slug": "clsa-now-rates-tesla-stock-outperform",
+  "date": "2026-11-30",
+  "time": "13:52",
+  "category": "earnings",
+  "also": [
+    "spacex",
+    "musk"
+  ],
+  "card": {
+    "en": "CLSA now rates Tesla stock outperform",
+    "nl": "CLSA zet Tesla-aandeel op outperform"
+  },
+  "image": "topics/earnings-8.jpg",
+  "image_lock": true,
+  "images": [
+    "topics/earnings-8.jpg",
+    "lib/starship-pad.jpg",
+    "lib/giga-texas-aerial.jpg",
+    "lib/giga-shanghai-export.jpg",
+    "topics/earnings-5.jpg",
+    "lib/stock-phone-up.jpg"
+  ],
+  "sources": [
+    {
+      "title": "CNBC — CLSA upgrades Tesla on a SpaceX merger and raises the target to $520",
+      "url": "https://www.cnbc.com/2026/11/30/tesla-spacex-merger-clsa-upgrade.html"
+    },
+    {
+      "title": "Investing.com — CLSA upgrades Tesla on SpaceX merger prospects and raises the price target to $520 from $400",
+      "url": "https://www.investing.com/news/analyst-ratings/tesla-stock-rating-upgraded-by-clsa-on-spacex-megamerger-prospects-price-target-raised-to-520-from-400-93CH-5055114"
+    },
+    {
+      "title": "TipRanks — CLSA upgrades Tesla to Buy with a $520 price target",
+      "url": "https://www.tipranks.com/news/tesla-rises-spacex-wobbles-on-merger-talks-clsa-upgrades-tsla-to-buy-with-520-price-target"
+    },
+    {
+      "title": "Investing.com — SpaceX and Tesla near an all-stock merger, the Wall Street Journal reports",
+      "url": "https://uk.investing.com/news/stock-market-news/spacex-and-tesla-near-allstock-merger-deal-wsj-reports-5007721"
+    }
+  ],
+  "label": {
+    "style": "n",
+    "en": {
+      "sub": "FROM $400",
+      "text": "$520"
+    },
+    "nl": {
+      "sub": "VAN $400",
+      "text": "$520"
+    }
+  },
+  "gen_image": {
+    "prompt": "An illustration of a white Tesla sedan in left-hand drive on the right side of a sunny city street, large and sharp in the horizontal centre, a hand at the lower edge holding a phone whose screen is only a simple rising green line with no numbers and no text, calm empty pavement in the lower-left third, soft daylight, no faces, no logos, no flags, no trading floor, no crowd, not a photograph of an analyst note or a signing",
+    "subject": "a white Tesla sedan and a phone showing a rising green line, the same car and the same kind of chart as the reference",
+    "refs": [
+      {
+        "src": "lib/stock-phone-up.jpg"
+      }
+    ],
+    "profile": "editorial",
+    "category": "A",
+    "describe": "An illustration of a white Tesla and a phone with a rising line. Not a photograph of a trading session, a research note, a merger signing or any person.",
+    "extra": [
+      {
+        "prompt": "Closer three-quarter view of the same white Tesla sedan, left-hand drive, on the right side of the same sunny street, the phone with a simple rising green line and no numbers held low at the edge of the frame, calm empty pavement in the lower-left third, no faces, no logos, no text, no flags",
+        "describe": "The same white Tesla closer, with only the edge of the rising line"
+      },
+      {
+        "prompt": "The same white Tesla sedan seen from behind on the right side of the sunny street, left-hand drive, a hand in the foreground holding a phone with a simple rising green line and no numbers, soft daylight, empty pavement in the lower left, no faces, no logos, no text, no flags",
+        "describe": "The same Tesla driving away while the phone shows a rising line"
+      }
+    ]
+  },
+  "en": {
+    "title": "CLSA now rates Tesla stock outperform",
+    "description": "On 30 November 2026 CLSA upgraded Tesla from Hold to Outperform and raised its price target from $400 to $520. Analyst Christopher Richter tied the change to a likely merger with SpaceX, and the new target implies about 30% upside from Friday's close of $400.",
+    "body": "<p>CLSA upgraded Tesla from Hold to Outperform on Monday 30 November 2026 and raised its price target from $400 to $520. Analyst Christopher Richter cited a likely merger with SpaceX as the key driver. Some outlets describe the same rating as Buy. The new target is one firm's scenario for a deal that shareholders have not approved.</p>\n<h2>What did CLSA change?</h2>\n<p><strong>The rating moved from Hold to Outperform, and the price target moved from $400 to $520.</strong> Tesla trades as TSLA. CNBC reports the upgrade from Hold to Outperform and the lift in the target from $400 to $520, dated that Monday. Investing.com reports the same two changes. TipRanks reports the target of $520, up from $400, and phrases the new rating as Buy. The wording differs by outlet. The move they describe is the one CLSA made. Both figures belong to CLSA. They are not a price Tesla or SpaceX has set.</p>\n<p>A new rating still has to be read against the last close. A target is upside only when it sits above the shares.</p>\n<h2>So how far is $520 from that close?</h2>\n<p><strong>CLSA's $520 target implies about 30% upside from Friday's close.</strong> Tesla closed at $400 on Friday 27 November 2026. CNBC ties that upside of about 30% to the Friday close, and TipRanks does the same. The close of $400 is the same number as CLSA's old target, so the old target sat on that close and the new one is the figure that opens a gap. <a href=\"/tesla-stock-closes-at-exactly-400-dollars/\">That Friday close</a> is already on this site. The 30% is the distance between $520 and $400 in CLSA's comparison. It is not a statement that the shares will rise by that much on any given day.</p>\n<p>The gap is measured from a close. The target itself is built on a merger CLSA treats as likely.</p>\n<h2>What merger terms does CLSA assume?</h2>\n<p><strong>A 35% premium for Tesla shareholders, paid as four SpaceX shares for every Tesla share.</strong> Richter named the likely Tesla-SpaceX merger as the key driver of the change. CLSA says directors, brokers and lawyers are already lined up to oversee the process. CNBC, Investing.com and TipRanks all report the 35% premium and the exchange of four SpaceX shares for every Tesla share as the scenario in the note. CNBC and Investing.com also report that those directors, brokers and lawyers are already lined up. These are the assumptions CLSA wrote down. They are not terms the two companies have published as agreed.</p>\n<p>On Sunday 29 November 2026 the Wall Street Journal reported that Tesla and SpaceX are discussing an all-stock merger that could be agreed around year-end or early 2027. Tesla shares rose about 2% in premarket trading on Monday. <a href=\"/wsj-says-spacex-and-tesla-near-a-merger/\">That report</a> is already on this site. CNBC carries the Journal's account and the premarket move, and Investing.com carries them as well. The talks are the setting for CLSA's note. They do not turn four SpaceX shares per Tesla share into a signed exchange.</p>\n<p>A premium and an exchange ratio in a research note still have to pass the people who own the shares.</p>\n<h2>So who has to approve a deal?</h2>\n<p><strong>Holders of more than half the shares.</strong> Musk holds 17.7% of Tesla's outstanding shares, so winning over a majority of the other shareholders is the main hurdle. CNBC reports that 17.7% stake, and Investing.com reports it too. TipRanks, with those two, reports that approval needs holders of more than half the shares. His block is large. On these figures the hurdle CLSA points to is the rest of the register.</p>\n<p>CLSA estimates Musk could receive as much as $152 billion from the transaction. Investing.com reports that estimate, and TipRanks reports it as well. The $152 billion is what CLSA says he could receive. It is not a sum the companies have agreed, and it is not a count of shares already exchanged.</p>\n<p>The vote is one gate. The same note also changes CLSA's profit forecasts and names risks past the vote.</p>\n<h2>What forecasts and risks does CLSA add?</h2>\n<p><strong>CLSA raised its 2026 operating-income forecast by 4% and cut its 2027 estimate by 9%.</strong> After those revisions, the firm's forecasts sit 22% above consensus for 2026 and 27% above consensus for 2027. Investing.com reports both revisions and both gaps to consensus. TipRanks reports them too. The 2026 operating-income figure went up by 4%. The 2027 estimate went down by 9%. Each forecast, after the change, is still above the consensus CLSA is using.</p>\n<p>The risks CLSA flags are shareholder approval, regulatory approvals and Tesla's China business. Investing.com lists those three, and TipRanks lists them as well. A target of $520 does not clear a shareholder vote, a regulator or the China business. It says where CLSA would put the shares if its scenario holds.</p>\n<p>Until holders of more than half the shares approve a combination, the $520 target remains CLSA's reading of a 35% premium and four SpaceX shares for every Tesla share, about 30% above the close of $400 on 27 November 2026.</p>\n<p><em>This article is for information only and is not financial advice.</em></p>"
+  },
+  "nl": {
+    "title": "CLSA zet Tesla-aandeel op outperform",
+    "description": "Op 30 november 2026 zette CLSA Tesla van Hold op Outperform en verhoogde het koersdoel van $400 naar $520. Analist Christopher Richter koppelde die stap aan een waarschijnlijke fusie met SpaceX, en $520 ligt ongeveer 30 procent boven het slot van vrijdag op $400.",
+    "body": "<p>CLSA zette Tesla op maandag 30 november 2026 van Hold op Outperform en trok het koersdoel op van $400 naar $520. Analist Christopher Richter noemde een waarschijnlijke fusie met SpaceX de belangrijkste aanleiding. Sommige media omschrijven hetzelfde advies als Buy, een koopadvies. Het nieuwe koersdoel is het scenario van één kantoor voor een deal die aandeelhouders niet hebben goedgekeurd.</p>\n<h2>Wat veranderde CLSA?</h2>\n<p><strong>Het advies ging van Hold naar Outperform, en het koersdoel van $400 naar $520.</strong> Tesla noteert als TSLA. CNBC meldt de verhoging van Hold naar Outperform en het nieuwe koersdoel van $520, tegen $400, op die maandag. Investing.com meldt dezelfde twee wijzigingen. TipRanks meldt het koersdoel van $520, omhoog vanaf $400, en noemt het nieuwe advies Buy. De woorden verschillen per medium. De stap die ze beschrijven is de stap van CLSA. Beide cijfers zijn van CLSA. Het is geen prijs die Tesla of SpaceX heeft vastgesteld.</p>\n<p>Een nieuw advies moet nog naast het laatste slot worden gelegd. Een koersdoel is pas ruimte omhoog als het boven de koers ligt.</p>\n<h2>Dus hoe ver ligt $520 van dat slot?</h2>\n<p><strong>Het koersdoel van $520 van CLSA betekent ongeveer 30 procent boven het slot van vrijdag.</strong> Tesla sloot vrijdag 27 november 2026 op $400. CNBC koppelt die ongeveer 30 procent aan dat slot, en TipRanks doet hetzelfde. Het slot van $400 is hetzelfde getal als het oude koersdoel van CLSA, dus dat oude doel lag op het slot en het nieuwe doel is het cijfer dat een gat opent. <a href=\"/nl/tesla-stock-closes-at-exactly-400-dollars/\">Dat slot van vrijdag</a> staat al op deze site. Die 30 procent is de afstand tussen $520 en $400 in de vergelijking van CLSA. Het is geen uitspraak dat het aandeel op een bepaalde dag zoveel stijgt.</p>\n<p>Het gat wordt gemeten vanaf een slotkoers. Het koersdoel zelf steunt op een fusie die CLSA als waarschijnlijk behandelt.</p>\n<h2>Van welke ruil gaat CLSA uit?</h2>\n<p><strong>Een premie van 35 procent voor Tesla-aandeelhouders, uitbetaald in vier SpaceX-aandelen voor elk Tesla-aandeel.</strong> Richter noemde de waarschijnlijke fusie tussen Tesla en SpaceX de belangrijkste aanleiding voor de wijziging. CLSA zegt dat bestuurders, bemiddelaars en advocaten al klaarstaan om op het proces toe te zien. CNBC, Investing.com en TipRanks melden alle drie de premie van 35 procent en de ruil van vier SpaceX-aandelen voor elk Tesla-aandeel als het scenario in de notitie. CNBC en Investing.com melden ook dat die bestuurders, bemiddelaars en advocaten al klaarstaan. Dat zijn de aannames die CLSA opschreef. Het zijn geen voorwaarden die de twee bedrijven als afgesproken hebben gepubliceerd.</p>\n<p>Op zondag 29 november 2026 meldde de Wall Street Journal dat Tesla en SpaceX praten over een fusie die volledig in aandelen wordt betaald, en die rond het einde van het jaar of begin 2027 afgesproken zou kunnen worden. Maandag steeg het aandeel Tesla ongeveer 2 procent in de voorbeurshandel. <a href=\"/nl/wsj-says-spacex-and-tesla-near-a-merger/\">Dat bericht</a> staat al op deze site. CNBC brengt het verslag van de Journal en de beweging in de voorbeurs, en Investing.com doet dat ook. Die gesprekken zijn de achtergrond van de notitie van CLSA. Ze maken van vier SpaceX-aandelen per Tesla-aandeel nog geen getekende ruil.</p>\n<p>Een premie en een ruilverhouding in een analistennotitie moeten nog langs de mensen die de aandelen bezitten.</p>\n<h2>Dus wie moet een deal goedkeuren?</h2>\n<p><strong>Houders van meer dan de helft van de aandelen.</strong> Musk heeft 17,7 procent van de uitstaande aandelen van Tesla. De belangrijkste horde is daarom het meekrijgen van een meerderheid van de andere aandeelhouders. CNBC meldt dat belang van 17,7 procent, en Investing.com ook. TipRanks meldt, samen met die twee, dat goedkeuring houders van meer dan de helft van de aandelen vraagt.</p>\n<p>CLSA schat dat Musk tot 152 miljard dollar uit de transactie kan ontvangen. Investing.com meldt die schatting, en TipRanks ook. Die 152 miljard dollar is wat CLSA zegt dat hij zou kunnen ontvangen. Het is geen bedrag dat de bedrijven hebben afgesproken, en het is geen telling van aandelen die al zijn geruild.</p>\n<p>De stemming is één horde. In dezelfde notitie past CLSA ook zijn winstverwachtingen aan, en het kantoor noemt risico's naast die stemming.</p>\n<h2>Welke ramingen en risico's voegt CLSA toe?</h2>\n<p><strong>CLSA verhoogde zijn raming van de operationele winst voor 2026 met 4 procent en verlaagde de raming voor 2027 met 9 procent.</strong> Na die aanpassingen liggen de ramingen van het kantoor 22 procent boven de consensus voor 2026 en 27 procent boven de consensus voor 2027. Investing.com meldt beide aanpassingen en beide afstanden tot de consensus. TipRanks meldt ze ook. Het cijfer voor de operationele winst in 2026 ging met 4 procent omhoog. De raming voor 2027 ging met 9 procent omlaag. Elke raming ligt na de wijziging nog boven de consensus die CLSA gebruikt.</p>\n<p>De risico's die CLSA noemt zijn goedkeuring door aandeelhouders, goedkeuring door toezichthouders en de activiteiten van Tesla in China. Investing.com zet die drie op een rij, en TipRanks ook. Een koersdoel van $520 haalt een aandeelhoudersstemming, een toezichthouder of de activiteiten in China niet weg. Het zegt waar CLSA het aandeel zou zetten als zijn scenario standhoudt.</p>\n<p>Zolang houders van meer dan de helft van de aandelen een combinatie niet goedkeuren, blijft het koersdoel van $520 de lezing van CLSA van een premie van 35 procent en vier SpaceX-aandelen per Tesla-aandeel, ongeveer 30 procent boven het slot van $400 op 27 november 2026.</p>\n<p><em>Dit artikel is alleen bedoeld als informatie en is geen financieel advies.</em></p>"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "slug": "spacex-renames-cursor-to-grok-build",
+  "date": "2026-11-30",
+  "time": "21:31",
+  "category": "xai",
+  "also": [
+    "spacex"
+  ],
+  "layer": "spacexsi",
+  "topic": "ai",
+  "also_topics": [
+    "ai-compute"
+  ],
+  "card": {
+    "en": "SpaceX renames Cursor to Grok Build",
+    "nl": "SpaceX doopt Cursor om tot Grok Build"
+  },
+  "image": "topics/ai-agent-desk.jpg",
+  "image_lock": true,
+  "images": [
+    "topics/ai-agent-desk.jpg",
+    "topics/grok-phone-cafe.jpg",
+    "lib/ai-datacenter.jpg",
+    "topics/satellite-ai.jpg",
+    "topics/xai-gpu-rack.jpg",
+    "lib/ai-chip-closeup.jpg"
+  ],
+  "sources": [
+    {
+      "title": "Grok — Cursor is now Grok Build",
+      "url": "https://grok.com/news/cursor-is-now-grok-build"
+    },
+    {
+      "title": "9to5Mac — SpaceX gives Cursor a new name and a faster interface",
+      "url": "https://9to5mac.com/2026/11/30/spacex-gives-cursor-a-new-name-and-faster-interface/"
+    },
+    {
+      "title": "The Decoder — SpaceXSI absorbs Cursor into Grok Build",
+      "url": "https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/"
+    },
+    {
+      "title": "TipRanks — SpaceX rebrands Cursor as Grok Build following the acquisition",
+      "url": "https://www.tipranks.com/news/the-fly/spacex-rebrands-cursor-as-grok-build-following-acquisition-thefly-news"
+    }
+  ],
+  "label": {
+    "style": "a",
+    "en": {
+      "sub": "NEW NAME",
+      "text": "GROK BUILD"
+    },
+    "nl": {
+      "sub": "NIEUWE NAAM",
+      "text": "GROK BUILD"
+    }
+  },
+  "gen_image": {
+    "prompt": "A technical illustration of a long aisle of dark server racks in a data hall, blue status lights and yellow and red cables overhead, no readable text, no logos, no faces, no brand marks, the racks large and sharp in the horizontal centre, calm dark floor in the lower-left third",
+    "subject": "a long aisle of server racks in a data hall, the same kind of aisle as the reference",
+    "refs": [
+      {
+        "src": "lib/ai-datacenter.jpg"
+      }
+    ],
+    "profile": "technical",
+    "category": "A",
+    "describe": "A long aisle of server racks in a data hall, the same kind of aisle as the reference, not a photograph of a product announcement",
+    "extra": [
+      {
+        "prompt": "A closer technical illustration of the same dark server racks, blue status lights, yellow and red cables, no readable text, no logos, no faces, calm darkness in the lower left",
+        "describe": "The same server racks, closer, in the data hall"
+      },
+      {
+        "prompt": "The same aisle of dark server racks seen from the far end, blue status lights, no readable text, no logos, no faces, calm floor in the lower left",
+        "describe": "The same server aisle from the far end"
+      }
+    ]
+  },
+  "en": {
+    "title": "SpaceX renames Cursor to Grok Build",
+    "description": "On 30 November 2026 SpaceX put its AI coding products under one name, Grok Build. Cursor becomes the desktop app, and the features and agent sessions already in it keep working.",
+    "body": "<p>On 30 November 2026 SpaceX unified its AI coding products under one name, Grok Build. The announcement comes from SpaceXSI, the company's AI unit. Cursor becomes the Grok Build desktop app, and the Grok Build TUI becomes the terminal companion beside it. 9to5Mac and The Decoder report that same split. The name on the product is new, and the sessions already open in Cursor still have to keep doing the work they were doing.</p>\n<h2>What happens to the Cursor app?</h2>\n<p><strong>It becomes the Grok Build desktop app, and the work already in it stays.</strong> SpaceX completed its acquisition of Cursor in August 2026. The Decoder reports the price of that deal as $60 billion. The announcement says the existing IDE features, agent sessions and support for models from other companies keep working as before, and 9to5Mac reports the same. TipRanks reported the new name as a rebrand that followed the acquisition. A completed purchase explains how the name could change. It does not, by itself, say whether the window on the screen was rebuilt.</p>\n<p>A desktop app that keeps its old features still leaves the panel people keep open all day.</p>\n<h2>So what changed in the Agents Window?</h2>\n<p><strong>SpaceX rewrote that window, and the new one is in open beta.</strong> The announcement says the Agents Window was completely rewritten. It loads faster, it uses less memory, and it is three times more responsive. 9to5Mac reports those three changes. The rewritten window is in open beta as of 30 November 2026, with a broader rollout in the weeks that follow. A faster window on a beta build is not yet the window on every machine.</p>\n<p>The desktop window is one of two apps that now carry the Grok Build name.</p>\n<h2>What can the terminal app do now?</h2>\n<p><strong>The Grok Build TUI runs Cursor's agent harness, and it can pick up work from other coding agents.</strong> The terminal app supports models from Anthropic, from Google and from open models. It adds memory between sessions, and it adds coordination from one agent to another. It can resume a Claude Code session or a Codex session. The announcement, 9to5Mac and The Decoder all describe that terminal companion. A terminal that remembers the last session still has to be called by the right name from the other tools a team uses.</p>\n<p>People who call the product from Slack or GitHub are still typing the old name.</p>\n<h2>So when does the tag change to @Build?</h2>\n<p><strong>From 7 December 2026, the tag to use is @Build.</strong> Users who tag @Cursor in Slack, GitHub and similar apps should switch to @Build starting on that date. The announcement says so, and The Decoder reports the same date and the same tag. A mention that still says @Cursor after 7 December 2026 is a mention the new name is not set up to catch.</p>\n<p>The tag covers the coding product. The company lists several products under the Grok name.</p>\n<h2>Which names sit in the Grok line-up?</h2>\n<p><strong>Five names, and each one is for a different job.</strong> Grok is the chat assistant. Grok Build is the coding product. Grok Bot is AI teammates for knowledge work. Then there is Grok API, and Grok Origin, an agent-first code repository. The announcement sets out that line-up. 9to5Mac confirms that Grok Bot remains the general agent app. A list of product names does not say how much compute the company intends to put behind them.</p>\n<p>That compute is what SpaceX puts on a schedule for 2027.</p>\n<h2>What does SpaceX plan for 2027?</h2>\n<p><strong>More than 10 gigawatts of compute capacity, and a first Starmind satellite for compute in space.</strong> The announcement states that plan, and The Decoder reports it as well. The capacity is what the company says it plans to have. The satellite is the first Starmind craft it says it plans to fly for space-based compute. Both are set in 2027, after a name change that is already in the apps.</p>\n<p>The rename, the open beta and the switch to @Build are what a user meets now. The gigawatts and the satellite are what the company says comes next.</p>"
+  },
+  "nl": {
+    "title": "SpaceX doopt Cursor om tot Grok Build",
+    "description": "Op 30 november 2026 zette SpaceX zijn AI-codeerproducten onder één naam, Grok Build. Cursor wordt de desktop-app, en de functies en agentsessies die er al in zitten blijven werken.",
+    "body": "<p>Op 30 november 2026 heeft SpaceX zijn AI-codeerproducten één naam gegeven: Grok Build. De aankondiging komt van SpaceXSI, de AI-tak van het bedrijf. Cursor wordt de desktop-app van Grok Build. De Grok Build TUI wordt het programma dat in de terminal meedraait. 9to5Mac en The Decoder melden diezelfde verdeling. De naam op het product is nieuw, en de sessies die in Cursor al openstonden moeten het werk blijven doen dat ze deden.</p>\n<h2>Wat gebeurt er met de Cursor-app?</h2>\n<p><strong>Die wordt de desktop-app van Grok Build, en het werk dat er al in zit blijft.</strong> SpaceX rondde de overname van Cursor af in augustus 2026. The Decoder noemt 60 miljard dollar als prijs van die deal. In de aankondiging staat dat de bestaande IDE-functies, de agentsessies en de ondersteuning voor modellen van andere aanbieders blijven werken zoals voorheen, en 9to5Mac meldt hetzelfde. TipRanks bracht de nieuwe naam als een hernoeming na die overname. De overname verklaart hoe de naam kon wisselen. Ze zegt nog niet of het venster op het scherm opnieuw is gebouwd.</p>\n<p>De oude functies blijven, en het venster dat mensen de hele dag open hebben is daarmee nog niet aan de beurt.</p>\n<h2>Dus wat veranderde er in het Agents-venster?</h2>\n<p><strong>SpaceX schreef dat venster opnieuw, en de nieuwe versie zit in een open bèta.</strong> De aankondiging zegt dat het Agents-venster volledig is herschreven. Het laadt sneller, het gebruikt minder geheugen en het reageert drie keer zo vlot. 9to5Mac meldt die drie veranderingen. Het herschreven venster zit vanaf 30 november 2026 in een open bèta, met een bredere uitrol in de weken daarna. Een sneller venster in een bètaversie is nog niet het venster op elke computer.</p>\n<p>Het desktopvenster is een van de twee apps die nu de naam Grok Build dragen.</p>\n<h2>Wat kan het terminalprogramma nu?</h2>\n<p><strong>De Grok Build TUI draait de agentomgeving van Cursor, en hij kan werk oppakken van andere codeeragents.</strong> Het programma ondersteunt modellen van Anthropic, van Google en open modellen. Er komt geheugen tussen sessies bij, en agents kunnen onderling afstemmen. Een sessie van Claude Code of van Codex kan worden hervat. De aankondiging, 9to5Mac en The Decoder beschrijven alle drie die terminal. Een terminal die de vorige sessie onthoudt, moet vanuit de andere programma's van een team nog wel met de juiste naam worden aangeroepen.</p>\n<p>Wie het product vanuit Slack of GitHub aanroept, typt nog de oude naam.</p>\n<h2>Dus wanneer wordt de tag @Build?</h2>\n<p><strong>Vanaf 7 december 2026 is de tag die je gebruikt @Build.</strong> Wie @Cursor zet in Slack, GitHub en vergelijkbare apps, stapt op die datum over op @Build. Dat staat in de aankondiging, en The Decoder meldt dezelfde datum en dezelfde tag. Een vermelding die na 7 december 2026 nog @Cursor zegt, komt bij de nieuwe naam niet aan.</p>\n<p>De tag dekt het codeerproduct. Onder de naam Grok staan meer producten.</p>\n<h2>Welke namen horen bij Grok?</h2>\n<p><strong>Vijf namen, en elk voor een ander soort werk.</strong> Grok is de chatassistent. Grok Build is het codeerproduct. Grok Bot zijn AI-teamgenoten voor kenniswerk. Daarnaast is er Grok API, en Grok Origin, een code-opslagplaats die voor agents is gebouwd. De aankondiging zet die namen op een rij. 9to5Mac bevestigt dat Grok Bot de algemene agent-app blijft. Een lijst met productnamen zegt niet hoeveel rekenkracht het bedrijf erachter wil zetten.</p>\n<p>Die rekenkracht zet SpaceX op een planning voor 2027.</p>\n<h2>Wat plant SpaceX voor 2027?</h2>\n<p><strong>Meer dan 10 gigawatt aan rekenkracht, en een eerste Starmind-satelliet voor rekenen in de ruimte.</strong> De aankondiging noemt dat plan, en The Decoder meldt het ook. Die capaciteit is wat het bedrijf zegt te plannen. De satelliet is het eerste Starmind-toestel dat het bedrijf zegt te willen lanceren voor rekenwerk in de ruimte. Beide horen bij 2027, na een naamsverandering die al in de apps zit.</p>\n<p>De nieuwe naam, de open bèta en de overstap naar @Build zijn wat een gebruiker nu tegenkomt. De gigawatten en de satelliet zijn wat het bedrijf zegt dat daarna komt.</p>"
+  }
+}

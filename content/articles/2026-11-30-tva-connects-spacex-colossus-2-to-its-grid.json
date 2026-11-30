@@ -1,0 +1,88 @@
+{
+  "slug": "tva-connects-spacex-colossus-2-to-its-grid",
+  "date": "2026-11-30",
+  "time": "08:58",
+  "category": "xai",
+  "also": [
+    "spacex"
+  ],
+  "layer": "spacexsi",
+  "topic": "datacenters",
+  "also_topics": [
+    "ai-compute"
+  ],
+  "card": {
+    "en": "TVA connects SpaceX Colossus 2 to its grid",
+    "nl": "TVA sluit SpaceX Colossus 2 aan op stroomnet"
+  },
+  "image": "topics/xai-dc-1.jpg",
+  "image_lock": true,
+  "images": [
+    "topics/xai-dc-1.jpg",
+    "topics/xai-dc-night.jpg",
+    "topics/xai-dc-2.jpg",
+    "lib/ai-datacenter.jpg",
+    "topics/xai-gpu-rack.jpg"
+  ],
+  "sources": [
+    {
+      "title": "X — Elon Musk on connecting Colossus 2 to TVA at half a megavolt",
+      "url": "https://x.com/elonmusk/status/2127108500866126131"
+    },
+    {
+      "title": "X — TVA says Colossus 2 is now connected to the TVA grid",
+      "url": "https://x.com/TVAnews/status/2127183212132925751"
+    },
+    {
+      "title": "TeslaNorth — SpaceX Colossus 2 TVA power connection",
+      "url": "https://teslanorth.com/2026/11/29/spacex-colossus-2-tva-power-connection/"
+    },
+    {
+      "title": "CellCog — Colossus 2 TVA grid connection",
+      "url": "https://cellcog.ai/blog/colossus-2-tva-grid-connection/"
+    }
+  ],
+  "label": {
+    "style": "n",
+    "en": {
+      "sub": "ON THE GRID",
+      "text": "500 kV"
+    },
+    "nl": {
+      "sub": "OP HET NET",
+      "text": "500 kV"
+    }
+  },
+  "gen_image": {
+    "prompt": "A technical illustration of a long aisle of dark server racks in a data hall, blue status lights and cables overhead, no readable text, no logos, no faces, no brand marks, the racks large and sharp in the horizontal centre, calm dark floor in the lower-left third",
+    "subject": "a long aisle of server racks in a data hall, the same kind of aisle as the reference",
+    "refs": [
+      {
+        "src": "lib/ai-datacenter.jpg"
+      }
+    ],
+    "profile": "technical",
+    "category": "A",
+    "describe": "A long aisle of server racks in a data hall, not a photograph of the TVA connection",
+    "extra": [
+      {
+        "prompt": "A closer technical illustration of the same dark server racks, blue status lights, no readable text, no logos, no faces, calm darkness in the lower left",
+        "describe": "The same server racks, closer, in the data hall"
+      },
+      {
+        "prompt": "The same aisle of dark server racks seen from the far end, blue status lights, no readable text, no logos, no faces, calm floor in the lower left",
+        "describe": "The same server aisle from the far end"
+      }
+    ]
+  },
+  "en": {
+    "title": "TVA connects SpaceX Colossus 2 to its grid",
+    "description": "On 29 November 2026 Elon Musk said a half-megavolt connection of SpaceX Colossus 2 to TVA will provide almost a gigawatt of additional power. TVA later said the campus is on the grid, without a megawatt figure or a date for the full extra capacity.",
+    "body": "<p>The Tennessee Valley Authority has connected SpaceX's Colossus 2 to its grid. On 29 November 2026, at 18:32 UTC, Elon Musk posted on X that the connection was going in at half a megavolt and said it would provide almost a gigawatt of additional power. His words were: \"Connecting @SpaceX Colossus 2 to TVA at half a megavolt! This will provide almost a gigawatt of additional power.\" Half a megavolt is a 500 kilovolt line. The gigawatt is the figure Musk gave. Later that day, at 23:29 UTC, the authority's account said Colossus 2 is now connected and welcomed SpaceX aboard. Musk reposted that message. TVA did not give a megawatt figure, and no date was given for when the full extra capacity is available.</p>\n<h2>What did Musk say the line will provide?</h2>\n<p><strong>Almost a gigawatt of additional power, on a 500 kilovolt line.</strong> The post is timed at 18:32 UTC on 29 November 2026. He describes the work as connecting SpaceX's Colossus 2 to TVA, names the voltage as half a megavolt, and says the result will be almost a gigawatt of additional power. TeslaNorth reports that post. CellCog reports it as well. Both keep the gigawatt attached to Musk. Neither presents it as a measurement published by the Tennessee Valley Authority. The voltage is the line he named, 500 kilovolts, and the gigawatt is what he says that line will add.</p>\n<p>He wrote the post as a connection in progress. The power is what he says that connection will provide. That is not yet the utility saying the campus is already on the grid.</p>\n<h2>So did TVA confirm the connection?</h2>\n<p><strong>Yes. TVA said Colossus 2 is now connected to the TVA grid.</strong> At 23:29 UTC on 29 November 2026, @TVAnews posted: \"Colossus 2 is now connected to the TVA grid. Welcome aboard, @SpaceX!\" The authority went on to say that, with large-scale battery storage on site, the project brings American energy and technology together to help the United States lead in superintelligence, while keeping the grid reliable and power affordable. Musk reposted the message. CellCog reports the TVA post and the repost. The welcome is the utility's own statement that the campus is on the grid, addressed to SpaceX.</p>\n<p>That confirmation names the campus, the grid and the battery storage on site. It still does not give a megawatt figure.</p>\n<h2>What number did TVA give?</h2>\n<p><strong>TVA did not give one, and no date was given for when the full extra capacity is available.</strong> TeslaNorth records that gap, and CellCog records it too. The only power figure in the posts from that evening is the one Musk wrote: almost a gigawatt of additional power, on the half-megavolt connection. The authority confirms the connection and describes the aim, including large-scale battery storage on site, a reliable grid and affordable power. It does not repeat his gigawatt. It does not say when the full extra capacity is there to use. One post is a claim about almost a gigawatt. The other is a welcome onto the grid, without a megawatt total and without a date.</p>\n<p>A campus that is on the grid still has to be identified, including what the machines are for and who runs them.</p>\n<h2>What is Colossus 2?</h2>\n<p><strong>SpaceX's AI supercomputer campus in the Memphis area, where the xAI models behind Grok are trained.</strong> xAI is now part of SpaceX. TeslaNorth describes the campus that way. CellCog describes it the same way: a SpaceX site in the Memphis area, used to train the Grok models, after xAI became part of SpaceX. Musk named @SpaceX in the same post as Colossus 2. TVA addressed its welcome to @SpaceX. The posts, as those two outlets report them, place the campus with SpaceX in the Memphis area and place the training of the Grok models there.</p>\n<p>Knowing which campus was tied in does not say what the extra power changes once it is there.</p>\n<h2>So what does the extra power change?</h2>\n<p><strong>More power lets the campus add computing capacity, and the servers also need power for cooling.</strong> TeslaNorth makes that connection, and CellCog makes it too. The additional supply is what lets the site add compute. The servers need power for cooling as well as for the work of training. Musk says the connection will provide almost a gigawatt of additional power. TVA points to large-scale battery storage on site and says the project brings American energy and technology together so the United States can lead in superintelligence, with a reliable grid and affordable power. His account is a figure for the extra power. Theirs is a description of purpose, without his number and without a date for the full extra capacity.</p>\n<p>The gigawatt remains the figure Musk gave, and no date was given for when the full extra capacity is available.</p>"
+  },
+  "nl": {
+    "title": "TVA sluit SpaceX Colossus 2 aan op stroomnet",
+    "description": "Op 29 november 2026 zei Elon Musk dat een aansluiting van Colossus 2 van SpaceX op TVA, op een halve megavolt, bijna een gigawatt extra vermogen levert. TVA zei later die dag dat de campus aan het net hangt, zonder megawattgetal en zonder datum voor het volle extra vermogen.",
+    "body": "<p>De Tennessee Valley Authority heeft Colossus 2 van SpaceX op haar net aangesloten. Op 29 november 2026 om 18.32 UTC plaatste Elon Musk op X een bericht over die aansluiting, op een halve megavolt, en zei hij dat die bijna een gigawatt extra vermogen oplevert. Zijn woorden: \"Connecting @SpaceX Colossus 2 to TVA at half a megavolt! This will provide almost a gigawatt of additional power.\" Een halve megavolt is een lijn van 500 kilovolt. Die bijna-gigawatt is zijn cijfer. Later die dag, om 23.29 UTC, schreef het account van de autoriteit dat Colossus 2 nu aan het net hangt, en heette het SpaceX welkom. Musk plaatste dat bericht opnieuw. TVA gaf geen megawattgetal, en er is geen datum genoemd waarop het volle extra vermogen beschikbaar is.</p>\n<h2>Wat zei Musk dat de lijn levert?</h2>\n<p><strong>Bijna een gigawatt extra vermogen, op een lijn van 500 kilovolt.</strong> Het bericht staat op 29 november 2026 om 18.32 UTC. Hij beschrijft het werk als het aansluiten van Colossus 2 van SpaceX op TVA, noemt de spanning een halve megavolt en zegt dat het resultaat bijna een gigawatt extra vermogen is. TeslaNorth brengt dat bericht. CellCog doet hetzelfde. Beide houden de gigawatt bij Musk. Geen van beide zet het neer als een meting die de Tennessee Valley Authority zelf heeft gepubliceerd. De spanning is de lijn die hij noemde, 500 kilovolt, en de gigawatt is wat hij zegt dat die lijn erbij levert.</p>\n<p>Hij schreef het als een aansluiting die nog gaande was. Het vermogen is wat hij zegt dat die aansluiting gaat leveren. Dat is nog niet de mededeling van het nutsbedrijf dat de campus al aan het net hangt.</p>\n<h2>Dus bevestigde TVA de aansluiting?</h2>\n<p><strong>Ja. TVA zei dat Colossus 2 nu aan het net van TVA hangt.</strong> Op 29 november 2026 om 23.29 UTC plaatste @TVAnews: \"Colossus 2 is now connected to the TVA grid. Welcome aboard, @SpaceX!\" De autoriteit schreef erbij dat het project, met grootschalige batterijopslag op het terrein, Amerikaanse energie en technologie samenbrengt om de Verenigde Staten te helpen voorop te lopen in superintelligentie, terwijl het net betrouwbaar blijft en stroom betaalbaar. Musk plaatste het bericht opnieuw. CellCog meldt de post van TVA en dat Musk hem opnieuw plaatste. Het welkom is de eigen mededeling van het nutsbedrijf dat de campus aan het net zit, gericht tot SpaceX.</p>\n<p>Die bevestiging noemt de campus, het net en de batterijopslag op het terrein. Een megawattgetal staat er nog steeds niet in.</p>\n<h2>Welk getal gaf TVA zelf?</h2>\n<p><strong>Geen. TVA gaf geen megawattgetal, en er is geen datum genoemd waarop het volle extra vermogen beschikbaar is.</strong> TeslaNorth noteert dat gat, en CellCog noteert het ook. Het enige vermogenscijfer in de berichten van die avond is het cijfer van Musk: bijna een gigawatt extra vermogen, bij de aansluiting op een halve megavolt. De autoriteit bevestigt de aansluiting en beschrijft het doel, inclusief grootschalige batterijopslag op het terrein, een betrouwbaar net en betaalbare stroom. Ze herhaalt zijn gigawatt niet. Ze zegt niet wanneer het volle extra vermogen te gebruiken is. Het ene bericht is een claim over bijna een gigawatt. Het andere is een welkom op het net, zonder megawatt-totaal en zonder datum.</p>\n<p>Een campus die aan het net hangt, moet nog wel worden benoemd: waar de machines voor dienen en wie ze runt.</p>\n<h2>Wat is Colossus 2?</h2>\n<p><strong>De AI-supercomputercampus van SpaceX in de regio Memphis, waar de modellen van xAI achter Grok worden getraind.</strong> xAI hoort nu bij SpaceX. TeslaNorth beschrijft de campus zo. CellCog doet hetzelfde: een locatie van SpaceX in de regio Memphis, gebruikt om de Grok-modellen te trainen, nadat xAI onderdeel van SpaceX werd. Musk noemde @SpaceX in hetzelfde bericht als Colossus 2. TVA richtte het welkom tot @SpaceX. Zoals TeslaNorth en CellCog die berichten brengen, hoort de campus bij SpaceX, ligt ze in de regio Memphis en worden daar de Grok-modellen getraind.</p>\n<p>Weten welke campus is aangesloten, zegt nog niet wat het extra vermogen verandert als het er eenmaal is.</p>\n<h2>Dus wat verandert die extra stroom?</h2>\n<p><strong>Meer vermogen laat de campus rekenkracht bijplaatsen, en de servers hebben ook stroom nodig voor koeling.</strong> TeslaNorth legt dat verband, en CellCog ook. De extra levering is wat de locatie rekenkracht laat bijplaatsen. De servers hebben stroom nodig voor koeling, naast het trainingswerk zelf. Musk zegt dat de aansluiting bijna een gigawatt extra vermogen levert. TVA wijst op grootschalige batterijopslag op het terrein en zegt dat het project Amerikaanse energie en technologie samenbrengt zodat de Verenigde Staten kunnen vooroplopen in superintelligentie, met een betrouwbaar net en betaalbare stroom. Zijn versie is een cijfer voor het extra vermogen. Die van TVA is een beschrijving van het doel, zonder zijn getal en zonder datum voor het volle extra vermogen.</p>\n<p>De gigawatt blijft het cijfer dat Musk gaf, en er is geen datum genoemd waarop het volle extra vermogen beschikbaar is.</p>"
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "slug": "wsj-says-spacex-and-tesla-near-a-merger",
+  "date": "2026-11-30",
+  "time": "07:29",
+  "category": "spacex",
+  "also": [
+    "musk",
+    "earnings"
+  ],
+  "layer": "spacex",
+  "topic": "spacex",
+  "card": {
+    "en": "WSJ says SpaceX and Tesla near a merger",
+    "nl": "SpaceX en Tesla naderen een fusieakkoord volgens WSJ"
+  },
+  "image": "news/two-states-sue-spacex-over-grok-images-2.jpg",
+  "image_lock": true,
+  "images": [
+    "news/two-states-sue-spacex-over-grok-images-2.jpg",
+    "news/spaceballs-joke-named-tesla-model-s-insane-ludicrous-plaid-1.jpg",
+    "news/spacex-relaunched-one-pad-after-32-hours-2.jpg",
+    "lib/giga-texas-aerial.jpg",
+    "topics/spacex-8.jpg",
+    "lib/starship-pad.jpg"
+  ],
+  "credits": [
+    {
+      "file": "news/two-states-sue-spacex-over-grok-images-2.jpg",
+      "credit": "Steve Jurvetson, CC BY 2.0, via Wikimedia Commons. SpaceX headquarters in Hawthorne with a Falcon 9 beside the building. Not a photograph of the merger talks",
+      "page": "https://commons.wikimedia.org/wiki/File:The_SpaceX_Factory.jpg"
+    },
+    {
+      "file": "news/spaceballs-joke-named-tesla-model-s-insane-ludicrous-plaid-1.jpg",
+      "credit": "HJUdall, CC0, via Wikimedia Commons. A Tesla Model S Plaid. Not a photograph of the merger talks",
+      "page": "https://commons.wikimedia.org/wiki/File:21_Tesla_Model_S_Plaid.jpg"
+    },
+    {
+      "file": "news/spacex-relaunched-one-pad-after-32-hours-2.jpg",
+      "credit": "U.S. Air Force photo by Airman 1st Class Ian Dudley, public domain, via Wikimedia Commons. A Falcon 9 lifting off at Vandenberg. Not a photograph of the merger talks",
+      "page": "https://commons.wikimedia.org/wiki/File:Falcon_9_launches_from_Vandenberg_Air_Force_Base_(3105284).jpg"
+    }
+  ],
+  "real_photos": [
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:The_SpaceX_Factory.jpg",
+      "describe": "SpaceX headquarters in Hawthorne with a Falcon 9 beside the building, not a photograph of the merger talks",
+      "file": "news/two-states-sue-spacex-over-grok-images-2.jpg",
+      "credit": "Steve Jurvetson, CC BY 2.0, Wikimedia Commons"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:21_Tesla_Model_S_Plaid.jpg",
+      "describe": "a Tesla Model S Plaid, not a photograph of the merger talks",
+      "file": "news/spaceballs-joke-named-tesla-model-s-insane-ludicrous-plaid-1.jpg",
+      "credit": "HJUdall, CC0, Wikimedia Commons"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Falcon_9_launches_from_Vandenberg_Air_Force_Base_(3105284).jpg",
+      "describe": "a Falcon 9 lifting off at Vandenberg, not a photograph of the merger talks",
+      "file": "news/spacex-relaunched-one-pad-after-32-hours-2.jpg",
+      "credit": "U.S. Air Force photo by Airman 1st Class Ian Dudley, public domain, Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Investing.com (Reuters) — SpaceX and Tesla near all-stock merger deal, WSJ reports",
+      "url": "https://www.investing.com/news/stock-market-news/spacex-and-tesla-near-allstock-merger-deal-wsj-reports-5054864"
+    },
+    {
+      "title": "Chosun Biz — SpaceX and Tesla merger talks, the exchange ratio and the committees",
+      "url": "https://biz.chosun.com/en/en-international/2026/11/30/OG77SHIGHRAYZHGOOYUY2CTJ4Y/"
+    },
+    {
+      "title": "Yonhap News Agency — SpaceX and Tesla near an all-stock combination, WSJ reports",
+      "url": "https://www.yna.co.kr/view/AKR20261130109700009"
+    },
+    {
+      "title": "TipRanks (TheFly) — SpaceX, Tesla close to all-stock merger, WSJ says",
+      "url": "https://www.tipranks.com/news/the-fly/spacex-tesla-close-to-all-stock-merger-wsj-says-thefly-news"
+    }
+  ],
+  "label": {
+    "style": "a",
+    "en": {
+      "sub": "WSJ",
+      "text": "NEAR A DEAL"
+    },
+    "nl": {
+      "sub": "WSJ",
+      "text": "FUSIE DICHTBIJ"
+    }
+  },
+  "gen_image": {
+    "prompt": "A full Starship stack on its launch mount beside the tower at blue hour, the stack large and sharp in the horizontal centre, floodlights on the steel, a calm empty beach in the lower-left third, no text, no logos, no people, no flags, not a photograph of a named launch or of a meeting",
+    "subject": "a full Starship stack on the launch mount beside the tower, the same vehicle as the reference",
+    "refs": [
+      {
+        "src": "lib/starship-pad.jpg"
+      }
+    ],
+    "profile": "editorial",
+    "category": "A",
+    "describe": "An illustration of a Starship stack on its launch mount. Not a photograph of the merger talks or of any person.",
+    "extra": [
+      {
+        "prompt": "Closer view of the same full Starship stack and the tower beside it at blue hour, the stack large and sharp, floodlights on the steel, calm empty sand in the lower-left third, no text, no logos, no people, no flags",
+        "describe": "The same Starship stack closer, beside the tower"
+      },
+      {
+        "prompt": "The same full Starship stack seen from farther down the beach at blue hour, still large in the horizontal centre, the tower beside it, calm empty sand in the lower left, no text, no logos, no people, no flags",
+        "describe": "The same Starship stack from farther along the beach"
+      }
+    ]
+  },
+  "en": {
+    "title": "WSJ says SpaceX and Tesla near a merger",
+    "description": "The Wall Street Journal reported on 29 November 2026 that SpaceX and Tesla are discussing an all-stock combination that could be agreed before the end of the year or soon after. The exchange ratio is still open, and the reports say Tesla holders may need a premium of about 20% or more.",
+    "body": "<p>The Wall Street Journal reported on Sunday 29 November 2026, US time, that SpaceX and Tesla are discussing an all-stock combination. Becky Peterson and Ben Dummett wrote the report and cited people familiar with the talks. An agreement could come before the end of the year or soon after, though the talks could drag on longer. Investing.com carried a Reuters account of the Journal story. TipRanks, citing TheFly, Yonhap and Chosun Biz carried it as well. The exchange ratio that would price the combination is still open.</p>\n<h2>Who is negotiating the terms?</h2>\n<p><strong>Special committees of independent, disinterested directors on both sides.</strong> SpaceX's committee is Roelof Botha, formerly of Sequoia, and Randy Glein of DFJ Growth. Tesla's committee is chair Robyn Denholm, Kathleen Wilson-Thompson and Jack Hartung. Yonhap, Chosun Biz and Investing.com all describe those committees as the people negotiating the terms. The same five directors are the people in <a href=\"/five-directors-are-negotiating-the-tesla-spacex-merger/\">the earlier account of the negotiations</a>.</p>\n<p>A named committee is the structure of the talks in these reports. It is not an agreed price for the shares.</p>\n<h2>So who is advising the committees?</h2>\n<p><strong>Evercore for Tesla's committee, and Goldman Sachs and Morgan Stanley for SpaceX's committee.</strong> Chosun Biz and Yonhap both report that split of the advisers. The banks sit with the committees. The reports describe their role. They do not set out an exchange ratio the two sides have accepted.</p>\n<p>The advisers can work on the terms. The reports still leave the main term unset.</p>\n<h2>What is still open?</h2>\n<p><strong>The exchange ratio, which is how many SpaceX shares would be offered for each Tesla share.</strong> Investors and advisers think Tesla holders need a premium of about 20% or more to approve. Yonhap and Chosun Biz both report that reading of what holders would need. The premium is their view of the vote. The reports leave the ratio itself open.</p>\n<p>An all-stock combination would pay Tesla holders in SpaceX shares. The open question is how many of those shares each Tesla share would receive. The reports put the premium holders may require at about 20% or more. A date some people hoped for does not fill that gap.</p>\n<h2>So when did people hope to agree?</h2>\n<p><strong>Some of the people involved hoped for an agreement before Tesla's annual shareholder meeting on 3 December.</strong> Yonhap and Chosun Biz both report that hope. The Journal's timing, as Investing.com, TipRanks via TheFly, Yonhap and Chosun Biz carry it, is wider than that one meeting. An agreement could come before the end of the year or soon after, and the talks could drag on longer.</p>\n<p>A hope tied to 3 December is not an agreement. Shareholders and regulators are still part of the path these reports describe.</p>\n<h2>What still has to approve a combination?</h2>\n<p><strong>Tesla shareholders have to approve it. SpaceX shareholders may have to approve it as well, depending on the structure. A regulatory review is likely in the European Union and in China.</strong> The Journal notes that China may object because SpaceX is a military contractor, and that US state attorneys general, including in Texas, could object. Yonhap and Chosun Biz both carry those points.</p>\n<p>In October, Elon Musk confirmed that both companies had formed special committees to explore a combination. That confirmation is the start of this process, in <a href=\"/musk-tesla-spacex-merger-special-committees/\">the October account</a>. The directors named since then are in the later account of the five people at the table. An all-stock agreement, if it comes on the timetable these reports describe, still has to set how many SpaceX shares stand against each Tesla share, and it still has to clear the shareholder approvals and the reviews in the Journal's account.</p>\n<p><em>This article is for information only and is not financial advice.</em></p>"
+  },
+  "nl": {
+    "title": "SpaceX en Tesla naderen een fusieakkoord volgens WSJ",
+    "description": "The Wall Street Journal meldde op 29 november 2026 dat SpaceX en Tesla praten over een combinatie die volledig in aandelen wordt betaald, met een akkoord dat nog dit jaar of kort daarna kan vallen. De ruilverhouding ligt nog open, en volgens de berichten hebben Tesla-houders een premie van ongeveer 20 procent of meer nodig.",
+    "body": "<p>The Wall Street Journal meldde zondag 29 november 2026, Amerikaanse tijd, dat SpaceX en Tesla praten over een combinatie die volledig in aandelen wordt betaald. Becky Peterson en Ben Dummett schreven het stuk en baseerden zich op mensen die van de gesprekken op de hoogte zijn. Een akkoord kan er nog voor het einde van het jaar komen, of kort daarna, al kunnen de gesprekken ook langer aanslepen. Investing.com bracht een Reuters-verslag van het Journal-stuk. TipRanks nam het bericht van TheFly over, en Yonhap en Chosun Biz brachten hetzelfde verhaal. De ruilverhouding die de prijs van die combinatie zou bepalen, ligt nog open.</p>\n<h2>Wie onderhandelt over de voorwaarden?</h2>\n<p><strong>Speciale commissies van onafhankelijke bestuurders zonder persoonlijk belang, aan beide kanten.</strong> In de commissie van SpaceX zitten Roelof Botha, eerder bij Sequoia, en Randy Glein van DFJ Growth. In de commissie van Tesla zitten voorzitter Robyn Denholm, Kathleen Wilson-Thompson en Jack Hartung. Yonhap, Chosun Biz en Investing.com beschrijven die commissies als de mensen die over de voorwaarden onderhandelen. Diezelfde vijf bestuurders staan in <a href=\"/nl/five-directors-are-negotiating-the-tesla-spacex-merger/\">het eerdere verslag van de onderhandelingen</a>.</p>\n<p>De namen laten zien wie er volgens deze berichten aan tafel zit. Ze noemen geen afgesproken prijs voor de aandelen.</p>\n<h2>Dus wie adviseert die commissies?</h2>\n<p><strong>Evercore adviseert de commissie van Tesla, en Goldman Sachs en Morgan Stanley adviseren de commissie van SpaceX.</strong> Chosun Biz en Yonhap melden allebei die verdeling. De banken zitten bij de commissies. De berichten beschrijven hun rol. Ze leggen geen ruilverhouding vast die beide kanten hebben aanvaard.</p>\n<p>De adviseurs kunnen aan de voorwaarden werken. Het belangrijkste getal laten de berichten nog open.</p>\n<h2>Wat ligt er nog open?</h2>\n<p><strong>De ruilverhouding, dus hoeveel SpaceX-aandelen er tegen elk Tesla-aandeel worden aangeboden.</strong> Beleggers en adviseurs denken dat houders van Tesla een premie van ongeveer 20 procent of meer nodig hebben om in te stemmen. Yonhap en Chosun Biz melden die inschatting allebei. Die premie is wat zij denken dat de stemming vraagt. De verhouding zelf laten de berichten open.</p>\n<p>Bij een combinatie volledig in aandelen krijgen Tesla-houders SpaceX-aandelen. De open vraag is hoeveel aandelen er tegen elk Tesla-aandeel staan. De berichten zetten de premie die houders kunnen eisen op ongeveer 20 procent of meer. Een datum waarop sommigen hoopten, vult dat gat niet.</p>\n<h2>Dus wanneer hoopten betrokkenen op een akkoord?</h2>\n<p><strong>Sommige betrokkenen hoopten op een akkoord vóór de jaarlijkse aandeelhoudersvergadering van Tesla op 3 december.</strong> Yonhap en Chosun Biz melden die hoop allebei. De timing in het verslag van het Journal, zoals Investing.com, TipRanks via TheFly, Yonhap en Chosun Biz die brengen, reikt verder dan die ene vergadering. Een akkoord kan er voor het einde van het jaar komen of kort daarna, en de gesprekken kunnen ook langer aanslepen.</p>\n<p>Een hoop op 3 december is nog geen akkoord. Aandeelhouders en toezichthouders moeten daarna nog akkoord gaan, zo beschrijven deze berichten het.</p>\n<h2>Welke goedkeuring is er nog nodig?</h2>\n<p><strong>De aandeelhouders van Tesla moeten instemmen. De aandeelhouders van SpaceX moeten mogelijk ook instemmen, afhankelijk van de structuur. Een toets door toezichthouders is waarschijnlijk in de Europese Unie en in China.</strong> Het Journal merkt op dat China bezwaar kan maken omdat SpaceX een defensieleverancier is, en dat procureurs-generaal van Amerikaanse staten, onder wie die van Texas, bezwaar kunnen maken. Yonhap en Chosun Biz brengen die punten allebei.</p>\n<p>In oktober bevestigde Elon Musk dat beide bedrijven speciale commissies hadden ingesteld om een combinatie te onderzoeken. Die bevestiging is het begin van dit proces, in <a href=\"/nl/musk-tesla-spacex-merger-special-committees/\">het oktoberverslag</a>. De bestuurders die sindsdien bij naam worden genoemd, staan in het latere verslag over de vijf mensen aan tafel. Een akkoord volledig in aandelen, als het komt op het tijdpad dat deze berichten schetsen, moet nog steeds vastleggen hoeveel SpaceX-aandelen tegen elk Tesla-aandeel staan, en het moet nog steeds langs de aandeelhoudersstemmingen en de toetsen in het verslag van het Journal.</p>\n<p><em>Dit artikel is alleen bedoeld als informatie en is geen financieel advies.</em></p>"
+  }
+}

@@ -1,49 +1,65 @@
 #!/usr/bin/env python3
-"""Post a new article to X (Twitter) through Buffer.
+"""Post a new article to X with the X API v2.
 
-Buffer's GraphQL API names that network "twitter" (an "x" service is accepted too).
-The connected channel is whatever X account is linked in Buffer, intended for @TrendingTeslaCo.
+POST https://api.x.com/2/tweets
+Authorization is OAuth 1.0a User Context (HMAC-SHA1), signed with the stdlib.
+The account is @TrendingTeslaCo.
 
 Runs from GitHub Actions on a push to main, and by hand:
 
   python3 tools/x_post.py                         # push: only newly added content/articles/*.json
   python3 tools/x_post.py --slug <slug>           # post one article on demand
-  python3 tools/x_post.py --slug <slug> --dry-run # print the post and the payload, send nothing
-  python3 tools/x_post.py --list-channels         # print connected channels, send nothing
+  python3 tools/x_post.py --slug <slug> --dry-run # print the post and the JSON body, send nothing
+  python3 tools/x_post.py --check-auth            # GET /2/users/me, confirm the handle, send no post
 
 A push posts a file only when `git diff --diff-filter=A` shows it was added. An edit of an
 article that is already on main is not posted again.
 
-Needs the secret BUFFER_API_KEY. If the key is missing, or Buffer has no twitter/x channel yet,
-this prints a ::warning:: that lists the connected services (or says they could not be queried)
-and exits 0. The workflow stays green until the channel is connected.
+Needs X_API_KEY, X_API_SECRET, X_ACCESS_TOKEN, and X_ACCESS_TOKEN_SECRET. If any of those
+is missing, this prints a ::warning:: naming each missing secret and exits 0, so a push
+stays green until the secrets exist.
+
+`--check-auth` calls GET https://api.x.com/2/users/me and prints the username and id.
+It confirms the handle matches X_EXPECTED_USERNAME (default TrendingTeslaCo, case-insensitive)
+and does not post. Posting itself sends {"text": "..."} and does not call /2/users/me,
+because that read can 403 on a plan that is still allowed to create posts.
 
 ops/videos-paused is not read. Pausing YouTube and Shorts does not pause this post.
 
 The post is the English title, one sentence from the English description, and the live URL.
-X counts every URL as 23 characters (t.co). The text stays within 280 on that scale.
-The title is never cut and never given an ellipsis.
+No byline and no personal name is added. X counts every URL as 23 characters (t.co).
+The text stays within 280 on that scale. The title is never cut and never given an ellipsis.
 """
 import argparse
+import base64
+import hashlib
+import hmac
 import json
 import os
 import re
+import secrets
 import subprocess
 import sys
 import time
 import unicodedata
 import urllib.error
+import urllib.parse
 import urllib.request
-from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-API = "https://api.buffer.com"
+TWEETS_URL = "https://api.x.com/2/tweets"
+USERS_ME_URL = "https://api.x.com/2/users/me"
 SITE = "https://trendingtesla.com"
-X_SERVICES = {"twitter", "x"}
+DEFAULT_USERNAME = "TrendingTeslaCo"
+SECRET_NAMES = (
+    "X_API_KEY",
+    "X_API_SECRET",
+    "X_ACCESS_TOKEN",
+    "X_ACCESS_TOKEN_SECRET",
+)
 LIMIT = 280
 TCO_LEN = 23
-ENUMS = {"mode", "schedulingType", "type"}
 URL_RE = re.compile(r"https?://[^\s]+")
 DANGLING = {
     "a", "an", "the", "and", "or", "but", "of", "to", "for", "with", "without", "that",
@@ -56,40 +72,178 @@ CLAUSE_WORDS = DANGLING | {"and", "but", "or"}
 ABBREV = {"mr", "mrs", "ms", "dr", "st", "vs", "inc", "ltd", "no", "u.s", "u.k", "jr", "sr"}
 
 
-def gql(query, variables=None):
-    key = os.environ.get("BUFFER_API_KEY", "").strip()
-    req = urllib.request.Request(
-        API,
-        data=json.dumps({"query": query, "variables": variables or {}}).encode(),
-        headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"},
-    )
+def percent_encode(value):
+    """RFC 3986 encoding for OAuth (RFC 5849 section 3.6). Space is %20, not +."""
+    return urllib.parse.quote(str(value), safe="")
+
+
+def base_string_uri(url):
+    """Scheme, host, and path. No query. Default ports 80 and 443 are omitted."""
+    parts = urllib.parse.urlsplit(url)
+    scheme = parts.scheme.lower()
+    host = (parts.hostname or "").lower()
+    port = parts.port
+    if port and not ((scheme == "http" and port == 80) or (scheme == "https" and port == 443)):
+        netloc = f"{host}:{port}"
+    else:
+        netloc = host
+    path = parts.path or "/"
+    return f"{scheme}://{netloc}{path}"
+
+
+def normalized_parameters(pairs):
+    """RFC 5849 section 3.4.1.3.2. `pairs` are decoded (name, value) tuples."""
+    encoded = sorted((percent_encode(key), percent_encode(value)) for key, value in pairs)
+    return "&".join(f"{key}={value}" for key, value in encoded)
+
+
+def signature_base_string(method, url, params):
+    """METHOD & percent(base URI) & percent(normalized params).
+
+    Query parameters on `url` are included. `params` are extra decoded pairs
+    (the OAuth parameters, and form fields when the body is form-encoded).
+    A JSON body is not a form body and must not be passed in `params`.
+    """
+    query = urllib.parse.parse_qsl(urllib.parse.urlsplit(url).query, keep_blank_values=True)
+    pairs = list(query)
+    pairs.extend(params)
+    return "&".join([
+        method.upper(),
+        percent_encode(base_string_uri(url)),
+        percent_encode(normalized_parameters(pairs)),
+    ])
+
+
+def signing_key(consumer_secret, token_secret):
+    return percent_encode(consumer_secret) + "&" + percent_encode(token_secret or "")
+
+
+def hmac_sha1_signature(base, consumer_secret, token_secret):
+    key = signing_key(consumer_secret, token_secret)
+    digest = hmac.new(key.encode("utf-8"), base.encode("utf-8"), hashlib.sha1).digest()
+    return base64.b64encode(digest).decode("ascii")
+
+
+def authorization_header(oauth_params):
+    """OAuth header. Parameter values are percent-encoded; oauth_signature is included."""
+    parts = []
+    for key in sorted(oauth_params):
+        parts.append(f'{percent_encode(key)}="{percent_encode(oauth_params[key])}"')
+    return "OAuth " + ", ".join(parts)
+
+
+def oauth_parameters(creds, timestamp, nonce):
+    return [
+        ("oauth_consumer_key", creds["X_API_KEY"]),
+        ("oauth_nonce", str(nonce)),
+        ("oauth_signature_method", "HMAC-SHA1"),
+        ("oauth_timestamp", str(timestamp)),
+        ("oauth_token", creds["X_ACCESS_TOKEN"]),
+        ("oauth_version", "1.0"),
+    ]
+
+
+def signed_oauth_params(method, url, creds, timestamp, nonce):
+    params = oauth_parameters(creds, timestamp, nonce)
+    base = signature_base_string(method, url, params)
+    signature = hmac_sha1_signature(base, creds["X_API_SECRET"], creds["X_ACCESS_TOKEN_SECRET"])
+    signed = dict(params)
+    signed["oauth_signature"] = signature
+    return signed
+
+
+def credentials():
+    return {name: os.environ.get(name, "").strip() for name in SECRET_NAMES}
+
+
+def missing_secrets(creds=None):
+    creds = credentials() if creds is None else creds
+    return [name for name in SECRET_NAMES if not creds.get(name)]
+
+
+def missing_secrets_warning(missing, action):
+    return f"::warning::Missing X API secret(s): {', '.join(missing)}. {action}."
+
+
+def expected_username():
+    raw = os.environ.get("X_EXPECTED_USERNAME", "").strip().lstrip("@")
+    return raw or DEFAULT_USERNAME
+
+
+def same_username(actual, expected):
+    return actual.strip().lstrip("@").lower() == expected.strip().lstrip("@").lower()
+
+
+def status_url(tweet_id):
+    return f"https://x.com/{expected_username()}/status/{tweet_id}"
+
+
+def redact(text, creds):
+    """Remove secret values from text that is about to be printed."""
+    values = [
+        creds.get(name, "")
+        for name in SECRET_NAMES
+        if len(creds.get(name, "")) >= 8
+    ]
+    values = sorted(set(values), key=len, reverse=True)
+    redacted = text
+    for value in values:
+        redacted = redacted.replace(value, "[redacted]")
+        encoded = percent_encode(value)
+        if encoded != value:
+            redacted = redacted.replace(encoded, "[redacted]")
+    return redacted
+
+
+def public_body(body, creds, limit=800):
+    text = redact(body or "", creds).replace("\r", " ").replace("\n", " ").strip()
+    if not text:
+        return "(empty body)"
+    if len(text) > limit:
+        return text[:limit] + "..."
+    return text
+
+
+def is_duplicate(status, body):
+    """X returns HTTP 403 when the post text was already published."""
+    if status != 403 or not body:
+        return False
+    if "duplicate" in body.lower():
+        return True
     try:
-        with urllib.request.urlopen(req, timeout=60) as r:
-            data = json.load(r)
-    except urllib.error.HTTPError as e:
-        raise RuntimeError(f"Buffer HTTP {e.code}: {e.read().decode(errors='replace')[:300]}")
-    if data.get("errors"):
-        raise RuntimeError(f"Buffer: {json.dumps(data['errors'])[:300]}")
-    return data["data"]
+        data = json.loads(body)
+    except ValueError:
+        return False
+    errors = data.get("errors") if isinstance(data, dict) else None
+    if not isinstance(errors, list):
+        return False
+    return any(isinstance(err, dict) and err.get("code") == 187 for err in errors)
 
 
-def literal(value, key=None):
-    """Python value -> GraphQL input literal (enum fields unquoted)."""
-    if isinstance(value, dict):
-        return "{" + ", ".join(f"{k}: {literal(item, k)}" for k, item in value.items()) + "}"
-    if isinstance(value, list):
-        return "[" + ", ".join(literal(item) for item in value) + "]"
-    if key in ENUMS:
-        return value
-    return json.dumps(value, ensure_ascii=False)
-
-
-def mutation(inp):
-    return (
-        "mutation { createPost(input: %s) {\n"
-        "        ... on PostActionSuccess { post { id } }\n"
-        "        ... on MutationError { message } } }"
-    ) % literal(inp)
+def api_request(method, url, creds, body=None, timestamp=None, nonce=None):
+    """Signed request. `body` is JSON and is not part of the OAuth signature."""
+    if timestamp is None:
+        timestamp = int(time.time())
+    if nonce is None:
+        nonce = secrets.token_hex(16)
+    signed = signed_oauth_params(method, url, creds, timestamp, nonce)
+    headers = {
+        "Authorization": authorization_header(signed),
+        "Accept": "application/json",
+    }
+    data = None
+    if body is not None:
+        data = json.dumps(body, ensure_ascii=False).encode("utf-8")
+        headers["Content-Type"] = "application/json"
+    req = urllib.request.Request(url, data=data, headers=headers, method=method.upper())
+    try:
+        with urllib.request.urlopen(req, timeout=60) as resp:
+            return resp.status, resp.read().decode("utf-8", errors="replace")
+    except urllib.error.HTTPError as exc:
+        raw = exc.read() if exc.fp is not None else b""
+        return exc.code, raw.decode("utf-8", errors="replace")
+    except urllib.error.URLError as exc:
+        return 0, redact(str(exc.reason), creds)
 
 
 def char_weight(ch):
@@ -263,16 +417,6 @@ def compose(article):
     return text
 
 
-def attempts(text, channel_id, now=None):
-    base = {"text": text, "channelId": channel_id, "schedulingType": "automatic"}
-    moment = now or (datetime.now(timezone.utc) + timedelta(minutes=3))
-    due = moment.strftime("%Y-%m-%dT%H:%M:%S.000Z")
-    return [
-        {**base, "mode": "shareNow"},
-        {**base, "mode": "customScheduled", "dueAt": due},
-    ]
-
-
 def git(root, *args):
     return subprocess.run(["git", *args], cwd=root, capture_output=True, text=True)
 
@@ -380,73 +524,98 @@ def push_articles(root):
     return articles_from_files(root, paths)
 
 
-def channels_query(org_id):
-    return "query { channels(input: {organizationId: %s}) { id name service } }" % json.dumps(org_id)
-
-
-def fetch_channels():
-    data = gql("query { account { organizations { id name } } }")
-    found = []
-    for org in data["account"]["organizations"]:
-        found.extend(gql(channels_query(org["id"]))["channels"])
-    return found
-
-
-def x_channels(channels):
-    return [c for c in channels if (c.get("service") or "").strip().lower() in X_SERVICES]
-
-
-def channel_list(channels):
-    if not channels:
-        return "none"
-    return ", ".join(f"{c.get('name') or c.get('id')} ({c.get('service') or '?'})" for c in channels)
-
-
-def missing_key_warning(action):
-    return f"::warning::BUFFER_API_KEY missing, {action}. Connected services: not queried"
-
-
-def no_channel_warning(channels):
-    return (
-        "::warning::No X/Twitter channel connected in Buffer (looked for service twitter or x). "
-        f"Connected: {channel_list(channels)}. Skipping X."
-    )
-
-
-def has_key():
-    return bool(os.environ.get("BUFFER_API_KEY", "").strip())
-
-
-def show_post(article, channels):
+def show_post(article):
     text = compose(article)
     print(f"slug: {article['slug']}")
     print(f"x_length: {x_length(text)}/{LIMIT}")
     print(text)
-    targets = channels or [{"id": "", "name": "(channel not looked up)", "service": "twitter"}]
-    for channel in targets:
-        payload = attempts(text, channel.get("id") or "")[0]
-        print(f"--- payload name={channel.get('name')} service={channel.get('service')} ---")
-        print(json.dumps(payload, ensure_ascii=False, indent=2))
-        print(mutation(payload))
+    print(f"POST {TWEETS_URL}")
+    print(json.dumps({"text": text}, ensure_ascii=False))
     return text
 
 
-def publish(text, channel, slug):
-    service = (channel.get("service") or "twitter").lower()
-    name = channel.get("name") or channel.get("id")
-    last = "no attempt"
-    for payload in attempts(text, channel["id"]):
+def publish(text, creds, slug):
+    status, body = api_request("POST", TWEETS_URL, creds, {"text": text})
+    if status == 0:
+        print(f"::error::X API request failed for {slug}: {body}")
+        return False
+    if is_duplicate(status, body):
+        print(f"::warning::X API HTTP 403 duplicate content for {slug}: {public_body(body, creds)}")
+        return True
+    if not (200 <= status < 300):
+        print(f"::error::X API HTTP {status} for {slug}: {public_body(body, creds)}")
+        return False
+    try:
+        tweet_id = str(json.loads(body)["data"]["id"])
+    except (ValueError, KeyError, TypeError):
+        print(f"::error::X API HTTP {status} for {slug}: response had no tweet id: {public_body(body, creds)}")
+        return False
+    if not tweet_id:
+        print(f"::error::X API HTTP {status} for {slug}: response had no tweet id: {public_body(body, creds)}")
+        return False
+    print(f"::notice::{status_url(tweet_id)}")
+    return True
+
+
+def deliver(articles):
+    creds = credentials()
+    missing = missing_secrets(creds)
+    if missing:
+        print(missing_secrets_warning(missing, "Skipping X"))
+        return 0
+    failed = 0
+    for article in articles:
+        slug = article.get("slug") or ""
         try:
-            result = gql(mutation(payload))["createPost"]
-        except RuntimeError as exc:
-            last = str(exc)
+            text = compose(article)
+        except ValueError as exc:
+            print(f"::warning::skip {slug}: {exc}")
+            failed += 1
             continue
-        if result.get("post"):
-            print(f"::notice::{service} via Buffer ({name}): post {result['post']['id']} for {slug} ({payload['mode']})")
-            return True
-        last = result.get("message") or "unknown Buffer error"
-    print(f"::warning::{service} post via Buffer ({name}) failed for {slug}: {last}")
-    return False
+        if x_length(text) > LIMIT:
+            print(f"::warning::skip {slug}: post is {x_length(text)} > {LIMIT}")
+            failed += 1
+            continue
+        print(f"slug: {slug}")
+        print(f"x_length: {x_length(text)}/{LIMIT}")
+        if not publish(text, creds, slug):
+            failed += 1
+    return 1 if failed else 0
+
+
+def run_check_auth(dry, slug):
+    creds = credentials()
+    missing = missing_secrets(creds)
+    if missing:
+        print(missing_secrets_warning(missing, "Cannot check X auth"))
+        return 0
+    if slug:
+        print("::notice::check_auth is set, so this run only verifies the account and does not post")
+    if dry:
+        print(f"::notice::Dry run: would GET {USERS_ME_URL} and post nothing")
+        return 0
+    status, body = api_request("GET", USERS_ME_URL, creds)
+    if status == 0:
+        print(f"::error::X API request failed: {body}")
+        return 1
+    if not (200 <= status < 300):
+        print(f"::error::X API HTTP {status}: {public_body(body, creds)}")
+        return 1
+    try:
+        data = json.loads(body)["data"]
+        username = str(data["username"])
+        user_id = str(data["id"])
+    except (ValueError, KeyError, TypeError):
+        print(f"::error::X API HTTP {status}: response had no username: {public_body(body, creds)}")
+        return 1
+    print(f"username: @{username.lstrip('@')}")
+    print(f"id: {user_id}")
+    expected = expected_username()
+    if not same_username(username, expected):
+        print(f"::error::Authenticated as @{username.lstrip('@')} (id {user_id}), expected @{expected}")
+        return 1
+    print(f"::notice::Authenticated as @{username.lstrip('@')} (id {user_id})")
+    return 0
 
 
 def wait_for_deploy():
@@ -465,38 +634,21 @@ def truthy(value):
 
 
 def parse_args(argv):
-    parser = argparse.ArgumentParser(description="Post new articles to X through Buffer.")
+    parser = argparse.ArgumentParser(description="Post new articles to X.")
     parser.add_argument("--slug", default="")
     parser.add_argument("--dry-run", action="store_true")
-    parser.add_argument("--list-channels", action="store_true")
+    parser.add_argument("--check-auth", action="store_true")
     args = parser.parse_args(argv)
     slug = (args.slug or os.environ.get("INPUT_SLUG") or "").strip()
     dry = args.dry_run or truthy(os.environ.get("INPUT_DRY_RUN"))
-    listing = args.list_channels or truthy(os.environ.get("INPUT_LIST_CHANNELS"))
-    return slug, dry, listing
-
-
-def list_channels():
-    if not has_key():
-        print(missing_key_warning("cannot list Buffer channels"))
-        return 0
-    try:
-        channels = fetch_channels()
-    except (RuntimeError, KeyError, TypeError) as exc:
-        print(f"::error::Buffer channel lookup failed: {exc}")
-        return 1
-    print(f"Connected Buffer channels ({len(channels)}):")
-    for channel in channels:
-        print(f"name={channel.get('name', '')} service={channel.get('service', '')} id={channel.get('id', '')}")
-    services = sorted({(c.get("service") or "") for c in channels})
-    print("services: " + (", ".join(s for s in services if s) or "none"))
-    return 0
+    check_auth = args.check_auth or truthy(os.environ.get("INPUT_CHECK_AUTH"))
+    return slug, dry, check_auth
 
 
 def main(argv=None):
-    slug, dry, listing = parse_args(None if argv is None else argv)
-    if listing:
-        return list_channels()
+    slug, dry, check_auth = parse_args(None if argv is None else argv)
+    if check_auth:
+        return run_check_auth(dry, slug)
     event_name = os.environ.get("GITHUB_EVENT_NAME", "")
     if slug:
         article = find_by_slug(ROOT, slug)
@@ -513,50 +665,18 @@ def main(argv=None):
         print("::notice::No newly added articles to post to X")
         return 0
     if dry:
-        channels = []
-        if has_key():
-            try:
-                everyone = fetch_channels()
-            except (RuntimeError, KeyError, TypeError) as exc:
-                print(f"::warning::Buffer channel lookup failed during dry run: {exc}")
-            else:
-                channels = x_channels(everyone)
-                if not channels:
-                    print(no_channel_warning(everyone))
-        else:
-            print(missing_key_warning("dry run only, nothing sent"))
+        missing = missing_secrets()
+        if missing:
+            print(missing_secrets_warning(missing, "Dry run only, nothing sent"))
         for article in articles:
-            show_post(article, channels)
+            show_post(article)
         return 0
-    if not has_key():
-        print(missing_key_warning("skipping X"))
-        return 0
-    try:
-        everyone = fetch_channels()
-    except (RuntimeError, KeyError, TypeError) as exc:
-        print(f"::error::Buffer channel lookup failed: {exc}")
-        return 1
-    channels = x_channels(everyone)
-    if not channels:
-        print(no_channel_warning(everyone))
+    missing = missing_secrets()
+    if missing:
+        print(missing_secrets_warning(missing, "Skipping X"))
         return 0
     wait_for_deploy()
-    failed = 0
-    for article in articles:
-        try:
-            text = compose(article)
-        except ValueError as exc:
-            print(f"::warning::skip {article.get('slug')}: {exc}")
-            failed += 1
-            continue
-        if x_length(text) > LIMIT:
-            print(f"::warning::skip {article.get('slug')}: post is {x_length(text)} > {LIMIT}")
-            failed += 1
-            continue
-        for channel in channels:
-            if not publish(text, channel, article.get("slug") or ""):
-                failed += 1
-    return 1 if failed else 0
+    return deliver(articles)
 
 
 if __name__ == "__main__":

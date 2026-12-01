@@ -1,0 +1,56 @@
+name: Post articles to X
+
+# Every article JSON added in a push to main is posted to @TrendingTeslaCo through Buffer.
+# Edits are ignored (`git diff --diff-filter=A` inside tools/x_post.py).
+# ops/videos-paused stops YouTube and Shorts only. This workflow does not read that file,
+# so X posts keep going while videos are paused.
+on:
+  push:
+    branches: [main]
+    paths: ["content/articles/**"]
+  workflow_dispatch:
+    inputs:
+      slug:
+        description: "Article slug to post now. Leave empty when listing channels."
+        required: false
+        default: ""
+      dry_run:
+        description: "Print the post and the Buffer payload, and send nothing"
+        type: boolean
+        required: false
+        default: false
+      list_channels:
+        description: "Print connected Buffer channels and send nothing"
+        type: boolean
+        required: false
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: x-post-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+      - name: Post new articles to X via Buffer
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          BEFORE: ${{ github.event.before }}
+          AFTER: ${{ github.sha }}
+          INPUT_SLUG: ${{ github.event.inputs.slug }}
+          INPUT_DRY_RUN: ${{ github.event.inputs.dry_run }}
+          INPUT_LIST_CHANNELS: ${{ github.event.inputs.list_channels }}
+        run: |
+          # A push waits until Cloudflare has the new page. A manual run posts a page that is already live.
+          if [ "$GITHUB_EVENT_NAME" = "push" ]; then
+            export X_POST_WAIT=240
+          fi
+          python3 tools/x_post.py

@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Tests for tools/x_post.py. Run: python3 tools/test_x_post.py"""
+import base64
 import contextlib
 import io
 import json
@@ -19,35 +20,22 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
 import x_post  # noqa: E402
 
-# Public sample credentials from X's OAuth 1.0a signature walkthrough. Not a live account.
+# Sample OAuth 2.0 client credentials. Not a live account.
 SAMPLE = {
-    "X_API_KEY": "xvz1evFS4wEEPTGEFPHBog",
-    "X_API_SECRET": "kAcSOqF21Fu85e7zjz7ZN2U4ZRhfV3WpwPAoE3Z7kBw",
-    "X_ACCESS_TOKEN": "370773112-GmHxMAgYyLbNEtIKZeRNFsMKPR9EyMZeS9weJAEb",
-    "X_ACCESS_TOKEN_SECRET": "LswwdoUaIvS8ltyTt5jkRh4J50vUPVVHtR2YPi5kE",
+    "X_CLIENT_ID": "cidSamplePublicId001",
+    "X_CLIENT_SECRET": "csec/sample+private002",
+    "X_REFRESH_TOKEN": "rfrSampleCurrent003xyz",
+    "GH_SECRETS_TOKEN": "ghpSamplePatSecret004xyz",
 }
-SAMPLE_NONCE = "kYjzVBB8Y0ZFabxSWbWovY3uYSQ2pTgmZeNu2VS4cg"
-SAMPLE_TIMESTAMP = 1318622958
-# HMAC-SHA1 over POST https://api.x.com/2/tweets with the sample oauth params and no body params.
-TWEETS_SIGNATURE = "lr+tV/DKclEvXKVjG6tgaSSLV0k="
-USERS_ME_SIGNATURE = "s6npKHEFSxFN4Kn7jGHKfpcDUOI="
+ACCESS = "atkSampleAccess005xyz"
+ROTATED = "rfrSampleRotated006xyz"
+REPO = "tbeugelink/trendingtesla"
 WSJ_SLUG = "wsj-says-spacex-and-tesla-near-a-merger"
-RFC_BASE = (
-    "POST&http%3A%2F%2Fexample.com%2Frequest&a2%3Dr%2520b%26a3%3D2%2520q"
-    "%26a3%3Da%26b5%3D%253D%25253D%26c%2540%3D%26c2%3D%26oauth_consumer_key"
-    "%3D9djdj82h48djs9d2%26oauth_nonce%3D7d8f3e4a%26oauth_signature_method"
-    "%3DHMAC-SHA1%26oauth_timestamp%3D137131201%26oauth_token%3Dkkk9d7dh3k39sjv7"
-)
-# Errata 2550: the signature printed in RFC 5849 was computed as GET. POST is this value.
-RFC_SIGNATURE = "r6/TJjbCOr97/+UU0NsvSne7s5g="
-TWITTER_BASE = (
-    "POST&https%3A%2F%2Fapi.twitter.com%2F1.1%2Fstatuses%2Fupdate.json"
-    "&include_entities%3Dtrue%26oauth_consumer_key%3Dxvz1evFS4wEEPTGEFPHBog"
-    "%26oauth_nonce%3DkYjzVBB8Y0ZFabxSWbWovY3uYSQ2pTgmZeNu2VS4cg"
-    "%26oauth_signature_method%3DHMAC-SHA1%26oauth_timestamp%3D1318622958"
-    "%26oauth_token%3D370773112-GmHxMAgYyLbNEtIKZeRNFsMKPR9EyMZeS9weJAEb"
-    "%26oauth_version%3D1.0%26status%3DHello%2520Ladies%2520%252B%2520Gentlemen"
-    "%252C%2520a%2520signed%2520OAuth%2520request%2521"
+OLD_SECRET_NAMES = (
+    "X_API_KEY",
+    "X_API_SECRET",
+    "X_ACCESS_TOKEN",
+    "X_ACCESS_TOKEN_SECRET",
 )
 
 
@@ -56,65 +44,167 @@ def article(title, description, slug="sample-slug"):
 
 
 def sample_env(**extra):
-    env = {"X_POST_WAIT": "0"}
+    env = {"X_POST_WAIT": "0", "GITHUB_REPOSITORY": REPO}
     env.update(SAMPLE)
     env.update(extra)
     return env
 
 
-def header_params(header):
-    assert header.startswith("OAuth "), header
-    params = {}
-    for part in header[len("OAuth "):].split(", "):
-        key, value = part.split("=", 1)
-        assert value.startswith('"') and value.endswith('"'), part
-        params[urllib.parse.unquote(key)] = urllib.parse.unquote(value[1:-1])
-    return params
+def token_json(access=ACCESS, refresh=ROTATED, include_refresh=True):
+    data = {
+        "token_type": "bearer",
+        "expires_in": 7200,
+        "access_token": access,
+        "scope": "tweet.read tweet.write users.read offline.access",
+    }
+    if include_refresh:
+        data["refresh_token"] = refresh
+    return json.dumps(data)
 
 
-def scripted(responses):
-    """responses: list of (status, body). status >= 400 raises HTTPError."""
+def created(tweet_id):
+    return (201, json.dumps({"data": {"id": str(tweet_id), "text": "posted"}}))
+
+
+def users_me(username, user_id="42"):
+    return (200, json.dumps({
+        "data": {"id": str(user_id), "name": "Trending Tesla", "username": username},
+    }))
+
+
+def ok_response(status, body):
+    raw = body if isinstance(body, bytes) else body.encode()
+    resp = mock.MagicMock()
+    resp.status = status
+    resp.read.return_value = raw
+    resp.__enter__.return_value = resp
+    resp.__exit__.return_value = False
+    return resp
+
+
+def http_urls(events):
+    return [event[1] for event in events if event[0] == "http"]
+
+
+def api_sequence(events):
+    return [event[0] for event in events if event[0] in ("http", "gh")]
+
+
+@contextlib.contextmanager
+def sandbox(env, responses=None, urlopen_side_effect=None, gh_returncode=0, gh_stderr="", gh_exc=None, push_articles=None):
     calls = []
+    gh_calls = []
+    events = []
+    real_run = subprocess.run
 
     def urlopen(req, timeout=None):
+        events.append(("http", req.full_url))
         calls.append(req)
+        if urlopen_side_effect is not None:
+            return urlopen_side_effect(req, timeout)
+        if not responses or len(calls) > len(responses):
+            raise AssertionError(f"unexpected network call {req.get_method()} {req.full_url}")
         status, body = responses[len(calls) - 1]
         raw = body if isinstance(body, bytes) else body.encode()
         if status >= 400:
             raise urllib.error.HTTPError(req.full_url, status, "error", None, io.BytesIO(raw))
-        resp = mock.MagicMock()
-        resp.status = status
-        resp.read.return_value = raw
-        resp.__enter__.return_value = resp
-        resp.__exit__.return_value = False
-        return resp
+        return ok_response(status, raw)
 
-    return calls, urlopen
+    def wrapped_run(cmd, **kwargs):
+        argv = list(cmd) if isinstance(cmd, (list, tuple)) else [str(cmd)]
+        if argv and argv[0] == "gh":
+            events.append(("gh", argv))
+            gh_calls.append({"argv": argv, "input": kwargs.get("input"), "env": kwargs.get("env"), "kwargs": kwargs})
+            if gh_exc is not None:
+                raise gh_exc
+            return subprocess.CompletedProcess(argv, gh_returncode, "", gh_stderr)
+        return real_run(cmd, **kwargs)
 
+    def sleep(seconds):
+        events.append(("sleep", seconds))
 
-def run_main(argv, env, responses=None, urlopen_side_effect=None, freeze=False):
-    calls = []
-    if urlopen_side_effect is not None:
-        urlopen = urlopen_side_effect
-    elif responses is not None:
-        calls, urlopen = scripted(responses)
-    else:
-        def urlopen(req, timeout=None):
-            raise AssertionError(f"network call {req.get_method()} {req.full_url}")
-    buf = StringIO()
-    err = StringIO()
     stack = contextlib.ExitStack()
-    stack.enter_context(redirect_stdout(buf))
-    stack.enter_context(redirect_stderr(err))
     stack.enter_context(mock.patch.dict(os.environ, env, clear=True))
     stack.enter_context(mock.patch.object(x_post.urllib.request, "urlopen", urlopen))
-    if freeze:
-        # Nonce and timestamp are chosen before the socket opens, so freeze the whole call.
-        stack.enter_context(mock.patch("x_post.time.time", return_value=SAMPLE_TIMESTAMP))
-        stack.enter_context(mock.patch("x_post.secrets.token_hex", return_value=SAMPLE_NONCE))
+    stack.enter_context(mock.patch("x_post.subprocess.run", wrapped_run))
+    stack.enter_context(mock.patch("x_post.time.sleep", sleep))
+    if push_articles is not None:
+        stack.enter_context(mock.patch("x_post.push_articles", return_value=push_articles))
     with stack:
+        yield calls, gh_calls, events
+
+
+def run_main(argv, env, responses=None, urlopen_side_effect=None, gh_returncode=0, gh_stderr="", gh_exc=None, push_articles=None):
+    buf = StringIO()
+    err = StringIO()
+    with redirect_stdout(buf), redirect_stderr(err), sandbox(
+        env,
+        responses=responses,
+        urlopen_side_effect=urlopen_side_effect,
+        gh_returncode=gh_returncode,
+        gh_stderr=gh_stderr,
+        gh_exc=gh_exc,
+        push_articles=push_articles,
+    ) as (calls, gh_calls, events):
         code = x_post.main(argv)
-    return code, buf.getvalue(), err.getvalue(), calls
+    return code, buf.getvalue(), err.getvalue(), calls, gh_calls, events
+
+
+def run_deliver(articles, env, responses=None, **kwargs):
+    buf = StringIO()
+    err = StringIO()
+    with redirect_stdout(buf), redirect_stderr(err), sandbox(env, responses=responses, **kwargs) as (calls, gh_calls, events):
+        code = x_post.deliver(articles)
+    return code, buf.getvalue(), err.getvalue(), calls, gh_calls, events
+
+
+def assert_hidden(test, text, extra=()):
+    for value in list(SAMPLE.values()) + list(extra):
+        if not value:
+            continue
+        test.assertNotIn(value, text)
+        encoded = urllib.parse.quote(value, safe="")
+        if encoded != value:
+            test.assertNotIn(encoded, text)
+
+
+def visible_log(text):
+    return "\n".join(line for line in text.splitlines() if not line.startswith("::add-mask::"))
+
+
+def assert_gh_saves_rotated(test, gh, refresh=ROTATED):
+    test.assertEqual(len(gh), 1, gh)
+    call = gh[0]
+    test.assertEqual(call["argv"], ["gh", "secret", "set", "X_REFRESH_TOKEN", "--repo", REPO])
+    test.assertEqual(call["input"], refresh)
+    test.assertFalse(str(call["input"]).endswith("\n"))
+    test.assertNotIn(refresh, call["argv"])
+    test.assertNotIn(SAMPLE["GH_SECRETS_TOKEN"], call["argv"])
+    test.assertNotIn(SAMPLE["X_CLIENT_SECRET"], call["argv"])
+    joined = " ".join(call["argv"])
+    test.assertNotIn(refresh, joined)
+    env = call["env"]
+    test.assertEqual(env["GH_TOKEN"], SAMPLE["GH_SECRETS_TOKEN"])
+    test.assertNotIn("GITHUB_TOKEN", env)
+    test.assertNotIn(refresh, env.values())
+    test.assertNotEqual(env.get("X_REFRESH_TOKEN"), refresh)
+    test.assertTrue(call["kwargs"].get("capture_output"))
+    test.assertTrue(call["kwargs"].get("text"))
+    test.assertEqual(call["kwargs"].get("encoding"), "utf-8")
+    test.assertNotEqual(call["kwargs"].get("shell"), True)
+
+
+def assert_refresh_before_api(test, calls, events, later_url):
+    sequence = api_sequence(events)
+    test.assertGreaterEqual(len(sequence), 2, events)
+    test.assertEqual(sequence[0], "http")
+    test.assertEqual(sequence[1], "gh")
+    urls = http_urls(events)
+    test.assertEqual(urls[0], x_post.TOKEN_URL)
+    test.assertNotIn(x_post.TOKEN_URL, urls[1:])
+    test.assertEqual(urls[1], later_url)
+    test.assertEqual(calls[0].full_url, x_post.TOKEN_URL)
+    test.assertNotEqual(calls[0].get_header("Authorization")[:6], "Bearer")
 
 
 class FormatTests(unittest.TestCase):
@@ -248,9 +338,12 @@ class RealArticleTests(unittest.TestCase):
         for path in recent:
             raw = json.loads(path.read_text(encoding="utf-8"))
             slug = raw["slug"]
-            code, out, err, calls = run_main(["--slug", slug, "--dry-run"], env)
+            code, out, err, calls, gh_calls, events = run_main(["--slug", slug, "--dry-run"], env)
             self.assertEqual(code, 0, slug)
             self.assertEqual(calls, [])
+            self.assertEqual(gh_calls, [])
+            self.assertEqual(events, [])
+            self.assertNotIn(x_post.TOKEN_URL, out)
             self.assertIn(raw["en"]["title"], out)
             self.assertIn(f"https://trendingtesla.com/{slug}/", out)
             self.assertIn("POST https://api.x.com/2/tweets", out)
@@ -267,78 +360,427 @@ class RealArticleTests(unittest.TestCase):
             self.assertEqual(err, "")
 
 
-class OAuthTests(unittest.TestCase):
-    def test_percent_encoding_is_rfc_3986(self):
-        self.assertEqual(x_post.percent_encode("Ladies + Gentlemen"), "Ladies%20%2B%20Gentlemen")
-        self.assertEqual(x_post.percent_encode("!*'()"), "%21%2A%27%28%29")
-        self.assertEqual(x_post.percent_encode("~._-"), "~._-")
-        self.assertEqual(x_post.percent_encode("a/b"), "a%2Fb")
-        self.assertEqual(x_post.percent_encode("é"), "%C3%A9")
+class OAuth2Tests(unittest.TestCase):
+    def test_basic_authorization_is_client_id_colon_secret(self):
+        header = x_post.basic_authorization("id", "sec/ret+")
+        self.assertTrue(header.startswith("Basic "))
+        self.assertEqual(base64.b64decode(header.split(" ", 1)[1]), b"id:sec/ret+")
+        self.assertNotIn("sec/ret+", header)
 
-    def test_base_string_uri_drops_default_ports_and_query(self):
-        self.assertEqual(x_post.base_string_uri("HTTPS://API.X.COM:443/2/tweets"), "https://api.x.com/2/tweets")
-        self.assertEqual(x_post.base_string_uri("http://EXAMPLE.COM:80/r%20v/X?id=123"), "http://example.com/r%20v/X")
-        self.assertEqual(x_post.base_string_uri("https://www.example.net:8080/?q=1"), "https://www.example.net:8080/")
+    def test_refresh_form_encodes_reserved_characters(self):
+        form = x_post.refresh_form("abc+def/ghi==")
+        self.assertEqual(form, "grant_type=refresh_token&refresh_token=abc%2Bdef%2Fghi%3D%3D")
+        self.assertNotIn("abc+def/ghi==", form)
 
-    def test_signing_key_encodes_secrets_and_keeps_the_ampersand(self):
-        self.assertEqual(x_post.signing_key("j49sk3j29djd", "dh893hdasih9"), "j49sk3j29djd&dh893hdasih9")
-        self.assertEqual(x_post.signing_key("j49sk3j29djd", ""), "j49sk3j29djd&")
-        self.assertEqual(x_post.signing_key("a b", "c/d"), "a%20b&c%2Fd")
-
-    def test_rfc_5849_signature_base_string_and_hmac(self):
-        url = "http://example.com/request?b5=%3D%253D&a3=a&c%40=&a2=r%20b"
-        params = [
-            ("c2", ""),
-            ("a3", "2 q"),
-            ("oauth_consumer_key", "9djdj82h48djs9d2"),
-            ("oauth_token", "kkk9d7dh3k39sjv7"),
-            ("oauth_signature_method", "HMAC-SHA1"),
-            ("oauth_timestamp", "137131201"),
-            ("oauth_nonce", "7d8f3e4a"),
-        ]
-        base = x_post.signature_base_string("POST", url, params)
-        self.assertEqual(base, RFC_BASE)
-        self.assertEqual(x_post.hmac_sha1_signature(base, "j49sk3j29djd", "dh893hdasih9"), RFC_SIGNATURE)
-        header = x_post.authorization_header({
-            "oauth_consumer_key": "9djdj82h48djs9d2",
-            "oauth_token": "kkk9d7dh3k39sjv7",
-            "oauth_signature_method": "HMAC-SHA1",
-            "oauth_timestamp": "137131201",
-            "oauth_nonce": "7d8f3e4a",
-            "oauth_signature": RFC_SIGNATURE,
-        })
-        self.assertIn('oauth_signature="r6%2FTJjbCOr97%2F%2BUU0NsvSne7s5g%3D"', header)
-        self.assertNotIn(RFC_SIGNATURE, header)
-        self.assertTrue(header.startswith("OAuth "))
-
-    def test_twitter_signature_walkthrough(self):
-        url = "https://api.twitter.com/1.1/statuses/update.json?include_entities=true"
-        params = [
-            ("status", "Hello Ladies + Gentlemen, a signed OAuth request!"),
-            ("oauth_consumer_key", SAMPLE["X_API_KEY"]),
-            ("oauth_nonce", SAMPLE_NONCE),
-            ("oauth_signature_method", "HMAC-SHA1"),
-            ("oauth_timestamp", "1318622958"),
-            ("oauth_token", SAMPLE["X_ACCESS_TOKEN"]),
-            ("oauth_version", "1.0"),
-        ]
-        base = x_post.signature_base_string("POST", url, params)
-        self.assertEqual(base, TWITTER_BASE)
-        signature = x_post.hmac_sha1_signature(base, SAMPLE["X_API_SECRET"], SAMPLE["X_ACCESS_TOKEN_SECRET"])
-        self.assertEqual(signature, "hCtSmYh+iHYCEqBWrE7C7hYmtUk=")
-
-    def test_json_body_is_not_part_of_the_signature(self):
-        first = x_post.signed_oauth_params("POST", x_post.TWEETS_URL, SAMPLE, SAMPLE_TIMESTAMP, SAMPLE_NONCE)
-        second = x_post.signed_oauth_params("POST", x_post.TWEETS_URL, SAMPLE, SAMPLE_TIMESTAMP, "other-nonce")
-        self.assertEqual(first["oauth_signature"], TWEETS_SIGNATURE)
-        self.assertNotEqual(first["oauth_signature"], second["oauth_signature"])
-        self.assertEqual(first["oauth_signature_method"], "HMAC-SHA1")
-        self.assertEqual(first["oauth_version"], "1.0")
-        base = x_post.signature_base_string(
-            "POST", x_post.TWEETS_URL, [(key, first[key]) for key in first if key != "oauth_signature"]
+    def test_refresh_request_shape_and_bearer_reuse(self):
+        refresh = "abc+def/ghi=="
+        code, out, err, calls, gh_calls, events = run_main(
+            ["--slug", WSJ_SLUG],
+            sample_env(X_REFRESH_TOKEN=refresh),
+            [(200, token_json()), created("55")],
         )
-        self.assertNotIn("trendingtesla", base)
-        self.assertNotIn("text", base)
+        self.assertEqual(code, 0, out + err)
+        self.assertEqual(x_post.TOKEN_URL, "https://api.x.com/2/oauth2/token")
+        req = calls[0]
+        self.assertEqual(req.get_method(), "POST")
+        self.assertEqual(req.full_url, "https://api.x.com/2/oauth2/token")
+        self.assertEqual(req.get_header("Content-type"), "application/x-www-form-urlencoded")
+        self.assertEqual(
+            req.get_header("Authorization"),
+            x_post.basic_authorization(SAMPLE["X_CLIENT_ID"], SAMPLE["X_CLIENT_SECRET"]),
+        )
+        decoded = base64.b64decode(req.get_header("Authorization").split(" ", 1)[1])
+        self.assertEqual(decoded, f"{SAMPLE['X_CLIENT_ID']}:{SAMPLE['X_CLIENT_SECRET']}".encode())
+        self.assertEqual(req.data.decode(), x_post.refresh_form(refresh))
+        self.assertNotIn(SAMPLE["X_CLIENT_ID"], req.data.decode())
+        self.assertNotIn(SAMPLE["X_CLIENT_SECRET"], req.data.decode())
+        self.assertNotIn(SAMPLE["GH_SECRETS_TOKEN"], req.data.decode())
+        self.assertNotIn("Bearer", req.get_header("Authorization"))
+        self.assertNotIn("OAuth", req.get_header("Authorization"))
+        assert_refresh_before_api(self, calls, events, x_post.TWEETS_URL)
+        assert_gh_saves_rotated(self, gh_calls)
+        tweet = calls[1]
+        self.assertEqual(tweet.get_method(), "POST")
+        self.assertEqual(tweet.get_header("Authorization"), f"Bearer {ACCESS}")
+        self.assertEqual(tweet.get_header("Content-type"), "application/json")
+        self.assertNotIn(refresh, tweet.data.decode())
+        self.assertNotIn(ROTATED, tweet.data.decode())
+        self.assertNotIn("::add-mask::", out)
+        assert_hidden(self, out + err, [ACCESS, ROTATED, refresh])
+
+    def test_rotated_token_is_saved_before_the_tweet(self):
+        code, out, err, calls, gh_calls, events = run_main(
+            ["--slug", WSJ_SLUG],
+            sample_env(),
+            [(200, token_json()), created("998877")],
+        )
+        self.assertEqual(code, 0, out + err)
+        self.assertEqual(api_sequence(events), ["http", "gh", "http"])
+        assert_refresh_before_api(self, calls, events, x_post.TWEETS_URL)
+        assert_gh_saves_rotated(self, gh_calls)
+        self.assertLess(out.index("Saved rotated X_REFRESH_TOKEN"), out.index("status/998877"))
+        self.assertIn("::notice::https://x.com/TrendingTeslaCo/status/998877", out)
+        text = x_post.compose(json.loads((ROOT / "content/articles" / "2026-11-30-wsj-says-spacex-and-tesla-near-a-merger.json").read_text(encoding="utf-8")))
+        self.assertEqual(json.loads(calls[1].data.decode()), {"text": text})
+        assert_hidden(self, out + err, [ACCESS, ROTATED])
+
+    def test_missing_gh_token_does_not_refresh(self):
+        env = sample_env()
+        env["GH_SECRETS_TOKEN"] = "  "
+        code, out, err, calls, gh_calls, events = run_main(
+            ["--slug", WSJ_SLUG],
+            env,
+            gh_exc=AssertionError("gh must not run"),
+        )
+        self.assertEqual(code, 0, out + err)
+        self.assertEqual(calls, [])
+        self.assertEqual(gh_calls, [])
+        self.assertEqual(events, [])
+        self.assertIn("::warning::Missing X API secret(s): GH_SECRETS_TOKEN. Skipping X.", out)
+        self.assertNotIn("X_CLIENT_ID", out)
+        self.assertNotIn("X_CLIENT_SECRET", out)
+        self.assertNotIn("X_REFRESH_TOKEN", out)
+        self.assertNotIn("GITHUB_REPOSITORY", out)
+        self.assertNotIn(SAMPLE["X_REFRESH_TOKEN"], out)
+        self.assertNotIn("::error::", out)
+
+    def test_each_missing_secret_skips_the_refresh(self):
+        for name in x_post.SECRET_NAMES:
+            env = sample_env(X_POST_WAIT="240")
+            env[name] = " \n "
+            code, out, err, calls, gh_calls, events = run_main(["--slug", WSJ_SLUG], env)
+            self.assertEqual(code, 0, name + out)
+            self.assertEqual(calls, [], name)
+            self.assertEqual(gh_calls, [], name)
+            self.assertEqual(events, [], name)
+            warning = next(line for line in out.splitlines() if line.startswith("::warning::Missing"))
+            self.assertIn(name, warning)
+            self.assertIn("Skipping X", warning)
+            for other in x_post.SECRET_NAMES:
+                if other != name:
+                    self.assertNotIn(other, warning, name)
+
+    def test_missing_repository_does_not_refresh(self):
+        env = sample_env(X_POST_WAIT="240")
+        env["GITHUB_REPOSITORY"] = "   "
+        code, out, err, calls, gh_calls, events = run_main(["--slug", WSJ_SLUG], env)
+        self.assertEqual(code, 0, out + err)
+        self.assertEqual(calls, [])
+        self.assertEqual(gh_calls, [])
+        self.assertEqual(events, [])
+        self.assertIn("GITHUB_REPOSITORY", out)
+        self.assertIn("Skipping X", out)
+        for name in x_post.SECRET_NAMES:
+            self.assertNotIn(name, out)
+
+    def test_all_missing_values_are_named(self):
+        code, out, _, calls, gh_calls, _ = run_main(["--slug", WSJ_SLUG], {"X_POST_WAIT": "0"})
+        self.assertEqual(code, 0, out)
+        self.assertEqual(calls, [])
+        self.assertEqual(gh_calls, [])
+        warning = next(line for line in out.splitlines() if line.startswith("::warning::Missing"))
+        self.assertIn(
+            "X_CLIENT_ID, X_CLIENT_SECRET, X_REFRESH_TOKEN, GH_SECRETS_TOKEN, GITHUB_REPOSITORY",
+            warning,
+        )
+        self.assertIn("Skipping X", warning)
+
+    def test_dry_run_makes_no_http_call_and_does_not_refresh(self):
+        code, out, err, calls, gh_calls, events = run_main(
+            ["--slug", WSJ_SLUG, "--dry-run"],
+            sample_env(X_POST_WAIT="240", GITHUB_ACTIONS="true"),
+        )
+        self.assertEqual(code, 0, out + err)
+        self.assertEqual(calls, [])
+        self.assertEqual(gh_calls, [])
+        self.assertEqual(events, [])
+        self.assertNotIn("::add-mask::", out)
+        self.assertNotIn(x_post.TOKEN_URL, out)
+        self.assertNotIn("::warning::Missing", out)
+        self.assertIn("POST https://api.x.com/2/tweets", out)
+        payload = json.loads(out.strip().splitlines()[-1])
+        self.assertEqual(set(payload), {"text"})
+        self.assertLessEqual(x_post.x_length(payload["text"]), 280)
+        assert_hidden(self, out + err, [ACCESS, ROTATED])
+
+    def test_dry_run_from_workflow_inputs(self):
+        code, out, _, calls, gh_calls, events = run_main(
+            [],
+            sample_env(INPUT_SLUG=WSJ_SLUG, INPUT_DRY_RUN="true"),
+        )
+        self.assertEqual(code, 0, out)
+        self.assertEqual(calls, [])
+        self.assertEqual(gh_calls, [])
+        self.assertEqual(events, [])
+        self.assertTrue(out.strip().splitlines()[-1].startswith('{"text":'))
+
+    def test_check_auth_dry_run_does_not_refresh_without_a_repository(self):
+        env = sample_env(INPUT_CHECK_AUTH="true", INPUT_DRY_RUN="true")
+        del env["GITHUB_REPOSITORY"]
+        code, out, _, calls, gh_calls, events = run_main([], env)
+        self.assertEqual(code, 0, out)
+        self.assertEqual(calls, [])
+        self.assertEqual(gh_calls, [])
+        self.assertEqual(events, [])
+        self.assertIn("GET https://api.x.com/2/users/me", out)
+        self.assertIn("post nothing", out)
+        self.assertNotIn("::warning::", out)
+        self.assertNotIn(x_post.TOKEN_URL, out)
+
+    def test_push_reuses_one_access_token_for_every_new_article(self):
+        articles = [
+            article("First title is here", "The first lead is a full sentence.", "one-slug"),
+            article("Second title is here", "The second lead is a full sentence.", "two-slug"),
+        ]
+        code, out, err, calls, gh_calls, events = run_main(
+            [],
+            sample_env(GITHUB_EVENT_NAME="push", X_POST_WAIT="240"),
+            [(200, token_json()), created("1"), created("2")],
+            push_articles=articles,
+        )
+        self.assertEqual(code, 0, out + err)
+        self.assertEqual([event[0] for event in events], ["sleep", "http", "gh", "http", "http"])
+        self.assertEqual(events[0], ("sleep", 240))
+        self.assertEqual(len(gh_calls), 1)
+        assert_gh_saves_rotated(self, gh_calls)
+        self.assertEqual(http_urls(events), [x_post.TOKEN_URL, x_post.TWEETS_URL, x_post.TWEETS_URL])
+        self.assertEqual(calls[1].get_header("Authorization"), f"Bearer {ACCESS}")
+        self.assertEqual(calls[2].get_header("Authorization"), calls[1].get_header("Authorization"))
+        self.assertNotIn(ROTATED, calls[1].get_header("Authorization"))
+        self.assertNotIn(SAMPLE["X_REFRESH_TOKEN"], calls[1].get_header("Authorization"))
+        self.assertEqual(json.loads(calls[1].data.decode())["text"].split("\n", 1)[0], "First title is here")
+        self.assertEqual(json.loads(calls[2].data.decode())["text"].split("\n", 1)[0], "Second title is here")
+        self.assertIn("::notice::Waiting 240s", out)
+        self.assertLess(out.index("Waiting 240s"), out.index("Saved rotated X_REFRESH_TOKEN"))
+        self.assertLess(out.index("Saved rotated X_REFRESH_TOKEN"), out.index("status/1"))
+        self.assertLess(out.index("status/1"), out.index("status/2"))
+        assert_hidden(self, out + err, [ACCESS, ROTATED])
+
+    def test_actions_masks_access_and_refresh_tokens(self):
+        code, out, err, calls, gh_calls, events = run_main(
+            ["--slug", WSJ_SLUG],
+            sample_env(GITHUB_ACTIONS="true"),
+            [(200, token_json()), created("7")],
+        )
+        self.assertEqual(code, 0, out + err)
+        self.assertEqual(api_sequence(events), ["http", "gh", "http"])
+        masks = [line for line in out.splitlines() if line.startswith("::add-mask::")]
+        for secret in (
+            SAMPLE["X_CLIENT_SECRET"],
+            SAMPLE["X_REFRESH_TOKEN"],
+            SAMPLE["GH_SECRETS_TOKEN"],
+            ACCESS,
+            ROTATED,
+        ):
+            self.assertIn(f"::add-mask::{secret}", masks)
+        self.assertLess(out.index(f"::add-mask::{ROTATED}"), out.index("Saved rotated X_REFRESH_TOKEN"))
+        self.assertLess(out.index(f"::add-mask::{ACCESS}"), out.index("Saved rotated X_REFRESH_TOKEN"))
+        assert_hidden(self, visible_log(out) + err, [ACCESS, ROTATED])
+        assert_gh_saves_rotated(self, gh_calls)
+
+    def test_token_http_error_does_not_save_or_post(self):
+        body = json.dumps({
+            "error": "invalid_request",
+            "error_description": "Value passed for the token was invalid.",
+            "refresh_token": "should-not-be-saved-999",
+            "access_token": "should-not-be-used-999",
+        })
+        code, out, err, calls, gh_calls, events = run_main(
+            ["--slug", WSJ_SLUG],
+            sample_env(),
+            [(401, body)],
+        )
+        self.assertEqual(code, 1, out + err)
+        self.assertEqual(len(calls), 1)
+        self.assertEqual(calls[0].full_url, x_post.TOKEN_URL)
+        self.assertEqual(gh_calls, [])
+        self.assertEqual(api_sequence(events), ["http"])
+        self.assertIn("::error::X token HTTP 401", out)
+        self.assertIn("invalid", out)
+        self.assertNotIn("rotated on X", out)
+        self.assertNotIn("should-not-be-saved-999", out + err)
+        self.assertNotIn("should-not-be-used-999", out + err)
+        assert_hidden(self, out + err)
+
+    def test_token_transport_error_does_not_save(self):
+        def urlopen(req, timeout=None):
+            raise urllib.error.URLError(f"timed out {SAMPLE['X_CLIENT_SECRET']}")
+
+        code, out, err, calls, gh_calls, _ = run_main(
+            ["--slug", WSJ_SLUG],
+            sample_env(),
+            urlopen_side_effect=urlopen,
+        )
+        self.assertEqual(code, 1, out + err)
+        self.assertEqual(len(calls), 1)
+        self.assertEqual(gh_calls, [])
+        self.assertIn("::error::X token request failed", out)
+        self.assertIn("timed out", out)
+        self.assertIn("[redacted]", out)
+        self.assertNotIn("rotated on X", out)
+        assert_hidden(self, out + err)
+
+    def test_secret_save_failure_does_not_post(self):
+        stderr = f"HTTP 403: Resource not accessible by integration {ROTATED} {SAMPLE['GH_SECRETS_TOKEN']}"
+        code, out, err, calls, gh_calls, events = run_main(
+            ["--slug", WSJ_SLUG],
+            sample_env(GITHUB_ACTIONS="true"),
+            [(200, token_json())],
+            gh_returncode=1,
+            gh_stderr=stderr,
+        )
+        self.assertEqual(code, 1, out + err)
+        self.assertEqual(api_sequence(events), ["http", "gh"])
+        self.assertEqual(calls[0].full_url, x_post.TOKEN_URL)
+        self.assertTrue(all(call.full_url != x_post.TWEETS_URL for call in calls))
+        self.assertTrue(all(call.full_url != x_post.USERS_ME_URL for call in calls))
+        assert_gh_saves_rotated(self, gh_calls)
+        self.assertIn(x_post.REFRESH_SAVE_ERROR, out)
+        self.assertIn("::error::", out)
+        self.assertNotIn("Saved rotated", out)
+        self.assertNotIn("status/", out)
+        assert_hidden(self, visible_log(out) + err, [ACCESS, ROTATED])
+        self.assertIn(f"::add-mask::{ACCESS}", out)
+        self.assertIn(f"::add-mask::{ROTATED}", out)
+
+    def test_missing_gh_binary_after_rotation_exits_one(self):
+        code, out, err, calls, gh_calls, events = run_main(
+            ["--slug", WSJ_SLUG],
+            sample_env(),
+            [(200, token_json())],
+            gh_exc=OSError(f"gh not found {ROTATED}"),
+        )
+        self.assertEqual(code, 1, out + err)
+        self.assertEqual(len(calls), 1)
+        self.assertEqual(len(gh_calls), 1)
+        self.assertEqual(api_sequence(events), ["http", "gh"])
+        self.assertIn(x_post.REFRESH_SAVE_ERROR, out)
+        self.assertIn("Developer Console", out)
+        self.assertNotIn(ROTATED, out + err)
+        self.assertNotIn(x_post.TWEETS_URL, " ".join(call.full_url for call in calls))
+
+    def test_no_new_refresh_token_leaves_the_stored_one_and_still_posts(self):
+        code, out, err, calls, gh_calls, events = run_main(
+            ["--slug", WSJ_SLUG],
+            sample_env(),
+            [(200, token_json(include_refresh=False)), created("3")],
+        )
+        self.assertEqual(code, 0, out + err)
+        self.assertEqual(gh_calls, [])
+        self.assertEqual(api_sequence(events), ["http", "http"])
+        self.assertIn("did not include a new refresh_token", out)
+        self.assertIn("left unchanged", out)
+        self.assertEqual(calls[1].get_header("Authorization"), f"Bearer {ACCESS}")
+        self.assertIn("::notice::https://x.com/TrendingTeslaCo/status/3", out)
+
+    def test_check_auth_verifies_trending_tesla_after_saving(self):
+        for username in ("TrendingTeslaCo", "trendingteslaco", "TRENDINGTESLACO"):
+            code, out, err, calls, gh_calls, events = run_main(
+                ["--check-auth"],
+                sample_env(INPUT_SLUG=WSJ_SLUG),
+                [(200, token_json()), users_me(username, "42")],
+            )
+            self.assertEqual(code, 0, username + out + err)
+            self.assertEqual(api_sequence(events), ["http", "gh", "http"])
+            assert_refresh_before_api(self, calls, events, x_post.USERS_ME_URL)
+            assert_gh_saves_rotated(self, gh_calls)
+            me = calls[1]
+            self.assertEqual(me.get_method(), "GET")
+            self.assertEqual(me.full_url, "https://api.x.com/2/users/me")
+            self.assertIsNone(me.data)
+            self.assertEqual(me.get_header("Authorization"), f"Bearer {ACCESS}")
+            self.assertNotIn(x_post.TWEETS_URL, http_urls(events))
+            self.assertIn(f"username: @{username}", out)
+            self.assertIn("id: 42", out)
+            self.assertIn(f"::notice::X auth OK for @{username}", out)
+            self.assertIn("does not post", out)
+            self.assertNotIn("POST https://api.x.com/2/tweets", out)
+            assert_hidden(self, out + err, [ACCESS, ROTATED])
+
+    def test_check_auth_rejects_a_different_handle_after_saving(self):
+        code, out, err, calls, gh_calls, events = run_main(
+            ["--check-auth"],
+            sample_env(),
+            [(200, token_json()), users_me("SomeoneElse", "7")],
+        )
+        self.assertEqual(code, 1, out + err)
+        self.assertEqual(api_sequence(events), ["http", "gh", "http"])
+        assert_gh_saves_rotated(self, gh_calls)
+        self.assertEqual(calls[1].full_url, x_post.USERS_ME_URL)
+        self.assertIn("username: @SomeoneElse", out)
+        self.assertIn("::error::Authenticated as @SomeoneElse (id 7), expected @TrendingTeslaCo", out)
+        self.assertNotIn("X auth OK", out)
+        assert_hidden(self, out + err, [ACCESS, ROTATED])
+
+    def test_check_auth_respects_expected_username(self):
+        env = sample_env(X_EXPECTED_USERNAME="@customname")
+        code, out, _, calls, gh_calls, _ = run_main(
+            ["--check-auth"],
+            env,
+            [(200, token_json()), users_me("CustomName", "9")],
+        )
+        self.assertEqual(code, 0, out)
+        self.assertEqual(calls[1].full_url, x_post.USERS_ME_URL)
+        self.assertEqual(len(gh_calls), 1)
+        self.assertIn("::notice::X auth OK for @CustomName", out)
+
+    def test_check_auth_api_error_happens_after_the_save(self):
+        body = json.dumps({"detail": "Unauthorized", "status": 401})
+        code, out, err, calls, gh_calls, events = run_main(
+            ["--check-auth"],
+            sample_env(),
+            [(200, token_json()), (401, body)],
+        )
+        self.assertEqual(code, 1, out + err)
+        self.assertEqual(api_sequence(events), ["http", "gh", "http"])
+        self.assertEqual(calls[1].get_method(), "GET")
+        self.assertIn("::error::X API HTTP 401", out)
+        self.assertIn("Unauthorized", out)
+        self.assertIn("Saved rotated X_REFRESH_TOKEN", out)
+        assert_hidden(self, out + err, [ACCESS, ROTATED])
+        self.assertEqual(len(gh_calls), 1)
+
+    def test_check_auth_missing_secrets_exits_zero(self):
+        env = {"X_POST_WAIT": "0", "X_CLIENT_ID": SAMPLE["X_CLIENT_ID"], "GITHUB_REPOSITORY": REPO}
+        code, out, _, calls, gh_calls, events = run_main(["--check-auth"], env)
+        self.assertEqual(code, 0, out)
+        self.assertEqual(calls, [])
+        self.assertEqual(gh_calls, [])
+        self.assertEqual(events, [])
+        warning = next(line for line in out.splitlines() if line.startswith("::warning::Missing"))
+        self.assertIn("X_CLIENT_SECRET", warning)
+        self.assertIn("X_REFRESH_TOKEN", warning)
+        self.assertIn("GH_SECRETS_TOKEN", warning)
+        self.assertNotIn("X_CLIENT_ID", warning)
+        self.assertIn("Cannot check X auth", warning)
+        self.assertNotIn("X auth OK", out)
+
+    def test_local_compose_failure_does_not_refresh(self):
+        bad = {"slug": "", "en": {"title": ""}}
+        code, out, err, calls, gh_calls, events = run_main(
+            [],
+            sample_env(),
+            push_articles=[bad],
+        )
+        # No slug and not a push: nothing to post, before any refresh.
+        self.assertEqual(code, 0, out)
+        self.assertEqual(calls, [])
+        code, out, err, calls, gh_calls, events = run_deliver([bad], sample_env(), [])
+        self.assertEqual(code, 1, out + err)
+        self.assertEqual(calls, [])
+        self.assertEqual(gh_calls, [])
+        self.assertEqual(events, [])
+        self.assertIn("skip", out)
+
+    def test_overlong_post_does_not_refresh(self):
+        raw = article("T" * 300, "A short lead that should be dropped.", "huge-title")
+        code, out, err, calls, gh_calls, events = run_deliver([raw], sample_env(), [])
+        self.assertEqual(code, 1, out + err)
+        self.assertEqual(calls, [])
+        self.assertEqual(gh_calls, [])
+        self.assertEqual(events, [])
+        self.assertIn(">", out)
+        self.assertIn("280", out)
 
 
 class PostingTests(unittest.TestCase):
@@ -346,269 +788,149 @@ class PostingTests(unittest.TestCase):
         path = ROOT / "content/articles" / "2026-11-30-wsj-says-spacex-and-tesla-near-a-merger.json"
         return json.loads(path.read_text(encoding="utf-8"))
 
-    def test_post_sends_json_text_and_prints_the_status_url(self):
-        env = sample_env(GITHUB_EVENT_NAME="workflow_dispatch", INPUT_SLUG=WSJ_SLUG)
-        code, out, err, calls = run_main(
-            [], env, [(201, json.dumps({"data": {"id": "998877", "text": "posted"}}))], freeze=True,
-        )
-        self.assertEqual(code, 0, out)
-        self.assertEqual(len(calls), 1)
-        req = calls[0]
-        self.assertEqual(req.get_method(), "POST")
-        self.assertEqual(req.full_url, "https://api.x.com/2/tweets")
-        self.assertEqual(req.get_header("Content-type"), "application/json")
-        text = x_post.compose(self.wsj())
-        self.assertEqual(json.loads(req.data.decode()), {"text": text})
-        self.assertIn("\n\n", text)
-        params = header_params(req.get_header("Authorization"))
-        self.assertEqual(params["oauth_signature_method"], "HMAC-SHA1")
-        self.assertEqual(params["oauth_version"], "1.0")
-        self.assertEqual(params["oauth_consumer_key"], SAMPLE["X_API_KEY"])
-        self.assertEqual(params["oauth_token"], SAMPLE["X_ACCESS_TOKEN"])
-        self.assertEqual(params["oauth_timestamp"], str(SAMPLE_TIMESTAMP))
-        self.assertEqual(params["oauth_nonce"], SAMPLE_NONCE)
-        self.assertEqual(params["oauth_signature"], TWEETS_SIGNATURE)
-        self.assertNotIn(SAMPLE["X_API_SECRET"], req.get_header("Authorization"))
-        self.assertNotIn(SAMPLE["X_ACCESS_TOKEN_SECRET"], req.get_header("Authorization"))
-        self.assertNotIn(SAMPLE["X_API_SECRET"], req.data.decode())
-        self.assertIn("::notice::https://x.com/TrendingTeslaCo/status/998877", out)
-        for secret in SAMPLE.values():
-            self.assertNotIn(secret, out)
-            self.assertNotIn(secret, err)
-
-    def test_quoted_post_text_is_json_and_does_not_change_the_signature(self):
-        calls, urlopen = scripted([(201, '{"data":{"id":"15"}}')])
-        raw = article('He said "go" now', "The line is short and complete.", "quoted-title")
-        buf = StringIO()
-        with redirect_stdout(buf), mock.patch.dict(os.environ, sample_env(), clear=True), mock.patch(
-            "x_post.time.time", return_value=SAMPLE_TIMESTAMP
-        ), mock.patch("x_post.secrets.token_hex", return_value=SAMPLE_NONCE), mock.patch.object(
-            x_post.urllib.request, "urlopen", urlopen
-        ):
-            ok = x_post.publish(x_post.compose(raw), x_post.credentials(), raw["slug"])
-        self.assertTrue(ok)
-        body = json.loads(calls[0].data.decode())
-        self.assertEqual(set(body), {"text"})
-        self.assertIn('He said "go" now', body["text"])
-        self.assertEqual(header_params(calls[0].get_header("Authorization"))["oauth_signature"], TWEETS_SIGNATURE)
-
     def test_duplicate_403_warns_and_exits_zero(self):
         body = json.dumps({
             "detail": "You are not allowed to create a Tweet with duplicate content.",
             "title": "Forbidden",
             "status": 403,
         })
-        code, out, err, calls = run_main(
+        code, out, err, calls, gh_calls, events = run_main(
             ["--slug", WSJ_SLUG],
             sample_env(),
-            [(403, body)],
+            [(200, token_json()), (403, body)],
         )
-        self.assertEqual(code, 0, out)
-        self.assertEqual(len(calls), 1)
+        self.assertEqual(code, 0, out + err)
+        self.assertEqual(api_sequence(events), ["http", "gh", "http"])
+        self.assertEqual(calls[1].full_url, x_post.TWEETS_URL)
         self.assertIn("::warning::X API HTTP 403 duplicate content", out)
         self.assertIn(WSJ_SLUG, out)
         self.assertNotIn("::error::", out)
         self.assertNotIn("::notice::https://x.com/", out)
+        assert_hidden(self, out + err, [ACCESS, ROTATED])
 
     def test_duplicate_error_code_187_exits_zero(self):
         body = json.dumps({"errors": [{"code": 187, "message": "already sent"}]})
-        code, out, _, calls = run_main(["--slug", WSJ_SLUG], sample_env(), [(403, body)])
+        code, out, _, calls, gh_calls, _ = run_main(
+            ["--slug", WSJ_SLUG],
+            sample_env(),
+            [(200, token_json()), (403, body)],
+        )
         self.assertEqual(code, 0, out)
-        self.assertEqual(len(calls), 1)
+        self.assertEqual(len(gh_calls), 1)
+        self.assertEqual(calls[1].get_method(), "POST")
         self.assertIn("duplicate content", out)
         self.assertNotIn("::error::", out)
 
     def test_other_403_is_a_real_error_and_redacts_secrets(self):
+        blob = x_post.basic_authorization(SAMPLE["X_CLIENT_ID"], SAMPLE["X_CLIENT_SECRET"]).split(" ", 1)[1]
         leaked = (
             "Credits depleted\n"
-            f"::error::injected {SAMPLE['X_API_KEY']} {SAMPLE['X_API_SECRET']} "
-            f"{SAMPLE['X_ACCESS_TOKEN']} {SAMPLE['X_ACCESS_TOKEN_SECRET']}"
+            f"::error::injected {SAMPLE['X_CLIENT_ID']} {SAMPLE['X_CLIENT_SECRET']} "
+            f"{urllib.parse.quote(SAMPLE['X_CLIENT_SECRET'], safe='')} "
+            f"{SAMPLE['X_REFRESH_TOKEN']} {SAMPLE['GH_SECRETS_TOKEN']} {ACCESS} {ROTATED} {blob}"
         )
-        code, out, err, calls = run_main(["--slug", WSJ_SLUG], sample_env(), [(403, leaked)])
-        self.assertEqual(code, 1, out)
-        self.assertEqual(len(calls), 1)
+        code, out, err, calls, _, _ = run_main(
+            ["--slug", WSJ_SLUG],
+            sample_env(),
+            [(200, token_json()), (403, leaked)],
+        )
+        self.assertEqual(code, 1, out + err)
+        self.assertEqual(len(calls), 2)
         self.assertIn("::error::X API HTTP 403", out)
         self.assertIn("Credits depleted", out)
         self.assertIn("[redacted]", out)
         self.assertNotIn("\n::error::injected", out)
-        self.assertNotIn("oauth_signature", out)
-        for secret in SAMPLE.values():
-            self.assertNotIn(secret, out)
-            self.assertNotIn(secret, err)
-            self.assertNotIn(urllib.parse.quote(secret, safe=""), out)
+        self.assertNotIn(blob, out + err)
+        assert_hidden(self, out + err, [ACCESS, ROTATED])
 
     def test_http_500_prints_status_and_body(self):
-        code, out, _, _ = run_main(["--slug", WSJ_SLUG], sample_env(), [(500, '{"detail":"unavailable"}')])
-        self.assertEqual(code, 1)
+        code, out, _, calls, gh_calls, _ = run_main(
+            ["--slug", WSJ_SLUG],
+            sample_env(),
+            [(200, token_json()), (500, '{"detail":"unavailable"}')],
+        )
+        self.assertEqual(code, 1, out)
+        self.assertEqual(len(gh_calls), 1)
+        self.assertEqual(calls[1].full_url, x_post.TWEETS_URL)
         self.assertIn("::error::X API HTTP 500", out)
         self.assertIn("unavailable", out)
 
-    def test_transport_error_exits_one_and_redacts(self):
+    def test_transport_error_on_the_tweet_exits_one_and_redacts(self):
         def urlopen(req, timeout=None):
-            raise urllib.error.URLError(f"timed out {SAMPLE['X_API_SECRET']}")
+            if req.full_url == x_post.TOKEN_URL:
+                return ok_response(200, token_json())
+            raise urllib.error.URLError(f"timed out {ACCESS} {SAMPLE['X_CLIENT_SECRET']}")
 
-        code, out, err, _ = run_main(["--slug", WSJ_SLUG], sample_env(), urlopen_side_effect=urlopen)
-        self.assertEqual(code, 1, out)
+        code, out, err, calls, gh_calls, events = run_main(
+            ["--slug", WSJ_SLUG],
+            sample_env(),
+            urlopen_side_effect=urlopen,
+        )
+        self.assertEqual(code, 1, out + err)
+        self.assertEqual(api_sequence(events), ["http", "gh", "http"])
+        self.assertEqual(len(gh_calls), 1)
         self.assertIn("::error::X API request failed", out)
         self.assertIn("timed out", out)
         self.assertIn("[redacted]", out)
-        self.assertNotIn(SAMPLE["X_API_SECRET"], out)
-        self.assertNotIn(SAMPLE["X_API_SECRET"], err)
-
-    def test_missing_secrets_name_each_one_and_exit_zero(self):
-        code, out, _, calls = run_main(["--slug", WSJ_SLUG], {"X_POST_WAIT": "0"})
-        self.assertEqual(code, 0, out)
-        self.assertEqual(calls, [])
-        warning = next(line for line in out.splitlines() if line.startswith("::warning::Missing"))
-        for name in x_post.SECRET_NAMES:
-            self.assertIn(name, warning)
-        self.assertIn("Skipping X", warning)
-        self.assertNotIn("::error::", out)
-
-    def test_one_missing_secret_is_named_and_the_others_are_not(self):
-        env = sample_env()
-        env["X_ACCESS_TOKEN_SECRET"] = "  "
-        code, out, _, calls = run_main(["--slug", WSJ_SLUG], env)
-        self.assertEqual(code, 0, out)
-        self.assertEqual(calls, [])
-        warning = next(line for line in out.splitlines() if line.startswith("::warning::Missing"))
-        self.assertIn("X_ACCESS_TOKEN_SECRET", warning)
-        self.assertNotIn("X_API_KEY", warning)
-        self.assertNotIn("X_API_SECRET", warning)
-        self.assertNotIn("X_ACCESS_TOKEN,", warning)
-        self.assertNotIn(SAMPLE["X_API_KEY"], out)
-
-    def test_dry_run_prints_the_json_body_and_does_not_post(self):
-        code, out, _, calls = run_main(["--slug", WSJ_SLUG, "--dry-run"], sample_env())
-        self.assertEqual(code, 0, out)
-        self.assertEqual(calls, [])
-        self.assertIn("WSJ says SpaceX and Tesla near a merger", out)
-        self.assertIn("https://trendingtesla.com/wsj-says-spacex-and-tesla-near-a-merger/", out)
-        self.assertIn("POST https://api.x.com/2/tweets", out)
-        payload = json.loads(out.strip().splitlines()[-1])
-        self.assertEqual(payload, {"text": x_post.compose(self.wsj())})
-        self.assertNotIn("::warning::Missing", out)
-        self.assertLessEqual(int(out.split("x_length: ", 1)[1].split("/", 1)[0]), 280)
-        for secret in (SAMPLE["X_API_SECRET"], SAMPLE["X_ACCESS_TOKEN_SECRET"]):
-            self.assertNotIn(secret, out)
-
-    def test_dry_run_from_workflow_inputs(self):
-        env = sample_env(INPUT_SLUG=WSJ_SLUG, INPUT_DRY_RUN="false")
-        env["INPUT_DRY_RUN"] = "true"
-        code, out, _, calls = run_main([], env)
-        self.assertEqual(code, 0, out)
-        self.assertEqual(calls, [])
-        self.assertTrue(out.strip().splitlines()[-1].startswith('{"text":'))
+        assert_hidden(self, out + err, [ACCESS, ROTATED])
 
     def test_workflow_false_does_not_count_as_dry_run(self):
-        calls, urlopen = scripted([(201, '{"data":{"id":"4"}}')])
-        env = sample_env(INPUT_SLUG=WSJ_SLUG, INPUT_DRY_RUN="false", INPUT_CHECK_AUTH="false")
-        code, out, _, _ = run_main([], env, urlopen_side_effect=urlopen)
+        code, out, _, calls, gh_calls, events = run_main(
+            [],
+            sample_env(INPUT_SLUG=WSJ_SLUG, INPUT_DRY_RUN="false", INPUT_CHECK_AUTH="false"),
+            [(200, token_json()), created("4")],
+        )
         self.assertEqual(code, 0, out)
-        self.assertEqual(len(calls), 1)
-        self.assertEqual(calls[0].get_method(), "POST")
+        self.assertEqual(api_sequence(events), ["http", "gh", "http"])
+        self.assertEqual(len(gh_calls), 1)
+        self.assertEqual(calls[1].get_method(), "POST")
+        self.assertEqual(calls[1].get_header("Authorization"), f"Bearer {ACCESS}")
         self.assertIn("::notice::https://x.com/TrendingTeslaCo/status/4", out)
 
-    def test_check_auth_prints_username_and_id_without_posting(self):
-        env = sample_env(INPUT_CHECK_AUTH="true", INPUT_SLUG=WSJ_SLUG)
-        code, out, err, calls = run_main(
-            [],
-            env,
-            [(200, json.dumps({"data": {"id": "42", "name": "Trending Tesla", "username": "trendingteslaco"}}))],
-            freeze=True,
+    def test_quoted_post_text_is_json(self):
+        raw = article('He said "go" now', "The line is short and complete.", "quoted-title")
+        code, out, err, calls, gh_calls, events = run_deliver(
+            [raw],
+            sample_env(),
+            [(200, token_json()), created("15")],
         )
-        self.assertEqual(code, 0, out)
-        self.assertEqual(len(calls), 1)
-        req = calls[0]
-        self.assertEqual(req.get_method(), "GET")
-        self.assertEqual(req.full_url, "https://api.x.com/2/users/me")
-        self.assertIsNone(req.data)
-        params = header_params(req.get_header("Authorization"))
-        self.assertEqual(params["oauth_signature"], USERS_ME_SIGNATURE)
-        self.assertEqual(params["oauth_signature_method"], "HMAC-SHA1")
-        self.assertIn("username: @trendingteslaco", out)
-        self.assertIn("id: 42", out)
-        self.assertIn("::notice::Authenticated as @trendingteslaco (id 42)", out)
-        self.assertIn("does not post", out)
-        self.assertNotIn("POST https://api.x.com/2/tweets", out)
-        for secret in SAMPLE.values():
-            self.assertNotIn(secret, out)
-            self.assertNotIn(secret, err)
-
-    def test_check_auth_flag_rejects_a_different_handle(self):
-        body = json.dumps({"data": {"id": "7", "name": "Other", "username": "SomeoneElse"}})
-        code, out, _, calls = run_main(["--check-auth"], sample_env(), [(200, body)])
-        self.assertEqual(code, 1, out)
-        self.assertEqual(len(calls), 1)
-        self.assertEqual(calls[0].get_method(), "GET")
-        self.assertIn("username: @SomeoneElse", out)
-        self.assertIn("id: 7", out)
-        self.assertIn("::error::Authenticated as @SomeoneElse (id 7), expected @TrendingTeslaCo", out)
-
-    def test_check_auth_respects_expected_username(self):
-        body = json.dumps({"data": {"id": "9", "name": "Custom", "username": "CustomName"}})
-        env = sample_env(X_EXPECTED_USERNAME="@customname")
-        code, out, _, calls = run_main(["--check-auth"], env, [(200, body)])
-        self.assertEqual(code, 0, out)
-        self.assertEqual(calls[0].full_url, "https://api.x.com/2/users/me")
-        self.assertIn("::notice::Authenticated as @CustomName (id 9)", out)
+        self.assertEqual(code, 0, out + err)
+        self.assertEqual(api_sequence(events), ["http", "gh", "http"])
+        body = json.loads(calls[1].data.decode())
+        self.assertEqual(set(body), {"text"})
+        self.assertIn('He said "go" now', body["text"])
+        self.assertEqual(calls[1].get_header("Authorization"), f"Bearer {ACCESS}")
+        self.assertEqual(len(gh_calls), 1)
 
     def test_status_url_uses_expected_username(self):
-        calls, urlopen = scripted([(201, '{"data":{"id":"5"}}')])
-        env = sample_env(X_EXPECTED_USERNAME="CustomName")
-        code, out, _, _ = run_main(["--slug", WSJ_SLUG], env, urlopen_side_effect=urlopen)
-        self.assertEqual(code, 0, out)
-        self.assertEqual(len(calls), 1)
-        self.assertEqual(calls[0].get_method(), "POST")
-        self.assertIn("::notice::https://x.com/CustomName/status/5", out)
-
-    def test_check_auth_api_error_prints_status_and_body(self):
-        body = json.dumps({"detail": "Unauthorized", "status": 401})
-        code, out, _, calls = run_main(["--check-auth"], sample_env(), [(401, body)])
-        self.assertEqual(code, 1, out)
-        self.assertEqual(calls[0].get_method(), "GET")
-        self.assertIn("::error::X API HTTP 401", out)
-        self.assertIn("Unauthorized", out)
-        self.assertNotIn(SAMPLE["X_API_SECRET"], out)
-
-    def test_check_auth_dry_run_does_not_call_the_api(self):
-        code, out, _, calls = run_main(
-            [],
-            sample_env(INPUT_CHECK_AUTH="true", INPUT_DRY_RUN="true"),
+        code, out, _, calls, _, _ = run_main(
+            ["--slug", WSJ_SLUG],
+            sample_env(X_EXPECTED_USERNAME="CustomName"),
+            [(200, token_json()), created("5")],
         )
         self.assertEqual(code, 0, out)
-        self.assertEqual(calls, [])
-        self.assertIn("GET https://api.x.com/2/users/me", out)
-        self.assertIn("post nothing", out)
-
-    def test_check_auth_missing_secrets_exits_zero(self):
-        code, out, _, calls = run_main(["--check-auth"], {"X_POST_WAIT": "0", "X_API_KEY": SAMPLE["X_API_KEY"]})
-        self.assertEqual(code, 0, out)
-        self.assertEqual(calls, [])
-        warning = next(line for line in out.splitlines() if line.startswith("::warning::Missing"))
-        self.assertIn("X_API_SECRET", warning)
-        self.assertIn("X_ACCESS_TOKEN", warning)
-        self.assertIn("X_ACCESS_TOKEN_SECRET", warning)
-        self.assertNotIn("X_API_KEY", warning)
-        self.assertNotIn("Authenticated as", out)
+        self.assertEqual(calls[1].get_method(), "POST")
+        self.assertIn("::notice::https://x.com/CustomName/status/5", out)
 
     def test_one_duplicate_and_one_real_error(self):
         articles = [
             article("First title is here", "The first lead is a full sentence.", "one-slug"),
             article("Second title is here", "The second lead is a full sentence.", "two-slug"),
         ]
-        calls, urlopen = scripted([
-            (403, '{"detail":"You are not allowed to create a Tweet with duplicate content."}'),
-            (500, '{"detail":"boom"}'),
-        ])
-        buf = StringIO()
-        with redirect_stdout(buf), mock.patch.dict(os.environ, sample_env(), clear=True), mock.patch.object(
-            x_post.urllib.request, "urlopen", urlopen
-        ):
-            code = x_post.deliver(articles)
-        out = buf.getvalue()
-        self.assertEqual(code, 1, out)
-        self.assertEqual(len(calls), 2)
+        code, out, err, calls, gh_calls, events = run_deliver(
+            articles,
+            sample_env(),
+            [
+                (200, token_json()),
+                (403, '{"detail":"You are not allowed to create a Tweet with duplicate content."}'),
+                (500, '{"detail":"boom"}'),
+            ],
+        )
+        self.assertEqual(code, 1, out + err)
+        self.assertEqual(len(gh_calls), 1)
+        self.assertEqual(http_urls(events), [x_post.TOKEN_URL, x_post.TWEETS_URL, x_post.TWEETS_URL])
+        self.assertEqual(calls[1].get_header("Authorization"), calls[2].get_header("Authorization"))
+        self.assertEqual(calls[1].get_header("Authorization"), f"Bearer {ACCESS}")
         self.assertIn("duplicate content for one-slug", out)
         self.assertIn("::error::X API HTTP 500 for two-slug", out)
 
@@ -617,24 +939,30 @@ class PostingTests(unittest.TestCase):
             article("First title is here", "The first lead is a full sentence.", "one-slug"),
             article("Second title is here", "The second lead is a full sentence.", "two-slug"),
         ]
-        calls, urlopen = scripted([
-            (403, '{"errors":[{"code":187,"message":"duplicate"}]}'),
-            (403, '{"detail":"duplicate content"}'),
-        ])
-        buf = StringIO()
-        with redirect_stdout(buf), mock.patch.dict(os.environ, sample_env(), clear=True), mock.patch.object(
-            x_post.urllib.request, "urlopen", urlopen
-        ):
-            code = x_post.deliver(articles)
-        self.assertEqual(code, 0, buf.getvalue())
-        self.assertEqual([req.get_method() for req in calls], ["POST", "POST"])
-        self.assertEqual(json.loads(calls[0].data.decode())["text"].split("\n", 1)[0], "First title is here")
-        self.assertEqual(json.loads(calls[1].data.decode())["text"].split("\n", 1)[0], "Second title is here")
+        code, out, err, calls, gh_calls, events = run_deliver(
+            articles,
+            sample_env(),
+            [
+                (200, token_json()),
+                (403, '{"errors":[{"code":187,"message":"duplicate"}]}'),
+                (403, '{"detail":"duplicate content"}'),
+            ],
+        )
+        self.assertEqual(code, 0, out + err)
+        self.assertEqual(len(gh_calls), 1)
+        self.assertEqual([call.get_method() for call in calls], ["POST", "POST", "POST"])
+        self.assertEqual(api_sequence(events), ["http", "gh", "http", "http"])
+        self.assertEqual(json.loads(calls[1].data.decode())["text"].split("\n", 1)[0], "First title is here")
+        self.assertEqual(json.loads(calls[2].data.decode())["text"].split("\n", 1)[0], "Second title is here")
+        self.assertEqual(calls[1].get_header("Authorization"), f"Bearer {ACCESS}")
+        self.assertEqual(calls[2].get_header("Authorization"), f"Bearer {ACCESS}")
 
     def test_dispatch_without_slug_posts_nothing(self):
-        code, out, _, calls = run_main([], sample_env(GITHUB_EVENT_NAME="workflow_dispatch"))
+        code, out, _, calls, gh_calls, events = run_main([], sample_env(GITHUB_EVENT_NAME="workflow_dispatch"))
         self.assertEqual(code, 0, out)
         self.assertEqual(calls, [])
+        self.assertEqual(gh_calls, [])
+        self.assertEqual(events, [])
         self.assertIn("nothing to post", out)
 
     def test_workflow_boolean_strings(self):
@@ -643,6 +971,18 @@ class PostingTests(unittest.TestCase):
         self.assertFalse(x_post.truthy("false"))
         self.assertFalse(x_post.truthy(""))
         self.assertFalse(x_post.truthy(None))
+
+    def test_blank_secrets_are_missing(self):
+        env = sample_env()
+        env["GH_SECRETS_TOKEN"] = "   "
+        env["X_CLIENT_ID"] = "\n"
+        with mock.patch.dict(os.environ, env, clear=True):
+            self.assertEqual(x_post.missing_secrets(), ["X_CLIENT_ID", "GH_SECRETS_TOKEN"])
+            self.assertEqual(x_post.missing_for_refresh(), ["X_CLIENT_ID", "GH_SECRETS_TOKEN"])
+            self.assertNotIn("GITHUB_REPOSITORY", x_post.missing_secrets())
+        env["GITHUB_REPOSITORY"] = " "
+        with mock.patch.dict(os.environ, env, clear=True):
+            self.assertIn("GITHUB_REPOSITORY", x_post.missing_for_refresh())
 
 
 class DiffTests(unittest.TestCase):
@@ -676,7 +1016,9 @@ class DiffTests(unittest.TestCase):
         subprocess.run(["git", *args], cwd=self.root, check=True, capture_output=True, env=self.env)
 
     def rev(self):
-        return subprocess.run(["git", "rev-parse", "HEAD"], cwd=self.root, check=True, capture_output=True, text=True, env=self.env).stdout.strip()
+        return subprocess.run(
+            ["git", "rev-parse", "HEAD"], cwd=self.root, check=True, capture_output=True, text=True, env=self.env,
+        ).stdout.strip()
 
     def write_article(self, name, slug, title, description):
         path = self.root / "content" / "articles" / name
@@ -731,6 +1073,7 @@ class WorkflowTests(unittest.TestCase):
         self.assertIn('paths: ["content/articles/**"]', text)
         for name in x_post.SECRET_NAMES:
             self.assertIn(f"secrets.{name}", text)
+        self.assertIn("GITHUB_REPOSITORY: ${{ github.repository }}", text)
         self.assertNotIn("BUFFER", text)
         self.assertNotIn("list_channels", text)
         self.assertIn("slug:", text)
@@ -744,6 +1087,14 @@ class WorkflowTests(unittest.TestCase):
         self.assertIn('if [ "$GITHUB_EVENT_NAME" = "push" ]', text)
         self.assertIn("https://api.x.com/2/tweets", text)
         self.assertIn("https://api.x.com/2/users/me", text)
+        self.assertIn("https://api.x.com/2/oauth2/token", text)
+        self.assertLess(text.index("\nconcurrency:\n"), text.index("\njobs:\n"))
+        self.assertEqual(text.count("concurrency:"), 1)
+        self.assertIn("group: x-post-oauth2\n", text)
+        self.assertIn("cancel-in-progress: false\n", text)
+        self.assertNotIn("x-post-${{", text)
+        for name in OLD_SECRET_NAMES:
+            self.assertNotIn(name, text)
         self.assertNotIn("hashFiles('ops/videos-paused')", text)
         body = text.replace(
             "# ops/videos-paused stops YouTube and Shorts only. This workflow does not read that file,\n", "")
@@ -754,9 +1105,20 @@ class WorkflowTests(unittest.TestCase):
         self.assertNotIn("videos-paused", code)
         self.assertNotIn("BUFFER", script)
         self.assertNotIn("buffer", script.lower())
-        self.assertIn("HMAC-SHA1", script)
+        self.assertNotIn("HMAC-SHA1", script)
+        self.assertNotIn("oauth_signature", script)
+        self.assertNotIn("import hmac", script)
+        self.assertIn("https://api.x.com/2/oauth2/token", script)
         self.assertIn("https://api.x.com/2/tweets", script)
         self.assertIn("https://api.x.com/2/users/me", script)
+        self.assertIn("Bearer", script)
+        self.assertIn("grant_type", script)
+        self.assertIn("refresh_token", script)
+        self.assertIn("X_REFRESH_TOKEN", script)
+        self.assertIn("::add-mask::", script)
+        self.assertIn("gh", script)
+        for name in OLD_SECRET_NAMES:
+            self.assertNotIn(name, script)
 
 
 if __name__ == "__main__":

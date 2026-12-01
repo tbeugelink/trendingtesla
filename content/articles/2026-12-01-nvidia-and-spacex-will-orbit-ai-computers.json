@@ -1,0 +1,91 @@
+{
+  "slug": "nvidia-and-spacex-will-orbit-ai-computers",
+  "date": "2026-12-01",
+  "time": "12:29",
+  "category": "spacex",
+  "also_topics": [
+    "ai-compute"
+  ],
+  "layer": "spacex",
+  "topic": "datacenters",
+  "card": {
+    "en": "Nvidia and SpaceX will orbit AI computers",
+    "nl": "Nvidia en SpaceX brengen AI-computers in een baan"
+  },
+  "image": "topics/starlink-1.jpg",
+  "image_lock": true,
+  "images": [
+    "topics/starlink-1.jpg",
+    "topics/starlink-launch-stack.jpg",
+    "topics/starlink-2.jpg",
+    "lib/starlink-satellites.jpg",
+    "topics/satellite-ai.jpg"
+  ],
+  "real_photos": [
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Starlink_Satellites_Overhead.jpg",
+      "describe": "a train of Starlink satellites crossing the night sky, not Kyber Galaxy hardware and not a computer already in orbit"
+    }
+  ],
+  "sources": [
+    {
+      "title": "NVIDIA Newsroom — NVIDIA Launches Vera Rubin NVL72 Space Computing Platform in Partnership With SpaceX",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex"
+    },
+    {
+      "title": "CNBC — Nvidia Kyber Galaxy space AI system to launch with SpaceX",
+      "url": "https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html"
+    },
+    {
+      "title": "Constellation Research — Nvidia shrinks a Vera Rubin NVL72 system for space",
+      "url": "https://www.constellationr.com/insights/news/nvidia-shrinks-vera-rubin-nvl72-system-space"
+    },
+    {
+      "title": "StockAnalysis — Nvidia unveils Kyber Galaxy, a 72-GPU system for data centers in orbit that launches with SpaceX in 2027",
+      "url": "https://stockanalysis.com/news/nvidia-kyber-galaxy-space-computer-spacex/"
+    }
+  ],
+  "label": {
+    "style": "n",
+    "en": {
+      "sub": "ORBIT",
+      "text": "2027"
+    },
+    "nl": {
+      "sub": "BAAN",
+      "text": "2027"
+    }
+  },
+  "gen_image": {
+    "prompt": "Editorial illustration of one large satellite with long solar arrays, three-quarter view, centred above the night side of Earth, the same kind of orbital satellite as the reference, stars in a dark sky, no second product, no rocket, no people, no logos, no readable text, no flags, calm dark space in the lower-left third. An illustration of a solar-powered satellite for computing in orbit, not a photograph of an announcement and not a photograph of hardware already in orbit.",
+    "subject": "one large satellite with extended solar arrays above Earth",
+    "refs": [
+      {
+        "src": "lib/starlink-satellites.jpg"
+      }
+    ],
+    "profile": "editorial",
+    "category": "A",
+    "describe": "Illustration of one large satellite with solar arrays above Earth. Not a photograph of the GTC announcement and not a Kyber Galaxy computer already in orbit.",
+    "extra": [
+      {
+        "prompt": "The same large satellite with extended solar arrays crossing above the day-night line of Earth, one craft large in the centre, no people, no logos, no readable text, calm dark space in the lower left",
+        "describe": "The same solar-array satellite above Earth's day-night line"
+      },
+      {
+        "prompt": "The same large satellite with extended solar arrays, with two more of the same design farther away above Earth, no people, no logos, no readable text, calm dark space in the lower left",
+        "describe": "Three of the same solar-array satellites above Earth"
+      }
+    ]
+  },
+  "en": {
+    "title": "Nvidia and SpaceX will orbit AI computers",
+    "description": "On 1 December 2026 Nvidia announced Kyber Galaxy, a space-qualified Vera Rubin computer designed with SpaceX for orbital data centers. A launch with SpaceX is planned for 2027.",
+    "body": "<p>On 1 December 2026, at GTC in Washington, D.C., Nvidia announced Nvidia Space Computing, a full-stack platform featuring Kyber Galaxy, AI infrastructure for data centers in orbit, designed in partnership with SpaceX. Kyber Galaxy is a space-qualified version of the Vera Rubin NVL72. The computers are not in orbit. A launch with SpaceX is still a plan for 2027, and the AI computers SpaceX runs are still on the ground.</p>\n<h2>What is Kyber Galaxy?</h2>\n<p><strong>A space-qualified Vera Rubin NVL72: 72 Rubin GPUs linked with NVLink, plus Vera CPUs, in a computer meant for a data center that would fly.</strong> Nvidia's newsroom calls the wider offer Nvidia Space Computing and puts Kyber Galaxy at the center, designed with SpaceX for orbital data centers. CNBC describes the same machine as redesigned for space, with those 72 Rubin GPUs joined by NVLink and with Vera CPUs alongside them. Nvidia says this version delivers the same compute density as the terrestrial rack in about one-third of the size. CNBC describes that shrink as a compact box about one-third the size of the equivalent rack on Earth. The mass is a separate figure. Constellation Research and StockAnalysis both put it at about half a tonne, the weight Ian Buck gave reporters. Nvidia also says the design adds radiation tolerance, recovery from a single-event upset, low-outgassing materials and a cableless layout. A computer that small still has to ride inside a satellite, and the heat it makes has nowhere to go but space.</p>\n<h2>So how does it dump that heat?</h2>\n<p><strong>Nvidia says it goes into SpaceX satellites that are 100 percent solar powered in low Earth orbit, with liquid cooling loops and deployable radiators that release the heat into space.</strong> StockAnalysis reports the same arrangement: satellites in low Earth orbit that run only on solar power, with liquid cooling loops and radiators that send the heat outward. Power and cooling are published parts of the design. No SpaceX satellite carrying a Kyber Galaxy computer is up yet.</p>\n<h2>When is the launch?</h2>\n<p><strong>A launch into orbit is planned for 2027, with SpaceX.</strong> CNBC reports that Nvidia said the system will launch into orbit next year with SpaceX. From an announcement on 1 December 2026, next year is 2027. Constellation Research reports that Ian Buck, Nvidia's vice president of hyperscale and high-performance computing, said the system is due to go to space in 2027. StockAnalysis reports that same year. The year is a schedule. Musk is already describing a scale that he says depends on unlocking full reuse of Starship.</p>\n<h2>So what does Musk say this is for?</h2>\n<p><strong>Musk says space will be the most economically compelling place to put compute, and that full Starship reuse is what would make a much larger deployment possible.</strong> In the Nvidia release his words are: \"The most economically compelling place to put compute will be space. Unlocking full rocket reuse with Starship will make it possible to deliver SpaceX's Starmind satellites with super-compute to orbit at a scale that was once unimaginable.\" That is a statement about a future he says reuse would open. It is not a satellite already in orbit. The sentence names SpaceX's <a href=\"/fcc-authorizes-one-million-starmind-data-satellites/\">Starmind</a> satellites. The work those computers are supposed to do is still described as demand that already exists on Earth.</p>\n<h2>What would the computers actually do?</h2>\n<p><strong>Two jobs: extra AI inference for demand on Earth, and processing satellite data in orbit.</strong> Nvidia's announcement says the platform is meant to expand computing capacity to orbit and to turn satellite data into insight for disaster response, climate monitoring and geospatial research. CNBC quotes Buck: \"New orbital data centers will add inference capacity to help meet the demand here on Earth.\" Buck's line is about capacity added for demand on Earth. The satellite-data work is the other half, and Nvidia ties it to disasters, climate and geospatial research. Either job depends on computers that are not the ones SpaceX is running now.</p>\n<h2>Where does SpaceX run its AI computers now?</h2>\n<p><strong>On Earth, including in Memphis.</strong> CNBC reports that SpaceX's current data centers are on the ground, in places such as Memphis. The same report calls SpaceX a large Nvidia customer, and it says Musk has said that SpaceX builds its computing capacity exclusively on Nvidia. CNBC also reports that Nvidia is a major shareholder in SpaceX. Nvidia invested in the company when it was still called xAI, which SpaceX later acquired. The orbital machines remain a plan for 2027. The AI computers SpaceX is using sit in buildings on the ground.</p>"
+  },
+  "nl": {
+    "title": "Nvidia en SpaceX brengen AI-computers in een baan",
+    "description": "Op 1 december 2026 kondigde Nvidia Kyber Galaxy aan, een voor de ruimte geschikte Vera Rubin-computer, ontworpen samen met SpaceX voor datacenters in een baan. Een lancering met SpaceX staat gepland voor 2027.",
+    "body": "<p>Op 1 december 2026 kondigde Nvidia op GTC in Washington D.C. Nvidia Space Computing aan. Dat is een volledig rekenplatform rond Kyber Galaxy, AI-infrastructuur voor datacenters in een baan om de aarde, ontworpen samen met SpaceX. Kyber Galaxy is een voor de ruimte geschikte versie van de Vera Rubin NVL72. De computers zijn nog niet in een baan. Een lancering met SpaceX is een plan voor 2027, en de AI-computers die SpaceX gebruikt staan nog op de grond.</p>\n<h2>Wat is Kyber Galaxy?</h2>\n<p><strong>Een voor de ruimte geschikte Vera Rubin NVL72: 72 Rubin-GPU's, verbonden via NVLink, plus Vera-CPU's, in een computer voor een datacenter dat mee de ruimte in zou gaan.</strong> In het persbericht heet het bredere aanbod Nvidia Space Computing, met Kyber Galaxy als kern, ontworpen met SpaceX voor datacenters in een baan. CNBC beschrijft dezelfde machine als opnieuw ontworpen voor de ruimte, met die 72 Rubin-GPU's via NVLink aan elkaar en met Vera-CPU's erbij. Nvidia zegt dat deze uitvoering dezelfde rekendichtheid haalt als het rek op aarde, in ongeveer een derde van de omvang. CNBC noemt die verkleining een compact systeem van ongeveer een derde van het vergelijkbare rek op de grond. De massa is een apart getal. Constellation Research en StockAnalysis komen allebei uit op ongeveer een halve ton, het gewicht dat Ian Buck aan verslaggevers gaf. Nvidia zegt ook dat het ontwerp stralingstolerantie meebrengt, herstel na een single-event upset, materialen die weinig gas afgeven, en een opbouw zonder kabels. Zo'n kleine computer moet nog steeds in een satelliet passen, en de warmte die hij maakt kan nergens heen behalve de ruimte in.</p>\n<h2>Dus hoe raakt die computer zijn warmte kwijt?</h2>\n<p><strong>Nvidia zegt dat hij in SpaceX-satellieten komt die voor 100 procent op zonne-energie draaien in een lage baan om de aarde, met vloeistofkoeling en uitklapbare radiatoren die de warmte aan de ruimte afgeven.</strong> StockAnalysis beschrijft dezelfde opzet: satellieten in een lage baan die alleen op zonne-energie werken, met koellussen en radiatoren die de warmte naar buiten sturen. Stroom en koeling staan in het ontwerp dat Nvidia publiceerde. Er cirkelt nog geen SpaceX-satelliet met een Kyber Galaxy-computer.</p>\n<h2>Wanneer is de lancering?</h2>\n<p><strong>Een lancering naar een baan staat gepland voor 2027, samen met SpaceX.</strong> CNBC meldt dat Nvidia zei dat het systeem volgend jaar met SpaceX in een baan wordt gebracht. Bij een aankondiging op 1 december 2026 is volgend jaar 2027. Constellation Research schrijft dat Ian Buck, vicepresident hyperscale en high-performance computing bij Nvidia, zei dat het systeem in 2027 de ruimte in moet. StockAnalysis noemt hetzelfde jaar. Het jaar is een planning. Musk schetst intussen al een schaal die volgens hem pas kan als Starship volledig herbruikbaar is.</p>\n<h2>Dus waar zegt Musk dat dit voor dient?</h2>\n<p><strong>Musk zegt dat de ruimte de economisch meest aantrekkelijke plek wordt om rekenkracht neer te zetten, en dat volledige herbruikbaarheid van Starship een veel grotere inzet mogelijk zou maken.</strong> In het persbericht van Nvidia zegt hij: „The most economically compelling place to put compute will be space. Unlocking full rocket reuse with Starship will make it possible to deliver SpaceX's Starmind satellites with super-compute to orbit at a scale that was once unimaginable.” Dat is een uitspraak over een toekomst die volgens hem opengaat als Starship volledig herbruikbaar is. Het is geen satelliet die al op zijn plek hangt. De zin noemt de <a href=\"/nl/fcc-authorizes-one-million-starmind-data-satellites/\">Starmind</a>-satellieten van SpaceX. Het werk dat die computers moeten doen, wordt nog steeds beschreven als vraag die op aarde al bestaat.</p>\n<h2>Wat moeten die computers doen?</h2>\n<p><strong>Twee taken: extra AI-inferentie voor de vraag op aarde, en satellietdata verwerken in een baan.</strong> In de aankondiging van Nvidia moet het platform rekenkracht naar een baan brengen en satellietdata omzetten in inzicht voor rampenbestrijding, klimaatbewaking en georuimtelijk onderzoek. CNBC citeert Buck: „New orbital data centers will add inference capacity to help meet the demand here on Earth.” Die zin gaat over capaciteit voor de vraag op aarde. Het werk aan satellietdata is de andere helft, en Nvidia koppelt dat aan rampen, klimaat en georuimtelijk onderzoek. Beide taken hangen af van computers die SpaceX nu nog niet draait.</p>\n<h2>Waar draaien de AI-computers van SpaceX nu?</h2>\n<p><strong>Op aarde, onder meer in Memphis.</strong> CNBC meldt dat de huidige datacenters van SpaceX op de grond staan, onder meer in Memphis. Hetzelfde stuk noemt SpaceX een grote klant van Nvidia, en het schrijft dat Musk heeft gezegd dat SpaceX zijn rekenkracht uitsluitend op Nvidia bouwt. CNBC meldt ook dat Nvidia een groot aandeelhouder is in SpaceX. Nvidia investeerde in het bedrijf toen het nog xAI heette, en SpaceX nam het later over. De computers voor in een baan blijven een plan voor 2027. De AI-computers die SpaceX gebruikt staan in gebouwen op de grond.</p>"
+  }
+}

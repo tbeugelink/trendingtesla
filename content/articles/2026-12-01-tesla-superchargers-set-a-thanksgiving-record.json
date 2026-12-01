@@ -1,0 +1,93 @@
+{
+  "slug": "tesla-superchargers-set-a-thanksgiving-record",
+  "date": "2026-12-01",
+  "time": "08:56",
+  "category": "charging",
+  "layer": "tesla-energy",
+  "topic": "charging-network",
+  "card": {
+    "en": "Tesla Superchargers set a Thanksgiving record",
+    "nl": "Tesla Superchargers vestigen een Thanksgiving-record"
+  },
+  "image": "topics/supercharger-2.jpg",
+  "image_lock": true,
+  "images": [
+    "topics/supercharger-2.jpg",
+    "lib/supercharger-v3.jpg",
+    "lib/supercharger-row-night.jpg",
+    "lib/charge-port-us-plugged.jpg",
+    "topics/supercharger.jpg",
+    "topics/supercharger-3.jpg"
+  ],
+  "real_photos": [
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Canmore,_Alberta,_Canada_May_2022_-_Tesla_Supercharger.jpg",
+      "describe": "a Tesla Supercharger site with several posts and cars at the stalls"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Tesla_Ladestation,_Autohof_Malsfeld_02.jpg",
+      "describe": "a row of Tesla Supercharger posts at a roadside stop, with cars nearby"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tesla North — Tesla Superchargers Set Thanksgiving Record as Wait Rate Hits a Low",
+      "url": "https://teslanorth.com/2026/11/30/tesla-supercharger-thanksgiving-2026-record-wait-rate/"
+    },
+    {
+      "title": "Drive Tesla Canada — Tesla Superchargers were busier than ever over U.S. Thanksgiving, but fewer drivers had to wait",
+      "url": "https://driveteslacanada.ca/news/tesla-supercharger-thanksgiving-2026-sessions/"
+    },
+    {
+      "title": "Not a Tesla App — More Charging, Less Waiting: Tesla's Record Thanksgiving",
+      "url": "https://www.notateslaapp.com/news/5111/more-charging-less-waiting-teslas-record-thanksgiving"
+    },
+    {
+      "title": "InsideEVs — Tesla Superchargers Set A Thanksgiving Record, Yet Drivers Waited Less Than Ever",
+      "url": "https://insideevs.com/news/817295/tesla-supercharger-thanksgiving-record-wait-times/"
+    }
+  ],
+  "label": {
+    "style": "n",
+    "en": {
+      "sub": "SESSIONS",
+      "text": "544,000"
+    },
+    "nl": {
+      "sub": "SESSIES",
+      "text": "544.000"
+    }
+  },
+  "gen_image": {
+    "prompt": "Editorial illustration of a busy Tesla V3 Supercharger site at dusk, several white Teslas reversed into bays on the right side of the road, left-hand drive, one white post with a red inner frame at the head of each bay, black cables to the charge ports in the left rear lights, the nearest post large and sharp in the horizontal centre, calm empty pavement in the lower-left third, no readable text, no logo, no face, no licence plate, not a photograph of a holiday queue or a chart",
+    "subject": "white and red V3 Supercharger posts, one at the head of each bay, with white Teslas reversed in",
+    "refs": [
+      {
+        "src": "lib/supercharger-v3.jpg"
+      }
+    ],
+    "profile": "editorial",
+    "category": "A",
+    "describe": "One V3 post at the head of each bay, white housing with a red inner frame, cars reversed in so the cable reaches the charge port in the left rear. Left-hand drive, right-hand traffic. An illustration of a busy site, not a photograph of the Thanksgiving week or a real queue.",
+    "extra": [
+      {
+        "prompt": "Closer editorial illustration of the same V3 Supercharger post, white with a red inner frame, black cable seated in the left-rear charge port of a white left-hand-drive Tesla at dusk, the plug large in the centre, calm pavement in the lower-left third, no readable text, no logo, no face, no licence plate",
+        "describe": "Closer view of the same V3 cable in the left-rear charge port"
+      },
+      {
+        "prompt": "A row of the same V3 Supercharger posts at dusk, white with red inner frames, three white left-hand-drive Teslas reversed into bays, traffic on the right, the nearest car large in the centre, calm empty pavement in the lower-left third, no readable text, no logo, no face, no licence plate",
+        "describe": "The same V3 posts with several cars plugged in at the bays"
+      }
+    ]
+  },
+  "en": {
+    "title": "Tesla Superchargers set a Thanksgiving record",
+    "description": "Tesla Charging published Thanksgiving-week 2026 figures for its U.S. Supercharger network on 30 November 2026. Saturday 28 November was the peak day, with 544,000 charging sessions and 18.7 GWh delivered, and 0.44% of sessions that week involved a wait.",
+    "body": "<p>Tesla's U.S. Supercharger network had its busiest Thanksgiving ever. Tesla Charging published the Thanksgiving-week 2026 figures for that network on X on Monday 30 November 2026. The peak day was Saturday 28 November 2026. On that day the network recorded 544,000 charging sessions and delivered 18.7 GWh of electricity. Tesla North, Drive Tesla Canada, Not a Tesla App and InsideEVs all report those two peak-day figures. The 544,000 sessions and the 18.7 GWh belong to that one Saturday. They are not a total for the whole week. A record on that Saturday still has to be set against the same day in 2021.</p>\n<h2>How does that Saturday compare with 2021?</h2>\n<p><strong>The peak day was roughly five times the volume of the same day in 2021.</strong> Tesla charging director Max de Zegher said five times. Drive Tesla Canada and Not a Tesla App both report his comparison. Saturday 28 November 2026 is the day, the same day in 2021 is the baseline, and the volume he named is five times, which those outlets describe as roughly five times. The line is about that one day. It is not the number of sessions each stall handled across Thanksgiving week.</p>\n<p>The week has its own figure, and that figure is an average per stall.</p>\n<h2>So how many sessions did each stall see?</h2>\n<p><strong>Each stall averaged 11.8 sessions per day over Thanksgiving week, up from 7.7 in 2021, about 53% more.</strong> Tesla North, Drive Tesla Canada, InsideEVs and Not a Tesla App report both averages and the rise of about 53%. The 11.8 is the daily average for a stall over the week. The 7.7 is the daily average for a stall in 2021. Neither number is the Saturday total of 544,000 sessions, and neither is the 18.7 GWh delivered that day. The week-long average and the Saturday peak are two different counts from the same post.</p>\n<p>More sessions per stall still leaves open how often a session involved a wait for a stall.</p>\n<h2>How often did a session include a wait?</h2>\n<p><strong>Only 0.44% of sessions involved a wait for a stall, down from 1.3% in 2021, the lowest share in the years Tesla tracked.</strong> Tesla North, Drive Tesla Canada, InsideEVs and Not a Tesla App report the 0.44%, the 1.3% and that standing. The 0.44% is the share for Thanksgiving week 2026. The 1.3% is the share for 2021. The outlets that carry the post put the 2026 share at the lowest point in the years Tesla tracked. A share of sessions counts how often a wait was part of a session. It does not say how long a line lasted.</p>\n<h2>So what is missing from the wait figure?</h2>\n<p><strong>Tesla reported how often drivers waited, not how long lines lasted.</strong> Tesla North reports that distinction. InsideEVs notes that Tesla did not give full per-day numbers. The wait figure that was published is the share for the week, 0.44%, set against 1.3% in 2021. There is no length of line in that share. There is also no full set of per-day numbers beside the Saturday peak of 544,000 sessions and 18.7 GWh. The other preparation Tesla reported with the week is a count of stalls.</p>\n<h2>What did Tesla add before the holiday?</h2>\n<p><strong>Tesla added 1,027 U.S. Supercharger stalls in the 56 days before the holiday and deployed 29 mobile Supercharger stalls.</strong> Drive Tesla Canada and Not a Tesla App both report the 1,027 stalls, the 56 days and the 29 mobile stalls. The 1,027 are stalls added on the U.S. network in those 56 days. The 29 are mobile Supercharger stalls deployed for the holiday. Those two preparations sit beside a peak day of 544,000 sessions and 18.7 GWh, and beside a week in which each stall averaged 11.8 sessions, about 53% above the 7.7 of 2021. They do not say how a busy site chose the next driver.</p>\n<p>Some drivers at busy sites were on a list.</p>\n<h2>How did busy sites hand out a stall?</h2>\n<p><strong>Some drivers at busy sites used Tesla's <a href=\"/tesla-warns-drivers-who-skip-the-supercharger-line/\">virtual Supercharger waitlist</a>, which assigns stalls first come, first served.</strong> Drive Tesla Canada and Not a Tesla App describe that use of the list. The next stall goes to the driver who joined first. It is what some drivers at busy sites used in the week Tesla Charging published on X on 30 November 2026. That week includes the Saturday peak of 544,000 sessions and 18.7 GWh, and the average of 11.8 sessions per stall per day. The 0.44% figure still counts how often a session involved a wait for a stall, down from 1.3% in 2021, the lowest share in the years Tesla tracked. Tesla did not report how long those lines lasted.</p>"
+  },
+  "nl": {
+    "title": "Tesla Superchargers vestigen een Thanksgiving-record",
+    "description": "Tesla Charging publiceerde op 30 november 2026 de cijfers van Thanksgiving-week 2026 voor het Amerikaanse Supercharger-netwerk. Zaterdag 28 november was de piekdag, met 544.000 laadsessies en 18,7 GWh, en bij 0,44% van de sessies die week was er een wachttijd voor een laadplek.",
+    "body": "<p>Het Amerikaanse Supercharger-netwerk van Tesla beleefde de drukste Thanksgiving ooit. Tesla Charging zette de cijfers van Thanksgiving-week 2026 voor dat netwerk op maandag 30 november 2026 op X. De piekdag was zaterdag 28 november 2026. Op die dag telde het netwerk 544.000 laadsessies en leverde het 18,7 GWh stroom. Tesla North, Drive Tesla Canada, Not a Tesla App en InsideEVs melden die twee piekcijfers alle vier. De 544.000 sessies en de 18,7 GWh horen bij die ene zaterdag. Het is geen totaal voor de hele week. Een record op die zaterdag moet nog naast dezelfde dag in 2021 worden gelegd.</p>\n<h2>Hoe verhoudt die zaterdag zich tot 2021?</h2>\n<p><strong>Die piekdag was ongeveer vijf keer het volume van dezelfde dag in 2021.</strong> Max de Zegher, charging-directeur van Tesla, zei vijf keer. Drive Tesla Canada en Not a Tesla App melden die vergelijking allebei: zaterdag 28 november 2026 tegenover dezelfde dag in 2021, ongeveer vijf keer het volume. De uitspraak gaat over die ene dag. Het is niet het aantal sessies dat elke laadplek over de Thanksgiving-week deed.</p>\n<p>Voor de week is er een ander cijfer, en dat is een gemiddelde per laadplek.</p>\n<h2>Dus hoeveel sessies deed elke laadplek?</h2>\n<p><strong>Elke laadplek deed in Thanksgiving-week gemiddeld 11,8 sessies per dag, tegen 7,7 in 2021, ongeveer 53% meer.</strong> Tesla North, Drive Tesla Canada, InsideEVs en Not a Tesla App noemen beide gemiddelden en de stijging van ongeveer 53%. De 11,8 is het daggemiddelde van een laadplek over de week. De 7,7 is het daggemiddelde van een laadplek in 2021. Geen van beide is het zaterdagtotaal van 544.000 sessies, en geen van beide is de 18,7 GWh van die dag. Het weekgemiddelde en de zaterdagpiek zijn twee verschillende tellingen uit dezelfde post.</p>\n<p>Meer sessies per laadplek laat nog open hoe vaak een sessie een wachttijd voor een laadplek had.</p>\n<h2>Hoe vaak zat er een wachttijd aan een sessie?</h2>\n<p><strong>Bij slechts 0,44% van de sessies was er een wachttijd voor een laadplek, tegen 1,3% in 2021, het laagste aandeel in de jaren die Tesla bijhield.</strong> Tesla North, Drive Tesla Canada, InsideEVs en Not a Tesla App melden de 0,44%, de 1,3% en die plek in de reeks. De 0,44% is het aandeel van Thanksgiving-week 2026. De 1,3% is het aandeel van 2021. De media die de post brengen, zetten het aandeel van 2026 op het laagste punt in de jaren die Tesla bijhield. Een aandeel van de sessies telt hoe vaak een wachttijd bij een sessie hoorde. Het zegt niet hoe lang een rij duurde.</p>\n<h2>Dus wat ontbreekt er aan dat wachtcijfer?</h2>\n<p><strong>Tesla meldde hoe vaak rijders wachtten, niet hoe lang de rijen duurden.</strong> Tesla North maakt dat onderscheid. InsideEVs noteert dat Tesla geen volledige cijfers per dag gaf. Het gepubliceerde wachtcijfer is het aandeel van de week, 0,44%, tegenover 1,3% in 2021. In dat aandeel zit geen lengte van een rij. Er is ook geen volledige reeks cijfers per dag naast de zaterdagpiek van 544.000 sessies en 18,7 GWh. Wat Tesla verder meldde bij de week, is een telling van laadplekken in de aanloop.</p>\n<h2>Wat voegde Tesla toe voor Thanksgiving?</h2>\n<p><strong>Tesla voegde in de 56 dagen voor de feestdag 1.027 Amerikaanse Supercharger-laadplekken toe en zette 29 mobiele Supercharger-laadplekken in.</strong> Drive Tesla Canada en Not a Tesla App melden allebei de 1.027 laadplekken, de 56 dagen en de 29 mobiele laadplekken. De 1.027 zijn laadplekken die in die 56 dagen op het Amerikaanse netwerk zijn bijgekomen. De 29 zijn mobiele Supercharger-laadplekken die voor de feestdag zijn ingezet. Die twee voorbereidingen staan naast een piekdag van 544.000 sessies en 18,7 GWh, en naast een week waarin elke laadplek gemiddeld 11,8 sessies deed, ongeveer 53% boven de 7,7 van 2021. Ze zeggen niet hoe een drukke locatie de volgende rijder koos.</p>\n<p>Een deel van de rijders op drukke locaties stond op een lijst.</p>\n<h2>Hoe wees een drukke locatie de volgende laadplek toe?</h2>\n<p><strong>Sommige rijders op drukke locaties gebruikten Tesla's <a href=\"/nl/tesla-warns-drivers-who-skip-the-supercharger-line/\">virtuele Supercharger-wachtlijst</a>, die een laadplek geeft aan wie zich het eerst aanmeldt.</strong> Drive Tesla Canada en Not a Tesla App beschrijven dat gebruik van de lijst. De volgende laadplek gaat naar de rijder die zich het eerst aanmeldde. Dat is wat een deel van de rijders op drukke locaties gebruikte in de week die Tesla Charging op 30 november 2026 op X zette. In die week zit de zaterdagpiek van 544.000 sessies en 18,7 GWh, en het gemiddelde van 11,8 sessies per laadplek per dag. Het cijfer van 0,44% telt nog steeds hoe vaak een sessie een wachttijd voor een laadplek had, tegen 1,3% in 2021, het laagste aandeel in de jaren die Tesla bijhield. Tesla meldde niet hoe lang die rijen duurden.</p>"
+  }
+}

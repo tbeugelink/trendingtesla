@@ -1,0 +1,92 @@
+{
+  "slug": "pentagon-cuts-spacex-from-interceptor-software-contest",
+  "date": "2026-12-01",
+  "time": "14:00",
+  "category": "spacex",
+  "layer": "spacex",
+  "topic": "spacex",
+  "card": {
+    "en": "Pentagon cuts SpaceX from interceptor software contest",
+    "nl": "Pentagon zet SpaceX uit de interceptor-softwarewedstrijd"
+  },
+  "image": "topics/satellite-ai.jpg",
+  "image_lock": true,
+  "images": [
+    "topics/satellite-ai.jpg",
+    "topics/starlink-2.jpg",
+    "topics/starlink-launch-stack.jpg",
+    "lib/starlink-satellites.jpg",
+    "topics/spacex-8.jpg",
+    "news/two-states-sue-spacex-over-grok-images-2.jpg"
+  ],
+  "credits": [
+    {
+      "file": "news/two-states-sue-spacex-over-grok-images-2.jpg",
+      "credit": "Steve Jurvetson, CC BY 2.0, via Wikimedia Commons. SpaceX headquarters in Hawthorne with a Falcon 9 beside the building. Not a photograph of the interceptor competition",
+      "page": "https://commons.wikimedia.org/wiki/File:The_SpaceX_Factory.jpg"
+    }
+  ],
+  "real_photos": [
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:The_SpaceX_Factory.jpg",
+      "describe": "SpaceX headquarters in Hawthorne with a Falcon 9 beside the building, not a photograph of the interceptor competition",
+      "file": "news/two-states-sue-spacex-over-grok-images-2.jpg",
+      "credit": "Steve Jurvetson, CC BY 2.0, Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bloomberg Law — SpaceX, other firms cut from Golden Dome space missile defense",
+      "url": "https://news.bloomberglaw.com/ip-law/spacex-other-firms-cut-from-golden-dome-space-missile-defense"
+    },
+    {
+      "title": "Reuters via Channel NewsAsia — SpaceX, others cut from Golden Dome software contracts, Bloomberg News reports",
+      "url": "https://www.channelnewsasia.com/business/spacex-others-cut-golden-dome-software-contracts-bloomberg-news-reports-6593941"
+    },
+    {
+      "title": "Zaobao — SpaceX dropped from US space-based missile interceptor competition, sources say",
+      "url": "https://www.zaobao.com.sg/en/news/world/spacex-dropped-us-space-based-missile-interceptor-competition-sources-say"
+    }
+  ],
+  "label": {
+    "style": "r",
+    "en": {
+      "text": "SPACEX CUT"
+    },
+    "nl": {
+      "text": "SPACEX ERUIT"
+    }
+  },
+  "gen_image": {
+    "prompt": "Editorial illustration of a train of small satellites as a line of points crossing above the night side of Earth, the same kind of satellite train as the reference, stars in a dark sky, one train only, no rocket, no missile, no weapons, no people, no logos, no readable text, no flags, calm dark space in the lower-left third. An illustration of satellites in orbit, not a photograph of a Pentagon decision and not a photograph of an interceptor.",
+    "subject": "a train of satellites as a line of points above the night side of Earth",
+    "refs": [
+      {
+        "src": "lib/starlink-satellites.jpg"
+      }
+    ],
+    "profile": "editorial",
+    "category": "A",
+    "describe": "Illustration of a train of satellites above Earth. Not a photograph of the Golden Dome decision and not an interceptor.",
+    "extra": [
+      {
+        "prompt": "The same train of small satellites as a line of points, closer, crossing above Earth's day-night line, no rocket, no missile, no weapons, no people, no logos, no readable text, calm dark space in the lower left",
+        "describe": "The same satellite train above Earth's day-night line"
+      },
+      {
+        "prompt": "The same train of small satellites as a shorter line of points high above a dark Earth, one train, no rocket, no missile, no weapons, no people, no logos, no readable text, calm dark space in the lower left",
+        "describe": "The same satellite train higher above a dark Earth"
+      }
+    ]
+  },
+  "en": {
+    "title": "Pentagon cuts SpaceX from interceptor software contest",
+    "description": "Bloomberg reported on 30 November 2026, citing people familiar with the matter, that SpaceX was cut from the software group in a Pentagon competition for space-based missile interceptors under the Golden Dome shield. SpaceX remains on other Golden Dome work, and according to Reuters it is still in the running for the hardware part of that competition.",
+    "body": "<p>On 30 November 2026, Bloomberg reported, citing people familiar with the matter, that SpaceX is among the companies eliminated from a Pentagon and US Space Force competition to develop space-based missile interceptors. Those interceptors are a pillar of President Trump's Golden Dome missile defense shield. Reuters reported that account. The competition is split into groups, and the group SpaceX left is a specific one.</p>\n<h2>Which group did SpaceX leave?</h2>\n<p><strong>The group building the software that will control the network of weaponized satellites.</strong> Bloomberg reported that SpaceX, the startup Turion Space and General Dynamics Mission Systems were cut from that group. General Dynamics Mission Systems is a unit of General Dynamics. Reuters reported the same three names for the same work: the software that will control the network of weaponized satellites. The contest they left is the Pentagon and US Space Force competition for those interceptors. The software group is the slice SpaceX lost. A separate group is building the technology to fire an interceptor, and that group lost companies of its own.</p>\n<h2>So who left the group that fires the interceptor?</h2>\n<p><strong>Booz Allen Hamilton and Firefly Aerospace were removed from a separate group building the technology to fire an interceptor from a spacecraft.</strong> Reuters and Zaobao both report that removal. It is not the software group. SpaceX, Turion Space and General Dynamics Mission Systems are the names on the software cut. Booz Allen Hamilton and Firefly Aerospace are the names on the technology that would fire an interceptor from a spacecraft. The reports treat the two cuts as separate groups inside the same interceptor competition. They also give a reason the companies were dropped.</p>\n<h2>So why were the companies cut?</h2>\n<p><strong>They did not perform well enough at the program's first milestone.</strong> Reuters and Zaobao report that the milestone tested subcomponents such as initial software and propulsion systems needed for a final prototype. The test is the first milestone of the program. Initial software is one example of what it checked. Propulsion systems are another. Both are described as pieces needed for a final prototype. The companies that were cut did not perform well enough at that milestone. The milestone is one test inside a shield that already has an expected price.</p>\n<h2>What is Golden Dome expected to cost?</h2>\n<p><strong>Golden Dome is expected to cost $185 billion.</strong> Bloomberg and Reuters both report that figure for the missile defense shield. In April 2026 the US Space Force awarded contracts worth up to $3.2 billion to 12 companies to develop space-based interceptor systems. Reuters and Zaobao both report those awards. Both also say the competitions use prize pools to push rapid development. The $3.2 billion is the ceiling on the April awards to those 12 companies. The $185 billion is the expected cost of Golden Dome, not the sum of that April round. SpaceX is out of the software group, and the same reports still name other Golden Dome work the company keeps.</p>\n<h2>What Golden Dome work does SpaceX still have?</h2>\n<p><strong>SpaceX remains in other Golden Dome work, including development of two military satellite networks and software underpinning the missile shield.</strong> Bloomberg and Reuters both report that remaining work. The software SpaceX keeps is described as software underpinning the missile shield. The software it lost is the software that will control the network of weaponized satellites. The reports describe those as different pieces of work. According to Reuters, SpaceX is still in the running for the hardware component of the interceptor competition. That hardware point is Reuters. Bloomberg's report, citing people familiar with the matter, is the account of the software cut. SpaceX, the Pentagon and the other companies did not immediately respond to requests for comment. General Dynamics Mission Systems declined to comment. The hardware place in that contest is a Reuters report, and the only answer on record is that decline.</p>"
+  },
+  "nl": {
+    "title": "Pentagon zet SpaceX uit de interceptor-softwarewedstrijd",
+    "description": "Bloomberg meldde op 30 november 2026, op gezag van mensen die bekend zijn met de zaak, dat SpaceX uit de softwaregroep is gehaald van een Pentagon-competitie voor raketinterceptors in de ruimte, onder het schild Golden Dome. SpaceX houdt ander Golden Dome-werk, en volgens Reuters doet het nog mee voor het hardware-onderdeel van die competitie.",
+    "body": "<p>Op 30 november 2026 meldde Bloomberg, op gezag van mensen die bekend zijn met de zaak, dat SpaceX bij de bedrijven hoort die zijn afgevallen voor een competitie van het Pentagon en de Amerikaanse Space Force. Die competitie gaat over de ontwikkeling van raketinterceptors in de ruimte. Die interceptors zijn een pijler van het raketschild Golden Dome van president Trump. Reuters bracht dat verslag ook. De competitie is opgedeeld in groepen, en SpaceX stapte uit één bepaalde groep.</p>\n<h2>Welke groep verliet SpaceX?</h2>\n<p><strong>De groep die de software bouwt waarmee het netwerk van bewapende satellieten bestuurd wordt.</strong> Bloomberg meldde dat SpaceX, de startup Turion Space en General Dynamics Mission Systems uit die groep zijn gehaald. General Dynamics Mission Systems is een onderdeel van General Dynamics. Reuters noemt dezelfde drie namen voor hetzelfde werk: de software die het netwerk van bewapende satellieten moet besturen. De wedstrijd die ze verlieten is de competitie van het Pentagon en de Amerikaanse Space Force voor die interceptors. De softwaregroep is het stuk dat SpaceX kwijt is. Een aparte groep bouwt de techniek om een interceptor af te vuren, en ook die groep raakte bedrijven kwijt.</p>\n<h2>Dus wie viel af bij het afvuren van de interceptor?</h2>\n<p><strong>Booz Allen Hamilton en Firefly Aerospace zijn uit een aparte groep gehaald die de techniek bouwt om een interceptor vanaf een ruimtevaartuig af te vuren.</strong> Reuters en Zaobao melden allebei die verwijdering. Het is niet de softwaregroep. Bij de software-schrapping horen SpaceX, Turion Space en General Dynamics Mission Systems. Bij de techniek om een interceptor vanaf een ruimtevaartuig af te vuren horen Booz Allen Hamilton en Firefly Aerospace. De stukken behandelen de twee schrappingen als aparte groepen binnen dezelfde interceptorcompetitie. Ze noemen ook een reden waarom de bedrijven afvielen.</p>\n<h2>Dus waarom werden de bedrijven geschrapt?</h2>\n<p><strong>Ze presteerden niet goed genoeg bij de eerste mijlpaal van het programma.</strong> Reuters en Zaobao schrijven dat die mijlpaal onderdelen testte, zoals software in een vroeg stadium en voortstuwingssystemen die nodig zijn voor een uiteindelijk prototype. De test is de eerste mijlpaal van het programma. Software in een vroeg stadium is één voorbeeld van wat er werd bekeken. Voortstuwing is het andere. Beide worden beschreven als stukken die nodig zijn voor een uiteindelijk prototype. De bedrijven die werden geschrapt, presteerden niet goed genoeg bij die mijlpaal. Die mijlpaal is één test binnen een schild dat al een verwachte prijs heeft.</p>\n<h2>Wat moet Golden Dome kosten?</h2>\n<p><strong>Golden Dome kost naar verwachting 185 miljard dollar.</strong> Bloomberg en Reuters noemen allebei dat bedrag voor het raketschild. In april 2026 kende de Amerikaanse Space Force contracten toe met een waarde tot 3,2 miljard dollar aan 12 bedrijven, voor de ontwikkeling van interceptorsystemen in de ruimte. Reuters en Zaobao melden allebei die toekenningen. Beide schrijven ook dat de competities prijspotten gebruiken om snelle ontwikkeling aan te jagen. De 3,2 miljard dollar is het plafond van die aprilronde voor die 12 bedrijven. De 185 miljard dollar is de verwachte prijs van Golden Dome, niet de optelsom van die aprilronde. SpaceX is uit de softwaregroep, en dezelfde stukken noemen nog ander Golden Dome-werk dat het bedrijf houdt.</p>\n<h2>Welk Golden Dome-werk houdt SpaceX?</h2>\n<p><strong>SpaceX blijft ander Golden Dome-werk doen, onder meer de ontwikkeling van twee militaire satellietnetwerken en software die aan het raketschild ten grondslag ligt.</strong> Bloomberg en Reuters melden allebei dat resterende werk. De software die SpaceX houdt, wordt beschreven als software die aan het raketschild ten grondslag ligt. De software die het kwijt is, is de software die het netwerk van bewapende satellieten moet besturen. De stukken beschrijven dat als verschillend werk. Volgens Reuters doet SpaceX nog mee voor het hardware-onderdeel van de interceptorcompetitie. Dat punt over hardware is van Reuters. Het bericht van Bloomberg, op gezag van mensen die bekend zijn met de zaak, is het verslag van de software-schrapping. SpaceX, het Pentagon en de andere bedrijven reageerden niet meteen op verzoeken om commentaar. General Dynamics Mission Systems wilde geen commentaar geven. De plek in de hardware van die wedstrijd is een bericht van Reuters, en het enige antwoord in de stukken is die weigering.</p>"
+  }
+}

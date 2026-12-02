@@ -1,0 +1,68 @@
+name: Post articles to Facebook and Instagram
+
+# Every article JSON added in a push to main is posted through Buffer
+# (https://api.buffer.com, the same GraphQL endpoint as tools/tiktok_post.py).
+# Facebook is a link card. Instagram is a feed photo of the live English OG image.
+# Edits are ignored (`git diff --diff-filter=A` inside tools/buffer_article_post.py).
+# ops/videos-paused stops YouTube and Shorts only. This workflow does not read that file,
+# so Facebook and Instagram posts keep going while videos are paused.
+# A dry run prints the createPost payloads and sends nothing.
+# check_channels lists connected Facebook and Instagram channels and sends no post.
+on:
+  push:
+    branches: [main]
+    paths: ["content/articles/**"]
+  workflow_dispatch:
+    inputs:
+      slug:
+        description: "Article slug to post now. Leave empty when only checking channels."
+        required: false
+        default: ""
+      services:
+        description: "Buffer services, comma-separated"
+        required: false
+        default: "facebook,instagram"
+        type: string
+      dry_run:
+        description: "Print the createPost payloads and send nothing"
+        type: boolean
+        required: false
+        default: false
+      check_channels:
+        description: "List connected Facebook and Instagram channels, without posting"
+        type: boolean
+        required: false
+        default: false
+
+permissions:
+  contents: read
+
+# One group for every ref. A second push waits until the first post run finishes.
+concurrency:
+  group: buffer-article-post
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+      - name: Post new articles to Facebook and Instagram
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          BEFORE: ${{ github.event.before }}
+          AFTER: ${{ github.sha }}
+          INPUT_SLUG: ${{ github.event.inputs.slug }}
+          INPUT_SERVICES: ${{ github.event.inputs.services }}
+          INPUT_DRY_RUN: ${{ github.event.inputs.dry_run }}
+          INPUT_CHECK_CHANNELS: ${{ github.event.inputs.check_channels }}
+        run: |
+          # A push waits until Cloudflare has the new page and the OG image.
+          # A manual run posts a page that is already live.
+          if [ "$GITHUB_EVENT_NAME" = "push" ]; then
+            export BUFFER_POST_WAIT=240
+          fi
+          python3 tools/buffer_article_post.py

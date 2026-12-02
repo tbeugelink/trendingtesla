@@ -1,0 +1,87 @@
+{
+  "slug": "air-new-zealand-gets-free-starlink-wifi-in-2027",
+  "date": "2026-12-02",
+  "time": "08:54",
+  "category": "starlink",
+  "also": [
+    "spacex"
+  ],
+  "layer": "starlink",
+  "topic": "starlink",
+  "card": {
+    "en": "Air New Zealand gets free Starlink Wi-Fi in 2027",
+    "nl": "Air New Zealand krijgt gratis Starlink-wifi in 2027"
+  },
+  "image": "topics/inflight-wifi.jpg",
+  "image_lock": true,
+  "images": [
+    "topics/inflight-wifi.jpg",
+    "lib/starlink-satellites.jpg",
+    "topics/starlink-1.jpg",
+    "topics/starlink-launch-stack.jpg",
+    "topics/starlink-2.jpg"
+  ],
+  "real_photos": [
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:ZK-NZG_Air_New_Zealand_Boeing_787-9_Dreamliner_(32067934236).jpg",
+      "describe": "an Air New Zealand Boeing 787-9 in the air, not a Starlink antenna and not a jet already fitted in this rollout"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Air New Zealand Newsroom — Air New Zealand takes customer experience to new heights with Starlink Wi-Fi, 30 November 2026",
+      "url": "https://www.airnewzealandnewsroom.com/press-release-2026-air-new-zealand-takes-customer-experience-to-new-heights-with-starlink-wi-fi-new-cabins-and-more-choice"
+    },
+    {
+      "title": "Executive Traveller — Air New Zealand Starlink Wi-Fi, 1 December 2026",
+      "url": "https://www.executivetraveller.com/air-new-zealand-starlink-wi-fi"
+    },
+    {
+      "title": "Air New Zealand — Starlink Wi-Fi",
+      "url": "https://www.airnewzealand.com/starlink-wi-fi"
+    }
+  ],
+  "label": {
+    "style": "a",
+    "en": {
+      "sub": "FREE WI-FI",
+      "text": "ON JETS IN 2027"
+    },
+    "nl": {
+      "sub": "GRATIS WIFI",
+      "text": "OP JETS IN 2027"
+    }
+  },
+  "gen_image": {
+    "prompt": "Editorial illustration of a train of flat Starlink satellites in low Earth orbit, the same kind of satellite string as the reference, large and sharp in the horizontal centre above the night side of Earth, calm dark sky in the lower-left third, no aircraft livery, no people, no logos, no readable text, no flags. An illustration of the satellites, not a photograph of an airline announcement and not a photograph of an antenna being fitted to a jet.",
+    "subject": "a train of Starlink satellites above Earth",
+    "refs": [
+      {
+        "src": "lib/starlink-satellites.jpg"
+      }
+    ],
+    "profile": "editorial",
+    "category": "A",
+    "describe": "Illustration of Starlink satellites in low Earth orbit. Not a photograph of the Air New Zealand announcement and not a jet already fitted with Wi-Fi.",
+    "extra": [
+      {
+        "prompt": "The same train of flat Starlink satellites crossing above Earth's day-night line, one string large in the centre, calm dark sky in the lower left, no people, no logos, no readable text",
+        "describe": "The same Starlink satellite train above Earth's day-night line"
+      },
+      {
+        "prompt": "The same flat Starlink satellites spread in a longer line above the night side of Earth, calm dark sky in the lower left, no people, no logos, no readable text",
+        "describe": "A longer line of the same Starlink satellites above Earth"
+      }
+    ]
+  },
+  "en": {
+    "title": "Air New Zealand gets free Starlink Wi-Fi in 2027",
+    "description": "On 30 November 2026 Air New Zealand said it will bring free Starlink Wi-Fi to its jet fleet. Domestic jets come first from early 2027, and installation on the Boeing 777 and 787 begins from mid-2027.",
+    "body": "<p>Air New Zealand is bringing free Starlink Wi-Fi to its jet fleet. The airline announced that on 30 November 2026 and calls the Wi-Fi complimentary. Executive Traveller, reporting on 1 December 2026, says the Wi-Fi is free to all passengers. Starlink is SpaceX's satellite internet service, and inflight Wi-Fi is a growing business for it. The jets do not all receive the service in one step.</p>\n<h2>Which jets get Starlink first?</h2>\n<p><strong>Domestic jets, from early 2027.</strong> The press release of 30 November puts the domestic jets first and places that start in early 2027. The airline's own Starlink page says the same. Executive Traveller names the aircraft and the month: installations are due from March 2027 on Airbus A320-family jets on main domestic routes. The opening of this rollout is a domestic jet of that family, on a main domestic route, with the fitting due to begin in March 2027. Early 2027 is the window the airline gives. March 2027 is the month Executive Traveller gives for those installations. The start of installation is the start of the work on the aircraft. It is not a claim that every main domestic flight in March already has Wi-Fi on board. A passenger booking a main domestic sector on an A320-family jet is the person this first wave is aimed at. An international ticket is on a later clock, and the long-haul types are not in this opening group.</p>\n<h2>So when do the international jets begin?</h2>\n<p><strong>Installation on the Boeing 777 and the Boeing 787 begins from mid-2027.</strong> The press release says that, and Executive Traveller reports the same start. Those two Boeing types are the international jets in the plan. Mid-2027 is when the work of fitting them begins. Beginning the installation is the moment the fitting starts. It is not the moment every international departure already has a live connection. Domestic jets come from early 2027, with A320-family installations on main domestic routes due from March. The 777 and the 787 follow from mid-2027. A passenger on a long-haul flight is waiting on that second start. The regional aircraft are not given a place in either start.</p>\n<h2>Which aircraft stay outside this rollout?</h2>\n<p><strong>The regional turboprop fleet: the ATR and the Q300.</strong> They will not get Starlink as part of this rollout. The FAQ on the airline's Starlink page says so, and Executive Traveller reports the same boundary. The announcement is a plan for the jet fleet. A turboprop is the aircraft that plan leaves out. A trip that uses only an ATR or a Q300 sits outside the Wi-Fi this rollout describes. A trip that joins a jet sector to a turboprop sector meets the service only on the jet, and only once that jet has been fitted. The fitting order on the jets is the one already stated: Airbus A320-family aircraft on main domestic routes first, from March 2027, then the Boeing 777 and the Boeing 787 from mid-2027. The turboprops stay on the far side of the line the airline has drawn. The same announcement also says what stood out when the airline tried the service.</p>\n<h2>So what did the trials show?</h2>\n<p><strong>Reliability, and what passengers could do with the connection, not speed on its own.</strong> Jeremy O'Brien, Air New Zealand's chief customer and digital officer, said: \"During our Starlink trials, what impressed us wasn't just the speed, but how reliably it performed and what passengers could do.\" That sentence is in the 30 November press release, and Executive Traveller quotes it as well. The trials are the airline's account of using the service before this fleet announcement. The sentence names speed, reliable performance, and what passengers could do. It says the speed was not the only thing that impressed them. The trials sit behind the announcement. The installations sit ahead of it: domestic jets from early 2027, and the 777 and 787 from mid-2027. The link the airline describes for those aircraft runs through satellites.</p>\n<h2>How does that link reach an aircraft?</h2>\n<p><strong>Starlink uses satellites in low Earth orbit to deliver high-speed, low-latency internet to aircraft.</strong> The press release says that, and the airline's Starlink page says it too. The satellites fly in low Earth orbit, and from there they deliver the internet to the aircraft. High-speed and low-latency are the qualities the airline states for that internet. Starlink, the service doing the delivery, is SpaceX's satellite internet service, and inflight Wi-Fi is a growing business for it. On the Air New Zealand jets in this rollout the Wi-Fi itself is free. Complimentary is the airline's word for it. Free to all passengers is how Executive Traveller puts the same offer. Both describe the Wi-Fi on the jets that receive it. They do not pull the ATR or the Q300 into the plan. Those turboprops are not part of this rollout. The jets that are part of it are the Airbus A320-family aircraft on main domestic routes, where installations are due from March 2027, and the Boeing 777 and Boeing 787, where installation begins from mid-2027.</p>"
+  },
+  "nl": {
+    "title": "Air New Zealand krijgt gratis Starlink-wifi in 2027",
+    "description": "Op 30 november 2026 maakte Air New Zealand bekend dat het gratis Starlink-wifi naar zijn jetvloot brengt. De binnenlandse jets komen eerst, vanaf begin 2027, en de inbouw op de Boeing 777 en 787 begint vanaf medio 2027.",
+    "body": "<p>Air New Zealand brengt gratis Starlink-wifi naar zijn jetvloot. De maatschappij maakte dat op 30 november 2026 bekend en noemt de wifi complimentary, oftewel gratis. Executive Traveller schreef op 1 december 2026 dat de wifi gratis is voor alle passagiers. Starlink is de satellietinternetdienst van SpaceX, en wifi aan boord is voor die dienst een markt die groeit. De jets krijgen de dienst niet in één keer.</p>\n<h2>Welke jets krijgen Starlink als eerste?</h2>\n<p><strong>De binnenlandse jets, vanaf begin 2027.</strong> Het persbericht van 30 november zet de binnenlandse jets vooraan en legt die start in begin 2027. Op de eigen Starlink-pagina van de maatschappij staat hetzelfde. Executive Traveller noemt het toestel en de maand erbij: de inbouw staat vanaf maart 2027 gepland op jets uit de Airbus A320-familie, op de belangrijkste binnenlandse routes. De opening van deze uitrol is dus zo'n binnenlandse jet, op een hoofdroute, en het werk aan dat toestel begint volgens Executive Traveller in maart 2027. Begin 2027 is het venster van de maatschappij. Maart 2027 is de maand die Executive Traveller noemt voor die inbouw. Het begin van de inbouw is het begin van het werk aan het vliegtuig. Het is niet de bewering dat elke belangrijke binnenlandse vlucht in maart al wifi aan boord heeft. Wie een hoofroute boekt op een jet uit de A320-familie, is de reiziger voor wie deze eerste ronde bedoeld is. Een internationaal ticket loopt op een latere klok, en de langeafstandstoestellen zitten niet in deze openingsgroep.</p>\n<h2>Dus wanneer beginnen de internationale jets?</h2>\n<p><strong>De inbouw op de Boeing 777 en de Boeing 787 begint vanaf medio 2027.</strong> Het persbericht zegt dat, en Executive Traveller meldt dezelfde start. Die twee Boeing-typen zijn de internationale jets in het plan. Medio 2027 is het moment waarop het inbouwen begint. Beginnen met inbouwen is het moment waarop het werk start. Het is niet het moment waarop elke internationale vlucht al een werkende verbinding heeft. Binnenlandse jets komen vanaf begin 2027, met inbouw op de A320-familie op de belangrijkste binnenlandse routes vanaf maart. De 777 en de 787 volgen vanaf medio 2027. Wie een lange vlucht boekt, wacht op die tweede start. De regionale toestellen krijgen in geen van beide starts een plek.</p>\n<h2>Welke toestellen blijven buiten deze uitrol?</h2>\n<p><strong>De regionale turbopropvloot: de ATR en de Q300.</strong> Die krijgen geen Starlink als onderdeel van deze uitrol. De FAQ op de Starlink-pagina van de maatschappij zegt dat, en Executive Traveller meldt dezelfde grens. De aankondiging is een plan voor de jetvloot. Een turboprop is het toestel dat dit plan overslaat. Een reis die alleen een ATR of een Q300 gebruikt, valt buiten de wifi die deze uitrol beschrijft. Een reis die een jetsector aan een turbopropsector koppelt, komt de dienst alleen tegen op de jet, en pas zodra die jet is uitgerust. De volgorde op de jets is de volgorde die al vastligt: eerst toestellen uit de Airbus A320-familie op de belangrijkste binnenlandse routes, vanaf maart 2027, daarna de Boeing 777 en de Boeing 787 vanaf medio 2027. De turboprops blijven aan de andere kant van de lijn die de maatschappij trekt. In dezelfde aankondiging staat ook wat de maatschappij opviel toen zij de dienst probeerde.</p>\n<h2>Dus wat lieten de proeven zien?</h2>\n<p><strong>Betrouwbaarheid, en wat passagiers met de verbinding konden, niet de snelheid alleen.</strong> Jeremy O'Brien, chief customer and digital officer van Air New Zealand, zei: „Tijdens onze Starlink-proeven maakte niet alleen de snelheid indruk, maar ook hoe betrouwbaar het werkte en wat passagiers ermee konden.” Die zin staat in het persbericht van 30 november, en Executive Traveller citeert hem ook. De proeven zijn het verslag van de maatschappij over het gebruik van de dienst, vóór deze aankondiging voor de vloot. De zin noemt de snelheid, het betrouwbare werken, en wat passagiers konden doen. Hij zegt dat de snelheid niet het enige was dat indruk maakte. De proeven liggen achter de aankondiging. De inbouw ligt er nog voor: binnenlandse jets vanaf begin 2027, en de 777 en 787 vanaf medio 2027. De verbinding die de maatschappij voor die toestellen beschrijft, loopt via satellieten.</p>\n<h2>Hoe bereikt die verbinding het vliegtuig?</h2>\n<p><strong>Starlink gebruikt satellieten in een lage baan om de aarde om vliegtuigen snel internet met weinig vertraging te geven.</strong> Het persbericht zegt dat, en de Starlink-pagina van de maatschappij ook. De satellieten vliegen in een lage baan om de aarde en leveren van daaruit het internet aan het vliegtuig. Snel en met weinig vertraging zijn de eigenschappen die de maatschappij aan dat internet toeschrijft. Starlink, de dienst die levert, is de satellietinternetdienst van SpaceX, en wifi aan boord is voor die dienst een markt die groeit. Op de jets van Air New Zealand in deze uitrol is de wifi zelf gratis. Complimentary is het woord van de maatschappij. Gratis voor alle passagiers is hoe Executive Traveller hetzelfde aanbod zet. Beide gaan over de wifi op de jets die de dienst krijgen. Ze trekken de ATR en de Q300 niet het plan in. Die turboprops horen niet bij deze uitrol. De jets die er wel bij horen, zijn de toestellen uit de Airbus A320-familie op de belangrijkste binnenlandse routes, waar de inbouw vanaf maart 2027 staat gepland, en de Boeing 777 en de Boeing 787, waar de inbouw vanaf medio 2027 begint.</p>"
+  }
+}

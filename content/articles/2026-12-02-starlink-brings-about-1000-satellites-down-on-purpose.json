@@ -1,0 +1,88 @@
+{
+  "slug": "starlink-brings-about-1000-satellites-down-on-purpose",
+  "date": "2026-12-02",
+  "time": "13:52",
+  "category": "starlink",
+  "layer": "starlink",
+  "topic": "starlink",
+  "card": {
+    "en": "Starlink brings about 1,000 satellites down on purpose",
+    "nl": "Starlink haalt zo'n 1.000 satellieten bewust omlaag"
+  },
+  "image": "topics/starlink-launch-stack.jpg",
+  "image_lock": true,
+  "images": [
+    "topics/starlink-launch-stack.jpg",
+    "topics/starlink-2.jpg",
+    "lib/starlink-satellites.jpg",
+    "topics/starlink-1.jpg",
+    "gen/spacex-first-starlink-launch-2019-satellites-stacked-like-deck-of-cards-x3-11042050.jpg"
+  ],
+  "real_photos": [
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Starlink_Satellites_Overhead.jpg",
+      "describe": "a train of Starlink satellites crossing the night sky, satellites overhead rather than a deorbit or a re-entry"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Starlink on X — controlled deorbit of about 1000 satellites, 1 December 2026",
+      "url": "https://x.com/Starlink/status/2127899959060222013"
+    },
+    {
+      "title": "Tesla North — Starlink to Deorbit About 1000 Satellites Under New Safety Rule, 1 December 2026",
+      "url": "https://teslanorth.com/2026/12/01/starlink-deorbit-1000-satellites-safety-rule/"
+    },
+    {
+      "title": "Drohnen.de — Starlink holt rund 1.000 Satelliten aus dem Orbit: Das steckt hinter der neuen Sicherheitsregel",
+      "url": "https://www.drohnen.de/104932/starlink-1000-satelliten-deorbit/"
+    },
+    {
+      "title": "AstroSpace — SpaceX farà rientrare in atmosfera circa 1000 satelliti Starlink per nuove regole di sicurezza, 2 December 2026",
+      "url": "https://www.astrospace.it/2026/12/02/spacex-fara-rientrare-in-atmosfera-circa-1000-satelliti-starlink-per-nuove-regole-di-sicurezza/"
+    }
+  ],
+  "label": {
+    "style": "a",
+    "en": {
+      "sub": "ON PURPOSE",
+      "text": "1,000 SATELLITES"
+    },
+    "nl": {
+      "sub": "BEWUST",
+      "text": "1.000 SATELLIETEN"
+    }
+  },
+  "gen_image": {
+    "prompt": "Editorial illustration of a train of flat Starlink satellites in low Earth orbit, the same kind of satellite string as the reference, large and sharp in the horizontal centre above the night side of Earth, calm dark sky in the lower-left third, no re-entry glow, no debris, no rocket, no people, no logos, no readable text, no flags. An illustration of the satellites in orbit, not a photograph of a deorbit and not a photograph of a re-entry.",
+    "subject": "a train of Starlink satellites above Earth",
+    "refs": [
+      {
+        "src": "lib/starlink-satellites.jpg"
+      }
+    ],
+    "profile": "editorial",
+    "category": "A",
+    "describe": "Illustration of a train of Starlink satellites above Earth. The scene shows the satellites in orbit, not a deorbit and not a re-entry.",
+    "extra": [
+      {
+        "prompt": "The same train of flat Starlink satellites crossing above Earth's day-night line, one string large in the centre, calm dark sky in the lower left, no re-entry glow, no people, no logos, no readable text",
+        "describe": "The same Starlink satellite train above Earth's day-night line"
+      },
+      {
+        "prompt": "The same flat Starlink satellites spread in a longer line above the night side of Earth, calm dark sky in the lower left, no re-entry glow, no people, no logos, no readable text",
+        "describe": "A longer line of the same Starlink satellites above Earth"
+      }
+    ]
+  },
+  "en": {
+    "title": "Starlink brings about 1,000 satellites down on purpose",
+    "description": "On 1 December 2026 Starlink said on X that it is commanding about 1,000 satellites into a controlled deorbit. The move follows a stricter safety rule that requires every satellite to keep continuous contact with the ground.",
+    "body": "<p>Starlink is commanding about 1,000 of its satellites into a controlled deorbit. It announced that on X on 1 December 2026, in a post at 22:57 UTC. Tesla North and Drohnen.de reported the announcement. The number in the post is about 1,000, and the action Starlink described is a command to deorbit. The command follows a stricter safety rule that Starlink has raised for the satellites it flies.</p>\n<h2>Why is Starlink bringing these satellites down?</h2>\n<p><strong>Starlink raised its safety criteria to require all satellites to have continuous contact with the ground.</strong> The roughly 1,000 satellites are being deorbited to align with that requirement. Starlink said so in the X post. Tesla North reported the same reason, and AstroSpace reported it as well. Continuous contact with the ground is the requirement inside the criteria Starlink raised. Aligning with that requirement is the purpose Starlink gives for this controlled deorbit. The group being brought into line with the requirement is about 1,000 satellites. The post on 1 December 2026, at 22:57 UTC, is where Starlink stated the requirement and the command together. The command puts those satellites into a controlled deorbit. The same post also describes how that deorbit is flown.</p>\n<h2>So how do the satellites come down?</h2>\n<p><strong>The deorbiting satellites keep active collision avoidance during their descent.</strong> Starlink said that in the X post, and Tesla North reported it. Re-entries are targeted over the open ocean and away from populated islands. Starlink does that targeting in coordination with other operators and with US Space Command. Active collision avoidance stays with the satellites while they descend. The re-entry is aimed at the open ocean, and it is aimed away from populated islands. Other operators are in that coordination, and US Space Command is in it too. The descent in the announcement is a controlled deorbit of about 1,000 satellites, with avoidance still active and with that target for the re-entry. The same announcement states what Starlink says its satellites do on re-entry.</p>\n<h2>What does Starlink say happens on re-entry?</h2>\n<p><strong>Starlink says all its satellites are designed to fully demise, which means they burn up on re-entry.</strong> That statement is in the X post. Tesla North and Drohnen.de both report it. The design claim covers all of Starlink's satellites, the ones now being commanded down among them. Fully demise is the phrase Starlink uses. Burning up on re-entry is what that phrase means in the announcement. The statement sits in the same post as the command to deorbit about 1,000 satellites, the requirement of continuous contact with the ground, the active collision avoidance during the descent, and the re-entries targeted over the open ocean and away from populated islands. In that post Starlink also describes its own operation, in its own words.</p>\n<h2>So what does Starlink say about its own operation?</h2>\n<p><strong>Starlink says it is the world's largest satellite constellation operator.</strong> That is Starlink's own statement, in the X post, and Tesla North reports it as Starlink's statement. Starlink says it uses the most conservative manoeuvre thresholds in the industry. Starlink says it publicly shares high-precision ephemerides, which are orbit data. Starlink says it offers a space safety service to ease coordination with other operators and with launch providers. These lines are Starlink's account of how it operates. The world's largest satellite constellation operator is the place Starlink gives itself. The most conservative manoeuvre thresholds in the industry are the thresholds Starlink says it uses. High-precision ephemerides are the orbit data Starlink says it shares in public. The space safety service is what Starlink says it offers, so coordination with other operators and launch providers is easier. The coordination named for this deorbit is separate: other operators and US Space Command, for re-entries over the open ocean and away from populated islands. The statements about size, thresholds, orbit data and the safety service leave the shape of this descent to the command itself.</p>\n<h2>Do 1,000 satellites fall at once?</h2>\n<p><strong>No. It is a controlled, coordinated descent.</strong> Tesla North and Drohnen.de both report that the announcement does not mean 1,000 satellites fall at once. Commanding about 1,000 satellites into a controlled deorbit is the action in the X post of 1 December 2026, at 22:57 UTC. The descent is controlled, and it is coordinated. During it, the satellites keep active collision avoidance. The re-entries are targeted over the open ocean and away from populated islands, in coordination with other operators and US Space Command. The requirement the group is being aligned with is continuous contact with the ground, the bar in the safety criteria Starlink raised. Starlink says its satellites are designed to burn up on re-entry. Starlink has not said which satellites are affected. Starlink has not said how long the process will take. Which satellites are in the group, and how long the controlled descent will take, are the two points the announcement leaves open.</p>"
+  },
+  "nl": {
+    "title": "Starlink haalt zo'n 1.000 satellieten bewust omlaag",
+    "description": "Op 1 december 2026 liet Starlink op X weten dat het ongeveer 1.000 satellieten een gecontroleerde terugkeer in stuurt. Aanleiding is een strengere veiligheidsregel: elke satelliet moet doorlopend contact met de grond houden.",
+    "body": "<p>Starlink geeft ongeveer 1.000 van zijn satellieten het bevel om gecontroleerd terug te keren. Dat maakte Starlink op 1 december 2026 bekend op X, in een bericht om 22:57 UTC. Tesla North en Drohnen.de meldden die aankondiging. Het getal in het bericht is ongeveer 1.000, en de handeling die Starlink beschrijft is een bevel tot terugkeer. Dat bevel volgt op een strengere veiligheidsregel die Starlink voor zijn satellieten heeft aangescherpt.</p>\n<h2>Waarom haalt Starlink deze satellieten omlaag?</h2>\n<p><strong>Starlink heeft zijn veiligheidseisen verhoogd: elke satelliet moet doorlopend contact met de grond houden.</strong> De ongeveer 1.000 satellieten worden uit hun baan gehaald om aan die eis te voldoen. Starlink zei dat in het bericht op X. Tesla North meldde dezelfde reden, en AstroSpace ook. Doorlopend contact met de grond is de eis in de criteria die Starlink heeft verhoogd. Aan die eis voldoen is het doel dat Starlink aan deze gecontroleerde terugkeer geeft. De groep die met de eis in lijn wordt gebracht, telt ongeveer 1.000 satellieten. In het bericht van 1 december 2026, om 22:57 UTC, zette Starlink de eis en het bevel bij elkaar. Het bevel stuurt die satellieten een gecontroleerde terugkeer in. In hetzelfde bericht staat ook hoe die terugkeer verloopt.</p>\n<h2>Dus hoe verloopt de afdaling?</h2>\n<p><strong>De satellieten die terugkeren, blijven tijdens de daling actief uitwijken voor botsingen.</strong> Starlink zei dat in het bericht op X, en Tesla North meldde het. De terugkeer wordt gericht op de open oceaan en weg van bewoonde eilanden. Die koers stemt Starlink af met andere exploitanten en met US Space Command. Het actief uitwijken blijft aan staan zolang de satellieten dalen. De terugkeer is gericht op de open oceaan, en weg van bewoonde eilanden. Andere exploitanten zitten in die afstemming, en US Space Command zit er ook in. De daling in de aankondiging is een gecontroleerde terugkeer van ongeveer 1.000 satellieten, met het uitwijken nog actief en met dat doel voor de terugkeer. In dezelfde aankondiging staat wat Starlink over zijn satellieten zegt wanneer die de dampkring in gaan.</p>\n<h2>Wat zegt Starlink over de terugkeer?</h2>\n<p><strong>Starlink zegt dat al zijn satellieten zo zijn ontworpen dat ze volledig vergaan, dus dat ze bij terugkeer verbranden.</strong> Die uitspraak staat in het bericht op X. Tesla North en Drohnen.de melden haar allebei. De uitspraak over het ontwerp gaat over alle satellieten van Starlink, dus ook over de satellieten die nu het bevel krijgen. Volledig vergaan is de formulering van Starlink. Verbranden bij terugkeer is wat die formulering in de aankondiging betekent. De zin staat in hetzelfde bericht als het bevel om ongeveer 1.000 satellieten te laten terugkeren, de eis van doorlopend contact met de grond, het actief uitwijken tijdens de daling, en de terugkeer die op de open oceaan is gericht en weg van bewoonde eilanden. In dat bericht beschrijft Starlink ook zijn eigen operatie, in zijn eigen woorden.</p>\n<h2>Dus hoe beschrijft Starlink zijn eigen operatie?</h2>\n<p><strong>Starlink zegt dat het de grootste exploitant van een satellietconstellatie ter wereld is.</strong> Dat is een uitspraak van Starlink zelf, in het bericht op X, en Tesla North geeft haar ook als uitspraak van Starlink. Starlink zegt dat het de meest behoudende manoeuvreerdrempels in de sector hanteert. Starlink zegt dat het zeer nauwkeurige efemeriden openbaar deelt, en dat zijn baangegevens. Starlink zegt dat het een dienst voor ruimteveiligheid aanbiedt, zodat afstemming met andere exploitanten en met lanceerders makkelijker wordt. Die zinnen zijn Starlinks eigen verslag van hoe het werkt. De grootste exploitant van een satellietconstellatie ter wereld is de plek die Starlink zichzelf geeft. De meest behoudende manoeuvreerdrempels in de sector zijn de drempels die Starlink zegt te gebruiken. Zeer nauwkeurige efemeriden zijn de baangegevens die Starlink zegt openbaar te delen. De dienst voor ruimteveiligheid is wat Starlink zegt aan te bieden voor de afstemming met andere exploitanten en lanceerders. De afstemming die bij deze terugkeer hoort, is een aparte zin: andere exploitanten en US Space Command, voor een terugkeer boven de open oceaan en weg van bewoonde eilanden. De uitspraken over omvang, drempels, baangegevens en de veiligheidsdienst laten de vorm van deze daling over aan het bevel zelf.</p>\n<h2>Vallen die 1.000 satellieten tegelijk?</h2>\n<p><strong>Nee. Het is een gecontroleerde, gecoördineerde daling.</strong> Tesla North en Drohnen.de melden allebei dat de aankondiging niet betekent dat er 1.000 satellieten tegelijk vallen. Ongeveer 1.000 satellieten het bevel geven voor een gecontroleerde terugkeer is de handeling in het bericht op X van 1 december 2026, om 22:57 UTC. De daling is gecontroleerd, en ze is gecoördineerd. Tijdens de daling blijven de satellieten actief uitwijken voor botsingen. De terugkeer wordt gericht op de open oceaan en weg van bewoonde eilanden, in afstemming met andere exploitanten en US Space Command. De eis waar de groep mee in lijn wordt gebracht, is doorlopend contact met de grond, de lat in de veiligheidseisen die Starlink heeft verhoogd. Starlink zegt dat zijn satellieten zo zijn ontworpen dat ze bij terugkeer verbranden. Starlink heeft niet gezegd welke satellieten het betreft. Starlink heeft niet gezegd hoe lang het proces duurt. Welke satellieten in de groep zitten, en hoe lang de gecontroleerde daling duurt, zijn de twee punten die de aankondiging openlaat.</p>"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "slug": "tesla-talks-with-intel-about-a-terafab-backup",
+  "date": "2026-12-02",
+  "time": "19:56",
+  "category": "factories",
+  "also": [
+    "spacex"
+  ],
+  "layer": "spacexsi",
+  "topic": "chips",
+  "card": {
+    "en": "Tesla talks with Intel about a Terafab backup",
+    "nl": "Tesla bespreekt met Intel een reserve voor Terafab"
+  },
+  "image": "lib/ai-chip-closeup.jpg",
+  "image_lock": true,
+  "images": [
+    "lib/ai-chip-closeup.jpg",
+    "topics/chip-fab.jpg",
+    "topics/ai-chip.jpg",
+    "lib/optimus-walking.jpg",
+    "lib/fsd-screen-highway.jpg",
+    "topics/optimus-factory.jpg"
+  ],
+  "sources": [
+    {
+      "title": "Yahoo Finance — Tesla discusses having Intel make its AI chips if SpaceX venture falls behind, report says",
+      "url": "https://finance.yahoo.com/technology/article/tesla-discusses-having-intel-make-its-ai-chips-if-spacex-venture-falls-behind-report-says-155338615.html"
+    },
+    {
+      "title": "Investing.com — Intel gains potential Tesla chipmaking business as Musk's Terafab hits delays",
+      "url": "https://www.investing.com/news/stock-market-news/intel-gains-potential-tesla-chipmaking-business-as-musks-terafab-hits-delays-5061837"
+    }
+  ],
+  "label": {
+    "style": "n",
+    "en": {
+      "sub": "TERAFAB",
+      "text": "BACKUP TALKS"
+    },
+    "nl": {
+      "sub": "TERAFAB",
+      "text": "RESERVEPLAN"
+    }
+  },
+  "gen_image": {
+    "prompt": "Technical illustration of one large AI processor with a reflective die on a dark circuit board, the same chip as the reference, three-quarter close-up, centred, sharp, cool rim light with a little warm reflection on the die, no second product, no wafer text, no people, no logos, no readable marks, calm dark space in the lower-left third. An illustration of a processor, not a photograph of a meeting and not a photograph of a factory announcement.",
+    "subject": "a large AI processor with a reflective die on a circuit board",
+    "refs": [
+      {
+        "src": "lib/ai-chip-closeup.jpg"
+      }
+    ],
+    "profile": "technical",
+    "category": "A",
+    "describe": "Illustration of one AI processor on a board. Not a photograph of the Intel talks and not a Terafab production line.",
+    "extra": [
+      {
+        "prompt": "The same large AI processor with a reflective die, seen from a lower angle on a dark bench, one chip large in the centre, no people, no logos, no readable text, calm dark space in the lower left",
+        "describe": "The same processor from a lower angle on a dark bench"
+      },
+      {
+        "prompt": "The same large AI processor with a reflective die resting in an open dark tray, one chip large in the centre, no people, no logos, no readable text, calm dark space in the lower left",
+        "describe": "The same processor in an open dark tray"
+      }
+    ]
+  },
+  "en": {
+    "title": "Tesla talks with Intel about a Terafab backup",
+    "description": "On 2 December 2026 The Information reported that Tesla has held talks with Intel about Intel making Tesla's AI chips if Terafab falls behind. No agreement, volumes or terms have been announced.",
+    "body": "<p>Tesla has held talks with Intel about Intel manufacturing Tesla's AI chips if Terafab falls behind schedule. The Information reported those talks on 2 December 2026, and Yahoo Finance and Investing.com both carried the report the same day. The conversations are a backup plan. No manufacturing agreement has been announced, and neither account gives a volume or commercial terms. A backup only matters if the main plan slips, and Terafab already has one delay on the record.</p>\n<h2>What did the two reports say?</h2>\n<p><strong>Tesla has discussed Intel making its AI chips, and only as a fallback if Terafab is late.</strong> Yahoo Finance, citing The Information, reported on 2 December 2026 that Tesla has held talks with Intel about that manufacturing if Terafab falls behind schedule. Investing.com reported the same day that the talks are a backup plan if the project hits delays. Both accounts describe discussions. Neither one announces an agreement, a number of chips, or terms. The company named as that backup already has a role inside Terafab.</p>\n<h2>So what is Terafab, and what does Intel already do there?</h2>\n<p><strong>Terafab is the joint chipmaking project of Tesla and SpaceX, and Intel is already involved with its manufacturing technology.</strong> Intel joined to help make chips at Terafab using Intel's process technology. That work sits inside the shared plant. The December talks are a different idea. They ask whether Intel's own foundry could make Tesla's AI chips if Terafab falls behind, rather than replacing the process help Intel is already giving the project. The longer account of the plant is <a href=\"/terafab-explained-tesla-spacex-chip-factory/\">Tesla and SpaceX want their own chip factory</a>. The schedule that kind of fallback would cover has already moved once.</p>\n<h2>What delay is already on the schedule?</h2>\n<p><strong>An ASML EUV lithography machine that was due by the end of 2026 has been pushed to early 2027.</strong> Yahoo Finance and Investing.com give the same reason: Terafab's test line is not ready. The slip is the delivery of that chipmaking tool, from the end of 2026 into early 2027. The reports do not describe a cancelled factory, and they do not move a car or a robot onto a new date. A tool that arrives later holds up the steps that need it. The targets still being stated for the project sit further out than the machine.</p>\n<h2>So when does Musk say the first chips come?</h2>\n<p><strong>Musk says first test chips in May or June 2027, and volume production in the third quarter of 2028.</strong> He gave the May or June window on SpaceX's October earnings call, for the Austin research facility. Yahoo Finance reports those months, the third-quarter 2028 volume target, and that Musk called the schedule \"very aggressive\". Investing.com reports test production around the middle of 2027 and volume production in the third quarter of 2028. The two accounts describe one window, not two competing calendars. What he says will happen is a target. It is not a chip that has already been made. A schedule he calls very aggressive still has a use attached to it.</p>\n<h2>What are the chips meant to run?</h2>\n<p><strong>Tesla's self-driving cars and Optimus robots, and the orbital data centers SpaceX plans.</strong> Investing.com describes that use. The cars and the robots are the Tesla side. The data centers in orbit are a SpaceX plan, not machines already flying. One shared plant is supposed to feed all three, so a late tool is a problem for both companies at once. Those same uses are the background in the Terafab explainer. Tesla and SpaceX are already talking about a larger step than a shared factory.</p>\n<h2>Where do the merger talks fit?</h2>\n<p><strong>Tesla and SpaceX are exploring a merger, and Terafab is a plant they already share.</strong> The earlier report is <a href=\"/wsj-says-spacex-and-tesla-near-a-merger/\">WSJ says SpaceX and Tesla near a merger</a>. Nothing in the chip talks adds a price or commercial terms for that merger. The chip point stays narrower. Intel is in discussions about making Tesla's AI chips if Terafab falls behind, and Intel is already helping at Terafab with its process technology. Until an agreement, a volume or commercial terms are announced, the foundry backup remains a conversation and not a second factory on the calendar.</p>"
+  },
+  "nl": {
+    "title": "Tesla bespreekt met Intel een reserve voor Terafab",
+    "description": "Op 2 december 2026 meldde The Information dat Tesla met Intel heeft gesproken over het maken van Tesla's AI-chips als Terafab achterloopt. Een productieafspraak, aantallen of voorwaarden zijn niet bekendgemaakt.",
+    "body": "<p>Tesla heeft met Intel gesproken over een reserve: Intel zou Tesla's AI-chips maken als Terafab achterloopt op schema. The Information bracht die gesprekken op 2 december 2026 naar buiten. Yahoo Finance en Investing.com schreven er dezelfde dag over. Het blijft bij praten. Een productieafspraak is niet aangekondigd, en geen van beide verslagen noemt aantallen of voorwaarden. Zo'n reserve doet er pas toe als het hoofdplan schuift, en bij Terafab is de planning al één keer opgeschoven.</p>\n<h2>Wat zeiden de twee verslagen?</h2>\n<p><strong>Tesla heeft met Intel besproken dat Intel de AI-chips maakt, en alleen als Terafab te laat is.</strong> Yahoo Finance meldde op 2 december 2026, met een verwijzing naar The Information, dat die gesprekken gaan over productie bij Intel als Terafab achterloopt. Investing.com schreef die dag dat het een reserveplan is voor het geval het project vertraging oploopt. Beide stukken beschrijven gesprekken. Een contract, een aantal chips of voorwaarden staan er niet in. Het bedrijf dat als reserve wordt genoemd, heeft binnen Terafab al een rol.</p>\n<h2>Dus wat is Terafab, en wat doet Intel daar al?</h2>\n<p><strong>Terafab is het chipproject van Tesla en SpaceX samen, en Intel doet mee met zijn eigen productietechnologie.</strong> Intel stapte in om op Terafab chips te helpen maken met het proces van Intel. Dat werk hoort bij de gedeelde fabriek. De gesprekken van december zijn iets anders. Daarin gaat het erom of Intels eigen chipfabriek Tesla's AI-chips kan maken als Terafab achterloopt, niet om het proceswerk dat Intel daar al levert te vervangen. Het langere verhaal over de fabriek staat in <a href=\"/nl/terafab-explained-tesla-spacex-chip-factory/\">Tesla en SpaceX willen een eigen chipfabriek</a>. De planning die zo'n reserve zou moeten dekken, is al eens verschoven.</p>\n<h2>Welke vertraging staat er al op de planning?</h2>\n<p><strong>Een EUV-lithografiemachine van ASML, die eind 2026 binnen zou zijn, schuift door naar begin 2027.</strong> Yahoo Finance en Investing.com noemen dezelfde oorzaak: de testlijn van Terafab is niet klaar. Het gaat om de levering van die chipmachine, van eind 2026 naar begin 2027. De verslagen schrappen de fabriek niet, en ze zetten geen auto of robot op een nieuwe datum. Een machine die later aankomt, houdt de stappen tegen die van dat apparaat afhangen. De doelen die het project nog noemt, liggen verder weg dan die machine.</p>\n<h2>Dus wanneer zegt Musk dat de eerste chips komen?</h2>\n<p><strong>Musk zegt de eerste testchips in mei of juni 2027, en volumeproductie in het derde kwartaal van 2028.</strong> Dat venster van mei of juni noemde hij in het kwartaalgesprek van SpaceX in oktober, voor de onderzoekslocatie in Austin. Yahoo Finance meldt die maanden, het volumedoel in het derde kwartaal van 2028, en dat Musk de planning \"very aggressive\" noemde. Investing.com meldt testproductie rond medio 2027 en volumeproductie in het derde kwartaal van 2028. De twee verslagen schetsen één periode, niet twee kalenders die elkaar tegenspreken. Wat hij zegt dat er gaat gebeuren, is een doel. Het is geen chip die al van de lijn is gekomen. Aan een planning die hij \"very aggressive\" noemt, hangt wel een concrete bestemming.</p>\n<h2>Waar moeten die chips voor dienen?</h2>\n<p><strong>Voor de zelfrijdende auto's en de Optimus-robots van Tesla, en voor de datacenters in een baan die SpaceX wil bouwen.</strong> Investing.com beschrijft dat gebruik. Auto's en robots zijn de kant van Tesla. Datacenters in een baan zijn een plan van SpaceX, geen machines die al vliegen. Eén gedeelde fabriek moet alle drie bedienen, dus een late machine is meteen een probleem voor beide bedrijven. Diezelfde bestemmingen staan als achtergrond in de Terafab-uitleg. Tesla en SpaceX praten intussen al over een grotere stap dan een gedeelde fabriek.</p>\n<h2>Waar passen de fusiegesprekken in dit verhaal?</h2>\n<p><strong>Tesla en SpaceX verkennen een fusie, en Terafab is een fabriek die ze nu al delen.</strong> Het eerdere stuk is <a href=\"/nl/wsj-says-spacex-and-tesla-near-a-merger/\">SpaceX en Tesla naderen een fusieakkoord volgens WSJ</a>. De chipgesprekken voegen geen prijs en geen voorwaarden voor die fusie toe. Het punt over de chips blijft kleiner. Intel zit in gesprekken over het maken van Tesla's AI-chips als Terafab achterloopt, en Intel helpt bij Terafab al met zijn procestechnologie. Tot er een afspraak, een volume of commerciële voorwaarden zijn aangekondigd, blijft die reservefabriek een gesprek en geen tweede fabriek op de kalender.</p>"
+  }
+}

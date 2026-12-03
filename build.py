@@ -791,6 +791,7 @@ article .hero-img{border-radius:10px;margin:0 0 26px;aspect-ratio:1200/630;width
 .chips a{font-size:.78rem;font-weight:700;color:var(--muted);text-decoration:none;border:1px solid var(--border2);border-radius:10px;padding:3px 10px}
 .chips a:hover{color:var(--head);border-color:var(--head)}
 .prose h2{font-size:1.25rem;line-height:1.3;letter-spacing:-.015em;margin:26px 0 10px}
+.prose h3{font-size:1.08rem;line-height:1.35;letter-spacing:-.01em;margin:18px 14px 8px;color:var(--head)}
 article .prose{font-size:17px}article .prose,article .lead{max-width:860px}article .prose p,article .prose ul,article .prose ol{margin-right:14px}article .prose h2{clear:right}.beside{display:flow-root;margin-bottom:22px}.beside>:last-child{margin-bottom:0}.beside+*{clear:left}article .prose p,article .prose ul,article .prose ol{margin-left:14px}article .prose ul{list-style:none;padding-left:0}article .prose ul>li{position:relative;padding-left:15px}article .prose ul>li::before{content:"";position:absolute;left:0;top:calc(0.5lh - 3px);width:6px;height:6px;border-radius:50%;background:var(--blue)}article .prose ol{padding-left:18px}article .prose h2{border-left:3px solid var(--blue);padding-left:11px;scroll-margin-top:84px}.toc{float:left;width:max-content;max-width:44%;margin:4px 22px 12px 14px;padding:12px 16px;border:1px solid var(--border2);border-radius:10px;background:rgba(255,255,255,.03)}.toc b{display:block;font-size:.7rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--blue);margin-bottom:8px}.toc ol{margin:0;padding-left:20px;font-size:.88rem;line-height:1.5}.toc li{margin:3px 0}.toc li::marker,article .prose .toc li::marker{color:var(--dim)}.toc a,.prose .toc a{color:var(--fg);text-decoration:none}article .prose .toc ol{margin:0;padding-left:20px}.toc a:hover{color:var(--blue)}.pblock{display:flex;gap:20px;align-items:flex-start;margin-bottom:22px}.ptxt{flex:1;min-width:0}.ptxt>:last-child{margin-bottom:0}.pimg{flex:none;width:33%;margin:5px 0 0}.pimg img{width:100%;height:100%;aspect-ratio:3/4;object-fit:cover;object-position:center;border-radius:10px;border:1px solid var(--edge);display:block}html{scroll-behavior:smooth}article .prose{line-height:1.5}.prose p,.prose ul,.prose ol{margin-bottom:22px}
 .prose ul,.prose ol{padding-left:22px}
 .prose li{margin-bottom:8px}
@@ -805,7 +806,7 @@ article .prose{font-size:17px}article .prose,article .lead{max-width:860px}artic
 .sources[open] summary::after{transform:rotate(180deg)}
 .sources summary:hover{color:var(--blue2)}
 .sources ul{margin-top:10px;padding:12px 16px 12px 32px;background:var(--surface);border-radius:10px}
-.sources li{margin-bottom:4px}article .prose h2,article .prose li,article h1,article .lead{text-align:left}@media (min-width:601px){article .prose>p{text-align:justify;-webkit-hyphens:auto;hyphens:auto;hyphenate-limit-chars:7 3 3}}article .prose,article .lead{max-width:none;box-sizing:border-box;padding-left:3vw;padding-right:3vw}article .lead{padding-left:calc(3vw + 14px);padding-right:calc(3vw + 14px)}@media (max-width:600.98px){article .prose,article .lead{padding-left:0;padding-right:0}article .lead{padding-left:4px;padding-right:4px}article .prose p,article .prose ul,article .prose ol,article .prose h2{margin-left:4px;margin-right:4px}article .prose .gtable,article .prose .gbox{display:block;width:calc(100% - 8px);max-width:calc(100% - 8px);margin-left:4px;margin-right:4px;box-sizing:border-box}}article .sources{padding-bottom:20px;border-bottom:1px solid var(--border2)}@media(min-width:601px){.tip{padding-top:37px;padding-bottom:37px}}
+.sources li{margin-bottom:4px}article .prose h2,article .prose li,article h1,article .lead{text-align:left}@media (min-width:601px){article .prose>p{text-align:justify;-webkit-hyphens:auto;hyphens:auto;hyphenate-limit-chars:7 3 3}}article .prose,article .lead{max-width:none;box-sizing:border-box;padding-left:3vw;padding-right:3vw}article .lead{padding-left:calc(3vw + 14px);padding-right:calc(3vw + 14px)}@media (max-width:600.98px){article .prose,article .lead{padding-left:0;padding-right:0}article .lead{padding-left:4px;padding-right:4px}article .prose p,article .prose ul,article .prose ol,article .prose h2,article .prose h3{margin-left:4px;margin-right:4px}article .prose .gtable,article .prose .gbox{display:block;width:calc(100% - 8px);max-width:calc(100% - 8px);margin-left:4px;margin-right:4px;box-sizing:border-box}}article .sources{padding-bottom:20px;border-bottom:1px solid var(--border2)}@media(min-width:601px){.tip{padding-top:37px;padding-bottom:37px}}
 .sources a{color:var(--muted)}
 /* footer */
 footer{border-top:1px solid var(--border);margin-top:14px;padding:15px 0 40px;font-size:.85rem;color:var(--dim)}
@@ -4075,28 +4076,55 @@ def handy_box(a, lang):
         f'<ul>{"".join(rows)}</ul><p class="handy-note">{esc(L["handy_note"])}</p></aside>')
 
 
+def _roof_article(slug, cat):
+    """A road trip, a journey, or cabin space. A launch, a satellite or SpaceX stays out."""
+    if any(bit in slug for bit in ("spacex", "starship", "orbit", "satellite")):
+        return False
+    if cat == "spacex":
+        return False
+    if cat == "starlink" and not any(bit in slug for bit in ("road-trip", "roadtrip", "-travel")):
+        return False
+    if any(bit in slug for bit in ("road-trip", "roadtrip", "-travel", "luggage", "cargo")):
+        return True
+    if cat in _NOT_ACCESSORY:
+        return False
+    return bool(re.search(r"(^|-)space($|-)", slug))
+
+
 def guide_context_block(a, lang):
     """One buying-guide line on pieces about owning, charging, winter or software.
 
-    Space, AI and a pure price story have no topics, so they stay clear of the block.
+    SpaceX, AI and a pure price story have no topics, so they stay clear of the block.
+    Winter and snow pieces also link the chain guide. Road-trip, travel and cabin-space
+    pieces link roof racks. Juniper and Highland pieces link the refresh essentials.
     """
     topics = article_affiliate_topics(a)
-    if not topics:
-        return ""
     slug = str(a.get("slug") or "")
     cat = str(a.get("category") or "")
+    roof = _roof_article(slug, cat)
+    refresh = "juniper" in slug or "highland" in slug
+    winter = "winter" in slug or "snow" in slug
+    if not topics and not roof and not refresh and not winter:
+        return ""
     picks = []
+    if refresh:
+        picks.append("juniper-highland-essentials")
     if "charging" in topics:
         picks.extend(["europe-home-chargers", "type-2-cables"])
-    if "winter" in slug:
+    if winter:
         picks.append("winter-mats-model-3-y")
-    if "tyres" in topics:
+        picks.append("snow-chains-model-3-y")
+    if roof:
+        picks.append("roof-racks-boxes-model-3-y")
+    if "tyres" in topics and not winter:
         picks.append("tyre-pumps")
     if "dashcam" in topics:
         picks.append("sentry-usb-drive")
     if "owner" in topics and (cat == "software" or "screen" in slug or "software" in slug):
         picks.append("screen-glass-model-3-y")
-    if "owner" in topics and "winter-mats-model-3-y" not in picks and "screen-glass-model-3-y" not in picks:
+    if ("owner" in topics and "winter-mats-model-3-y" not in picks
+            and "screen-glass-model-3-y" not in picks
+            and "juniper-highland-essentials" not in picks):
         picks.append("console-trays-model-3-y")
     seen = []
     for item in picks:
@@ -7661,6 +7689,7 @@ def evergreen_for(a):
 
 GUIDE_CATS = (
     ("winter-mats-model-3-y", "Floor mats", "Vloermatten"),
+    ("snow-chains-model-3-y", "Snow chains", "Sneeuwkettingen"),
     ("model-y-trunk-floor-mats", "Trunk mats", "Kofferbakmatten"),
     ("trunk-organizers", "Organizer", "Opbergbox"),
     ("screen-glass-model-3-y", "Screen protectors", "Schermbeschermers"),
@@ -7674,8 +7703,10 @@ GUIDE_CATS = (
     ("sentry-usb-drive", "USB drives", "USB-sticks"),
     ("mud-flaps-model-y", "Mud flaps", "Spatlappen"),
     ("roof-shades-model-y", "Roof shades", "Dakschermen"),
+    ("roof-racks-boxes-model-3-y", "Roof racks", "Dakdragers"),
     ("windshield-shades", "Windshield", "Voorruit"),
     ("console-trays-model-3-y", "Console trays", "Consolebakjes"),
+    ("juniper-highland-essentials", "New cabin", "Nieuw interieur"),
     ("key-card-holders", "Key cards", "Keycards"),
     ("door-sill-protectors", "Door sills", "Instaplijsten"),
 )
@@ -7748,6 +7779,7 @@ def guide_category_cards(lang, current=""):
             "Telefoonhouders": "Telefoon\u00adhouders",
             "Bandenpompen": "Banden\u00adpompen",
             "Instaplijsten": "Instap\u00adlijsten",
+            "Sneeuwkettingen": "Sneeuw\u00adkettingen",
         }.get(name, name)
         href = url(lang, guides_path(lang) + slug + "/")
         photo = _guide_category_photo(doc, used_photos)
@@ -7781,54 +7813,41 @@ _SHOP_Y_NOT_STD = ("model-y-juniper", "model-y-performance")
 _SHOP_S = ("model-s-classic", "model-s-2021", "model-s-plaid")
 PRODUCT_FITS = {
     "B0DZ5JB22G": _SHOP_Y_NEW,
-    "ali:1005010376504158": _SHOP_Y_NEW,
-    "B0FJM6K3JP": _SHOP_3_NEW,
-    "ali:1005006925057063": _SHOP_3_NEW,
+    "B0FN42ZK3Z": _SHOP_3_NEW,
     "B0D86ZNG7P": _SHOP_S,
     "B0D482CTSQ": ("model-x-classic", "model-x-2021"),
     "B0FLQ76FVW": ("model-y-classic",) + _SHOP_Y_NEW,
-    "B09SWFCTFQ": ("model-y-classic",),
-    "ali:1005007345340044": _SHOP_3Y,
     "B08FHQMF9B": _SHOP_S,
     "B0D6WHB248": ("model-x-classic", "model-x-2021"),
     "B084BNC3FG": ("model-3-classic", "model-y-classic"),
-    "ali:1005006863642965": ("model-3-classic", "model-y-classic"),
     "B0FPJ6RYFN": _SHOP_3_NEW + ("model-y-juniper", "model-y-standard", "model-y-performance", "model-y-l"),
-    "ali:1005010770297507": _SHOP_Y_NEW,
     "B0GCJ3PTFB": ("model-y-performance",),
     "B0GKNPSHWW": ("model-y-juniper", "model-y-performance"),
     "B0DRM8SX2F": ("cybertruck",),
     "B0G8DLPLKY": ("model-y-classic",),
-    "ali:1005007038490302": ("model-y-classic",),
     "B0H6S8FSY2": ("model-y-classic",) + _SHOP_Y_NEW,
     "B0GXFS3CBT": _SHOP_Y_NEW,
-    "ali:1005006863760881": _SHOP_Y_NEW,
     "B0D417KB5H": ("model-y-classic",),
-    "ali:1005005317345951": _SHOP_3Y,
     "B0CBMWHRMG": ("model-y-classic",),
     "B0D93KH2YP": ("model-y-classic",),
     "B0DD7GMH71": _SHOP_S3XY,
-    "B0C6QLT3XP": _SHOP_3Y,
+    "B0HC5N1WJ3": _SHOP_3Y,
+    "B0FWBHBRD4": _SHOP_3Y,
     "B0CKFCFZZH": _SHOP_3Y,
     "B0GV1CMHFK": _SHOP_3_NEW + _SHOP_Y_NOT_STD,
-    "ali:1005011559038478": _SHOP_3_NEW + _SHOP_Y_NEW,
     "B0FKG2Q2MX": _SHOP_3_NEW + _SHOP_Y_NOT_STD,
     "B0H3ZZ37J1": ("model-y-standard",),
     "B0H1BLC3D3": ("model-y-standard",),
     "B0BH7SFTYZ": ("model-3-classic", "model-y-classic"),
-    "ali:1005008529747643": _SHOP_3Y,
     "B0FLRDQYV3": ("model-3-highland", "model-y-juniper", "model-y-standard"),
     "B0DNW8TQ27": ("model-3", "model-y", "cybertruck"),
     "B0BW16BBKQ": _SHOP_ALL,
-    "B078C74CDY": _SHOP_ALL,
     "B0CS6234MR": _SHOP_3Y,
     "B0DTGPFNFK": _SHOP_ALL,
-    "ali:1005011680172773": _SHOP_ALL,
     "B0FCSGJ6GV": _SHOP_ALL,
     "B0BNBR336V": _SHOP_ALL,
     "B0FK4CP262": _SHOP_S3XY,
     "B073VB41W3": _SHOP_ALL,
-    "ali:1005006727846206": _SHOP_ALL,
     "B0D1Y832ZK": _SHOP_ALL,
     "B0DR1Y8NNZ": _SHOP_ALL,
     "B07D1KF73V": _SHOP_ALL,
@@ -7837,6 +7856,19 @@ PRODUCT_FITS = {
     "B003AW3C7I": _SHOP_ALL,
     "B08T69QZZX": _SHOP_ALL,
     "B0G4KTV9QY": _SHOP_ALL,
+    "B009E281B0": ("model-3",),
+    "B009NPLQCE": ("model-3",),
+    "B009NPLQCY": ("model-y",),
+    "B09H6RQG96": ("model-y",),
+    "B0DZG765RZ": _SHOP_3Y,
+    "B0GHRJ99TY": _SHOP_3Y,
+    "B0191XTFBG": _SHOP_3Y,
+    "B018S8U0T6": _SHOP_3Y,
+    "B0GJS7C2Z1": ("model-y-classic",),
+    "B0D7N5CB6X": _SHOP_3_NEW + _SHOP_Y_NEW,
+    "B0GY6GB73J": _SHOP_3_NEW + _SHOP_Y_NEW,
+    "B0GFBG4VH2": _SHOP_Y_NEW,
+    "B0FZFDM4TJ": _SHOP_Y_NEW,
 }
 
 
@@ -7895,6 +7927,7 @@ def _model_card_photo(fields, amazon_ok, ali_ok):
 # One short line under a strip tile. Sidebar category names stay on GUIDE_CATS.
 STRIP_LABELS = {
     "winter-mats-model-3-y": ("Floor mats", "Vloermatten"),
+    "snow-chains-model-3-y": ("Snow chains", "Sneeuwkettingen"),
     "model-y-trunk-floor-mats": ("Trunk mat", "Kofferbak"),
     "screen-glass-model-3-y": ("Screen glass", "Schermglas"),
     "interior-cleaners": ("Cleaner", "Reiniger"),
@@ -7907,7 +7940,9 @@ STRIP_LABELS = {
     "sentry-usb-drive": ("USB stick", "USB-stick"),
     "mud-flaps-model-y": ("Mud flaps", "Spatlappen"),
     "roof-shades-model-y": ("Roof shade", "Dakscherm"),
+    "roof-racks-boxes-model-3-y": ("Roof rack", "Dakdrager"),
     "console-trays-model-3-y": ("Console", "Console"),
+    "juniper-highland-essentials": ("New cabin", "Nieuw interieur"),
     "key-card-holders": ("Key card", "Keycard"),
     "door-sill-protectors": ("Door sill", "Instaplijst"),
 }
@@ -7922,23 +7957,34 @@ def _strip_photo(fields):
     return _model_card_photo(fields, amazon_ok, bool(fields.get("ali_url")))
 
 
+def check_product_fits(docs=None):
+    """Every PRODUCT_FITS key has to be a product on a published guide.
+
+    The check used to run only inside model_accessory_links. The build never calls
+    that renderer, so a stale ASIN in PRODUCT_FITS did not fail the build. build()
+    calls this directly.
+    """
+    docs = GUIDE_DOCS if docs is None else docs
+    found = set()
+    for doc in docs or []:
+        if doc.get("template"):
+            continue
+        for kind, fields in doc.get("pieces") or []:
+            if kind == "product" and isinstance(fields, dict):
+                product_key = _guide_product_key(fields)
+                if product_key:
+                    found.add(product_key)
+    missing = [product_key for product_key in PRODUCT_FITS if product_key not in found]
+    if missing:
+        raise SystemExit("product fit keys missing from guides: " + ", ".join(missing))
+
+
 def model_accessory_links(key, lang):
     """One tile per buying guide that has a product for this model. Other cars stay bare."""
     if _shop_root(key) not in _SHOP_ROOTS or not GUIDE_DOCS:
         return ""
     if not getattr(model_accessory_links, "checked", False):
-        found = set()
-        for doc in GUIDE_DOCS:
-            if doc.get("template"):
-                continue
-            for kind, fields in doc.get("pieces") or []:
-                if kind == "product" and isinstance(fields, dict):
-                    product_key = _guide_product_key(fields)
-                    if product_key:
-                        found.add(product_key)
-        missing = [product_key for product_key in PRODUCT_FITS if product_key not in found]
-        if missing:
-            raise SystemExit("product fit keys missing from guides: " + ", ".join(missing))
+        check_product_fits(GUIDE_DOCS)
         model_accessory_links.checked = True
     docs = {doc["slug"]: doc for doc in GUIDE_DOCS if not doc.get("template")}
     tiles = []
@@ -8191,12 +8237,16 @@ def _parse_guide(body):
     lines = body.splitlines()
     index = 0
     buf = []
+
+    def flush_prose():
+        if any(part.strip() for part in buf):
+            pieces.append(("prose", _kv_block("\n".join(buf))))
+        buf.clear()
+
     while index < len(lines):
         line = lines[index]
         if line.startswith(":::"):
-            if any(part.strip() for part in buf):
-                pieces.append(("prose", _kv_block("\n".join(buf))))
-            buf = []
+            flush_prose()
             kind = line[3:].strip() or "prose"
             index += 1
             block = []
@@ -8205,10 +8255,14 @@ def _parse_guide(body):
                 index += 1
             pieces.append((kind, _kv_block("\n".join(block))))
         else:
+            # A second en: or nl: in the same stretch is the next paragraph.
+            # One key would otherwise keep only the last paragraph.
+            match = re.match(r"^(en|nl):\s*", line)
+            if match and any(part.startswith(match.group(1) + ":") for part in buf):
+                flush_prose()
             buf.append(line)
         index += 1
-    if any(part.strip() for part in buf):
-        pieces.append(("prose", _kv_block("\n".join(buf))))
+    flush_prose()
     return pieces
 
 
@@ -8645,6 +8699,25 @@ def guide_structured_data(doc, lang, title, desc):
     return ld_script(article) + ld_script(listing) + ld_script(crumb)
 
 
+_GUIDE_LINK = re.compile(r"\[([^\]\n]+)\]\((/[^)\s]+)\)")
+
+
+def _guide_text(text):
+    """Escape guide prose, and turn [label](/path) into an internal link."""
+    parts = []
+    pos = 0
+    for match in _GUIDE_LINK.finditer(text):
+        parts.append(esc(text[pos:match.start()]))
+        label, href = match.group(1), match.group(2)
+        if href.startswith("/") and not href.startswith("//") and "\\" not in href:
+            parts.append(f'<a href="{esc(href)}">{esc(label)}</a>')
+        else:
+            parts.append(esc(match.group(0)))
+        pos = match.end()
+    parts.append(esc(text[pos:]))
+    return "".join(parts)
+
+
 def guide_body(doc, lang):
     title = doc["meta"].get(f"title_{lang}") or doc["meta"].get("title_en") or doc["slug"]
     desc = doc["meta"].get(f"description_{lang}") or doc["meta"].get("description_en") or title
@@ -8659,7 +8732,7 @@ def guide_body(doc, lang):
         if kind == "prose":
             text = fields.get(lang) or fields.get("en") or ""
             if str(text).strip():
-                parts.append(f"<p>{esc(text)}</p>")
+                parts.append(f"<p>{_guide_text(str(text))}</p>")
             if not introduced:
                 parts.append(guide_quick_picks(doc, lang))
                 introduced = True
@@ -9150,6 +9223,7 @@ def build():
     guide_docs = load_guides()
     GUIDE_DOCS = guide_docs
     check_guide_bullets(guide_docs)
+    check_product_fits(guide_docs)
     load_reviews()
     promise_rows = load_promises()
 

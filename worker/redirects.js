@@ -117,4 +117,6 @@ export const REDIRECTS = {
   "/nl/buying-guides/": "/nl/gidsen/",
   "/guides/model-y-3-accessories/": "/guides/",
   "/nl/gidsen/model-y-3-accessories/": "/nl/gidsen/",
+  "/review/juice-booster-2-travel-charger/": "/review/inateck-mobile-wallbox-travel-charger/",
+  "/nl/review/juice-booster-2-travel-charger/": "/nl/review/inateck-mobile-wallbox-travel-charger/",
 };

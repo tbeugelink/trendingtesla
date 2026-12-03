@@ -9,11 +9,11 @@ en: A portable charger is only as strong as the socket you plug it into. A house
 nl: Een mobiele lader is zo sterk als het stopcontact waar je hem in steekt. Een gewoon Schuko-stopcontact is een trage nachtlading. Een rood krachtstroomstopcontact is het contact dat in de buurt kan komen van het getal op de doos. Kijk de actuele prijs na, en kijk of de adapter in de set bij het stopcontact past dat je echt gebruikt.
 
 :::product
-name_en: Juice Booster 2 Basic Set
-name_nl: Juice Booster 2 Basic Set
-pros_en: A 3-in-1 unit: mobile charger, home use, or a Mode 3 cable | Type 2 cars, and it also works with a Type 1 socket | The set includes a Schuko plug and a red CEE 32 A adapter | 5 m of cable, from 1.4 kW up to 22 kW on three phases | IP67, and it is rated from −30 °C to +50 °C | A ground-fault interrupter cuts AC and DC faults, and it watches temperature
-pros_nl: Een 3-in-1: mobiele lader, thuisgebruik, of een Mode 3-kabel | Type 2-auto's, en hij werkt ook met een Type 1-aansluiting | De set bevat een Schuko-stekker en een rode CEE 32A-adapter | 5 m kabel, van 1,4 kW tot 22 kW op drie fasen | IP67, en hij is geschikt van −30 °C tot +50 °C | Een aardlekschakelaar onderbreekt wissel- en gelijkstroomfouten en bewaakt de temperatuur
-url: https://www.amazon.nl/dp/B078C74CDY
+name_en: Inateck mobile wallbox 22 kW
+name_nl: Inateck mobiele wallbox 22 kW
+pros_en: Mobile Type 2 charger with a 10 m cable and no wall install | Three-phase charging from 6 A to 32 A, up to 22 kW | A Schuko plug is in the set for a normal household socket | The app sets the current and a charging schedule | A 2.4 inch screen shows voltage, current, power and temperature | IP65 housing that cuts the power when it sees a fault
+pros_nl: Mobiele Type 2-lader met een kabel van 10 m, zonder muurmontage | Driefasen laden van 6 A tot 32 A, tot 22 kW | Een Schuko-stekker zit in de set voor een gewoon stopcontact | De app zet de stroom en een laadschema | Een scherm van 2,4 inch toont spanning, stroom, vermogen en temperatuur | IP65-behuizing die de stroom afbreekt bij een fout
+url: https://www.amazon.nl/dp/B0HC5N1WJ3
 button_en: Compare on Amazon
 button_nl: Vergelijk op Amazon
 :::
@@ -31,10 +31,10 @@ button_nl: Vergelijk op Amazon
 :::compare
 caption_en: Socket first
 caption_nl: Eerst het stopcontact
-columns_en: Juice Booster 2 | dé EV Charger
-columns_nl: Juice Booster 2 | dé EV Charger
-row_en: Schuko and CEE32 in the basic set | Schuko adapter in the box
-row_nl: Schuko en CEE32 in de basisset | Schuko-adapter in de doos
+columns_en: Inateck | dé EV Charger
+columns_nl: Inateck | dé EV Charger
+row_en: App and a 10 m cable | Schuko adapter in the box
+row_nl: App en een kabel van 10 m | Schuko-adapter in de doos
 row_en: Up to 22 kW on the right socket | Up to 22 kW on the right socket
 row_nl: Tot 22 kW op het juiste stopcontact | Tot 22 kW op het juiste stopcontact
 row_en: Check the current price | Check the current price

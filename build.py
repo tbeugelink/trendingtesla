@@ -1669,6 +1669,36 @@ article.narrow>.hi img,article.narrow>.avid .avb{width:100%;max-width:100%}
 @media (max-width:900px){html body .hfeed .pv-hl b{font-size:13px;line-height:1.3;hyphens:none;-webkit-hyphens:none;overflow-wrap:normal;word-break:normal;-webkit-text-size-adjust:none;text-size-adjust:none}html body .hfeed .pv-row time{font-size:12px;-webkit-text-size-adjust:none;text-size-adjust:none}html body .hfeed .pv-min{width:48px;min-width:48px}html body .hfeed .pv-min b{font-size:12px}}
 @media (max-width:900px){html body .sheet-main article .prose .gbox h2{font-size:19px;line-height:1.3;letter-spacing:-.015em}html body .sheet-main article .prose .gbox p,html body .sheet-main article .prose .gbox li{font-size:.8rem;line-height:1.4}}
 @media (max-width:640px){html body .sheet-main article .prose .gbox h2{font-size:18px;line-height:1.25;margin-top:18px}}
+header.hb .pnav .pn{white-space:nowrap}
+@media (min-width:1200px){header.hb .pn,header.hb .mdrop>button.pn{padding:10px 8px}}
+@media (min-width:1320px){header.hb .id{gap:28px}}
+.qpicks{margin:0 0 18px;padding:14px 14px 8px;border:1px solid var(--edge);border-radius:14px;background:var(--surface)}
+.qpicks h2{margin:0 0 8px;font-size:1.05rem;letter-spacing:-.01em}
+.qpicks ul{list-style:none;margin:0;padding:0}
+.qpicks li{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;justify-content:space-between;padding:10px 0;border-top:1px solid var(--border)}
+.qpicks li:first-child{border-top:0}
+.qpicks li span{font-weight:800;line-height:1.3}
+.qpicks .btn{flex:none}
+.gpick{margin:22px 0 8px;padding:12px 14px;border:1px solid var(--edge);border-radius:12px;background:rgba(0,212,255,.05)}
+.gpick p{margin:0}
+.gpick a{font-weight:800}
+.toolhub{list-style:none;margin:0;padding:0}
+.toolhub a{display:block;margin:0 0 10px;padding:14px 16px;border:1px solid var(--edge);border-radius:12px;text-decoration:none;color:inherit;background:var(--surface)}
+.toolhub a:hover{background:var(--surface2)}
+.toolhub strong{display:block;color:var(--head);font-size:1.05rem}
+.toolhub span{display:block;margin-top:4px;color:var(--muted);font-size:.92rem;line-height:1.4}
+.calc{margin:8px 0 18px}
+.calc-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 14px}
+.calc label{display:flex;flex-direction:column;gap:4px;font-size:.78rem;font-weight:800;letter-spacing:.02em;color:var(--dim)}
+.calc input,.calc select{font:inherit;font-weight:700;font-size:1rem;color:var(--head);background:#121212;border:1px solid var(--edge);border-radius:8px;padding:10px 12px}
+.calc-check{flex-direction:row;align-items:center;gap:8px;font-size:.95rem;font-weight:700;color:var(--head);letter-spacing:0;text-transform:none}
+.calc-out{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95rem}
+.calc-out th,.calc-out td{padding:10px 12px;border-bottom:1px solid var(--border);text-align:left}
+.calc-out th{font-size:.72rem;letter-spacing:.04em;text-transform:uppercase;color:var(--dim)}
+.calc-out td:not(:first-child),.calc-out th:not(:first-child){text-align:right;font-variant-numeric:tabular-nums}
+.calc-note{margin:8px 0 0;color:var(--muted);font-size:.92rem}
+.calc-links{display:flex;flex-wrap:wrap;gap:8px 14px;margin:8px 0 0}
+@media (max-width:640px){.calc-grid{grid-template-columns:1fr}.qpicks li{align-items:stretch}.qpicks .btn{width:100%}}
 """
 
 # Classes left over from retired layouts. They are not emitted by the pages build() writes.
@@ -1740,6 +1770,28 @@ def page_css():
     if _PAGE_CSS is None:
         _PAGE_CSS = _slim_css(CSS)
     return _PAGE_CSS
+
+
+_CSS_ASSET = None
+
+
+def css_asset():
+    """Hashed stylesheet. The hash changes only when the CSS does."""
+    global _CSS_ASSET
+    if _CSS_ASSET is None:
+        css = page_css()
+        digest = hashlib.sha256(css.encode("utf-8")).hexdigest()[:10]
+        _CSS_ASSET = (f"/static/site.{digest}.css", css)
+    return _CSS_ASSET
+
+
+def css_href():
+    return css_asset()[0]
+
+
+def write_site_css():
+    href, css = css_asset()
+    write(href, css)
 
 
 def esc(s):
@@ -2288,6 +2340,7 @@ def page(lang, path, title, description, body, og_type="website", extra_head="",
     ])
     shop = flinks([
         ("Buying guides" if lang == "en" else "Koopgidsen", guides_path(lang)),
+        ("Tools" if lang == "en" else "Rekentools", "tools/"),
         (CATEGORIES["guides"][lang], "category/guides/"),
     ])
     about_col = flinks([
@@ -2392,7 +2445,7 @@ def page(lang, path, title, description, body, og_type="website", extra_head="",
 <link rel="icon" href="/favicon-48.png" sizes="48x48" type="image/png">
 <link rel="icon" href="/favicon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<style>{page_css()}</style>
+<link rel="stylesheet" href="{css_href()}">
 {extra_head}
 </head>
 <body>
@@ -3691,7 +3744,7 @@ def gallery_html(srcs, alt, href, remote, lang):
     hero = (f'<img class="pgal-hero" src="{esc(srcs[0])}" alt="{esc(alt)}" width="200" height="200"'
             f' loading="lazy" decoding="async" onerror="{_IMG_HIDE}">')
     if remote and href:
-        shot = (f'<a class="pshot" href="{esc(href)}" rel="sponsored nofollow noopener" target="_blank">{hero}</a>')
+        shot = (f'<a class="pshot" href="{esc(href)}" rel="sponsored nofollow noopener noreferrer" target="_blank">{hero}</a>')
     else:
         shot = f'<span class="pshot">{hero}</span>'
     if len(srcs) < 2:
@@ -3765,7 +3818,7 @@ def side_thumb(src, alt, href, sponsored=False, rel=None):
            f' onerror="{_IMG_HIDE}">')
     extra = ""
     if sponsored:
-        extra = f' rel="{esc(rel or "sponsored nofollow noopener")}" target="_blank"'
+        extra = f' rel="{esc(rel or "sponsored nofollow noopener noreferrer")}" target="_blank"'
     return f'<a class="pshot pth" href="{esc(href)}"{extra}>{img}</a>'
 
 
@@ -3818,13 +3871,13 @@ def _article_product(product, lang):
         asin = _product_asin(product)
         img = gallery_html(AMAZON_GALLERIES.get(asin, []), name, href, True, lang)
         key = asin
-        link = (f'<a class="btn" href="{esc(href)}" rel="sponsored nofollow noopener" target="_blank">{esc(button)}</a>')
+        link = (f'<a class="btn" href="{esc(href)}" rel="sponsored nofollow noopener noreferrer" target="_blank">{esc(button)}</a>')
     else:
         button = "Vergelijk op AliExpress" if lang == "nl" else "Compare on AliExpress"
         item = str(product.get("ali_item") or "").strip()
         img = gallery_html(ALI_GALLERIES.get(item, []), name, ali, True, lang)
         key = f"ali:{item}" if item else ""
-        link = (f'<a class="btn" href="{esc(ali)}" rel="sponsored nofollow noopener" target="_blank">{esc(button)}</a>')
+        link = (f'<a class="btn" href="{esc(ali)}" rel="sponsored nofollow noopener noreferrer" target="_blank">{esc(button)}</a>')
     klass = "pbox" if img else "pbox noimg"
     lis = "".join(f"<li>{esc(item)}</li>" for item in specs)
     ul = f"<ul>{lis}</ul>" if lis else ""
@@ -3901,6 +3954,7 @@ def _passenger_models(models):
 _CHARGING_BITS = (
     "wall-connector", "chademo", "home-charging", "type-2", "nacs",
     "charging-cable", "mobile-connector", "supercharger-cable", "portable-charger",
+    "precondition", "supercharger",
 )
 _TYRE_BITS = ("tyre", "tire", "winter-range", "maintenance-schedule")
 _OWNER_SLUG_BITS = (
@@ -3910,6 +3964,7 @@ _OWNER_SLUG_BITS = (
 _OWNER_MODEL_BITS = (
     "explained", "-screen", "interior", "guide", "checklist", "differences",
     "which-to-buy", "buying-used", "delivery-day",
+    "range", "battery", "winter", "screen", "charging", "tyre", "tire",
 )
 # Company, space and robotaxi news is not an accessory moment.
 _NOT_ACCESSORY = {"spacex", "starlink", "xai", "boring", "optimus", "factories", "earnings", "musk", "robotaxi"}
@@ -3938,7 +3993,9 @@ def article_affiliate_topics(a):
     cat = str(a.get("category") or "")
     models = a.get("models") or []
     topics = set()
-    if cat == "charging" or (cat not in _NOT_ACCESSORY and any(bit in slug for bit in _CHARGING_BITS)):
+    also = {str(item) for item in (a.get("also") or [])}
+    if cat == "charging" or "charging" in also or (
+            cat not in _NOT_ACCESSORY and any(bit in slug for bit in _CHARGING_BITS)):
         topics.add("charging")
     if "sentry" in slug or "dashcam" in slug:
         topics.add("dashcam")
@@ -3952,7 +4009,12 @@ def article_affiliate_topics(a):
         owner = True
     if not owner and _evergreen_owner(slug, cat):
         owner = True
+    if cat == "software" and "grok" not in slug and "xai" not in slug:
+        owner = True
     if owner and topics.isdisjoint({"tyres", "charging", "dashcam"}):
+        topics.add("owner")
+    # Winter pieces keep the mats even when the tyre pump is also relevant.
+    if "winter" in slug and cat not in _NOT_ACCESSORY:
         topics.add("owner")
     return topics
 
@@ -4006,11 +4068,54 @@ def handy_box(a, lang):
         href = amazon_search_url(pick["query"], lang, tag)
         note = f"<span>{esc(pick['note'])}</span>" if pick["note"] else ""
         rows.append(
-            f'<li><a href="{esc(href)}" rel="sponsored nofollow noopener" target="_blank">{esc(pick["name"])}</a>{note}</li>')
+            f'<li><a href="{esc(href)}" rel="sponsored nofollow noopener noreferrer" target="_blank">{esc(pick["name"])}</a>{note}</li>')
     return (
         f'<aside class="handy" aria-label="{esc(L["handy_h"])}"><style>{HANDY_CSS}</style>'
         f'<h2>{esc(L["handy_h"])}</h2><p class="handy-lead">{esc(L["handy_p"])}</p>'
         f'<ul>{"".join(rows)}</ul><p class="handy-note">{esc(L["handy_note"])}</p></aside>')
+
+
+def guide_context_block(a, lang):
+    """One buying-guide line on pieces about owning, charging, winter or software.
+
+    Space, AI and a pure price story have no topics, so they stay clear of the block.
+    """
+    topics = article_affiliate_topics(a)
+    if not topics:
+        return ""
+    slug = str(a.get("slug") or "")
+    cat = str(a.get("category") or "")
+    picks = []
+    if "charging" in topics:
+        picks.extend(["europe-home-chargers", "type-2-cables"])
+    if "winter" in slug:
+        picks.append("winter-mats-model-3-y")
+    if "tyres" in topics:
+        picks.append("tyre-pumps")
+    if "dashcam" in topics:
+        picks.append("sentry-usb-drive")
+    if "owner" in topics and (cat == "software" or "screen" in slug or "software" in slug):
+        picks.append("screen-glass-model-3-y")
+    if "owner" in topics and "winter-mats-model-3-y" not in picks and "screen-glass-model-3-y" not in picks:
+        picks.append("console-trays-model-3-y")
+    seen = []
+    for item in picks:
+        if item not in seen:
+            seen.append(item)
+    seen = seen[:2]
+    if not seen or not GUIDE_DOCS:
+        return ""
+    links = []
+    for item in seen:
+        doc = next((d for d in GUIDE_DOCS if d.get("slug") == item and not d.get("template")), None)
+        if doc is None:
+            continue
+        name = doc["meta"].get(f"title_{lang}") or doc["meta"].get("title_en") or item
+        links.append(f'<a href="{url(lang, guides_path(lang) + item + "/")}">{esc(name)}</a>')
+    if not links:
+        return ""
+    label = "Buying guides" if lang == "en" else "Koopgidsen"
+    return f'<aside class="gpick"><p><b>{esc(label)}</b> {" · ".join(links)}</p></aside>'
 
 
 def affiliate_disclosure(page_key, lang):
@@ -4065,24 +4170,35 @@ def with_affiliate_disclosure(page_key, lang, content):
     return content + extra
 
 
-# One MailerLite form for both languages. The free plan allows a single active form.
-# Dutch pages keep Dutch headings; the embed and the noscript link stay on this form.
+# One MailerLite account, two forms. English and Dutch each post to their own form.
+# Dutch pages keep Dutch headings. The compact bar posts to the numeric form id.
 ML_ACCOUNT = "2799453"
-ML_FORM = {"slug": "LKXOI2", "id": "204278464923042953"}
-ML_SCRIPT = (
-    "<script>(function(w,d,e,u,f,l,n){w[f]=w[f]||function(){(w[f].q=w[f].q||[]).push(arguments);},"
-    "l=d.createElement(e),l.async=1,l.src=u,n=d.getElementsByTagName(e)[0],n.parentNode.insertBefore(l,n);})"
-    "(window,document,'script','https://assets.mailerlite.com/js/universal.js','ml');"
-    "ml('account','" + ML_ACCOUNT + "');</script>"
-)
+ML_FORMS = {
+    "en": {"slug": "LKXOI2", "id": "204278464923042953"},
+    "nl": {"slug": "204278465066697878", "id": "204278465066697878"},
+}
 
 
-def ml_share():
-    return f"https://preview.mailerlite.io/forms/{ML_ACCOUNT}/{ML_FORM['id']}/share"
+def ml_form(lang):
+    return ML_FORMS["nl" if lang == "nl" else "en"]
 
 
-def ml_endpoint():
-    return f"https://assets.mailerlite.com/jsonp/{ML_ACCOUNT}/forms/{ML_FORM['id']}/subscribe"
+def ml_script(lang):
+    form = ml_form(lang)
+    return (
+        "<script>(function(w,d,e,u,f,l,n){w[f]=w[f]||function(){(w[f].q=w[f].q||[]).push(arguments);},"
+        "l=d.createElement(e),l.async=1,l.src=u,n=d.getElementsByTagName(e)[0],n.parentNode.insertBefore(l,n);})"
+        "(window,document,'script','https://assets.mailerlite.com/js/universal.js','ml');"
+        f"ml('account','{ML_ACCOUNT}');ml('initializeEmbeddedForm','{form['id']}');</script>"
+    )
+
+
+def ml_share(lang="en"):
+    return f"https://preview.mailerlite.io/forms/{ML_ACCOUNT}/{ml_form(lang)['id']}/share"
+
+
+def ml_endpoint(lang="en"):
+    return f"https://assets.mailerlite.com/jsonp/{ML_ACCOUNT}/forms/{ml_form(lang)['id']}/subscribe"
 
 
 # One handler for every compact signup (the bar under an article and the rail block).
@@ -4108,7 +4224,7 @@ ML_BAR_JS = (
 
 def ml_form_attrs(lang):
     L = LANGS[lang]
-    return (f'method="post" action="{ml_endpoint()}" '
+    return (f'method="post" action="{ml_endpoint(lang)}" '
             f'data-ok="{esc(L["bar_ok"])}" data-err="{esc(L["bar_err"])}"')
 
 
@@ -4119,20 +4235,21 @@ def ml_hidden():
 
 def ml_noscript(lang):
     L = LANGS[lang]
-    return (f'<noscript><p class="mlfallback"><a href="{ml_share()}" rel="nofollow noopener" target="_blank">'
+    return (f'<noscript><p class="mlfallback"><a href="{ml_share(lang)}" rel="nofollow noopener" target="_blank">'
             f'{esc(L["signup_fallback"])}</a></p></noscript>')
 
 
 def ml_signup(lang, heading=True):
     """Full MailerLite embed for /newsletter/ and /nl/nieuwsbrief/."""
     L = LANGS[lang]
+    form = ml_form(lang)
     label = "" if heading else f' aria-label="{esc(L["signup"])}"'
     head = f'<h2>{esc(L["signup_h"])}</h2>' if heading else ""
     return (
         f'<aside class="mlbox"{label}>{head}'
-        f'<div class="ml-embedded" data-form="{ML_FORM["slug"]}"></div>'
-        f'<noscript><p class="mlfallback"><a href="{ml_share()}" rel="nofollow noopener" target="_blank">'
-        f'{esc(L["signup_fallback"])}</a></p></noscript>{ML_SCRIPT}</aside>'
+        f'<div class="ml-embedded" data-form="{form["slug"]}"></div>'
+        f'<noscript><p class="mlfallback"><a href="{ml_share(lang)}" rel="nofollow noopener" target="_blank">'
+        f'{esc(L["signup_fallback"])}</a></p></noscript>{ml_script(lang)}</aside>'
     )
 
 
@@ -4329,7 +4446,19 @@ def primary_nav(lang, active=None):
     eco_on = " on" if active == "ecosystem" else ""
     parts.append(
         f'<a class="pn{eco_on}" href="{url(lang, ecosystem_path(lang))}">{esc(LANGS[lang]["nav_eco"])}</a>')
+    parts.append(_shop_nav(lang, active))
     return f'<nav class="pnav" aria-label="{esc(LANGS[lang]["menu"])}">{"".join(parts)}</nav>'
+
+
+def _shop_nav(lang, active):
+    """Guides and tools sit after the seven layers. Mobile keeps them in the drawer."""
+    guides_on = " on" if active == "buyguides" else ""
+    tools_on = " on" if active == "tools" else ""
+    guides_label = "Guides" if lang == "en" else "Gidsen"
+    tools_label = "Tools"
+    return (
+        f'<a class="pn{guides_on}" href="{url(lang, guides_path(lang))}">{esc(guides_label)}</a>'
+        f'<a class="pn{tools_on}" href="{url(lang, "tools/")}">{esc(tools_label)}</a>')
 
 
 def drawer_links(lang, active):
@@ -4351,6 +4480,11 @@ def drawer_links(lang, active):
     eco_on = " on" if active == "ecosystem" else ""
     out.append(
         f'<a class="di dmap{eco_on}" href="{url(lang, ecosystem_path(lang))}">{esc(LANGS[lang]["nav_eco"])}</a>')
+    guides_on = " on" if active == "buyguides" else ""
+    tools_on = " on" if active == "tools" else ""
+    guides_label = "Guides" if lang == "en" else "Gidsen"
+    out.append(f'<a class="di{guides_on}" href="{url(lang, guides_path(lang))}">{esc(guides_label)}</a>')
+    out.append(f'<a class="di{tools_on}" href="{url(lang, "tools/")}">Tools</a>')
     return "".join(out)
 
 
@@ -4588,7 +4722,7 @@ def models_overview(lang):
     for root, keys in model_groups():
         cards = []
         for key in keys:
-            cards.append(model_card(key, lang, eager=n < 4, high=(n == 0)))
+            cards.append(model_card(key, lang, eager=(n == 0), high=(n == 0)))
             listed.append(key)
             n += 1
         title = MODELS[root]["name"]
@@ -4906,7 +5040,7 @@ def money_article(a, arts, lang):
         f'<button class="act save" type="button" data-save="{a["slug"]}" aria-pressed="false" title="{esc(L["save"])}" aria-label="{esc(L["save"])}">{BOOK_SVG}</button></div></div>'
         f'{chips}<p class="lead">{esc(t["description"])}</p>'
         f'{article_media(a, lang)}{toc}'
-        f'<div class="prose">{body}</div>{live_feed(a, lang) if a.get("type") == "live" else ""}{product_boxes(a, lang)}{handy_box(a, lang)}{ad_html("end", lang)}'
+        f'<div class="prose">{body}</div>{live_feed(a, lang) if a.get("type") == "live" else ""}{product_boxes(a, lang)}{handy_box(a, lang)}{guide_context_block(a, lang)}{ad_html("end", lang)}'
         f'{article_sources(a, lang)}{ml_bar(lang, "-in")}</article>')
     col = f'{nav}{article}{related_block(a, arts, lang)}'
     wrap = "aread with-side" if side else "aread"
@@ -5300,7 +5434,7 @@ def recommend_block(lang, kind, current):
     title = "Recommended" if lang == "en" else "Aanbevolen"
     # Homepage product links are paid. sponsored is the relationship; noreferrer
     # drops the referrer on the way to Amazon.
-    sponsored_rel = "sponsored noopener noreferrer" if kind == "home" else "sponsored nofollow noopener"
+    sponsored_rel = "sponsored noopener noreferrer" if kind == "home" else "sponsored nofollow noopener noreferrer"
     rows = []
     amazon = False
     for key in keys:
@@ -6058,13 +6192,12 @@ def homepage(arts, lang):
         return shell(f'{nav}<h1>{esc(NAME)}</h1><p class="empty">{L["empty"]}</p>', page_side(arts, lang, "home")), crumb_ld
     ordered = home_items(arts)
     grid = ordered[:MAX_HOME_CARDS]
-    # The dated list repeats the cards above on purpose, then continues through every story.
-    feed = ordered
+    # The dated list repeats those cards. Older stories live on the archive.
+    feed = ordered[:MAX_HOME_CARDS]
     label = "Latest news" if lang == "en" else "Het laatste nieuws"
-    cards = "".join(home_card(item, lang, eager=i < 4) for i, item in enumerate(grid))
+    cards = "".join(home_card(item, lang, eager=(i == 0)) for i, item in enumerate(grid))
     row = f'<section class="homenews" aria-label="{esc(label)}">{cards}</section>'
-    # Phone shows this copy between the cards and the dated list. Desktop hides it.
-    archive_link = f'<a class="morelink" href="{url(lang, "archive/")}">{esc(L["archive"])}</a>'
+    archive_link = f'<a class="morelink" href="{url(lang, "archive/")}">{esc(L["more"])}</a>'
     main = (f'{nav}<h1 class="visually-hidden">{esc(NAME)}</h1>{home_trackers(lang)}{row}'
             f'{ticker_bar(lang, main=True, script=False)}'
             f'<div class="hfeed">{home_feed(feed, lang)}</div>{archive_link}')
@@ -6306,7 +6439,7 @@ def pv_article(variant, a, arts, lang, live=False):
         f' · {read_time(a, lang)} {L["min"]}</p>{updated_html(a, lang)}{evergreen_article_links(a, lang)}'
         f'<p class="lead">{esc(t["description"])}</p>'
         f'{toc_here}'
-        f'<div class="prose">{body}</div>{live_feed(a, lang) if a.get("type") == "live" else ""}{product_boxes(a, lang)}{handy_box(a, lang)}{ad_html("end", lang)}'
+        f'<div class="prose">{body}</div>{live_feed(a, lang) if a.get("type") == "live" else ""}{product_boxes(a, lang)}{handy_box(a, lang)}{guide_context_block(a, lang)}{ad_html("end", lang)}'
         f'{article_sources(a, lang)}{ml_bar(lang, "-in")}{related_block(a, arts, lang)}{prev_next(a, arts, lang)}</article>')
     if live:
         return article
@@ -7618,7 +7751,7 @@ def guide_category_cards(lang, current=""):
         }.get(name, name)
         href = url(lang, guides_path(lang) + slug + "/")
         photo = _guide_category_photo(doc, used_photos)
-        img = (f'<img src="{esc(photo)}" alt="" width="160" height="160" loading="eager" decoding="async">'
+        img = (f'<img src="{esc(photo)}" alt="" width="160" height="160" loading="lazy" decoding="async">'
                if photo else "")
         on = " is-on" if slug == current else ""
         here = ' aria-current="page"' if slug == current else ""
@@ -7832,7 +7965,7 @@ def model_accessory_links(key, lang):
         guide_href = url(lang, guides_path(lang) + slug + "/")
         tiles.append(
             f'<a class="ptile" href="{esc(guide_href)}">'
-            f'<span class="pthumb"><img src="{esc(photo)}" alt="" width="78" height="78" loading="eager" decoding="async"></span>'
+            f'<span class="pthumb"><img src="{esc(photo)}" alt="" width="78" height="78" loading="lazy" decoding="async"></span>'
             f'<span class="plab">{esc(label)}</span></a>')
     if not tiles:
         return ""
@@ -7927,7 +8060,7 @@ _KV_KEYS = (
     "name_en", "name_nl", "pros_en", "pros_nl", "cons_en", "cons_nl",
     "url", "ali_url", "image", "item", "note_en", "note_nl", "option_en", "option_nl", "button_en", "button_nl",
     "caption_en", "caption_nl", "columns_en", "columns_nl", "row_en", "row_nl",
-    "slug",
+    "slug", "guide",
 )
 _KV_LISTS = {"pros_en", "pros_nl", "cons_en", "cons_nl", "row_en", "row_nl"}
 
@@ -8224,7 +8357,10 @@ def briefing_issue_body(doc, lang):
         for item in items:
             heading = item.get(f"title_{lang}") or item.get("title_en") or ""
             slug = str(item.get("slug") or "").strip()
-            if slug and heading:
+            guide = str(item.get("guide") or "").strip()
+            if guide and heading:
+                heading_html = f'<a href="{url(lang, guides_path(lang) + guide + "/")}">{esc(heading)}</a>'
+            elif slug and heading:
                 heading_html = f'<a href="{url(lang, slug + "/")}">{esc(heading)}</a>'
             else:
                 heading_html = esc(heading)
@@ -8338,9 +8474,9 @@ def _guide_product(fields, lang):
     if amazon_ok or ali:
         parts = []
         if amazon_ok:
-            parts.append(f'<a class="btn amazon-go" href="{esc(href)}" rel="sponsored nofollow noopener" target="_blank">{esc(button)}</a>')
+            parts.append(f'<a class="btn amazon-go" href="{esc(href)}" rel="sponsored nofollow noopener noreferrer" target="_blank">{esc(button)}</a>')
         if ali:
-            parts.append(f'<a class="btn" href="{esc(ali)}" rel="sponsored nofollow noopener" target="_blank">{esc(ali_label)}</a>')
+            parts.append(f'<a class="btn" href="{esc(ali)}" rel="sponsored nofollow noopener noreferrer" target="_blank">{esc(ali_label)}</a>')
         link = f'<div class="store-btns">{"".join(parts)}</div>'
     local = guide_local_image(fields)
     photo_href = ""
@@ -8443,6 +8579,72 @@ def check_guide_bullets(docs):
         raise SystemExit("guide bullets failed:\n" + "\n".join(bad[:50]))
 
 
+def _guide_products(doc):
+    return [fields for kind, fields in doc.get("pieces") or []
+            if kind == "product" and isinstance(fields, dict)]
+
+
+def guide_quick_picks(doc, lang):
+    """Short list of the guide's products, with a price button, above the long cards."""
+    if doc.get("template"):
+        return ""
+    rows = []
+    button = "Bekijk prijs op Amazon.nl" if lang == "nl" else "Check price on Amazon.nl"
+    for fields in _guide_products(doc):
+        name = fields.get(f"name_{lang}") or fields.get("name_en") or ""
+        href = guide_amazon(str(fields.get("url") or ""), lang)
+        host = ""
+        if href.startswith("https://") and href.count("/") >= 2:
+            host = href.split("/")[2].lower()
+        if host.startswith("www."):
+            host = host[4:]
+        if not name or host != "amazon.nl":
+            continue
+        rows.append(
+            f'<li><span>{esc(name)}</span>'
+            f'<a class="btn" href="{esc(href)}" rel="sponsored nofollow noopener noreferrer" target="_blank">'
+            f'{esc(button)}</a></li>')
+    if not rows:
+        return ""
+    heading = "Snel kiezen" if lang == "nl" else "Quick picks"
+    return f'<aside class="qpicks"><h2>{esc(heading)}</h2><ul>{"".join(rows)}</ul></aside>'
+
+
+def guide_structured_data(doc, lang, title, desc):
+    """Article, the product list, and breadcrumbs. Names and URLs only."""
+    if doc.get("template"):
+        return ""
+    path = guides_path(lang) + doc["slug"] + "/"
+    items = []
+    for index, fields in enumerate(_guide_products(doc), 1):
+        name = fields.get(f"name_{lang}") or fields.get("name_en") or ""
+        if not name:
+            continue
+        href = guide_amazon(str(fields.get("url") or ""), lang)
+        product = {"@type": "Product", "name": name}
+        if href.startswith("https://"):
+            product["url"] = href
+        items.append({"@type": "ListItem", "position": index, "item": product})
+    page_url = SITE + url(lang, path)
+    article = {
+        "@context": "https://schema.org", "@type": "Article",
+        "headline": title, "description": desc, "inLanguage": lang,
+        "mainEntityOfPage": page_url,
+        "author": {"@type": "Organization", "name": NAME, "url": SITE},
+        "publisher": {"@type": "Organization", "name": NAME, "url": SITE,
+                      "logo": {"@type": "ImageObject", "url": SITE + "/favicon-512.png"}},
+    }
+    listing = {
+        "@context": "https://schema.org", "@type": "ItemList",
+        "name": title, "numberOfItems": len(items), "itemListElement": items,
+    }
+    _nav, crumb = crumbs(lang, [
+        ("Buying guides" if lang == "en" else "Koopgidsen", guides_path(lang)),
+        (title, path),
+    ])
+    return ld_script(article) + ld_script(listing) + ld_script(crumb)
+
+
 def guide_body(doc, lang):
     title = doc["meta"].get(f"title_{lang}") or doc["meta"].get("title_en") or doc["slug"]
     desc = doc["meta"].get(f"description_{lang}") or doc["meta"].get("description_en") or title
@@ -8451,13 +8653,25 @@ def guide_body(doc, lang):
         note = ("Template. This is not a published guide." if lang == "en"
                 else "Sjabloon. Dit is geen gepubliceerde gids.")
         banner = f'<p class="tplnote">{esc(note)}</p>'
-    products = []
+    parts = []
+    introduced = False
     for kind, fields in doc["pieces"]:
-        if kind == "product":
-            products.append(_guide_product(fields, lang))
+        if kind == "prose":
+            text = fields.get(lang) or fields.get("en") or ""
+            if str(text).strip():
+                parts.append(f"<p>{esc(text)}</p>")
+            if not introduced:
+                parts.append(guide_quick_picks(doc, lang))
+                introduced = True
+        elif kind == "product":
+            parts.append(_guide_product(fields, lang))
+        elif kind == "compare":
+            parts.append(_guide_table(fields, lang))
+    if not introduced:
+        parts.insert(0, guide_quick_picks(doc, lang))
     hero = _guide_hero(doc, lang)
     body = (f'<article class="narrow guide">{hero}<h1>{esc(title)}</h1>'
-            f'<div class="prose">{banner}{"".join(products)}</div></article>')
+            f'<div class="prose">{banner}{"".join(parts)}</div></article>')
     return body, title, desc
 
 
@@ -8633,6 +8847,266 @@ def disclosure_body(lang):
         f'<article class="narrow"><h1>{esc(title)}</h1><div class="prose">{html_body}</div></article>'), title, desc
 
 
+CALC_TOOLS = (
+    {
+        "key": "charging",
+        "en": "charging-cost-calculator",
+        "nl": "laadkosten-calculator",
+        "title": {"en": "Charging cost calculator", "nl": "Laadkosten-calculator"},
+        "desc": {
+            "en": "Compare the cost of home charging, a Tesla Supercharger and public AC charging from the rate, consumption and kilometres you enter.",
+            "nl": "Vergelijk de kosten van thuis laden, een Tesla Supercharger en publiek AC-laden met het tarief, het verbruik en de kilometers die je invult.",
+        },
+    },
+    {
+        "key": "petrol",
+        "en": "ev-vs-petrol-calculator",
+        "nl": "elektrisch-vs-benzine-calculator",
+        "title": {"en": "Electric versus petrol calculator", "nl": "Elektrisch versus benzine"},
+        "desc": {
+            "en": "Compare a year of electricity for a Tesla with a year of petrol, then see that gap across five years.",
+            "nl": "Vergelijk een jaar stroom voor een Tesla met een jaar benzine, en zie dat verschil over vijf jaar.",
+        },
+    },
+    {
+        "key": "winter",
+        "en": "winter-range-calculator",
+        "nl": "winterbereik-calculator",
+        "title": {"en": "Winter range calculator", "nl": "Winterbereik-calculator"},
+        "desc": {
+            "en": "Estimate cold-weather range for a Model 3, Y, S or X from the WLTP figure, the temperature, highway speed, a heat pump and preconditioning.",
+            "nl": "Schat het bereik bij koud weer voor een Model 3, Y, S of X vanuit het WLTP-cijfer, de temperatuur, de snelwegsnelheid, een warmtepomp en voorverwarmen.",
+        },
+    },
+)
+
+
+def _calc_links(pairs, lang):
+    bits = []
+    for label, path in pairs:
+        bits.append(f'<a href="{url(lang, path)}">{esc(label)}</a>')
+    return f'<p class="calc-links">{"".join(bits)}</p>' if bits else ""
+
+
+def _calc_field(name, label, value, step="0.1", min_value="0", max_value=""):
+    ceiling = f' max="{max_value}"' if max_value else ""
+    return (f'<label>{esc(label)}'
+            f'<input type="number" name="{esc(name)}" value="{esc(value)}" step="{esc(step)}" '
+            f'min="{esc(min_value)}"{ceiling} inputmode="decimal"></label>')
+
+
+def tools_index_body(lang):
+    if lang == "en":
+        title = "Tesla tools"
+        intro = "Three calculators for charging, a petrol comparison and winter range. Each one uses the numbers you type."
+    else:
+        title = "Rekentools"
+        intro = "Drie rekenhulpen voor laadkosten, een vergelijking met benzine en winterbereik. Elk gebruikt de getallen die je invult."
+    cards = []
+    for spec in CALC_TOOLS:
+        cards.append(
+            f'<li><a href="{url(lang, "tools/" + spec[lang] + "/")}"><strong>{esc(spec["title"][lang])}</strong>'
+            f'<span>{esc(spec["desc"][lang])}</span></a></li>')
+    body = (f'<article class="narrow"><h1>{esc(title)}</h1>'
+            f'<div class="prose"><p>{esc(intro)}</p></div>'
+            f'<ul class="toolhub">{"".join(cards)}</ul></article>')
+    return body, title, intro
+
+
+def tools_index_ld(lang):
+    title = "Tesla tools" if lang == "en" else "Rekentools"
+    _nav, crumb = crumbs(lang, [(title, "tools/")])
+    app = {
+        "@context": "https://schema.org", "@type": "WebApplication",
+        "name": title, "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Any", "url": SITE + url(lang, "tools/"), "inLanguage": lang,
+        "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"},
+        "publisher": {"@type": "Organization", "name": NAME, "url": SITE},
+    }
+    return ld_script(app) + ld_script(crumb)
+
+
+def _tool_script(kind):
+    """One calculator. The page language picks the number format."""
+    shared = r"""
+function money(n){var neg=n<0;n=Math.abs(n);var p=n.toFixed(2).split('.');
+var whole=p[0].replace(/\B(?=(\d{3})+(?!\d))/g,nl?'.':',');
+return (neg?'\u2212':'')+'\u20ac\u00a0'+whole+(nl?',':'.')+p[1]}
+function kmtext(n){var v=Math.max(0,Math.round(n));
+return String(v).replace(/\B(?=(\d{3})+(?!\d))/g,nl?'.':',')+' km'}
+function num(name){var el=root.querySelector('[name="'+name+'"]');
+var v=parseFloat(String(el&&el.value||'').replace(',','.'));return isFinite(v)?v:0}
+function clamp(n,lo,hi){return Math.min(hi,Math.max(lo,n))}
+"""
+    if kind == "charging":
+        body = r"""
+function paint(){var use=Math.max(0,num('use')),km=Math.max(0,num('km')),batt=Math.max(0,num('batt'));
+var eff=clamp(num('eff')||90,50,100),grid=100/eff;
+var rates={home:Math.max(0,num('home')),super:Math.max(0,num('super')),ac:Math.max(0,num('ac'))};
+['home','super','ac'].forEach(function(key){var rate=rates[key];
+root.querySelector('[data-out="'+key+'-100"]').textContent=money(use*grid*rate);
+root.querySelector('[data-out="'+key+'-full"]').textContent=money(batt*grid*rate);
+root.querySelector('[data-out="'+key+'-year"]').textContent=money((km/100)*use*grid*rate)});}
+"""
+    elif kind == "petrol":
+        body = r"""
+function paint(){var km=Math.max(0,num('km')),use=Math.max(0,num('use')),rate=Math.max(0,num('rate'));
+var litres=Math.max(0,num('litres')),fuel=Math.max(0,num('fuel'));
+var eff=clamp(num('eff')||90,50,100);
+var ev=(km/100)*use*(100/eff)*rate,ice=(km/100)*litres*fuel,gap=ice-ev;
+root.querySelector('[data-out="ev"]').textContent=money(ev);
+root.querySelector('[data-out="ice"]').textContent=money(ice);
+root.querySelector('[data-out="year"]').textContent=money(gap);
+root.querySelector('[data-out="five"]').textContent=money(gap*5);}
+"""
+    else:
+        body = r"""
+function tempLoss(t){var pts=[[20,0],[10,0.08],[0,0.18],[-10,0.30],[-20,0.42]];
+if(t>=20)return 0;if(t<=-20)return 0.42;
+for(var i=0;i<pts.length-1;i++){var a=pts[i],b=pts[i+1];
+if(t<=a[0]&&t>=b[0]){var p=(a[0]-t)/(a[0]-b[0]);return a[1]+(b[1]-a[1])*p}}
+return 0}
+function paint(){var wltp=Math.max(0,num('wltp')),temp=num('temp'),speed=Math.max(0,num('speed'));
+var heat=root.querySelector('[name="heat"]').checked,pre=root.querySelector('[name="pre"]').checked;
+var loss=tempLoss(temp)*(heat?0.62:1)*(pre?0.72:1);
+var drag=Math.max(0,(speed-110)*0.005);
+var keep=Math.max(0.05,(1-loss)*(1-drag));
+var range=wltp*keep;
+root.querySelector('[data-out="range"]').textContent=kmtext(range);
+root.querySelector('[data-out="keep"]').textContent=Math.round(keep*100)+'%';}
+"""
+    return (
+        "<script>(function(){var root=document.querySelector('[data-calc]');if(!root)return;"
+        "var nl=document.documentElement.lang==='nl';"
+        + shared + body +
+        "root.addEventListener('submit',function(e){e.preventDefault()});"
+        "root.addEventListener('input',paint);paint();})();</script>"
+    )
+
+
+def tool_page(spec, lang):
+    key = spec["key"]
+    title = spec["title"][lang]
+    desc = spec["desc"][lang]
+    hub = "Tesla tools" if lang == "en" else "Rekentools"
+    nav, crumb = crumbs(lang, [(hub, "tools/"), (title, f"tools/{spec[lang]}/")], visible=True)
+    if key == "charging":
+        fields = (
+            _calc_field("use", "kWh / 100 km" if lang == "en" else "kWh / 100 km", "16", "0.1", "0", "60")
+            + _calc_field("km", "Kilometres a year" if lang == "en" else "Kilometer per jaar", "15000", "100", "0", "100000")
+            + _calc_field("batt", "Battery, kWh" if lang == "en" else "Accu, kWh", "75", "1", "10", "150")
+            + _calc_field("eff", "Charging efficiency, %" if lang == "en" else "Laadrendement, %", "90", "1", "50", "100")
+            + _calc_field("home", "Home, € / kWh" if lang == "en" else "Thuis, € / kWh", "0.30")
+            + _calc_field("super", "Supercharger, € / kWh", "0.45")
+            + _calc_field("ac", "Public AC, € / kWh" if lang == "en" else "Publiek AC, € / kWh", "0.40")
+        )
+        if lang == "en":
+            heads = ("", "Per 100 km", "Full charge", "Per year")
+            rows = (("Home", "home"), ("Supercharger", "super"), ("Public AC", "ac"))
+            method = ("Divide the energy the car uses by the efficiency, then multiply by the price per kWh. "
+                      "Per 100 km uses the consumption. A full charge uses the battery size. "
+                      "A year uses the kilometres. The three prices, and the 16 kWh, 15,000 km, 75 kWh and 90% you see at the start, are values to replace.")
+            links = (("Home chargers", "guides/europe-home-chargers/"), ("Type 2 cables", "guides/type-2-cables/"))
+            method_h = "How the numbers are made"
+        else:
+            heads = ("", "Per 100 km", "Volle lading", "Per jaar")
+            rows = (("Thuis", "home"), ("Supercharger", "super"), ("Publiek AC", "ac"))
+            method = ("Deel de energie die de auto verbruikt door het rendement, en vermenigvuldig met de prijs per kWh. "
+                      "Per 100 km gebruikt het verbruik. Een volle lading gebruikt de accugrootte. "
+                      "Een jaar gebruikt de kilometers. De drie prijzen, en de 16 kWh, 15.000 km, 75 kWh en 90% waarmee de pagina opent, zijn waarden om te vervangen.")
+            links = (("Thuisladers", "gidsen/europe-home-chargers/"), ("Type 2-kabels", "gidsen/type-2-cables/"))
+            method_h = "Hoe de getallen ontstaan"
+        body_rows = "".join(
+            f'<tr><th scope="row">{esc(label)}</th>'
+            f'<td data-out="{key_name}-100"></td><td data-out="{key_name}-full"></td><td data-out="{key_name}-year"></td></tr>'
+            for label, key_name in rows)
+    elif key == "petrol":
+        fields = (
+            _calc_field("km", "Kilometres a year" if lang == "en" else "Kilometer per jaar", "15000", "100", "0", "100000")
+            + _calc_field("use", "Tesla, kWh / 100 km", "16", "0.1", "0", "60")
+            + _calc_field("rate", "Electricity, € / kWh" if lang == "en" else "Stroom, € / kWh", "0.30")
+            + _calc_field("eff", "Charging efficiency, %" if lang == "en" else "Laadrendement, %", "90", "1", "50", "100")
+            + _calc_field("litres", "Petrol, L / 100 km" if lang == "en" else "Benzine, L / 100 km", "7", "0.1", "0", "30")
+            + _calc_field("fuel", "Petrol, € / L" if lang == "en" else "Benzine, € / L", "1.90")
+        )
+        if lang == "en":
+            rows = (("Electricity, one year", "ev"), ("Petrol, one year", "ice"),
+                    ("Difference, one year", "year"), ("Difference, five years", "five"))
+            method = ("Annual electricity is the kilometres, times kWh per 100 km, divided by the charging efficiency, times the electricity price. "
+                      "Annual petrol is the kilometres, times litres per 100 km, times the fuel price. "
+                      "The five-year line is the yearly difference times five, with no change in price. "
+                      "The opening figures are round starting values.")
+            links = (("Home chargers", "guides/europe-home-chargers/"),
+                     ("Charging cost calculator", "tools/charging-cost-calculator/"))
+            method_h = "How the numbers are made"
+        else:
+            rows = (("Stroom, één jaar", "ev"), ("Benzine, één jaar", "ice"),
+                    ("Verschil, één jaar", "year"), ("Verschil, vijf jaar", "five"))
+            method = ("De stroom van een jaar is de kilometers, maal kWh per 100 km, gedeeld door het laadrendement, maal de stroomprijs. "
+                      "De benzine van een jaar is de kilometers, maal liter per 100 km, maal de brandstofprijs. "
+                      "De vijfjaarsregel is het jaarverschil maal vijf, zonder prijsstijging. "
+                      "De openingscijfers zijn ronde startwaarden.")
+            links = (("Thuisladers", "gidsen/europe-home-chargers/"),
+                     ("Laadkosten-calculator", "tools/laadkosten-calculator/"))
+            method_h = "Hoe de getallen ontstaan"
+        body_rows = "".join(
+            f'<tr><th scope="row">{esc(label)}</th><td data-out="{key_name}"></td></tr>' for label, key_name in rows)
+        heads = None
+    else:
+        options = "".join(
+            f'<option value="{esc(model)}">{esc(model)}</option>'
+            for model in ("Model 3", "Model Y", "Model S", "Model X"))
+        model_label = "Model" 
+        fields = (
+            f'<label>{esc(model_label)}<select name="model">{options}</select></label>'
+            + _calc_field("wltp", "WLTP range, km" if lang == "en" else "WLTP-bereik, km", "500", "1", "100", "800")
+            + _calc_field("temp", "Outside, °C" if lang == "en" else "Buiten, °C", "0", "1", "-30", "40")
+            + _calc_field("speed", "Highway speed, km/h" if lang == "en" else "Snelweg, km/u", "120", "1", "50", "180")
+        )
+        if lang == "en":
+            fields += ('<label class="calc-check"><input type="checkbox" name="heat" checked> Heat pump</label>'
+                       '<label class="calc-check"><input type="checkbox" name="pre"> Preconditioning while plugged in</label>')
+            rows = (("Estimated range", "range"), ("Share of the WLTP figure", "keep"))
+            method = ("Start from the WLTP kilometres you type. Below 20 °C a straight line between 20 °C, 10 °C, 0 °C, −10 °C and −20 °C takes off 0%, 8%, 18%, 30% and 42%. "
+                      "A heat pump keeps 62% of that temperature loss. Preconditioning while plugged in keeps 72% of what remains. "
+                      "Each km/h above 110 takes another 0.5%. The 500 km, 0 °C and 120 km/h at the start are there so the page has numbers. Type the WLTP figure for your car.")
+            links = (("Winter mats", "guides/winter-mats-model-3-y/"),
+                     ("Winter range tips", "tesla-winter-range-tips-cold-weather/"))
+            method_h = "How the numbers are made"
+        else:
+            fields += ('<label class="calc-check"><input type="checkbox" name="heat" checked> Warmtepomp</label>'
+                       '<label class="calc-check"><input type="checkbox" name="pre"> Voorverwarmen aan de lader</label>')
+            rows = (("Geschat bereik", "range"), ("Deel van het WLTP-cijfer", "keep"))
+            method = ("Begin bij de WLTP-kilometers die je invult. Onder 20 °C haalt een rechte lijn tussen 20 °C, 10 °C, 0 °C, −10 °C en −20 °C er 0%, 8%, 18%, 30% en 42% af. "
+                      "Een warmtepomp houdt 62% van dat temperatuurverlies over. Voorverwarmen aan de lader houdt 72% over van wat dan nog rest. "
+                      "Elke km/u boven 110 haalt er nog 0,5% af. De 500 km, 0 °C en 120 km/u aan het begin staan er zodat de pagina getallen heeft. Vul het WLTP-cijfer van je auto in.")
+            links = (("Wintermatten", "gidsen/winter-mats-model-3-y/"),
+                     ("Wintertips voor het bereik", "tesla-winter-range-tips-cold-weather/"))
+            method_h = "Hoe de getallen ontstaan"
+        body_rows = "".join(
+            f'<tr><th scope="row">{esc(label)}</th><td data-out="{key_name}"></td></tr>' for label, key_name in rows)
+        heads = None
+    if heads:
+        head = "<tr>" + "".join(f"<th>{esc(cell)}</th>" for cell in heads) + "</tr>"
+    else:
+        head = ""
+    form = (f'<form class="calc" data-calc="{esc(key)}" action="{url(lang, "tools/" + spec[lang] + "/")}" method="get">'
+            f'<div class="calc-grid">{fields}</div>'
+            f'<table class="calc-out">{head}<tbody>{body_rows}</tbody></table></form>')
+    body = (f'{nav}<article class="narrow"><h1>{esc(title)}</h1>'
+            f'<div class="prose"><p>{esc(desc)}</p></div>{form}'
+            f'<div class="prose"><h2>{esc(method_h)}</h2><p>{esc(method)}</p>'
+            f'{_calc_links(links, lang)}</div></article>{_tool_script(key)}')
+    app = {
+        "@context": "https://schema.org", "@type": "WebApplication",
+        "name": title, "description": desc, "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Any", "url": SITE + url(lang, f"tools/{spec[lang]}/"), "inLanguage": lang,
+        "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"},
+        "publisher": {"@type": "Organization", "name": NAME, "url": SITE},
+    }
+    return body, title, desc, ld_script(app) + ld_script(crumb)
+
+
 def build():
     load_money()
     load_affiliate()
@@ -8659,6 +9133,7 @@ def build():
     if OUT.exists():
         shutil.rmtree(OUT)
     shutil.copytree(STATIC, OUT)
+    write_site_css()
     write_ticker()
 
     # Images
@@ -8687,7 +9162,10 @@ def build():
                    "url": SITE + url(lang), "inLanguage": lang,
                    "publisher": {"@type": "Organization", "name": NAME, "url": SITE,
                                  "logo": {"@type": "ImageObject", "url": SITE + "/favicon-512.png", "width": 512, "height": 512},
-                                 "sameAs": ["https://x.com/TrendingTeslaCo", "https://www.youtube.com/@TrendingTesla", "https://www.instagram.com/trendingtesla/", "https://www.tiktok.com/@trendingtesla", "https://www.facebook.com/profile.php?id=61595771443644"]}}
+                                 "sameAs": ["https://x.com/TrendingTeslaCo", "https://www.youtube.com/@TrendingTesla", "https://www.instagram.com/trendingtesla/", "https://www.tiktok.com/@trendingtesla", "https://www.facebook.com/profile.php?id=61595771443644"]},
+                   "potentialAction": {"@type": "SearchAction",
+                                       "target": {"@type": "EntryPoint", "urlTemplate": SITE + url(lang) + "?q={search_term_string}"},
+                                       "query-input": "required name=search_term_string"}}
         write(url(lang), page(lang, "", NAME, L["home_desc"], body,
                               extra_head=ld_script(site_ld) + ld_script(crumb_ld)))
 
@@ -9028,8 +9506,22 @@ def build():
                 lang, gpath, title, desc,
                 shell(body, page_side(arts, lang, "static", current=doc["slug"], shop=True))
                 + disclosure_line(lang, "affend"),
+                extra_head=guide_structured_data(doc, lang, title, desc),
                 active="buyguides", robots="noindex" if doc["template"] else None,
                 alt_path=guides_path(other(lang)) + doc["slug"] + "/"))
+        tools_body, tools_title, tools_desc = tools_index_body(lang)
+        write(url(lang, "tools/"), page(
+            lang, "tools/", tools_title, tools_desc,
+            shell(tools_body, page_side(arts, lang, "static")),
+            extra_head=tools_index_ld(lang), active="tools"))
+        for spec in CALC_TOOLS:
+            t_body, t_title, t_desc, t_ld = tool_page(spec, lang)
+            t_path = f"tools/{spec[lang]}/"
+            write(url(lang, t_path), page(
+                lang, t_path, t_title, t_desc,
+                shell(t_body, page_side(arts, lang, "static")),
+                extra_head=t_ld, active="tools",
+                alt_path=f"tools/{spec[other(lang)]}/"))
         for doc in REVIEWS:
             r_body, r_title, r_desc, r_ld = review_page(doc, lang)
             rpath = "review/" + doc["slug"] + "/"
@@ -9175,6 +9667,11 @@ def build():
             urls += emit(lang, slug, str(doc["meta"].get("date") or "")[:10] or None, slug, slug)
         urls += emit(lang, promises_path(lang), None, promises_path("en"), promises_path("nl"))
         urls += emit(lang, guides_path(lang), None, guides_path("en"), guides_path("nl"))
+        urls += emit(lang, "tools/", "2026-12-03", "tools/", "tools/")
+        for spec in CALC_TOOLS:
+            en_path = f"tools/{spec['en']}/"
+            nl_path = f"tools/{spec['nl']}/"
+            urls += emit(lang, en_path if lang == "en" else nl_path, "2026-12-03", en_path, nl_path)
         for doc in guide_docs:
             if doc["template"]:
                 continue
@@ -9236,6 +9733,9 @@ def build():
         "  Cache-Control: public, max-age=31536000, immutable",
         "",
         "/*.js",
+        "  Cache-Control: public, max-age=31536000, immutable",
+        "",
+        "/static/*",
         "  Cache-Control: public, max-age=31536000, immutable",
         "",
     ]))

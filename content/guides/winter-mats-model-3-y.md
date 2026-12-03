@@ -34,8 +34,8 @@ name_nl: MOTOS-matten voor Model S
 pros_en: Rubber floor mats and a cargo mat for a Model S liftback from 2012 to 2021 | Laser-cut for that floor and the upper cargo area | Stays elastic from about minus 50 °C to plus 110 °C | Resists chemicals, UV and abrasion | High edges keep dirt inside the mat | Made from certified, recyclable material
 pros_nl: Rubberen vloermatten en een koffermat voor een Model S liftback van 2012 tot 2021 | Lasergesneden voor die vloer en de bovenste laadruimte | Blijft elastisch van ongeveer min 50 °C tot plus 110 °C | Bestand tegen chemicaliën, uv en slijtage | Hoge randen houden vuil op de mat | Gemaakt van gecertificeerd, recyclebaar materiaal
 url: https://www.amazon.nl/dp/B0D86ZNG7P
-button_en: Check out Amazon
-button_nl: Bekijk op Amazon
+button_en: Check price on Amazon.nl
+button_nl: Bekijk prijs op Amazon.nl
 :::
 
 :::product
@@ -44,8 +44,8 @@ name_nl: Kovvar-matten voor Model X
 pros_en: Three carpets for a five-seat Model X | Cut for the 2016 to 2022 cars, and also offered through 2026 | 13 mm saxony pile in polyamide | Wear layer stays firm in the heel area | Non-slip textile base, vacuum or beat clean, stains with mild soap | Fixings for the car's own attachment points are in the box
 pros_nl: Drie tapijten voor een Model X met vijf zitplaatsen | Gesneden voor de auto's van 2016 tot 2022, en ook aangeboden tot en met 2026 | Saxony-pool van 13 mm in polyamide | De slijtlaag blijft stevig bij de hielen | Antislip textielonderkant, stofzuigen of uitkloppen, vlekken met milde zeep | Bevestiging voor de eigen punten van de auto zit in de doos
 url: https://www.amazon.nl/dp/B0D482CTSQ
-button_en: Check out Amazon
-button_nl: Bekijk op Amazon
+button_en: Check price on Amazon.nl
+button_nl: Bekijk prijs op Amazon.nl
 :::
 
 :::compare

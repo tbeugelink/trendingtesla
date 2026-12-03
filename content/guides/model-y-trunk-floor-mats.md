@@ -34,8 +34,8 @@ name_nl: Kofferbakmat voor Model S
 pros_en: Trunk mat for a Model S from 2017 onward | 3D cut with an edge about 3 to 4 cm high | Elastic polymer that you can lift to reach the spare area | Holds dirt, snow and liquids, including oil and petrol | Grips the floor so it does not slide | Lighter than a comparable rubber mat
 pros_nl: Kofferbakmat voor een Model S vanaf 2017 | 3D-pasvorm met een rand van ongeveer 3 tot 4 cm | Elastisch polymeer dat je optilt om bij de reservebak te komen | Houdt vuil, sneeuw en vloeistoffen tegen, ook olie en benzine | Grijpt de vloer zodat hij niet schuift | Lichter dan een vergelijkbare rubberen mat
 url: https://www.amazon.nl/dp/B08FHQMF9B
-button_en: Check out Amazon
-button_nl: Bekijk op Amazon
+button_en: Check price on Amazon.nl
+button_nl: Bekijk prijs op Amazon.nl
 :::
 
 :::product
@@ -44,8 +44,8 @@ name_nl: Kovvar-kofferbakmat voor Model X
 pros_en: Frunk and trunk carpet for a five-seat Model X | Cut for the 2022 to 2024 cars, and also offered from 2016 through 2025 | 6 mm polyester velour, about 1670 g per square metre | 3D-scanned so the mat follows the floor | Non-slip base and a pull loop | Vacuum it, or treat a stain with mild soap
 pros_nl: Frunk- en kofferbaktapijt voor een Model X met vijf zitplaatsen | Gesneden voor de auto's van 2022 tot 2024, en ook aangeboden van 2016 tot en met 2025 | Polyestervelours van 6 mm, ongeveer 1670 g per vierkante meter | 3D-gescand zodat de mat de vloer volgt | Antisliponderkant en een treklus | Stofzuigen, of een vlek met milde zeep behandelen
 url: https://www.amazon.nl/dp/B0D6WHB248
-button_en: Check out Amazon
-button_nl: Bekijk op Amazon
+button_en: Check price on Amazon.nl
+button_nl: Bekijk prijs op Amazon.nl
 :::
 
 :::compare

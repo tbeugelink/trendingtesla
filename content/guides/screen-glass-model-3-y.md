@@ -54,8 +54,8 @@ name_nl: Schermhoes voor een Cybertruck
 pros_en: 9H PET film for the front and rear screens of a Cybertruck from 2024 on | Matte coat against fingerprints, oil and stains | Meant to keep touch response after it is on | The kit has cloth, wipes, dust stickers and a squeegee | A video guide is included for the fit | Made in the United States
 pros_nl: 9H-PET-folie voor het voor- en achterscherm van een Cybertruck vanaf 2024 | Matte laag tegen vingerafdrukken, olie en vlekken | Bedoeld om de aanraakreactie te houden als hij erop zit | De set heeft een doek, doekjes, stofstickers en een wisser | Een videohandleiding zit erbij voor de plaatsing | Gemaakt in de Verenigde Staten
 url: https://www.amazon.nl/dp/B0DRM8SX2F
-button_en: Check out Amazon
-button_nl: Bekijk op Amazon
+button_en: Check price on Amazon.nl
+button_nl: Bekijk prijs op Amazon.nl
 :::
 
 :::compare

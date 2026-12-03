@@ -868,6 +868,12 @@ article .imgnote{padding-bottom:20px;border-bottom:1px solid var(--border2)}
 .cform input:focus,.cform textarea:focus{outline:none;border-color:#1c62b9}
 .cform button{justify-self:start;background:#e8231c;color:#fff;border:0;border-radius:10px;font:inherit;font-weight:700;padding:11px 22px;cursor:pointer}
 .cform button:disabled{opacity:.6;cursor:default}.cform .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}.cstatus{min-height:1.4em;margin:0}
+.offers{display:grid;gap:12px;margin:8px 0 22px}
+.offer{padding:14px 16px 12px;border:1px solid #2a3646;border-radius:14px;background:#141414}
+.offer h3{margin:0 0 4px;font-size:1.05rem;line-height:1.3}
+.offer .price{margin:0 0 8px;color:var(--blue2);font-weight:800;font-size:1.05rem}
+.offer ul{margin:0;padding-left:1.15rem}
+.offer li{margin:0 0 4px}
 
 /* static pages (about, privacy, contact): title and text start on the same line */
 article.narrow > h1{margin-left:14px}article.narrow .cform{margin-left:14px}
@@ -1047,6 +1053,9 @@ article.money .avid{max-width:68ch}
 .pv-side .rec .pth{width:48px;height:48px;border-radius:6px;overflow:hidden}
 .pv-side .rec .pth img{width:100%;height:100%;object-fit:contain;background:#f3f3f3;display:block}
 .pv-side .rec .afftop{margin:8px 0 0;font-weight:400;font-size:.75rem}
+.pv-side .rec-more{margin:8px 0 0;font-size:.82rem;font-weight:700;line-height:1.35}
+.pv-side .rec-more a{color:var(--blue2);text-decoration:underline;text-underline-offset:2px}
+.pv-side .rec-more a:hover,.pv-side .rec-more a:focus-visible{color:var(--blue)}
 .nform{margin:26px 0;padding:16px 16px 14px;border:1px solid var(--border2);border-radius:12px;background:rgba(255,255,255,.03);max-width:68ch}
 .nform h2{font-size:1.15rem;margin:0 0 6px}
 .nform p{color:var(--muted);font-size:.9rem;line-height:1.45;margin:0 0 12px}
@@ -1327,7 +1336,8 @@ article.money .lmeta a.lname:hover{text-decoration:underline}
 .sheet-main article.money .avid{max-width:none}
 .sheet-main article.money .avid.short,.pv-art .avid.short{width:auto;max-width:none;margin-left:0;margin-right:0}
 .sheet-main article.money .avid.short .avb,.pv-art .avid.short .avb{display:block;width:50%;max-width:100%;margin-left:auto;margin-right:auto}
-.sheet-main article.money .sources,.sheet-main article.money .imgnote,.sheet-main article.money nav.seq,.sheet-main article.money .pbox,.sheet-main article.money .nform,.sheet-main article.money .avid figcaption{margin-left:calc(3vw + 14px);margin-right:calc(3vw + 14px)}
+.sheet-main article.money .sources,.sheet-main article.money .imgnote,.sheet-main article.money nav.seq,.sheet-main article.money .pbox,.sheet-main article.money .nform,.sheet-main article.money .avid figcaption,.sheet-main article.money>.nlbar{margin-left:calc(3vw + 14px);margin-right:calc(3vw + 14px)}
+.sheet-main article.money>.nlbar{margin-top:22px;margin-bottom:6px}
 .sheet-main article.money .pbox,.sheet-main article.money .nform,.sheet-main article.money .adslot{max-width:none}
 @media (max-width:640px){.sheet-main article.money .avid.short .avb,.pv-art .avid.short .avb{width:calc(100% - 2 * (3vw + 14px));margin-left:calc(3vw + 14px);margin-right:calc(3vw + 14px)}}
 .sheet-main article.money .avid.long .avb,.pv-art .avid.long .avb,.sheet-main article.money>.hi,.pv-art article.money>.hi{display:block;width:calc(100% - 2 * (3vw + 14px));margin-left:calc(3vw + 14px);margin-right:calc(3vw + 14px)}
@@ -1335,7 +1345,7 @@ article.money .lmeta a.lname:hover{text-decoration:underline}
 .sheet-main article.narrow>h1,.sheet-main article.narrow>.byline,.sheet-main article.money>h1,.sheet-main article.money>.meta,.sheet-main article.money>.byline{margin-left:calc(3vw + 14px);margin-right:calc(3vw + 14px)}
 .sheet-main article.brief>h1,.sheet-main article.brief>.byline,.sheet-main article.brief>.meta,.sheet-main article.brief>.tplnote,.sheet-main article.brief>.lead{margin-left:0;margin-right:0}
 .sheet-main article.brief>.lead{padding-left:0;padding-right:0}
-@media (max-width:600.98px){.sheet-main article.narrow>h1,.sheet-main article.narrow>.byline,.sheet-main article.money>h1,.sheet-main article.money>.meta,.sheet-main article.money>.byline,.sheet-main article.money>.lmeta,.sheet-main article.money>.lrow,.sheet-main article.money .toc,.sheet-main article.money .sources,.sheet-main article.money .imgnote,.sheet-main article.money nav.seq,.sheet-main article.money .pbox,.sheet-main article.money .nform,.sheet-main article.money .avid figcaption{margin-left:4px;margin-right:4px}.sheet-main article.brief>h1,.sheet-main article.brief>.byline,.sheet-main article.brief>.meta,.sheet-main article.brief>.tplnote,.sheet-main article.brief>.lead{margin-left:0;margin-right:0}}
+@media (max-width:600.98px){.sheet-main article.narrow>h1,.sheet-main article.narrow>.byline,.sheet-main article.money>h1,.sheet-main article.money>.meta,.sheet-main article.money>.byline,.sheet-main article.money>.lmeta,.sheet-main article.money>.lrow,.sheet-main article.money .toc,.sheet-main article.money .sources,.sheet-main article.money .imgnote,.sheet-main article.money nav.seq,.sheet-main article.money .pbox,.sheet-main article.money .nform,.sheet-main article.money .avid figcaption,.sheet-main article.money>.nlbar{margin-left:4px;margin-right:4px}.sheet-main article.brief>h1,.sheet-main article.brief>.byline,.sheet-main article.brief>.meta,.sheet-main article.brief>.tplnote,.sheet-main article.brief>.lead{margin-left:0;margin-right:0}}
 .sheet-main article.money .mlbox,.sheet-main article.narrow .mlbox{margin-left:calc(3vw + 14px);margin-right:calc(3vw + 14px)}
 @media (max-width:600.98px){.sheet-main article.money .mlbox,.sheet-main article.narrow .mlbox{margin-left:4px;margin-right:4px}}
 @media (max-width:767.98px){
@@ -3747,14 +3757,16 @@ def guide_lead_photo(doc):
     return ""
 
 
-def side_thumb(src, alt, href, sponsored=False):
+def side_thumb(src, alt, href, sponsored=False, rel=None):
     """48px thumbnail. Sponsored only when the link itself opens Amazon."""
     if not src or not href:
         return ""
     img = (f'<img src="{esc(src)}" alt="{esc(alt)}" width="48" height="48" loading="lazy" decoding="async"'
            f' onerror="{_IMG_HIDE}">')
-    rel = ' rel="sponsored nofollow noopener" target="_blank"' if sponsored else ""
-    return f'<a class="pshot pth" href="{esc(href)}"{rel}>{img}</a>'
+    extra = ""
+    if sponsored:
+        extra = f' rel="{esc(rel or "sponsored nofollow noopener")}" target="_blank"'
+    return f'<a class="pshot pth" href="{esc(href)}"{extra}>{img}</a>'
 
 
 def product_boxes(a, lang):
@@ -3884,37 +3896,64 @@ def _passenger_models(models):
     return any(str(m).startswith(_PASSENGER_PREFIXES) for m in models)
 
 
+# Hardware a reader can buy. A passing mention of a Supercharger in a factory
+# or robotaxi story is not this list.
+_CHARGING_BITS = (
+    "wall-connector", "chademo", "home-charging", "type-2", "nacs",
+    "charging-cable", "mobile-connector", "supercharger-cable", "portable-charger",
+)
+_TYRE_BITS = ("tyre", "tire", "winter-range", "maintenance-schedule")
+_OWNER_SLUG_BITS = (
+    "buying-used", "delivery-day", "which-to-buy", "16-inch-screen",
+    "standard-europe", "what-happens-to-your-tesla",
+)
+_OWNER_MODEL_BITS = (
+    "explained", "-screen", "interior", "guide", "checklist", "differences",
+    "which-to-buy", "buying-used", "delivery-day",
+)
+# Company, space and robotaxi news is not an accessory moment.
+_NOT_ACCESSORY = {"spacex", "starlink", "xai", "boring", "optimus", "factories", "earnings", "musk", "robotaxi"}
+
+
+def _evergreen_owner(slug, cat):
+    """A how-to or guide filed outside the guides category, still about owning a Tesla or EV."""
+    if cat in _NOT_ACCESSORY:
+        return False
+    if any(bit in slug for bit in ("starlink", "spacex", "robotaxi", "optimus")):
+        return False
+    return slug.endswith("-guide") or "-guide-" in slug or slug.startswith("how-to-") or slug.startswith("how-tesla-")
+
+
 def article_affiliate_topics(a):
     """Which catalog groups fit this article. News that merely mentions a car stays out.
 
-    charging: the charging section, plus a model or guide piece that is itself about a cable,
-    adapter or wall connector. owner: buying or living with a passenger Tesla (Model 3, Y, S, X
-    or Cybertruck), not a sales figure, a Semi, a Cybercab or the Roadster. dashcam: Sentry Mode.
-    tyres: the tyre guide, the winter guide and the maintenance schedule.
+    Every buying guide shows the box. So does a charging piece, a tyre or winter piece,
+    Sentry Mode, a passenger-car explainer, and an evergreen how-to about owning a Tesla
+    or EV. A sales figure, a lawsuit, a factory story or a space story does not.
+    charging: cables, adapters and wall connectors. owner: mats, a screen cover and a
+    console tray for a passenger Tesla. dashcam: Sentry Mode. tyres: the inflator.
+    A specific topic wins over owner, so a tyre guide still leads with the inflator.
     """
     slug = str(a.get("slug") or "")
     cat = str(a.get("category") or "")
     models = a.get("models") or []
     topics = set()
-    if cat == "charging":
+    if cat == "charging" or (cat not in _NOT_ACCESSORY and any(bit in slug for bit in _CHARGING_BITS)):
         topics.add("charging")
-    elif cat in ("models", "guides") and any(bit in slug for bit in (
-            "wall-connector", "chademo", "home-charging", "type-2", "nacs", "charging-cable")):
-        topics.add("charging")
-    owner_bits = ("buying-used", "delivery-day", "which-to-buy", "16-inch-screen",
-                  "standard-europe", "what-happens-to-your-tesla")
-    if any(bit in slug for bit in owner_bits) and (
-            "delivery-day" in slug or "what-happens-to-your-tesla" in slug or _passenger_models(models)):
-        topics.add("owner")
-    if cat == "guides" and _passenger_models(models) and any(
-            bit in slug for bit in ("-vs-", "buying-used", "checklist", "used-")):
-        topics.add("owner")
-    if cat == "models" and _passenger_models(models) and any(bit in slug for bit in ("explained", "-screen")):
-        topics.add("owner")
     if "sentry" in slug or "dashcam" in slug:
         topics.add("dashcam")
-    if any(bit in slug for bit in ("tyre", "tire", "winter-range", "maintenance-schedule")):
+    if any(bit in slug for bit in _TYRE_BITS):
         topics.add("tyres")
+    owner = cat == "guides"
+    if not owner and cat == "models" and _passenger_models(models) and any(bit in slug for bit in _OWNER_MODEL_BITS):
+        owner = True
+    if not owner and any(bit in slug for bit in _OWNER_SLUG_BITS) and (
+            "delivery-day" in slug or "what-happens-to-your-tesla" in slug or _passenger_models(models)):
+        owner = True
+    if not owner and _evergreen_owner(slug, cat):
+        owner = True
+    if owner and topics.isdisjoint({"tyres", "charging", "dashcam"}):
+        topics.add("owner")
     return topics
 
 
@@ -4868,8 +4907,8 @@ def money_article(a, arts, lang):
         f'{chips}<p class="lead">{esc(t["description"])}</p>'
         f'{article_media(a, lang)}{toc}'
         f'<div class="prose">{body}</div>{live_feed(a, lang) if a.get("type") == "live" else ""}{product_boxes(a, lang)}{handy_box(a, lang)}{ad_html("end", lang)}'
-        f'{article_sources(a, lang)}</article>')
-    col = f'{nav}{article}{related_block(a, arts, lang)}{ml_bar(lang)}'
+        f'{article_sources(a, lang)}{ml_bar(lang, "-in")}</article>')
+    col = f'{nav}{article}{related_block(a, arts, lang)}'
     wrap = "aread with-side" if side else "aread"
     aside = f'<div class="ad-side-wrap">{side}</div>' if side else ""
     return f'<div class="{wrap}"><div class="acol">{col}</div>{aside}</div>', ld
@@ -5204,6 +5243,8 @@ def _side_ul(lang, items, cls=""):
 
 def _recommend_context(kind, current):
     """Which shopping moment this page is. Unrelated news falls back to the guides."""
+    if kind == "home":
+        return "home"
     if kind == "article" and isinstance(current, dict):
         slug = str(current.get("slug") or "")
         cat = str(current.get("category") or "")
@@ -5257,6 +5298,9 @@ def recommend_block(lang, kind, current):
         return ""
     used = _article_asins(current)
     title = "Recommended" if lang == "en" else "Aanbevolen"
+    # Homepage product links are paid. sponsored is the relationship; noreferrer
+    # drops the referrer on the way to Amazon.
+    sponsored_rel = "sponsored noopener noreferrer" if kind == "home" else "sponsored nofollow noopener"
     rows = []
     amazon = False
     for key in keys:
@@ -5287,15 +5331,19 @@ def recommend_block(lang, kind, current):
             continue
         note = f"<span>{esc(why)}</span>" if why else ""
         src, _remote = product_photo(item)
-        thumb = side_thumb(src, name, href, sponsored=True)
+        thumb = side_thumb(src, name, href, sponsored=True, rel=sponsored_rel)
         klass = "hasimg" if thumb else ""
         rows.append(
-            f'<li class="{klass}">{thumb}<div class="rt"><a href="{esc(href)}" rel="sponsored nofollow noopener" target="_blank">{esc(name)}</a>{note}</div></li>')
+            f'<li class="{klass}">{thumb}<div class="rt"><a href="{esc(href)}" rel="{esc(sponsored_rel)}" target="_blank">{esc(name)}</a>{note}</div></li>')
         amazon = True
     if not rows:
         return ""
+    more = ""
+    if kind == "home":
+        guide_label = "Buying guides" if lang == "en" else "Koopgidsen"
+        more = f'<p class="rec-more"><a href="{url(lang, guides_path(lang))}">{esc(guide_label)}</a></p>'
     note = disclosure_line(lang) if amazon else ""
-    return f'<section class="rec"><h2>{esc(title)}</h2><ul>{"".join(rows)}</ul>{note}</section>'
+    return f'<section class="rec"><h2>{esc(title)}</h2><ul>{"".join(rows)}</ul>{more}{note}</section>'
 
 
 def page_side(arts, lang, kind="home", current=None, skip=None, tail="", signup=True, shop=False):
@@ -6259,7 +6307,7 @@ def pv_article(variant, a, arts, lang, live=False):
         f'<p class="lead">{esc(t["description"])}</p>'
         f'{toc_here}'
         f'<div class="prose">{body}</div>{live_feed(a, lang) if a.get("type") == "live" else ""}{product_boxes(a, lang)}{handy_box(a, lang)}{ad_html("end", lang)}'
-        f'{article_sources(a, lang)}{related_block(a, arts, lang)}{prev_next(a, arts, lang)}</article>')
+        f'{article_sources(a, lang)}{ml_bar(lang, "-in")}{related_block(a, arts, lang)}{prev_next(a, arts, lang)}</article>')
     if live:
         return article
     inner = f'<div class="pv-art pv-{variant}">{rail}<div>{article}</div>{pv_side(arts, lang, a)}</div>'
@@ -8078,11 +8126,11 @@ def disclosure_line(lang, klass="afftop"):
     href = url(lang, disclosure_path(lang))
     if lang == "en":
         text = ("Affiliate disclosure: if you buy through a link on this page, TrendingTesla may earn a commission "
-                "from Amazon.nl or AliExpress, at no extra cost to you.")
+                "from Amazon.nl, at no extra cost to you.")
         more = "How this works"
     else:
         text = ("Affiliate-melding: koop je via een link op deze pagina, dan kan TrendingTesla een commissie ontvangen "
-                "via Amazon.nl of AliExpress. Voor jou kost het niets extra.")
+                "via Amazon.nl. Voor jou kost het niets extra.")
         more = "Zo werkt dat"
     return f'<p class="{klass}">{esc(text)} <a href="{href}">{esc(more)}</a>.</p>'
 
@@ -8277,7 +8325,7 @@ def _guide_product(fields, lang):
         ali_only = dict(fields)
         ali_only.pop("url", None)
         return _guide_product(amazon_only, lang) + _guide_product(ali_only, lang)
-    button = "Bekijk op Amazon" if lang == "nl" else "Check out Amazon"
+    button = "Bekijk prijs op Amazon.nl" if lang == "nl" else "Check price on Amazon.nl"
     ali_label = "Bekijk op AliExpress" if lang == "nl" else "Check out AliExpress"
     lists = ""
     if pros:
@@ -8446,24 +8494,117 @@ def guides_index_body(docs, lang):
     return body, title, intro
 
 
+def contact_form(lang):
+    """Same fields, honeypot and /api/contact handler as the contact page."""
+    if lang == "nl":
+        return (
+            '<form class="cform" data-ok="Bedankt! Je bericht is verstuurd. We reageren zo snel mogelijk." '
+            'data-err="Versturen is mislukt. Probeer het later nog eens.">'
+            '<label>Naam<input name="name" maxlength="100" required autocomplete="name"></label>'
+            '<label>E-mail<input name="email" type="email" maxlength="200" required autocomplete="email"></label>'
+            '<label class="hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label>'
+            '<label>Bericht<textarea name="message" rows="7" maxlength="5000" required></textarea></label>'
+            '<button type="submit">Verstuur bericht</button><p class="cstatus" role="status"></p></form>')
+    return (
+        '<form class="cform" data-ok="Thanks! Your message has been sent. We will reply as soon as we can." '
+        'data-err="Sending failed. Please try again later.">'
+        '<label>Name<input name="name" maxlength="100" required autocomplete="name"></label>'
+        '<label>Email<input name="email" type="email" maxlength="200" required autocomplete="email"></label>'
+        '<label class="hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label>'
+        '<label>Message<textarea name="message" rows="7" maxlength="5000" required></textarea></label>'
+        '<button type="submit">Send message</button><p class="cstatus" role="status"></p></form>')
+
+
+def _offer(title, price, items):
+    lis = "".join(f"<li>{item}</li>" for item in items)
+    return f'<div class="offer"><h3>{title}</h3><p class="price">{price}</p><ul>{lis}</ul></div>'
+
+
 def advertise_body(lang):
-    contact = url(lang, "contact/")
+    example = url(lang, "briefing/2026-11-18-issue-1/")
+    guides = url(lang, guides_path(lang))
     if lang == "en":
         title = "Advertise"
-        desc = "How to talk to TrendingTesla about a placement."
+        desc = "Sponsor the weekly briefing or a Tesla and Starlink buying guide."
         html_body = (
-            f"<p>TrendingTesla is independent. A placement, in the weekly briefing or beside a guide, "
-            f"is labeled so readers can see it is paid.</p>"
-            f'<p>For a conversation, use the <a href="{contact}">contact form</a>.</p>')
+            "<p>TrendingTesla publishes daily news and buying guides for readers who follow Tesla, "
+            "SpaceX, Starlink and electric cars, in English and in Dutch. A paid placement is labeled, "
+            "so readers can see it is paid.</p>"
+            "<h2>Weekly Briefing sponsor slot</h2>"
+            "<p>One featured mention in the weekly briefing: a short description and a link, in the "
+            "newsletter and in the edition on the site.</p>"
+            "<ul><li>The brand name</li><li>A short description</li><li>A link to your page</li></ul>"
+            f'<p>A published edition shows the format: <a href="{example}">Weekly briefing 1</a>.</p>'
+            "<h2>Buying guide / site placement</h2>"
+            "<p>A featured placement alongside the buying guides, where readers compare Tesla accessories "
+            "and Starlink gear.</p>"
+            f'<p>The guides are on <a href="{guides}">buying guides</a>.</p>'
+            "<h2>Introductory packages</h2>"
+            "<p>Opening rates for EV charging, Tesla accessory and Starlink brands. Each package lists what is included.</p>"
+            '<div class="offers">'
+            + _offer("Single briefing slot", "€490", [
+                "One issue of the weekly briefing",
+                "A featured mention with a short description and a link in the newsletter",
+                "The same mention in the web edition",
+                "Labeled as a paid placement",
+            ])
+            + _offer("4-week briefing bundle", "€1,590", [
+                "Four consecutive issues",
+                "Each week, a featured mention with a short description and a link, in the newsletter and on the site",
+                "The wording can change from week to week",
+                "Labeled as a paid placement",
+            ])
+            + _offer("Buying-guide placement", "€790", [
+                "Four weeks beside the Tesla and Starlink buying guides",
+                "A short description and a link",
+                "Labeled as a paid placement",
+            ])
+            + "</div>"
+            "<h2>Start a conversation</h2>"
+            "<p>Say which package you want and what you would like to show. The form below is the same one as on the contact page.</p>"
+        )
     else:
         title = "Adverteren"
-        desc = "Hoe je TrendingTesla spreekt over een plaatsing."
+        desc = "Sponsor de weekbriefing of een koopgids voor Tesla en Starlink."
         html_body = (
-            f"<p>TrendingTesla is onafhankelijk. Een plaatsing, in de weekbriefing of bij een gids, "
-            f"krijgt een label zodat lezers zien dat die betaald is.</p>"
-            f'<p>Voor een gesprek gebruik je het <a href="{contact}">contactformulier</a>.</p>')
+            "<p>TrendingTesla publiceert dagelijks nieuws en koopgidsen voor lezers die Tesla, "
+            "SpaceX, Starlink en elektrisch rijden volgen, in het Engels en in het Nederlands. "
+            "Een betaalde plaatsing krijgt een label, zodat lezers zien dat die betaald is.</p>"
+            "<h2>Sponsor van de weekbriefing</h2>"
+            "<p>Eén vermelding in de weekbriefing: een korte tekst en een link, in de nieuwsbrief "
+            "en in de editie op de site.</p>"
+            "<ul><li>De naam van het merk</li><li>Een korte beschrijving</li><li>Een link naar je pagina</li></ul>"
+            f'<p>Een gepubliceerde editie laat het format zien: <a href="{example}">Weekbriefing 1</a>.</p>'
+            "<h2>Koopgids of plaatsing op de site</h2>"
+            "<p>Een plaatsing naast de koopgidsen, waar lezers Tesla-accessoires en Starlink vergelijken.</p>"
+            f'<p>De gidsen staan bij de <a href="{guides}">koopgidsen</a>.</p>'
+            "<h2>Introductiepakketten</h2>"
+            "<p>Starttarieven voor merken in laden, Tesla-accessoires en Starlink. Bij elk pakket staat wat je krijgt.</p>"
+            '<div class="offers">'
+            + _offer("Eén weekbriefing", "€490", [
+                "Eén editie van de weekbriefing",
+                "Een vermelding met korte tekst en link in de nieuwsbrief",
+                "Dezelfde vermelding in de editie op de site",
+                "Gelabeld als betaalde plaatsing",
+            ])
+            + _offer("Bundel van 4 weken", "€1.590", [
+                "Vier opeenvolgende edities",
+                "Elke week een vermelding met korte tekst en link, in de nieuwsbrief en op de site",
+                "De tekst mag per week wijzigen",
+                "Gelabeld als betaalde plaatsing",
+            ])
+            + _offer("Plaatsing bij de koopgidsen", "€790", [
+                "Vier weken naast de koopgidsen voor Tesla en Starlink",
+                "Een korte tekst en een link",
+                "Gelabeld als betaalde plaatsing",
+            ])
+            + "</div>"
+            "<h2>Kennismaken</h2>"
+            "<p>Schrijf welk pakket je wilt en wat je wilt laten zien. Het formulier hieronder is hetzelfde als op de contactpagina.</p>"
+        )
     return (
-        f'<article class="narrow"><h1>{esc(title)}</h1><div class="prose">{html_body}</div></article>'), title, desc
+        f'<article class="narrow"><h1>{esc(title)}</h1><div class="prose">{html_body}'
+        f'{contact_form(lang)}</div></article>'), title, desc
 
 
 def disclosure_body(lang):
@@ -8472,21 +8613,21 @@ def disclosure_body(lang):
         title = "Affiliate disclosure"
         desc = "When TrendingTesla may earn a commission from a link."
         html_body = (
-            "<p>Some pages link to Amazon.nl and, where we have one, to AliExpress. If you buy through one of "
-            "those links, TrendingTesla may earn a commission. You do not pay extra. The link is marked as sponsored.</p>"
-            "<p>A commission never changes what we write. We do not publish a page in order to sell a product. "
-            "A product box is optional. The Amazon button names a product whose Amazon.nl page we checked. "
-            "The AliExpress button is a second place to buy a similar item, and the fit line says when that item covers different years.</p>"
+            "<p>Some pages link to products on Amazon.nl. If you buy through one of those links, "
+            "TrendingTesla may earn a commission. You pay the same price as if you opened Amazon yourself. "
+            "The link is marked as sponsored.</p>"
+            "<p>The button reads “Check price on Amazon.nl” and opens the product page we looked at. "
+            "Prices change, so that page shows the current price.</p>"
             f'<p>Questions go through the <a href="{contact}">contact form</a>.</p>')
     else:
         title = "Affiliate-melding"
         desc = "Wanneer TrendingTesla een commissie kan ontvangen via een link."
         html_body = (
-            "<p>Sommige pagina's linken naar Amazon.nl en, waar we die hebben, naar AliExpress. Koop je via zo'n "
-            "link, dan kan TrendingTesla een commissie ontvangen. Jij betaalt niets extra. De link is gemarkeerd als gesponsord.</p>"
-            "<p>Een commissie verandert nooit wat we schrijven. We publiceren geen pagina om een product te verkopen. "
-            "Een productvak is optioneel. De Amazon-knop noemt een product waarvan we de Amazon.nl-pagina hebben nagekeken. "
-            "De AliExpress-knop is een tweede plek om een vergelijkbaar artikel te kopen, en de pasregel zegt het wanneer dat artikel andere jaren dekt.</p>"
+            "<p>Sommige pagina's linken naar producten op Amazon.nl. Koop je via zo'n link, dan kan "
+            "TrendingTesla een commissie ontvangen. Je betaalt dezelfde prijs als wanneer je zelf naar "
+            "Amazon gaat. De link is gemarkeerd als gesponsord.</p>"
+            "<p>De knop zegt „Bekijk prijs op Amazon.nl” en opent de productpagina die we hebben bekeken. "
+            "Prijzen veranderen, dus daar staat de actuele prijs.</p>"
             f'<p>Vragen gaan via het <a href="{contact}">contactformulier</a>.</p>')
     return (
         f'<article class="narrow"><h1>{esc(title)}</h1><div class="prose">{html_body}</div></article>'), title, desc
@@ -8718,7 +8859,7 @@ def build():
                 ld["video"] = {k: x for k, x in ld["video"].items() if x}
             nav, crumb_ld = article_crumbs(a, lang)
             body = shell(nav + pv_article("b", a, arts, lang, live=True),
-                          page_side(arts, lang, "article", a, tail=ml_bar(lang))) + nl_sticky(lang)
+                          page_side(arts, lang, "article", a)) + nl_sticky(lang)
             head = ld_script(ld) + ld_script(crumb_ld)
             write(url(lang, a["slug"] + "/"),
                   page(lang, a["slug"] + "/", t["title"], t["description"], body, "article", head,

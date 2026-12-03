@@ -1,0 +1,80 @@
+{
+  "slug": "tesla-robotaxi-area-in-austin-grows-56-percent",
+  "date": "2026-12-03",
+  "time": "20:01",
+  "category": "robotaxi",
+  "models": ["model-y"],
+  "layer": "tesla",
+  "topic": "robotaxi",
+  "card": {
+    "en": "Tesla Robotaxi area in Austin grows 56 percent",
+    "nl": "Tesla Robotaxi-gebied in Austin groeit 56 procent"
+  },
+  "image": "lib/robotaxi-fleet-dawn.jpg",
+  "image_lock": true,
+  "images": [
+    "lib/robotaxi-fleet-dawn.jpg",
+    "lib/robotaxi-night-curb.jpg",
+    "lib/robotaxi-app-pickup.jpg",
+    "topics/robotaxi-my-2.jpg",
+    "topics/robotaxi-my-1.jpg",
+    "lib/robotaxi-rear-passenger.jpg"
+  ],
+  "sources": [
+    {
+      "title": "Robotaxi Tracker — Tesla Robotaxi expands in Austin to Round Rock, Cedar Park, Leander and Pflugerville",
+      "url": "https://robotaxitracker.com/news/tesla-robotaxi-expands-austin-round-rock-cedar-park"
+    },
+    {
+      "title": "Not a Tesla App — Tesla expands the Austin Robotaxi service area by more than 50 percent",
+      "url": "https://www.notateslaapp.com/news/5120/tesla-expands-austin-robotaxi-service-area-by-more-than-50"
+    },
+    {
+      "title": "KVUE — Tesla robotaxis expanding into Austin suburbs",
+      "url": "https://www.kvue.com/article/money/cars/tesla-robotaxis-expanding-austin-suburbs/269-223ea020-cbae-4ea2-9326-db0d07435b6d"
+    },
+    {
+      "title": "EVX News — Tesla Robotaxi passes 10 million autonomous miles",
+      "url": "https://evxnews.com/tesla-robotaxi-10-million-autonomous-miles/"
+    },
+    {
+      "title": "Tesla North — Tesla Robotaxi passes 10 million autonomous miles, 2 December 2026",
+      "url": "https://teslanorth.com/2026/12/02/tesla-robotaxi-10-million-autonomous-miles/"
+    }
+  ],
+  "label": {
+    "style": "a",
+    "en": {"sub": "AUSTIN", "text": "+56%"},
+    "nl": {"sub": "AUSTIN", "text": "+56%"}
+  },
+  "gen_image": {
+    "prompt": "Editorial illustration of one black Model Y robotaxi with a full-width front light bar, driving on the right side of a wide suburban road in clear daylight, left-hand drive, no driver visible, no people, no logos, no readable text, no licence plate, no map, calm open space in the lower-left third. An illustration of the car on a road, not a photograph of a service map and not a photograph of any post.",
+    "subject": "a black Model Y robotaxi with a full-width front light bar",
+    "refs": [
+      {"src": "lib/robotaxi-night-curb.jpg"}
+    ],
+    "profile": "editorial",
+    "category": "A",
+    "describe": "Illustration of one black Model Y robotaxi on a suburban road. Not a photograph of the Austin service map from 2 December 2026 and not a photograph of any person.",
+    "extra": [
+      {
+        "prompt": "Closer front three-quarter of the same black Model Y robotaxi with the full-width light bar, in the right-hand lane of a suburban road, daylight, left-hand drive, no people, no logos, no readable text, no licence plate, calm space in the lower-left third",
+        "describe": "Closer illustration of the same black Model Y robotaxi in the right lane"
+      },
+      {
+        "prompt": "The same black Model Y robotaxi stopped at a kerb on the right side of an empty suburban road, light bar visible, daylight, no people, no logos, no readable text, no licence plate, calm space in the lower-left third",
+        "describe": "Illustration of the same black Model Y robotaxi stopped at a suburban kerb"
+      }
+    ]
+  },
+  "en": {
+    "title": "Tesla Robotaxi area in Austin grows 56 percent",
+    "description": "On 2 December 2026 Tesla's Austin Robotaxi area grew by about 56 percent, from about 443 square miles to about 690. The same day the Robotaxi account posted that the fleet had passed 10 million autonomous miles.",
+    "body": "<p>Tesla's Austin Robotaxi area grew by about 56 percent on 2 December 2026. The zone went from about 443 square miles to about 690, a gain of about 247 square miles. The same day, the official Robotaxi account posted that the fleet had passed 10 million autonomous miles, and the live counter showed about 10.17 million. Tesla published the new map of the zone. The square miles are a measurement of that map, and the mile total is an estimate of the fleet's pace.</p>\n<h2>How large is the measured Austin zone?</h2>\n<p><strong>About 690 square miles, about 247 more than the 443 it replaced, a rise of about 56 percent.</strong> Robotaxi Tracker measured the new geofence and reported those three figures. Not a Tesla App and KVUE reported the same step, from about 443 square miles to about 690. The official Robotaxi account, @robotaxi, posted the map on 2 December 2026. KVUE and Robotaxi Tracker both identify that post as the new picture of the zone. Tesla itself did not state the square-mile figure. The map is Tesla's. The 443, the 690 and the 247 are Robotaxi Tracker's reading of the line on it. Inside that line the cars pick people up and drop them off, so a larger zone is more ground where a ride can start and end. Almost all of the added ground lies to one side of the old zone.</p>\n<h2>So which places did the map add?</h2>\n<p><strong>Round Rock, Cedar Park, Leander and Pflugerville, and almost all of the new area lies to the north.</strong> KVUE, Robotaxi Tracker and Not a Tesla App each describe that northern stretch and name those four places. The new zone includes them. The post showed the line, and the square miles are the measurement of that line. The area this picture replaced had already been measured earlier in the year.</p>\n<h2>What did the Austin area cover before this map?</h2>\n<p><strong>About 443 square miles after a November expansion, and about 272 square miles earlier in 2026.</strong> Not a Tesla App and Robotaxi Tracker both give those two earlier sizes. The November area, about 443 square miles, is the one the map of 2 December replaced. Earlier in 2026 the measured zone stood at about 272 square miles. The December step is the move from that November size to about 690. The service under these maps started before either expansion. Austin service began in June 2025, and it was supervised. Unsupervised rides began in January 2026. KVUE and Not a Tesla App both report that sequence. June 2025 is when the Austin service opened, with supervision. January 2026 is when rides without that supervision began. The map of 2 December widens a service that has already operated in both of those forms. On that same day the Robotaxi account also posted a mileage, and the safety report does not reach it.</p>\n<h2>What did the mile counter show that day?</h2>\n<p><strong>The account posted \"Over 10 million autonomous miles\", and the live counter showed about 10.17 million.</strong> Tesla describes the counter as an estimate based on the fleet's pace. EVX News, Tesla North and Not a Tesla App each report the post, the live figure and that description. The detailed Robotaxi safety report covers about 3.1 million miles through 18 October 2026. Tesla North and EVX News both report that mileage and that cutoff. The report stops on 18 October, and the counter reading is from 2 December. Waymo also operates in Austin, and the two services use different sensors.</p>\n<h2>So how do the Austin robotaxis see the road?</h2>\n<p><strong>Tesla's Model Y robotaxis use cameras only, and Waymo, which also operates in Austin, uses lidar and radar as well.</strong> KVUE and Robotaxi Tracker both report that split. The cars on Tesla's Austin service are Model Y robotaxis. What 2 December puts on the record is a measured area of about 690 square miles, up about 56 percent from about 443, and an estimated counter of about 10.17 million autonomous miles. The safety report is still the count through 18 October 2026, at about 3.1 million miles. The Dallas area is covered in <a href=\"/tesla-nearly-doubles-its-dallas-robotaxi-area/\">Tesla nearly doubles its Dallas Robotaxi area</a>. The Miami Cybercab is covered in <a href=\"/tesla-sets-december-10-for-cybercab-in-miami/\">Tesla sets December 10 for Cybercab in Miami</a>.</p>"
+  },
+  "nl": {
+    "title": "Tesla Robotaxi-gebied in Austin groeit 56 procent",
+    "description": "Op 2 december 2026 groeide het Robotaxi-gebied van Tesla in Austin met ongeveer 56 procent, van ongeveer 443 naar ongeveer 690 vierkante mijl. Dezelfde dag meldde het Robotaxi-account dat de vloot voorbij 10 miljoen autonome mijlen was.",
+    "body": "<p>Op 2 december 2026 groeide het Robotaxi-gebied van Tesla in Austin in één stap met ongeveer 56 procent, van ongeveer 443 naar ongeveer 690 vierkante mijl. Dat is ongeveer 247 vierkante mijl extra. Dezelfde dag meldde het officiële Robotaxi-account hoe ver de vloot had gereden: voorbij 10 miljoen autonome mijlen, met de teller op ongeveer 10,17 miljoen. De nieuwe kaart is van Tesla. De oppervlakte is van die kaart afgelezen, en het mijlental is een schatting van het tempo waarmee de vloot rijdt.</p>\n<h2>Hoe groot is de gemeten zone in Austin?</h2>\n<p><strong>Ongeveer 690 vierkante mijl, ongeveer 247 meer dan de 443 van de vorige kaart, een groei van ongeveer 56 procent.</strong> Die drie getallen komen uit een meting van Robotaxi Tracker. Not a Tesla App en KVUE schreven dezelfde sprong op, van ongeveer 443 naar ongeveer 690 vierkante mijl. Het bericht met de kaart kwam op 2 december 2026 van het officiële account @robotaxi. KVUE en Robotaxi Tracker wijzen allebei naar dat bericht als de nieuwe tekening van de zone. Een getal in vierkante mijlen heeft Tesla er zelf niet bij gezet. De kaart is van Tesla. Robotaxi Tracker las de 443, de 690 en de 247 van die lijn af. Binnen die lijn halen de auto's mensen op en zetten ze af, dus een grotere zone is meer grond waar een rit kan beginnen en eindigen. Bijna alle extra grond ligt aan één kant van de oude zone.</p>\n<h2>Dus welke plaatsen kwamen erbij?</h2>\n<p><strong>Round Rock, Cedar Park, Leander en Pflugerville, en bijna al het nieuwe gebied ligt in het noorden.</strong> KVUE, Robotaxi Tracker en Not a Tesla App beschrijven die noordelijke kant en noemen die vier plaatsen. De nieuwe zone neemt ze op. Het bericht toonde de lijn, en de vierkante mijlen zijn de meting van die lijn. Het gebied dat deze tekening verving, was eerder in het jaar al gemeten.</p>\n<h2>Hoe groot was het gebied vóór deze kaart?</h2>\n<p><strong>Ongeveer 443 vierkante mijl na een uitbreiding in november, en ongeveer 272 vierkante mijl eerder in 2026.</strong> Not a Tesla App en Robotaxi Tracker geven allebei die twee eerdere maten. De novemberkaart, ongeveer 443 vierkante mijl, is de kaart die op 2 december werd vervangen. Eerder in 2026 stond de gemeten zone op ongeveer 272 vierkante mijl. In december ging het van die novembermaat naar ongeveer 690. De dienst zelf is ouder dan beide uitbreidingen. In Austin begon ze in juni 2025, onder toezicht. Vanaf januari 2026 reden er ritten zonder toezicht. KVUE en Not a Tesla App melden die volgorde allebei. Juni 2025 is de opening, met toezicht op de rit. Januari 2026 is het begin van ritten zonder dat toezicht. De kaart van 2 december vergroot een dienst waarin al ritten onder toezicht en ritten zonder toezicht reden. Op diezelfde dag plaatste het Robotaxi-account ook een mijlental, en het veiligheidsrapport reikt daar niet toe.</p>\n<h2>Wat toonde de mijlenteller die dag?</h2>\n<p><strong>Het account plaatste „Over 10 million autonomous miles”, en de teller stond op ongeveer 10,17 miljoen.</strong> Tesla beschrijft de teller als een schatting op basis van het tempo van de vloot. EVX News, Tesla North en Not a Tesla App melden het bericht, de stand en die omschrijving alle drie. Het uitgebreide Robotaxi-veiligheidsrapport dekt ongeveer 3,1 miljoen mijl, tot en met 18 oktober 2026. Tesla North en EVX News noemen allebei die afstand en die einddatum. Het rapport stopt op 18 oktober, en de teller is afgelezen op 2 december. Waymo rijdt ook in Austin, en de twee diensten gebruiken andere sensoren.</p>\n<h2>Dus hoe zien de robotaxi's in Austin de weg?</h2>\n<p><strong>De Model Y-robotaxi's van Tesla gebruiken alleen camera's, en Waymo, dat ook in Austin rijdt, gebruikt daarbij lidar en radar.</strong> KVUE en Robotaxi Tracker melden dat verschil allebei. De auto's van de dienst van Tesla in Austin zijn Model Y's. Wat 2 december vastlegt, is een gemeten gebied van ongeveer 690 vierkante mijl, ongeveer 56 procent meer dan ongeveer 443, en een geschatte teller van ongeveer 10,17 miljoen autonome mijlen. Het veiligheidsrapport blijft de telling tot en met 18 oktober 2026, op ongeveer 3,1 miljoen mijl. De zone in Dallas is eerder beschreven in <a href=\"/nl/tesla-nearly-doubles-its-dallas-robotaxi-area/\">Tesla verdubbelt bijna de Robotaxi-zone in Dallas</a>. De Cybercab in Miami is eerder beschreven in <a href=\"/nl/tesla-sets-december-10-for-cybercab-in-miami/\">Tesla kiest 10 december voor Cybercab in Miami</a>.</p>"
+  }
+}

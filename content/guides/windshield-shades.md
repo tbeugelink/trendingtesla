@@ -14,8 +14,8 @@ name_nl: ZATOOTO-scherm voor Model 3 en Y
 pros_en: Covers the windshield of a Model 3 or Model Y | Two layers of 210D nylon with a heat-reflective coating | Cuts the heat coming through the glass | Hooks behind the rear-view mirror, then the visors hold it | Folds into the storage bag that comes with it | Cut at 52 by 92 cm for that glass
 pros_nl: Dekt de voorruit van een Model 3 of Model Y | Twee lagen 210D-nylon met een warmtereflecterende coating | Houdt de warmte tegen die door het glas komt | Haak hem achter de binnenspiegel en klap de zonnekleppen erover | Vouwt op in de bijgeleverde opbergtas | Gesneden op 52 bij 92 cm voor dat glas
 url: https://www.amazon.nl/dp/B0CSP8BL53
-button_en: Check out Amazon
-button_nl: Bekijk op Amazon
+button_en: Check price on Amazon.nl
+button_nl: Bekijk prijs op Amazon.nl
 :::
 
 :::product
@@ -24,8 +24,8 @@ name_nl: LANTU-scherm voor de Model Y
 pros_en: Made for the Model Y windshield from 2021 through 2026 | Unfolds and tucks behind the sun visor, no tools | Nylon cloth on a reinforced steel frame | The ring is covered in solid aluminium | Blocks direct sun and cuts UV into the cabin | Folds small enough for a door pocket or under a seat
 pros_nl: Gemaakt voor de voorruit van de Model Y van 2021 tot en met 2026 | Uitklappen en achter de zonneklep klemmen, zonder gereedschap | Nylon op een versterkt stalen frame | De ring is bekleed met massief aluminium | Houdt directe zon tegen en beperkt uv in het interieur | Vouwt klein genoeg voor het deurvak of onder een stoel
 url: https://www.amazon.nl/dp/B0H6MBKQQK
-button_en: Check out Amazon
-button_nl: Bekijk op Amazon
+button_en: Check price on Amazon.nl
+button_nl: Bekijk prijs op Amazon.nl
 :::
 
 :::product
@@ -34,6 +34,6 @@ name_nl: Spigen-scherm voor de Model S
 pros_en: Fits the windshield of a Model S | Three coated layers against UV | Folds and unfolds for a quick fit | An integrated closure holds it on the glass | Packs into a portable storage bag | Keeps the dash out of direct sun while the car is parked
 pros_nl: Past op de voorruit van een Model S | Drie gecoate lagen tegen uv | Vouwt open en dicht voor een snelle plaatsing | Een ingebouwde sluiting houdt hem op het glas | Gaat in een draagbare opbergtas | Houdt het dashboard uit de directe zon als de auto stilstaat
 url: https://www.amazon.nl/dp/B0F1DVKFLH
-button_en: Check out Amazon
-button_nl: Bekijk op Amazon
+button_en: Check price on Amazon.nl
+button_nl: Bekijk prijs op Amazon.nl
 :::

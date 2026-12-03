@@ -1,0 +1,78 @@
+{
+  "slug": "tesla-drops-its-ai45-chip-for-cars",
+  "date": "2026-12-03",
+  "time": "14:03",
+  "category": "news",
+  "also": ["fsd", "optimus"],
+  "layer": "tesla",
+  "topic": "chips",
+  "card": {
+    "en": "Tesla drops its AI4.5 chip for cars",
+    "nl": "Tesla schrapt zijn AI4.5-chip voor auto's"
+  },
+  "image": "lib/fsd-screen-city.jpg",
+  "image_lock": true,
+  "images": [
+    "lib/fsd-screen-city.jpg",
+    "topics/ai-chip.jpg",
+    "lib/optimus-walking.jpg",
+    "lib/ai-datacenter.jpg",
+    "topics/chip-fab.jpg",
+    "lib/modely-front.jpg"
+  ],
+  "sources": [
+    {
+      "title": "Reuters via Investing.com — Tesla scraps AI4.5 chip over memory bandwidth issues, The Information reports",
+      "url": "https://www.investing.com/news/stock-market-news/tesla-scraps-ai45-chip-over-memory-bandwidth-issues-the-information-reports-5062978"
+    },
+    {
+      "title": "Benzinga — Tesla scraps its AI4.5 chip over memory issues and eyes AI5 and AI6 for cars",
+      "url": "https://www.benzinga.com/markets/tech/26/12/63818684/elon-musk-tesla-scraps-ai4-5-chip-over-memory-issues-eyes-ai5-ai6-for-cars"
+    },
+    {
+      "title": "TrendForce — Tesla Reportedly Scraps AI4.5 Over Memory Bottlenecks, Eyes Intel Foundry Backup Amid Terafab Delays",
+      "url": "https://www.trendforce.com/news/2026/12/03/news-tesla-reportedly-scraps-ai4-5-over-memory-bottlenecks-eyes-intel-foundry-backup-amid-terafab-delays/"
+    }
+  ],
+  "label": {
+    "style": "a",
+    "en": {
+      "sub": "AI4.5",
+      "text": "DROPPED"
+    },
+    "nl": {
+      "sub": "AI4.5",
+      "text": "GESCHRAPT"
+    }
+  },
+  "gen_image": {
+    "prompt": "Technical illustration of one large AI processor with a reflective die on a dark circuit board, the same chip as the reference, seen from slightly above so the die fills the centre, cool rim light and a warm reflection on the die, no second chip, no wafer, no car, no people, no logos, no readable marks, calm dark space in the lower-left third. An illustration of a processor, not a photograph of a cancellation and not a photograph of any person.",
+    "subject": "a large AI processor with a reflective die on a circuit board",
+    "refs": [
+      {"src": "lib/ai-chip-closeup.jpg"}
+    ],
+    "profile": "technical",
+    "category": "A",
+    "describe": "Illustration of one AI processor on a board. Not a photograph of a chip cancellation and not a photograph of any person.",
+    "extra": [
+      {
+        "prompt": "The same large AI processor with a reflective die, standing in an open dark tray, one chip large in the centre, no second chip, no people, no logos, no readable text, calm dark space in the lower left",
+        "describe": "The same processor standing in an open dark tray"
+      },
+      {
+        "prompt": "The same large AI processor with a reflective die, seen from a low side angle on a dark bench, one chip large in the centre, no people, no logos, no readable text, calm dark space in the lower left",
+        "describe": "The same processor from a low side angle on a dark bench"
+      }
+    ]
+  },
+  "en": {
+    "title": "Tesla drops its AI4.5 chip for cars",
+    "description": "The Information reported on 2 December 2026 that Tesla has scrapped its planned AI4.5 chip for vehicles after memory-bandwidth problems during development. Tesla is considering AI5 and AI6 for cars and has not decided which chip it will use.",
+    "body": "<p>Tesla has scrapped its planned AI4.5 chip for cars. The Information reported that on Wednesday 2 December 2026, citing people familiar with the matter. Reuters, Benzinga and TrendForce all carried the account. The reason they give is memory-bandwidth trouble while the chip was still in development. That account is what Reuters, Benzinga and TrendForce are carrying, and it turns on how fast the chip could move data.</p>\n<h2>What did The Information report?</h2>\n<p><strong>Tesla has scrapped the planned AI4.5 chip for vehicles after memory-bandwidth problems during development.</strong> The Information's account is dated Wednesday 2 December 2026, and it cites people familiar with the matter. Reuters carried that account. Benzinga and TrendForce reported the same decision. All three describe a planned vehicle chip that hit memory-bandwidth problems during development, because the chip could not move data fast enough. Memory bandwidth is that speed. A shortfall there showed up in the chip while it was still being developed. The report names the person who then abandoned it.</p>\n<h2>So why did Musk abandon it?</h2>\n<p><strong>Musk decided to abandon the chip after problems with its ability to move data fast enough.</strong> Reuters, Benzinga and TrendForce each attribute the decision to him. The failure in their account is specific. The chip could not move data fast enough, and that is why he dropped it. The part they describe was still planned, and it was stopped in development. He had already reduced the memory on this same chip. That earlier cut, from November, is still part of the record, and it did not leave AI4.5 on the vehicle plan.</p>\n<h2>What did he say about memory in November?</h2>\n<p><strong>In November 2026 he said Tesla had \"reduced AI4.5 from 32GB to 24GB\", citing memory costs and bandwidth constraints.</strong> Reuters, Benzinga and TrendForce all report that sentence. The memory on the planned chip went from 32GB to 24GB. The reasons he gave were the cost of memory and the limits on bandwidth. Memory prices have risen as demand from AI data centers strains supply. The November cut was his answer to that cost and to the bandwidth limit. Cutting the memory did not remove the bandwidth problem. The December report says that problem is what ended AI4.5, so the smaller memory did not keep the chip on the vehicle plan.</p>\n<h2>So which chips is Tesla considering instead?</h2>\n<p><strong>AI5 and AI6, adapted for vehicles, and simpler versions that use less power.</strong> Those next-generation chips were primarily meant for Optimus robots and for data centers. Tesla is now considering adapting them for cars. It is also considering simpler, lower-power versions, because the existing designs could reduce vehicle range. Reuters, Benzinga and TrendForce all describe both ideas. The existing designs could reduce vehicle range, which is why the simpler, lower-power versions sit beside an adaptation of AI5 and AI6. Both paths are still a consideration. Tesla has not picked one.</p>\n<h2>Has Tesla picked the chip for its cars?</h2>\n<p><strong>No. Tesla has not decided which chip it will use in vehicles, or what changes are needed.</strong> Reuters and Benzinga both report that the choice is open. Tesla did not immediately respond to requests for comment. AI4.5 is off the plan, and nothing has been named to take its place. Adapting AI5 or AI6, or moving to a simpler lower-power version, is a change Tesla has not decided on. The car program has a cancelled chip and a successor that has not been chosen. The chip venture that is supposed to reach volume later is still on a date Musk has already stated.</p>\n<h2>When does Musk say Terafab reaches volume?</h2>\n<p><strong>He says the third quarter of 2028.</strong> In October 2026 Musk said Terafab, the chip venture of SpaceX and Tesla, aims for volume production by the third quarter of 2028. Reuters reports that aim. TrendForce writes about delays at Terafab. TrendForce, reporting The Information, also says Tesla held talks with Intel about producing chips at Intel's foundry if Terafab falls behind. Those talks are a separate story: <a href=\"/tesla-talks-with-intel-about-a-terafab-backup/\">Tesla talks with Intel about a Terafab backup</a>. What Musk says will happen is a target. Volume in the third quarter of 2028 is not a chip that has already been made, and the Intel conversations are not a choice of vehicle chip. Until Tesla decides which chip the cars will use, and what has to change for that chip to fit, AI4.5 stays a scrapped plan and AI5 and AI6 stay under consideration.</p>"
+  },
+  "nl": {
+    "title": "Tesla schrapt zijn AI4.5-chip voor auto's",
+    "description": "The Information meldde op 2 december 2026 dat Tesla de geplande AI4.5-chip voor auto's heeft geschrapt na problemen met de geheugenbandbreedte tijdens de ontwikkeling. Tesla bekijkt AI5 en AI6 voor auto's en heeft nog niet besloten welke chip het gebruikt.",
+    "body": "<p>Tesla heeft de AI4.5-chip die voor auto's gepland stond van de planning gehaald. The Information meldde dat op woensdag 2 december 2026, volgens mensen die van de zaak op de hoogte zijn. Reuters, Benzinga en TrendForce namen dat verslag over. De oorzaak die zij noemen: tijdens de ontwikkeling schoot de geheugenbandbreedte tekort. Dat verslag is wat Reuters, Benzinga en TrendForce overnemen, en het draait om hoe snel de chip data kon verplaatsen.</p>\n<h2>Wat meldde The Information?</h2>\n<p><strong>Tesla heeft de geplande AI4.5-chip voor auto's geschrapt, na problemen met de geheugenbandbreedte tijdens de ontwikkeling.</strong> Het verslag van The Information is van woensdag 2 december 2026 en steunt op mensen die van de zaak op de hoogte zijn. Reuters bracht het over. Benzinga en TrendForce meldden hetzelfde besluit. Alle drie beschrijven een geplande chip voor auto's die tijdens de ontwikkeling vastliep op de geheugenbandbreedte, omdat de chip data niet snel genoeg kon verplaatsen. Geheugenbandbreedte is die snelheid. Dat tekort dook op terwijl de chip nog in ontwikkeling was. Het verslag noemt ook wie de chip daarna liet vallen.</p>\n<h2>Dus waarom liet Musk de chip vallen?</h2>\n<p><strong>Musk besloot de chip te laten vallen omdat die data niet snel genoeg kon verplaatsen.</strong> Reuters, Benzinga en TrendForce schrijven dat besluit alle drie aan hem toe. In hun verslag is de reden concreet. De chip kon data niet snel genoeg verplaatsen, en daarom stopte hij ermee. Het onderdeel dat zij beschrijven was nog gepland, en de ontwikkeling is stopgezet. Eerder had hij het geheugen van diezelfde chip al verkleind. Die ingreep uit november staat nog in de verslagen, en AI4.5 bleef er niet door op de planning voor auto's staan.</p>\n<h2>Wat zei hij in november over het geheugen?</h2>\n<p><strong>In november 2026 zei hij dat Tesla „AI4.5 had teruggebracht van 32 GB naar 24 GB”, en hij wees op de kosten van geheugen en de krappe bandbreedte.</strong> Reuters, Benzinga en TrendForce melden die zin alle drie. Het geheugen van de geplande chip ging van 32 GB naar 24 GB. De redenen die hij noemde waren de prijs van geheugen en de grenzen aan de bandbreedte. De geheugenprijzen zijn gestegen doordat de vraag van AI-datacenters het aanbod onder druk zet. De verlaging in november was zijn antwoord op die prijs en op de grens aan de bandbreedte. Minder geheugen nam het bandbreedteprobleem niet weg. Het decemberverslag zegt dat dit probleem AI4.5 heeft beëindigd, dus het kleinere geheugen hield de chip niet op de planning voor auto's.</p>\n<h2>Dus welke chips bekijkt Tesla nu voor de auto?</h2>\n<p><strong>AI5 en AI6, aangepast voor auto's, en eenvoudigere versies die minder vermogen vragen.</strong> Die volgende generatie was in de eerste plaats bedoeld voor Optimus-robots en voor datacenters. Tesla bekijkt nu of die chips ook in auto's kunnen. Het bedrijf bekijkt daarnaast eenvoudigere versies met een lager vermogen, omdat de bestaande ontwerpen de actieradius van een auto kunnen verkleinen. Reuters, Benzinga en TrendForce beschrijven beide sporen. De bestaande ontwerpen kunnen de actieradius verkleinen, en daarom staan de eenvoudigere versies met minder vermogen naast een aanpassing van AI5 en AI6. Beide sporen zijn nog een overweging. Tesla heeft er geen gekozen.</p>\n<h2>Heeft Tesla al een chip voor de auto's gekozen?</h2>\n<p><strong>Nee. Tesla heeft niet besloten welke chip in de auto's komt, en evenmin welke aanpassingen nodig zijn.</strong> Reuters en Benzinga melden allebei dat de keuze openstaat. Tesla reageerde niet meteen op verzoeken om commentaar. AI4.5 staat van de planning, en er is geen opvolger genoemd. AI5 of AI6 aanpassen, of kiezen voor een eenvoudigere versie met minder vermogen, is een wijziging waarover Tesla nog niet heeft besloten. Het autoprogramma heeft een geschrapte chip en een opvolger die nog niet is gekozen. Het chipproject dat later op volume moet komen, hangt nog aan een datum die Musk al heeft genoemd.</p>\n<h2>Wanneer zegt Musk dat Terafab in volume produceert?</h2>\n<p><strong>Hij zegt het derde kwartaal van 2028.</strong> In oktober 2026 zei Musk dat Terafab, het chipproject van SpaceX en Tesla, mikt op volumeproductie in het derde kwartaal van 2028. Reuters meldt dat doel. TrendForce schrijft over vertraging bij Terafab. TrendForce, op basis van The Information, meldt ook dat Tesla met Intel heeft gesproken over productie in de chipfabriek van Intel als Terafab achterloopt. Die gesprekken zijn een apart verhaal: <a href=\"/nl/tesla-talks-with-intel-about-a-terafab-backup/\">Tesla bespreekt met Intel een reserve voor Terafab</a>. Wat hij zegt dat er gaat gebeuren, is een doel. Volume in het derde kwartaal van 2028 is geen chip die al gemaakt is, en de gesprekken met Intel zijn geen keuze voor een autochip. Tot Tesla beslist welke chip de auto's krijgen, en wat er aan die chip moet veranderen om te passen, blijft AI4.5 een geschrapt plan en blijven AI5 en AI6 chips die voor de auto worden overwogen.</p>"
+  }
+}

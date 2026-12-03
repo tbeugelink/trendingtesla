@@ -422,5 +422,13 @@
   {
     "from": "/nl/gidsen/model-y-3-accessories/",
     "to": "/nl/gidsen/"
+  },
+  {
+    "from": "/review/juice-booster-2-travel-charger/",
+    "to": "/review/inateck-mobile-wallbox-travel-charger/"
+  },
+  {
+    "from": "/nl/review/juice-booster-2-travel-charger/",
+    "to": "/nl/review/inateck-mobile-wallbox-travel-charger/"
   }
 ]

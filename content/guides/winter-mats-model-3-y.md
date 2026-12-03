@@ -21,9 +21,9 @@ button_nl: Vergelijk op Amazon
 :::product
 name_en: 3W mats for Model 3 Highland
 name_nl: 3W-matten voor Model 3 Highland
-pros_en: Six floor mats for a Model 3 Highland of 2024 to 2025 | 3D-scanned to follow the floor corners | Thorex material that is non-toxic and has no smell | A double non-slip structure keeps the mats in place | Water-repellent surface against stains and dirt | Wipe them clean after a wet drive
-pros_nl: Zes vloermatten voor een Model 3 Highland van 2024 tot 2025 | 3D-gescand zodat ze de hoeken van de vloer volgen | Thorex-materiaal dat niet giftig is en niet ruikt | Een dubbele antislipstructuur houdt de matten op hun plek | Waterafstotend oppervlak tegen vlekken en vuil | Afnemen na een natte rit
-url: https://www.amazon.nl/dp/B0FJM6K3JP
+pros_en: Four mats for a Model 3 Highland of 2024 to 2025, floor and trunk | 3D-scanned so the set follows the floor | Thorex material that is non-toxic and has no smell | A double non-slip structure keeps the mats in place | Water-repellent surface against stains and dirt | Limited lifetime warranty from the maker
+pros_nl: Vier matten voor een Model 3 Highland van 2024 tot 2025, vloer en kofferbak | 3D-gescand zodat de set de vloer volgt | Thorex-materiaal dat niet giftig is en niet ruikt | Een dubbele antislipstructuur houdt de matten op hun plek | Waterafstotend oppervlak tegen vlekken en vuil | Beperkte levenslange garantie van de maker
+url: https://www.amazon.nl/dp/B0FN42ZK3Z
 button_en: Compare on Amazon
 button_nl: Vergelijk op Amazon
 :::

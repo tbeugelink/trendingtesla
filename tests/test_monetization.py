@@ -10,7 +10,10 @@ sys.path.insert(0, str(ROOT))
 import build  # noqa: E402
 
 PUBLIC = ROOT / "public"
-ML_ACTION = "https://assets.mailerlite.com/jsonp/2799453/forms/204278464923042953/subscribe"
+ML_ACTION = {
+    "en": "https://assets.mailerlite.com/jsonp/2799453/forms/204278464923042953/subscribe",
+    "nl": "https://assets.mailerlite.com/jsonp/2799453/forms/204278465066697878/subscribe",
+}
 HOME_REL = 'rel="sponsored noopener noreferrer"'
 
 
@@ -121,8 +124,9 @@ class AffiliateLogicTests(unittest.TestCase):
         for lang in ("en", "nl"):
             html = build.pv_article("b", article, arts, lang, live=True)
             side = build.rail_signup(lang)
-            self.assertIn(f'action="{ML_ACTION}"', html)
-            self.assertIn(f'action="{ML_ACTION}"', side)
+            self.assertIn(f'action="{ML_ACTION[lang]}"', html)
+            self.assertIn(f'action="{ML_ACTION[lang]}"', side)
+            self.assertNotIn(ML_ACTION["nl" if lang == "en" else "en"], html)
             self.assertIn('class="nlbar"', html)
             start = html.find("<article")
             end = html.find("</article>")
@@ -190,18 +194,19 @@ class GeneratedPageTests(unittest.TestCase):
         self.assertIn("weekbriefing", nl.lower())
 
     def test_article_pages_include_the_newsletter_cta(self):
-        for path in (
-            "tesla-warranty-explained-us-uk-europe-battery-basic-used/index.html",
-            "nl/how-tesla-software-updates-work-guide/index.html",
-            "starlink-brings-about-1000-satellites-down-on-purpose/index.html",
-        ):
+        pages = {
+            "tesla-warranty-explained-us-uk-europe-battery-basic-used/index.html": "en",
+            "nl/how-tesla-software-updates-work-guide/index.html": "nl",
+            "starlink-brings-about-1000-satellites-down-on-purpose/index.html": "en",
+        }
+        for path, lang in pages.items():
             html = _read(path)
             start = html.find("<article")
             end = html.find("</article>")
             body = html[start:end]
-            self.assertIn(f'action="{ML_ACTION}"', body, path)
+            self.assertIn(f'action="{ML_ACTION[lang]}"', body, path)
             self.assertIn('class="nlbar-form"', body, path)
-            self.assertIn(f'action="{ML_ACTION}"', html[html.find('class="nlside"'):], path)
+            self.assertIn(f'action="{ML_ACTION[lang]}"', html[html.find('class="nlside"'):], path)
 
 
 if __name__ == "__main__":

@@ -19,11 +19,11 @@ button_nl: Vergelijk op Amazon
 :::
 
 :::product
-name_en: Aicharynic holder for Model 3 and Y
-name_nl: Aicharynic-houder voor Model 3 en Y
-pros_en: Holds the key card of a Model 3 or Model Y | Cowhide leather sleeve with a zinc-alloy shell | Thin enough that the card still sits flat | The maker says the radio link to the car stays intact | Covers the front, back and edges against bends, dust and scratches | Scratch, shock and fingerprint resistance, and it is waterproof
-pros_nl: Houdt de keycard van een Model 3 of Model Y vast | Hoezen van rundleer met een schaal van zinklegering | Dun genoeg zodat de kaart plat blijft liggen | De maker zegt dat de radioverbinding met de auto intact blijft | Dekt voor-, achterkant en randen tegen buigen, stof en krassen | Kras-, schok- en vingerafdrukbestendig, en hij is waterdicht
-url: https://www.amazon.nl/dp/B0C6QLT3XP
+name_en: RYHX holder for Model S, 3, X and Y
+name_nl: RYHX-houder voor Model S, 3, X en Y
+pros_en: Silicone sleeve with a keyring for a Model S, 3, X or Y key card | Made for a Model 3 from 2017 to 2024 and a Model Y from 2020 to 2025 | A snap band keeps the card in the sleeve | The radio link to the car is meant to stay intact | Soft silicone against scratches and drops | The key card is not in the box
+pros_nl: Siliconen hoes met sleutelring voor een keycard van Model S, 3, X of Y | Gemaakt voor een Model 3 van 2017 tot 2024 en een Model Y van 2020 tot 2025 | Een klikband houdt de kaart in de hoes | De radioverbinding met de auto moet intact blijven | Zacht silicone tegen krassen en vallen | De keycard zit niet in de doos
+url: https://www.amazon.nl/dp/B0FWBHBRD4
 button_en: Compare on Amazon
 button_nl: Vergelijk op Amazon
 :::
@@ -41,10 +41,12 @@ button_nl: Vergelijk op Amazon
 :::compare
 caption_en: Which card
 caption_nl: Welke kaart
-columns_en: SkyArmor | Aicharynic one | Aicharynic two
-columns_nl: SkyArmor | Aicharynic één | Aicharynic twee
-row_en: 3 Y S and X | 3 and Y only | 3 and Y pack of two
-row_nl: 3 Y S en X | Alleen 3 en Y | 3 en Y verpakking van twee
-row_en: Card not included | Card not a new key | Silicone keychain
-row_nl: Kaart niet inbegrepen | Kaart is geen nieuwe sleutel | Siliconen sleutelhanger
+columns_en: SkyArmor | RYHX | Aicharynic two
+columns_nl: SkyArmor | RYHX | Aicharynic twee
+row_en: 3 Y S and X | S 3 X and Y | 3 and Y pack of two
+row_nl: 3 Y S en X | S 3 X en Y | 3 en Y verpakking van twee
+row_en: AirTag cutout | Silicone keyring | Silicone keychain
+row_nl: AirTag-uitsparing | Siliconen sleutelring | Siliconen sleutelhanger
+row_en: Card not included | Card not included | Card not included
+row_nl: Kaart niet inbegrepen | Kaart niet inbegrepen | Kaart niet inbegrepen
 :::

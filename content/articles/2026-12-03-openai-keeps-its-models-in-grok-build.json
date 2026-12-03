@@ -1,0 +1,86 @@
+{
+  "slug": "openai-keeps-its-models-in-grok-build",
+  "date": "2026-12-03",
+  "time": "09:00",
+  "category": "xai",
+  "also": [
+    "spacex"
+  ],
+  "layer": "spacexsi",
+  "topic": "ai",
+  "card": {
+    "en": "OpenAI keeps its models in Grok Build",
+    "nl": "OpenAI houdt zijn modellen in Grok Build"
+  },
+  "image": "topics/xai-dc-2.jpg",
+  "image_lock": true,
+  "images": [
+    "topics/xai-dc-2.jpg",
+    "topics/ai-agent-desk.jpg",
+    "topics/ai-agent-screen.jpg",
+    "topics/xai-gpu-rack.jpg",
+    "lib/ai-datacenter.jpg",
+    "topics/xai-dc-night.jpg"
+  ],
+  "sources": [
+    {
+      "title": "Reuters via Channel NewsAsia — OpenAI reverses plan to cut SpaceX-owned Grok Build access to its models",
+      "url": "https://www.channelnewsasia.com/business/openai-reverses-plan-cut-spacex-owned-grok-build-access-its-models-6600696"
+    },
+    {
+      "title": "TechCrunch — OpenAI reverses Cursor cutoff after new deal with SpaceX",
+      "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/"
+    },
+    {
+      "title": "Business Insider — OpenAI and SpaceX are friends again",
+      "url": "https://www.businessinsider.com/openai-spacex-grok-build-cursor-model-access-altman-musk-feud-2026-12"
+    },
+    {
+      "title": "Chosun Biz — OpenAI resumes partnership with SpaceX's Grok Build after 3 months",
+      "url": "https://biz.chosun.com/en/en-it/2026/12/03/X7YYWW3RSFAVZKJ7MW2NK2FPBM/"
+    }
+  ],
+  "label": {
+    "style": "a",
+    "en": {
+      "sub": "NEW DEAL",
+      "text": "MODELS STAY"
+    },
+    "nl": {
+      "sub": "NIEUWE DEAL",
+      "text": "MODELLEN BLIJVEN"
+    }
+  },
+  "gen_image": {
+    "prompt": "A technical illustration of a long aisle of dark server racks in a data hall, blue status lights and yellow and red cables overhead, the same kind of aisle as the reference, no readable text, no logos, no faces, no brand marks, the racks large and sharp in the horizontal centre, calm dark floor in the lower-left third. An illustration of a data hall, not a photograph of a contract signing and not a photograph of any person.",
+    "subject": "a long aisle of server racks in a data hall, the same kind of aisle as the reference",
+    "refs": [
+      {
+        "src": "lib/ai-datacenter.jpg"
+      }
+    ],
+    "profile": "technical",
+    "category": "A",
+    "describe": "A long aisle of server racks in a data hall, the same kind of aisle as the reference. An illustration of where models run, not a photograph of the OpenAI agreement and not a photograph of any person.",
+    "extra": [
+      {
+        "prompt": "A closer technical illustration of the same dark server racks, blue status lights, yellow and red cables, no readable text, no logos, no faces, calm darkness in the lower left",
+        "describe": "The same server racks, closer, in the data hall"
+      },
+      {
+        "prompt": "The same aisle of dark server racks seen from the far end, blue status lights, no readable text, no logos, no faces, calm floor in the lower left",
+        "describe": "The same server aisle from the far end"
+      }
+    ]
+  },
+  "en": {
+    "title": "OpenAI keeps its models in Grok Build",
+    "description": "On 2 December 2026 OpenAI announced a new agreement with SpaceX that keeps OpenAI's models available in Grok Build, formerly Cursor. OpenAI had planned to cut that access off on 12 November, and neither company disclosed the financial terms.",
+    "body": "<p>OpenAI has reversed its plan to cut off Grok Build. On Wednesday 2 December 2026 the company announced a new agreement with SpaceX that keeps OpenAI's models available in Grok Build, the coding product formerly called Cursor. The access OpenAI had planned to end stays in place. The announcement names the product. It does not, on its own, name which models a developer can select.</p>\n<h2>Which OpenAI models does Grok Build say are available?</h2>\n<p><strong>The GPT-6 family, including Astra and Sol 6.2.</strong> Grok Build said those OpenAI models are available on the platform. <a href=\"https://www.channelnewsasia.com/business/openai-reverses-plan-cut-spacex-owned-grok-build-access-its-models-6600696\" rel=\"nofollow noopener\">Reuters, via Channel NewsAsia</a>, and <a href=\"https://biz.chosun.com/en/en-it/2026/12/03/X7YYWW3RSFAVZKJ7MW2NK2FPBM/\" rel=\"nofollow noopener\">Chosun Biz</a> both report that statement. Grok Build also said: \"We are committed to supporting a variety of third-party models so you can choose what to use.\" The sentence is about a choice among models from other companies. OpenAI says the same agreement will also widen who can use Astra.</p>\n<h2>So who does OpenAI say will get Astra?</h2>\n<p><strong>More developers and more businesses.</strong> OpenAI says the deal will expand access to its Astra models to those two groups. Reuters via Channel NewsAsia reports that statement, and <a href=\"https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/\" rel=\"nofollow noopener\">TechCrunch</a> quotes it. That wider reach is what OpenAI says the agreement will do. Reuters and TechCrunch both place the statement with the agreement of 2 December.</p>\n<p>Wider access still has to sit inside the protections OpenAI says the agreement adds.</p>\n<h2>What protections does OpenAI describe?</h2>\n<p><strong>Stronger protections around how its models and their outputs can be used, alongside improvements and ongoing investments in its own safeguards.</strong> OpenAI said: \"The agreement puts stronger protections around how our models and their outputs can be used, alongside improvements and ongoing investments we've made to our own safeguards.\" TechCrunch and <a href=\"https://www.businessinsider.com/openai-spacex-grok-build-cursor-model-access-altman-musk-feud-2026-12\" rel=\"nofollow noopener\">Business Insider</a> quote that sentence. Reuters, via Channel NewsAsia, reports the same point: stronger protections on how the models and their outputs can be used, together with improvements to OpenAI's own safeguards.</p>\n<p>The sentence is OpenAI's account of the protections in the agreement. OpenAI also pointed to a training risk, and it did not say SpaceX had acted on it.</p>\n<h2>So what risk did OpenAI point to?</h2>\n<p><strong>Adversarial distillation: using a frontier model's output to train a competing model without the same safeguards.</strong> OpenAI linked to a post on that practice. Business Insider reports the link and that meaning. The company did not accuse SpaceX of doing it. Chosun Biz describes the risk of training a competitor as the concern OpenAI raised when it first moved to end the contract.</p>\n<p>That concern is the reason OpenAI gave in August 2026 for cutting the access off.</p>\n<h2>Why was the access going to end?</h2>\n<p><strong>After SpaceX bought Cursor, OpenAI said it could not be confident SpaceX would use the technology within OpenAI's terms of service.</strong> That was in August 2026. OpenAI said it would end the contract, and it proposed a cutoff on 12 November. Reuters via Channel NewsAsia, Business Insider and TechCrunch all report that decision and that date. TechCrunch and Chosun Biz report that SpaceX paid about $60 billion for Cursor.</p>\n<ul>\n<li><strong>August 2026:</strong> SpaceX buys Cursor for about $60 billion. OpenAI says it will end the contract, with 12 November as the proposed cutoff.</li>\n<li><strong>12 November 2026:</strong> OpenAI temporarily extends the access instead of cutting it off.</li>\n<li><strong>Monday 30 November 2026:</strong> Cursor is renamed Grok Build.</li>\n<li><strong>Wednesday 2 December 2026:</strong> a new agreement keeps OpenAI's models available in Grok Build.</li>\n</ul>\n<p>On 12 November OpenAI temporarily extended the access instead of cutting it off. The same three outlets report that extension. The product did not keep the Cursor name through to the new agreement. On Monday 30 November 2026 it was renamed Grok Build, as Business Insider reports and as <a href=\"/spacex-renames-cursor-to-grok-build/\">SpaceX renamed Cursor to Grok Build</a> on that day. The November cutoff was postponed, and then replaced. The companies have not said what the replacement cost.</p>\n<h2>What did the companies say the deal cost?</h2>\n<p><strong>They did not say. Neither company disclosed the financial terms.</strong> Reuters via Channel NewsAsia reports the missing terms. Business Insider's account outlines none either. Musk co-founded OpenAI and later sued it. A jury ruled against Musk in May 2026 because he filed too late. TechCrunch and Business Insider both report that ruling and that reason. The May ruling is the court result those two outlets describe. It is separate from the agreement of 2 December.</p>\n<p>OpenAI's models remain available in Grok Build under that agreement. The price of keeping them there is not in what either company published.</p>"
+  },
+  "nl": {
+    "title": "OpenAI houdt zijn modellen in Grok Build",
+    "description": "Op 2 december 2026 kondigde OpenAI een nieuwe overeenkomst met SpaceX aan die de modellen van OpenAI beschikbaar houdt in Grok Build, voorheen Cursor. OpenAI wilde die toegang op 12 november stopzetten, en geen van beide bedrijven maakte de financiële voorwaarden bekend.",
+    "body": "<p>OpenAI is teruggekomen op het plan om de toegang van Grok Build tot zijn modellen stop te zetten. Op woensdag 2 december 2026 maakte het bedrijf een nieuwe overeenkomst met SpaceX bekend. Die houdt de modellen van OpenAI beschikbaar in Grok Build, het codeerproduct dat eerder Cursor heette. De toegang die OpenAI wilde beëindigen, blijft. De aankondiging noemt het product. Welke modellen een ontwikkelaar kan kiezen, noemt ze nog niet.</p>\n<h2>Welke modellen van OpenAI zegt Grok Build dat beschikbaar zijn?</h2>\n<p><strong>De GPT-6-familie, onder meer Astra en Sol 6.2.</strong> Grok Build zei dat die modellen van OpenAI op het platform beschikbaar zijn. <a href=\"https://www.channelnewsasia.com/business/openai-reverses-plan-cut-spacex-owned-grok-build-access-its-models-6600696\" rel=\"nofollow noopener\">Reuters, via Channel NewsAsia</a>, en <a href=\"https://biz.chosun.com/en/en-it/2026/12/03/X7YYWW3RSFAVZKJ7MW2NK2FPBM/\" rel=\"nofollow noopener\">Chosun Biz</a> melden die uitspraak allebei. Grok Build zei ook: „We zetten ons in om een verscheidenheid aan modellen van derden te ondersteunen, zodat je zelf kunt kiezen wat je gebruikt.” Die zin gaat over de keuze tussen modellen van andere aanbieders. OpenAI koppelt aan dezelfde overeenkomst ook een ruimere toegang tot Astra.</p>\n<h2>Dus wie krijgt Astra volgens OpenAI?</h2>\n<p><strong>Meer ontwikkelaars en meer bedrijven.</strong> OpenAI zegt dat de overeenkomst de toegang tot de Astra-modellen uitbreidt naar die twee groepen. Reuters via Channel NewsAsia meldt die uitspraak, en <a href=\"https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/\" rel=\"nofollow noopener\">TechCrunch</a> citeert die uitspraak. Die ruimere toegang is wat OpenAI zegt dat de overeenkomst gaat doen. Reuters en TechCrunch zetten de uitspraak allebei bij de overeenkomst van 2 december.</p>\n<p>Bredere toegang moet nog steeds passen binnen de bescherming die OpenAI aan de overeenkomst koppelt.</p>\n<h2>Welke bescherming beschrijft OpenAI?</h2>\n<p><strong>Strengere bescherming rond het gebruik van de modellen en hun uitvoer, naast verbeteringen en lopende investeringen in de eigen waarborgen.</strong> OpenAI zei: „De overeenkomst brengt strengere bescherming aan rond hoe onze modellen en hun uitvoer kunnen worden gebruikt, naast verbeteringen en lopende investeringen in onze eigen waarborgen.” TechCrunch en <a href=\"https://www.businessinsider.com/openai-spacex-grok-build-cursor-model-access-altman-musk-feud-2026-12\" rel=\"nofollow noopener\">Business Insider</a> citeren die zin. Reuters, via Channel NewsAsia, meldt hetzelfde punt: strengere bescherming voor het gebruik van de modellen en hun uitvoer, samen met verbeteringen aan de eigen waarborgen van OpenAI.</p>\n<p>Die zin is het verslag van OpenAI over de bescherming in de overeenkomst. OpenAI wees ook op een risico bij het trainen van een model, en het bedrijf zei niet dat SpaceX dat had gedaan.</p>\n<h2>Dus welk risico wees OpenAI aan?</h2>\n<p><strong>Adversarial distillation: de uitvoer van een frontiermodel gebruiken om een concurrerend model te trainen zonder dezelfde waarborgen.</strong> OpenAI linkte naar een stuk over die praktijk. Business Insider meldt die link en die betekenis. Het bedrijf beschuldigde SpaceX er niet van. Chosun Biz beschrijft het risico dat een concurrerend model wordt getraind als de zorg die OpenAI noemde toen het de overeenkomst wilde beëindigen.</p>\n<p>Die zorg is de reden die OpenAI in augustus 2026 gaf om de toegang stop te zetten.</p>\n<h2>Waarom zou de toegang stoppen?</h2>\n<p><strong>Nadat SpaceX Cursor had gekocht, zei OpenAI dat het er niet op kon vertrouwen dat SpaceX de technologie binnen de gebruiksvoorwaarden van OpenAI zou gebruiken.</strong> Dat was in augustus 2026. OpenAI zei de overeenkomst te willen beëindigen, met 12 november als voorgestelde afsluitdatum. Reuters via Channel NewsAsia, Business Insider en TechCrunch melden dat besluit en die datum alle drie. TechCrunch en Chosun Biz melden dat SpaceX ongeveer 60 miljard dollar voor Cursor betaalde.</p>\n<ul>\n<li><strong>Augustus 2026:</strong> SpaceX koopt Cursor voor ongeveer 60 miljard dollar. OpenAI zegt de overeenkomst te beëindigen, met 12 november als voorgestelde afsluitdatum.</li>\n<li><strong>12 november 2026:</strong> OpenAI verlengt de toegang tijdelijk, in plaats van die stop te zetten.</li>\n<li><strong>Maandag 30 november 2026:</strong> Cursor wordt omgedoopt tot Grok Build.</li>\n<li><strong>Woensdag 2 december 2026:</strong> een nieuwe overeenkomst houdt de modellen van OpenAI beschikbaar in Grok Build.</li>\n</ul>\n<p>Op 12 november verlengde OpenAI de toegang tijdelijk, in plaats van die af te sluiten. Dezelfde drie bronnen melden die verlenging. Bij de nieuwe overeenkomst heette het product al Grok Build. Op maandag 30 november 2026 werd het product Grok Build, zoals Business Insider meldt en zoals <a href=\"/nl/spacex-renames-cursor-to-grok-build/\">SpaceX Cursor omdoopte tot Grok Build</a> op die dag. De afsluiting van november werd uitgesteld en daarna vervangen. Wat die vervanging kost, hebben de bedrijven niet gezegd.</p>\n<h2>Wat zeiden de bedrijven over de prijs?</h2>\n<p><strong>Niets. Geen van beide bedrijven maakte de financiële voorwaarden bekend.</strong> Reuters via Channel NewsAsia meldt dat de voorwaarden ontbreken. Het verslag van Business Insider noemt ze evenmin. Musk was medeoprichter van OpenAI en spande later een zaak tegen het bedrijf aan. Een jury gaf Musk in mei 2026 ongelijk, omdat hij de zaak te laat had aangespannen. TechCrunch en Business Insider melden die uitspraak en die reden allebei. Het vonnis uit mei is wat die twee bronnen beschrijven. Het staat los van de overeenkomst van 2 december.</p>\n<p>De modellen van OpenAI blijven onder die overeenkomst beschikbaar in Grok Build. Wat het kost om ze daar te houden, staat niet in wat de bedrijven naar buiten brachten.</p>"
+  }
+}

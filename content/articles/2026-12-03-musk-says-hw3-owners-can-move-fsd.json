@@ -1,0 +1,94 @@
+{
+  "slug": "musk-says-hw3-owners-can-move-fsd",
+  "date": "2026-12-03",
+  "time": "23:25",
+  "category": "fsd",
+  "layer": "tesla",
+  "topic": "fsd",
+  "card": {
+    "en": "Musk says HW3 owners can move FSD",
+    "nl": "Musk zegt dat HW3-eigenaren FSD kunnen meenemen"
+  },
+  "image": "lib/giga-texas-aerial.jpg",
+  "image_lock": true,
+  "images": [
+    "lib/giga-texas-aerial.jpg",
+    "lib/tesla-delivery-center.jpg",
+    "lib/modely-front.jpg",
+    "lib/software-update-screen.jpg",
+    "models/m3c-1.jpg",
+    "lib/screen-modely.jpg"
+  ],
+  "real_photos": [
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Gigafactory_Texas_Building_1_June_2022.jpg",
+      "describe": "Tesla Gigafactory Texas Building 1 near Austin"
+    }
+  ],
+  "credits": [
+    {
+      "credit": "TrendingTesla library photos of Giga Texas, a delivery hall, a Model Y, a software screen and a Model 3. Not photographs of the 3 December 2026 shareholder meeting.",
+      "page": "https://trendingtesla.com/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Electrek — Musk promises Tesla HW3 owners a discount, not the self-driving they paid for",
+      "url": "https://electrek.co/2026/12/03/tesla-hw3-discount-musk-shareholder-meeting-fsd/"
+    },
+    {
+      "title": "headliner.nl — Tesla geeft beperkte tegemoetkoming aan hw3 fsd-kopers tijdens aandeelhoudersvergadering 2026",
+      "url": "https://www.headliner.nl/artikelen/tesla-geeft-beperkte-tegemoetkoming-hw3-fsd-kopers-tijdens-aandeelhoudersvergadering-2026-289654"
+    },
+    {
+      "title": "X — TeslaNewswire (@TeslaNewswire), HW3 owner question, 3 December 2026",
+      "url": "https://x.com/TeslaNewswire/status/2128611023074844704"
+    }
+  ],
+  "label": {
+    "style": "a",
+    "en": {
+      "sub": "HW3 FSD",
+      "text": "MUSK SAYS YES"
+    },
+    "nl": {
+      "sub": "HW3 FSD",
+      "text": "MUSK ZEGT JA"
+    }
+  },
+  "gen_image": {
+    "prompt": "A white current Tesla Model Y with the full-width front light bar, the same car as the references, parked in a bright delivery hall, front three-quarter, large and sharp in the horizontal centre, left-hand drive, calm pale floor in the lower-left third, daylight from high windows, no people, no faces, no second car, no logos, no readable text, no licence plate. An illustration of the car, not a photograph of a shareholder meeting and not a photograph of any person.",
+    "subject": "a white current Tesla Model Y with a full-width front light bar, left-hand drive",
+    "refs": [
+      {
+        "src": "lib/modely-front.jpg"
+      },
+      {
+        "src": "lib/modely-drive-away.jpg"
+      }
+    ],
+    "profile": "editorial",
+    "category": "A",
+    "describe": "A white current Model Y in a bright delivery hall, front three-quarter, no people. Not a photograph of the shareholder meeting.",
+    "extra": [
+      {
+        "prompt": "The same white current Model Y with the full-width front light bar, driving away on the right side of a city street at dusk, seen from behind, left-hand drive, large in the horizontal centre, no people visible, no logos, no readable text, no licence plate, calm dark road in the lower left",
+        "describe": "The same white Model Y driving away on a city street at dusk"
+      },
+      {
+        "prompt": "The same white current Model Y with the full-width front light bar, low front three-quarter at a kerb in daylight, left-hand drive, right side of the road, large in the horizontal centre, no people, no logos, no readable text, no licence plate, calm pavement in the lower left",
+        "describe": "The same white Model Y from a low front angle at a kerb"
+      }
+    ]
+  },
+  "en": {
+    "title": "Musk says HW3 owners can move FSD",
+    "description": "At Tesla's annual shareholder meeting on 3 December 2026 at Giga Texas, Musk answered yes when an HW3 owner asked about transferring an outright FSD purchase to a newer Tesla, with a discount for waiting on FSD v15. He named no amount, no date and no eligibility rules.",
+    "body": "<p>Musk said yes. During the Q&A at Tesla's annual shareholder meeting on 3 December 2026 at Giga Texas in Austin, a shareholder who owns an HW3 car asked whether owners who bought FSD outright can transfer that purchase to newer hardware and get a discount for waiting on FSD v15. Musk answered \"Yes\". The crowd cheered. Electrek and headliner.nl both report that answer, and TeslaNewswire posted the owner's question on X. The yes came with no discount amount, no timeline and no eligibility rules.</p>\n<h2>What did the owner ask?</h2>\n<p><strong>Whether an outright FSD purchase on an HW3 car can move to newer hardware, and whether the wait for FSD v15 comes with a discount.</strong> The person who asked was a shareholder and an HW3 owner. Both parts sat in the same question: a transfer of FSD that was bought outright, and a discount for waiting on FSD v15. Newer hardware is where that transfer would land. Musk's reply was the word \"Yes\", and the crowd cheered. Electrek and headliner.nl report the exchange. TeslaNewswire posted the owner's question on X. The only condition those accounts attach to the offer is a new purchase.</p>\n<h2>So what is the only condition?</h2>\n<p><strong>The owner has to buy another Tesla.</strong> Electrek and headliner.nl both report that the offer applies only in that case. It is not a transfer onto the car the owner already drives, and it is not a sum that arrives on its own. The discount in the question is a discount for waiting on FSD v15, and it is tied to that new purchase. Musk gave no discount amount. He gave no timeline. He gave no eligibility rules, so an owner cannot tell which HW3 cars, which outright purchases or which new Teslas are included. That condition also comes after Tesla had already closed an earlier transfer window.</p>\n<h2>What happened to the old FSD transfers?</h2>\n<p><strong>Tesla offered them several times from 2023, and they ended earlier in 2026.</strong> Musk first called that transfer a \"one-time amnesty\". Electrek and headliner.nl report the repeated offers and the end of them. The transfers stopped when Tesla stopped selling FSD outright. An outright purchase is the kind of FSD the question in Austin was about. Once that way of selling FSD ended, the transfer window ended with it. The owners asking now are the ones whose cars Tesla has already said cannot run unsupervised FSD.</p>\n<h2>So where does Hardware 3 stand?</h2>\n<p><strong>On the first-quarter 2026 earnings call, Tesla admitted that HW3 cannot run unsupervised FSD.</strong> Electrek's figure for those cars is roughly 4 million. That number is Electrek's. The question in Austin was about those cars, and about owners who bought FSD outright and have been waiting on FSD v15. Related reading on this site: <a href=\"/tesla-skips-hw3-upgrade-question-q3-2026-earnings-call/\">Tesla still offers no Hardware 3 upgrade</a> and <a href=\"/fsd-v14-lite-hw3-what-older-teslas-get/\">Hardware 3 Teslas get a lighter FSD version</a>. A transfer that requires another Tesla does not put unsupervised FSD on the HW3 car the owner already has. The admission from that earnings call still stands. An owner has a yes, and no figure to go with it.</p>\n<h2>What can an owner check today?</h2>\n<p><strong>Only the yes from the Q&A, and the condition that another Tesla has to be bought.</strong> There is no published discount amount. There is no timeline. There are no eligibility rules. Electrek and headliner.nl both leave the offer there. The cheer does not fill in the blanks. Electrek and headliner.nl agree on the shape of it: a yes, a cheer, a transfer only when the owner buys another Tesla, and nothing on the size, the date or the rules. Until Tesla states the amount, the date and who qualifies, the yes at Giga Texas is an answer an owner cannot yet turn into a transfer.</p>"
+  },
+  "nl": {
+    "title": "Musk zegt dat HW3-eigenaren FSD kunnen meenemen",
+    "description": "Op de jaarlijkse aandeelhoudersvergadering van 3 december 2026 in Giga Texas antwoordde Musk ja toen een HW3-eigenaar vroeg of een in één keer gekochte FSD mee kan naar een nieuwere Tesla, met korting voor het wachten op FSD v15. Een bedrag, een datum en de voorwaarden noemde hij niet.",
+    "body": "<p>Musk zei ja. Tijdens de vragenronde op de jaarlijkse aandeelhoudersvergadering van 3 december 2026, in Giga Texas in Austin, vroeg een aandeelhouder met een HW3-auto of eigenaren die FSD in één keer hebben gekocht die aankoop kunnen overzetten naar nieuwere hardware, met een korting voor het wachten op FSD v15. Musk antwoordde „Yes”. Het publiek juichte. Electrek en headliner.nl melden dat antwoord allebei, en TeslaNewswire plaatste de vraag van de eigenaar op X. Bij dat ja zaten geen kortingsbedrag, geen planning en geen regels over wie ervoor in aanmerking komt.</p>\n<h2>Wat vroeg de eigenaar?</h2>\n<p><strong>Of een FSD-aankoop in één keer op een HW3-auto mee kan naar nieuwere hardware, en of het wachten op FSD v15 een korting oplevert.</strong> Degene die vroeg was aandeelhouder en HW3-eigenaar. Beide delen zaten in dezelfde vraag: het overzetten van FSD die in één keer is afgerekend, en een korting voor het wachten op FSD v15. Die overdracht zou op nieuwere hardware terechtkomen. Musk antwoordde met het woord „Yes”, en het publiek juichte. Electrek en headliner.nl doen verslag van dat moment. TeslaNewswire plaatste de vraag van de eigenaar op X. De enige voorwaarde die die verslagen aan het aanbod koppelen, is een nieuwe aankoop.</p>\n<h2>Dus wat is de enige voorwaarde?</h2>\n<p><strong>De eigenaar moet een andere Tesla kopen.</strong> Electrek en headliner.nl schrijven allebei dat de toezegging alleen dan geldt. Het is geen overdracht naar de auto waarin de eigenaar nu rijdt, en het is geen bedrag dat vanzelf binnenkomt. De korting in de vraag is een korting voor het wachten op FSD v15, en die hangt aan die nieuwe aankoop. Musk noemde geen kortingsbedrag. Hij noemde geen planning. Hij noemde geen regels over wie meetelt, zodat een eigenaar niet kan zien welke HW3-auto's, welke aankopen in één keer of welke nieuwe Tesla's erbij horen. Die voorwaarde komt bovendien nadat Tesla een eerdere overdrachtsronde al had gesloten.</p>\n<h2>Wat is er met de eerdere overdrachten gebeurd?</h2>\n<p><strong>Tesla bood ze vanaf 2023 meerdere keren aan, en ze stopten eerder in 2026.</strong> Musk noemde die overdracht de eerste keer een „one-time amnesty”, een eenmalige amnestie. Electrek en headliner.nl melden de herhaalde aanbiedingen en het einde ervan. De overdrachten stopten toen Tesla stopte met de verkoop van FSD in één keer. Zo'n aankoop is precies het soort FSD waar de vraag in Austin over ging. Toen die verkoopvorm stopte, stopte het overdrachtsvenster mee. De eigenaren die nu vragen, zijn de mensen van wie Tesla al heeft gezegd dat hun auto geen FSD zonder toezicht kan draaien.</p>\n<h2>Dus waar staat Hardware 3?</h2>\n<p><strong>Tijdens de call over het eerste kwartaal van 2026 gaf Tesla toe dat HW3 geen FSD zonder toezicht kan draaien.</strong> Electrek komt uit op zo'n 4 miljoen auto's in die positie. Dat getal is van Electrek. De vraag in Austin ging over die auto's, en over eigenaren die FSD in één keer hebben gekocht en op FSD v15 wachten. Verder lezen op deze site: <a href=\"/nl/tesla-skips-hw3-upgrade-question-q3-2026-earnings-call/\">Tesla heeft nog geen upgrade voor Hardware 3</a> en <a href=\"/nl/fsd-v14-lite-hw3-what-older-teslas-get/\">Hardware 3-Tesla's krijgen een lichtere FSD-versie</a>. Een overdracht waarvoor je een andere Tesla moet kopen, zet geen FSD zonder toezicht op de HW3-auto die de eigenaar al heeft. Die erkenning uit de kwartaalcall blijft staan. Een eigenaar houdt een ja over, en geen bedrag.</p>\n<h2>Wat kan een eigenaar nu nagaan?</h2>\n<p><strong>Alleen het ja uit de vragenronde, en de voorwaarde dat er een andere Tesla gekocht moet worden.</strong> Er is geen bekendgemaakt kortingsbedrag. Er is geen planning. Er zijn geen regels over wie meetelt. Electrek en headliner.nl laten het aanbod daar. Het gejuich vult die lege plekken niet. Electrek en headliner.nl schetsen dezelfde vorm: een ja, gejuich, een overdracht alleen als de eigenaar een andere Tesla koopt, en niets over de hoogte, de datum of de regels. Tot Tesla het bedrag, de datum en de groep die ervoor in aanmerking komt noemt, is het ja in Giga Texas een antwoord dat een eigenaar nog niet in een overdracht kan omzetten.</p>"
+  }
+}

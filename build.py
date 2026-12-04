@@ -35,8 +35,9 @@ footer newsletter form uses that file too and stays hidden while its action
 URL is empty. Article pages show a compact bar that posts to the MailerLite form
 (double opt-in). The right rail uses that same form in place of the topic list.
 That rail form is hidden while the rail stacks under the story (max-width 900px),
-so a phone keeps only the bar. /newsletter/ (Dutch: /nl/nieuwsbrief/) keeps the
-full embed and leaves that rail slot empty. Dutch pages keep Dutch headings.
+so a phone keeps only the bar. /newsletter/ (Dutch: /nl/nieuwsbrief/) uses that
+same form and leaves the rail slot empty. Every form asks for the newsletter
+language and posts to the matching MailerLite form. Dutch pages keep Dutch headings.
 The "Handy for your Tesla" box is separate: content/affiliate.json holds amazon_nl_tag,
 amazon_com_tag and a search-link catalog. The live account is an amazon.nl Associates tag,
 so both English and Dutch pages link to amazon.nl and use amazon_nl_tag. A .com tag would
@@ -111,7 +112,7 @@ LANGS = {
         "guides_sub": "Researched per model and year, with pros and cons.",
         "related": "Read next", "sources": "Sources", "about": "About", "editorial": "Editorial policy",
         "byline": "By the TrendingTesla editorial team", "privacy": "Privacy",
-        "switch": "NL", "switch_full": "Nederlands", "i_specs": "Specifications", "i_watch": "Points to watch", "i_special": "What makes it special", "i_acc": "Accessories", "i_acc_soon": "Coming soon: accessories that fit this version, tested and explained.", "slogan": "Daily Tesla news &amp; trends", "nav_eco": "Ecosystem", "nav_tesla": "Tesla", "search": "Search TrendingTesla", "none": "Nothing found", "home": "Home", "toc": "On this page", "prev": "Previous", "next": "Next", "ad": "Advertisement", "videos": "Shorts", "see_all": "See all", "read_story": "Read the story", "nav_models": "Tesla models", "nav_energy": "Energy", "nav_fsd": "FSD / Robotaxi", "nav_space": "SpaceX / Starlink", "nav_xai": "xAI", "nav_more": "More", "start_here": "Start here", "start_p": "Guides that stay useful: practical explainers for owning and buying a Tesla.", "all_guides": "All guides", "articles": "Articles", "cookie": "Cookie settings", "news_h": "One email a week with the best explainers", "news_p": "One email a week with the best explainers. Unsubscribe any time.", "news_btn": "Subscribe", "news_email": "Email address", "bar_h": "The weekly briefing, in one email", "bar_ok": "Check your inbox to confirm", "bar_err": "Could not subscribe. Please try again.", "bar_fine": "Unsubscribe any time.", "signup": "Newsletter", "signup_h": "Get the TrendingTesla newsletter", "signup_lead": "One email a week with the best explainers. Double opt-in, and you can unsubscribe from any email.", "signup_fallback": "Open the newsletter form", "signup_desc": "One email a week with the best explainers. Double opt-in, and you can unsubscribe from any email.", "aff": "Affiliate disclosure: if you buy through this link, TrendingTesla may earn a commission, at no extra cost to you.", "aff_btn": "More info Amazon", "handy_h": "Handy for your Tesla", "handy_p": "A few accessories owners look for. Each link opens an Amazon.nl search, not one specific product.", "handy_note": "As an Amazon Associate we earn from qualifying purchases.", "watch": "Watch the video", "watch_short": "Watch the Short", "consent_p": "Visit counts are cookieless and anonymous. Consent is only for ads. YouTube loads when you press play.", "consent_yes": "Accept", "consent_no": "Refuse", "consent_more": "Privacy policy", "collapse": "Close menu", "like": "Like", "save": "Save", "saved_btn": "Saved", "saved": "Saved articles", "saved_empty": "You have not saved any articles yet. Tap Save under an article title to keep it here. Saved articles stay in this browser on this device.", "archive": "All news", "newer": "Newer", "older": "Older", "page": "Page", "d_topics": "Topics", "d_models": "Models", "d_more": "More", "menu": "Menu", "tip_h": "A 22 kW charger won't charge your Tesla any faster", "tip_p": "Most Tesla models charge at home at up to 11 kW AC.", "tip_btn": "Read why", "tips": [("HW4", "Buying a used Model 3? Check the hardware first", "The Highland has HW4, older cars HW3. It decides what FSD can do.", "How to check", "used-model-3-highland-vs-classic-hw3-hw4-buying-guide"), ("−20%", "Losing range in winter? It doesn't have to be", "Preconditioning and the right settings save you kilometers.", "9 winter tips", "tesla-winter-range-tips-cold-weather")],
+        "switch": "NL", "switch_full": "Nederlands", "i_specs": "Specifications", "i_watch": "Points to watch", "i_special": "What makes it special", "i_acc": "Accessories", "i_acc_soon": "Coming soon: accessories that fit this version, tested and explained.", "slogan": "Daily Tesla news &amp; trends", "nav_eco": "Ecosystem", "nav_tesla": "Tesla", "search": "Search TrendingTesla", "none": "Nothing found", "home": "Home", "toc": "On this page", "prev": "Previous", "next": "Next", "ad": "Advertisement", "videos": "Shorts", "see_all": "See all", "read_story": "Read the story", "nav_models": "Tesla models", "nav_energy": "Energy", "nav_fsd": "FSD / Robotaxi", "nav_space": "SpaceX / Starlink", "nav_xai": "xAI", "nav_more": "More", "start_here": "Start here", "start_p": "Guides that stay useful: practical explainers for owning and buying a Tesla.", "all_guides": "All guides", "articles": "Articles", "cookie": "Cookie settings", "news_h": "One email a week with the best explainers", "news_p": "One email a week with the best explainers. Unsubscribe any time.", "news_btn": "Subscribe", "news_email": "Email address", "bar_h": "The weekly briefing, in one email", "lang_legend": "Newsletter language:", "lang_en": "English", "lang_nl": "Nederlands", "bar_ok": "Check your inbox to confirm", "bar_err": "Could not subscribe. Please try again.", "bar_fine": "Unsubscribe any time.", "signup": "Newsletter", "signup_h": "Get the TrendingTesla newsletter", "signup_lead": "One email a week with the best explainers. Double opt-in, and you can unsubscribe from any email.", "signup_fallback": "Open the newsletter form", "signup_desc": "One email a week with the best explainers. Double opt-in, and you can unsubscribe from any email.", "aff": "Affiliate disclosure: if you buy through this link, TrendingTesla may earn a commission, at no extra cost to you.", "aff_btn": "More info Amazon", "handy_h": "Handy for your Tesla", "handy_p": "A few accessories owners look for. Each link opens an Amazon.nl search, not one specific product.", "handy_note": "As an Amazon Associate we earn from qualifying purchases.", "watch": "Watch the video", "watch_short": "Watch the Short", "consent_p": "Visit counts are cookieless and anonymous. Consent is only for ads. YouTube loads when you press play.", "consent_yes": "Accept", "consent_no": "Refuse", "consent_more": "Privacy policy", "collapse": "Close menu", "like": "Like", "save": "Save", "saved_btn": "Saved", "saved": "Saved articles", "saved_empty": "You have not saved any articles yet. Tap Save under an article title to keep it here. Saved articles stay in this browser on this device.", "archive": "All news", "newer": "Newer", "older": "Older", "page": "Page", "d_topics": "Topics", "d_models": "Models", "d_more": "More", "menu": "Menu", "tip_h": "A 22 kW charger won't charge your Tesla any faster", "tip_p": "Most Tesla models charge at home at up to 11 kW AC.", "tip_btn": "Read why", "tips": [("HW4", "Buying a used Model 3? Check the hardware first", "The Highland has HW4, older cars HW3. It decides what FSD can do.", "How to check", "used-model-3-highland-vs-classic-hw3-hw4-buying-guide"), ("−20%", "Losing range in winter? It doesn't have to be", "Preconditioning and the right settings save you kilometers.", "9 winter tips", "tesla-winter-range-tips-cold-weather")],
         "empty": "No articles here yet. A new story is published once a day.",
         "cat_intro": "All TrendingTesla articles about {}.",
         "eco_intro": "Tesla, SpaceX, Starlink, SpaceXSI, Neuralink, The Boring Company and the global AI race, on one map.",
@@ -144,7 +145,7 @@ LANGS = {
         "guides_sub": "Uitgezocht per model en bouwjaar, met plus- en minpunten.",
         "related": "Lees ook", "sources": "Bronnen", "imgnote": "Afbeeldingen zijn illustraties, deels gemaakt met AI.", "photocredit": "Foto's", "imgnote_other": "Overige afbeeldingen zijn illustraties, deels gemaakt met AI.", "about": "Over ons", "editorial": "Redactiebeleid",
         "byline": "Door de redactie van TrendingTesla", "privacy": "Privacy",
-        "switch": "EN", "switch_full": "English", "i_specs": "Specificaties", "i_watch": "Aandachtspunten", "i_special": "Bijzonderheden", "i_acc": "Accessoires", "i_acc_soon": "Binnenkort: accessoires die op deze uitvoering passen, getest en uitgelegd.", "slogan": "Iedere dag het laatste nieuws &amp; trends", "nav_eco": "Ecosysteem", "nav_tesla": "Tesla", "search": "Zoek op TrendingTesla", "none": "Niets gevonden", "home": "Home", "toc": "Op deze pagina", "prev": "Vorig", "next": "Volgend", "ad": "Advertentie", "videos": "Shorts", "see_all": "Alles bekijken", "read_story": "Lees het verhaal", "nav_models": "Tesla-modellen", "nav_energy": "Energie", "nav_fsd": "FSD / Robotaxi", "nav_space": "SpaceX / Starlink", "nav_xai": "xAI", "nav_more": "Meer", "start_here": "Begin hier", "start_p": "Gidsen die bruikbaar blijven: praktische uitleg voor wie een Tesla heeft of er een wil kopen.", "all_guides": "Alle gidsen", "articles": "Artikelen", "cookie": "Cookie-instellingen", "news_h": "Eén mail per week met de beste uitleg", "news_p": "Eén mail per week met de beste uitleg. Afmelden kan altijd.", "news_btn": "Aanmelden", "news_email": "E-mailadres", "bar_h": "De weekbriefing, in één mail", "bar_ok": "Check je inbox om te bevestigen", "bar_err": "Aanmelden is niet gelukt. Probeer het opnieuw.", "bar_fine": "Afmelden kan altijd.", "signup": "Nieuwsbrief", "signup_h": "Ontvang de TrendingTesla-nieuwsbrief", "signup_lead": "Eén mail per week met de beste uitleg. Dubbele bevestiging, en afmelden kan vanuit elke e-mail.", "signup_fallback": "Open het nieuwsbriefformulier", "signup_desc": "Eén mail per week met de beste uitleg. Dubbele bevestiging, en afmelden kan vanuit elke e-mail.", "aff": "Affiliate-melding: koop je via deze link, dan kan TrendingTesla een commissie ontvangen. Voor jou kost het niets extra.", "aff_btn": "Meer info Amazon", "handy_h": "Handig voor je Tesla", "handy_p": "Een paar accessoires waar rijders naar zoeken. Elke link opent een zoekopdracht bij Amazon.nl, niet één specifiek product.", "handy_note": "Als Amazon-partner verdienen wij aan in aanmerking komende aankopen.", "watch": "Bekijk de video", "watch_short": "Bekijk de Short", "consent_p": "Bezoekcijfers zijn anoniem en zonder cookies. Toestemming is alleen voor advertenties. YouTube laadt pas als je op afspelen drukt.", "consent_yes": "Accepteren", "consent_no": "Weigeren", "consent_more": "Privacybeleid", "collapse": "Inklappen", "like": "Vind ik leuk", "save": "Bewaren", "saved_btn": "Bewaard", "saved": "Bewaarde artikelen", "saved_empty": "Je hebt nog geen artikelen bewaard. Tik op Bewaren onder de titel van een artikel om het hier terug te vinden. Bewaarde artikelen blijven in deze browser op dit apparaat.", "archive": "Alle nieuws", "newer": "Nieuwer", "older": "Ouder", "page": "Pagina", "d_topics": "Onderwerpen", "d_models": "Modellen", "d_more": "Meer", "menu": "Menu", "tip_h": "Een 22 kW-laadpaal laadt je Tesla niet sneller", "tip_p": "Veel Tesla-modellen laden thuis met maximaal 11 kW AC.", "tip_btn": "Lees waarom", "tips": [("HW4", "Tweedehands Model 3 kopen? Check eerst de hardware", "De Highland heeft HW4, oudere Model 3's HW3. Dat bepaalt wat FSD kan.", "Zo check je het", "used-model-3-highland-vs-classic-hw3-hw4-buying-guide"), ("−20%", "Minder bereik in de winter? Dat hoeft niet", "Met voorverwarmen en de juiste instellingen houd je meer kilometers over.", "9 wintertips", "tesla-winter-range-tips-cold-weather")],
+        "switch": "EN", "switch_full": "English", "i_specs": "Specificaties", "i_watch": "Aandachtspunten", "i_special": "Bijzonderheden", "i_acc": "Accessoires", "i_acc_soon": "Binnenkort: accessoires die op deze uitvoering passen, getest en uitgelegd.", "slogan": "Iedere dag het laatste nieuws &amp; trends", "nav_eco": "Ecosysteem", "nav_tesla": "Tesla", "search": "Zoek op TrendingTesla", "none": "Niets gevonden", "home": "Home", "toc": "Op deze pagina", "prev": "Vorig", "next": "Volgend", "ad": "Advertentie", "videos": "Shorts", "see_all": "Alles bekijken", "read_story": "Lees het verhaal", "nav_models": "Tesla-modellen", "nav_energy": "Energie", "nav_fsd": "FSD / Robotaxi", "nav_space": "SpaceX / Starlink", "nav_xai": "xAI", "nav_more": "Meer", "start_here": "Begin hier", "start_p": "Gidsen die bruikbaar blijven: praktische uitleg voor wie een Tesla heeft of er een wil kopen.", "all_guides": "Alle gidsen", "articles": "Artikelen", "cookie": "Cookie-instellingen", "news_h": "Eén mail per week met de beste uitleg", "news_p": "Eén mail per week met de beste uitleg. Afmelden kan altijd.", "news_btn": "Aanmelden", "news_email": "E-mailadres", "bar_h": "De weekbriefing, in één mail", "lang_legend": "Taal van de nieuwsbrief:", "lang_en": "English", "lang_nl": "Nederlands", "bar_ok": "Check je inbox om te bevestigen", "bar_err": "Aanmelden is niet gelukt. Probeer het opnieuw.", "bar_fine": "Afmelden kan altijd.", "signup": "Nieuwsbrief", "signup_h": "Ontvang de TrendingTesla-nieuwsbrief", "signup_lead": "Eén mail per week met de beste uitleg. Dubbele bevestiging, en afmelden kan vanuit elke e-mail.", "signup_fallback": "Open het nieuwsbriefformulier", "signup_desc": "Eén mail per week met de beste uitleg. Dubbele bevestiging, en afmelden kan vanuit elke e-mail.", "aff": "Affiliate-melding: koop je via deze link, dan kan TrendingTesla een commissie ontvangen. Voor jou kost het niets extra.", "aff_btn": "Meer info Amazon", "handy_h": "Handig voor je Tesla", "handy_p": "Een paar accessoires waar rijders naar zoeken. Elke link opent een zoekopdracht bij Amazon.nl, niet één specifiek product.", "handy_note": "Als Amazon-partner verdienen wij aan in aanmerking komende aankopen.", "watch": "Bekijk de video", "watch_short": "Bekijk de Short", "consent_p": "Bezoekcijfers zijn anoniem en zonder cookies. Toestemming is alleen voor advertenties. YouTube laadt pas als je op afspelen drukt.", "consent_yes": "Accepteren", "consent_no": "Weigeren", "consent_more": "Privacybeleid", "collapse": "Inklappen", "like": "Vind ik leuk", "save": "Bewaren", "saved_btn": "Bewaard", "saved": "Bewaarde artikelen", "saved_empty": "Je hebt nog geen artikelen bewaard. Tik op Bewaren onder de titel van een artikel om het hier terug te vinden. Bewaarde artikelen blijven in deze browser op dit apparaat.", "archive": "Alle nieuws", "newer": "Nieuwer", "older": "Ouder", "page": "Pagina", "d_topics": "Onderwerpen", "d_models": "Modellen", "d_more": "Meer", "menu": "Menu", "tip_h": "Een 22 kW-laadpaal laadt je Tesla niet sneller", "tip_p": "Veel Tesla-modellen laden thuis met maximaal 11 kW AC.", "tip_btn": "Lees waarom", "tips": [("HW4", "Tweedehands Model 3 kopen? Check eerst de hardware", "De Highland heeft HW4, oudere Model 3's HW3. Dat bepaalt wat FSD kan.", "Zo check je het", "used-model-3-highland-vs-classic-hw3-hw4-buying-guide"), ("−20%", "Minder bereik in de winter? Dat hoeft niet", "Met voorverwarmen en de juiste instellingen houd je meer kilometers over.", "9 wintertips", "tesla-winter-range-tips-cold-weather")],
         "empty": "Hier staan nog geen artikelen. Er verschijnt één keer per dag een nieuw verhaal.",
         "cat_intro": "Alle artikelen van TrendingTesla over {}.",
         "eco_intro": "Tesla, SpaceX, Starlink, SpaceXSI, Neuralink, The Boring Company en de wereldwijde AI-race, op één kaart.",
@@ -1071,24 +1072,36 @@ footer .nrow{flex-direction:column}
 .mlbox h2{font-size:1.02rem;line-height:1.25;margin:0 0 10px;color:var(--head)}
 .mlbox .mlfallback{margin:8px 0 0;font-size:.82rem;line-height:1.4}
 .mlbox .mlfallback a{color:var(--blue2)}
+.mlbox .nlbar-form{border:0;padding:0;background:transparent;box-shadow:none}
 .nlbar{margin:0}
+.nlbar .nllang{flex:1 0 100%}
 .nlbar-form{display:flex;align-items:center;gap:10px;padding:10px 12px;border:1px solid #3a4a60;border-left:3px solid var(--blue);border-radius:12px;background:#161616}
 .nlbar-h{margin:0;flex:1 1 220px;min-width:0;font-size:.95rem;font-weight:800;line-height:1.25;color:var(--head)}
 .nlbar-form input[type=email]{flex:1 1 180px;min-width:0;height:42px;background:#121212;border:1px solid #3a4a60;border-radius:10px;color:var(--head);font:inherit;font-size:1rem;padding:0 12px}
 .nlbar-form button{flex:none;height:42px;background:var(--red);color:#fff;border:0;border-radius:10px;font:inherit;font-weight:800;padding:0 16px;cursor:pointer;white-space:nowrap}
 .nlbar-form button:hover{background:var(--red2)}
 .nlbar-form button:disabled{opacity:.65;cursor:default}
-.nlbar-form input:focus-visible,.nlbar-form button:focus-visible{outline:2px solid var(--blue2);outline-offset:2px}
+.nlbar-form input[type=email]:focus-visible,.nlbar-form button:focus-visible{outline:2px solid var(--blue2);outline-offset:2px}
+.nllang{flex:1 1 280px;display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;min-width:min(100%,240px);max-width:100%;margin:0;padding:0;box-sizing:border-box}
+.nllang-l{font-size:.75rem;font-weight:700;line-height:1.3;color:var(--dim)}
+.nllang-opts{display:inline-flex;max-width:100%;border:1px solid #3a4a60;border-radius:10px;overflow:hidden;background:#121212}
+.nllang-opts label{position:relative;display:flex;margin:0;cursor:pointer}
+.nllang-opts input{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.nllang-opts span{display:block;padding:7px 12px;font-size:.8rem;font-weight:800;line-height:1.2;color:var(--muted);white-space:nowrap}
+.nllang-opts label+label span{box-shadow:inset 1px 0 0 #3a4a60}
+.nllang-opts label:hover span{color:var(--head)}
+.nllang-opts label:has(input:checked) span{background:var(--blue);color:#04141c;box-shadow:none}
+.nllang-opts label:has(input:focus-visible) span{outline:2px solid var(--blue2);outline-offset:-2px}
 .nlbar-msg{display:none;flex:1 0 100%;margin:0;font-size:.88rem;line-height:1.35;color:var(--blue2)}
 .nlbar-form.is-err .nlbar-msg{display:block}
-.nlbar-form.is-ok .nlbar-h,.nlbar-form.is-ok input,.nlbar-form.is-ok button{display:none}
+.nlbar-form.is-ok .nlbar-h,.nlbar-form.is-ok .nllang,.nlbar-form.is-ok input,.nlbar-form.is-ok button{display:none}
 .nlbar-form.is-ok .nlbar-msg{display:block;flex:1 1 auto;font-weight:700}
 .nlbar .nlnote{margin:8px 0 0;font-size:.75rem;line-height:1.4;color:var(--dim);font-weight:400}
 .nlbar .nlnote a{color:var(--blue2)}
 .nlbar .nlfallback{margin:8px 0 0;font-size:.82rem;line-height:1.4}
 .nlbar .nlfallback a{color:var(--blue2)}
-@media (min-width:601px){.nlbar-form{flex-wrap:nowrap;max-height:70px}.nlbar-form.is-err{flex-wrap:wrap;max-height:none}}
-@media (max-width:600.98px){.nlbar-form{flex-wrap:wrap;row-gap:8px}.nlbar-h{flex:1 0 100%}.nlbar-form input[type=email]{flex:1 1 140px}}
+@media (min-width:601px){.nlbar-form{flex-wrap:wrap}.nlbar-form.is-err{flex-wrap:wrap}}
+@media (max-width:600.98px){.nlbar-form{flex-wrap:wrap;row-gap:8px}.nlbar-h,.nllang{flex:1 0 100%}.nlbar-form input[type=email]{flex:1 1 140px}.nllang-opts span{padding:7px 10px}}
 nav.seq{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:26px 0 8px}
 nav.seq a{display:flex;flex-direction:column;gap:4px;text-decoration:none;border:1px solid var(--border2);border-radius:12px;padding:12px 14px;min-height:88px;color:inherit;font-weight:400;white-space:normal}
 nav.seq a.next{text-align:right;align-items:flex-end}
@@ -1221,6 +1234,7 @@ header.hb .pnav>.is-parked{display:none}
 .gcat.is-on .gtile{outline:2px solid var(--red);outline-offset:1px}
 .pv-side .ticker a:hover,.pv-side .ticker a:focus-visible{color:inherit}
 .pv-side .nlside-form{display:flex;flex-direction:column;align-items:stretch;gap:8px;max-height:none;padding:0;border:0;border-radius:0;background:transparent}
+.pv-side .nllang{flex:0 0 auto;width:100%}
 .pv-side .nlside-lead{margin:0;font-size:.88rem;line-height:1.35;font-weight:600;color:var(--muted)}
 .pv-side .nlside-form input[type=email]{flex:none;width:100%;height:42px}
 .pv-side .nlside-form button{flex:none;width:100%;height:42px}
@@ -1648,6 +1662,7 @@ article.narrow>.hi img,article.narrow>.avid .avb{width:100%;max-width:100%}
 .nlstick[hidden]{display:none}
 .nlstick.is-quiet{visibility:hidden;pointer-events:none}
 .nlstick .nlbar-form{flex:1;min-width:0;border:0;padding:0;background:transparent;box-shadow:none}
+@media (min-width:701px){.nlstick .nllang{order:1;flex:1 0 100%}}
 .nlstick-actions{display:contents}
 .nlstick-x,.nlbar-form button.nlstick-x{flex:none;height:42px;padding:0 12px;background:transparent;color:#fff;border:1px solid #3a4a60;border-radius:8px;font:inherit;font-weight:800;cursor:pointer}
 .nlbar-form button.nlstick-x:hover{background:#272727}
@@ -1658,9 +1673,10 @@ article.narrow>.hi img,article.narrow>.avid .avb{width:100%;max-width:100%}
 .nlstick input[type=email]{flex:none;width:100%;min-width:0;box-sizing:border-box}
 .nlstick-actions{display:flex;gap:8px;width:100%;min-width:0}
 .nlstick-actions>button{flex:1 1 0;min-width:0;width:auto;white-space:normal}
-.nlbar,.nlside{max-width:100%;min-width:0;box-sizing:border-box}
+.nlbar,.nlside,.nllang{max-width:100%;min-width:0;box-sizing:border-box}
 .nlbar .nlbar-form,.nlside-form{flex-wrap:wrap;max-width:100%;min-width:0;box-sizing:border-box}
-.nlbar .nlbar-h{flex:1 0 100%}
+.nlbar .nlbar-h,.nlbar .nllang{flex:1 0 100%}
+.nlstick .nllang{flex:0 0 auto;width:100%}
 .nlbar input[type=email],.nlside-form input[type=email]{flex:1 1 100%;width:100%;min-width:0;box-sizing:border-box}
 .nlbar .nlbar-form>button,.nlside-form>button{max-width:100%;white-space:normal}
 }
@@ -4199,11 +4215,16 @@ def with_affiliate_disclosure(page_key, lang, content):
 
 
 # One MailerLite account, two forms. English and Dutch each post to their own form.
+# Each form adds its group and sends that language's confirmation (double opt-in).
 # Dutch pages keep Dutch headings. The compact bar posts to the numeric form id.
 ML_ACCOUNT = "2799453"
 ML_FORMS = {
     "en": {"slug": "LKXOI2", "id": "204278464923042953"},
     "nl": {"slug": "204278465066697878", "id": "204278465066697878"},
+}
+ML_GROUPS = {
+    "en": "204278461417653529",  # TrendingTesla EN
+    "nl": "204278461578085713",  # TrendingTesla NL
 }
 
 
@@ -4234,10 +4255,14 @@ def ml_endpoint(lang="en"):
 ML_BAR_JS = (
     "<script>(function(){document.querySelectorAll('.nlbar-form').forEach(function(f){"
     "if(f.dataset.bound)return;f.dataset.bound='1';"
-    "var msg=f.querySelector('.nlbar-msg'),btn=f.querySelector('button');if(!msg||!btn)return;"
+    "var msg=f.querySelector('.nlbar-msg'),btn=f.querySelector('button[type=submit]');if(!msg||!btn)return;"
+    "function pick(){var on=f.querySelector('.nllang input:checked');"
+    "var url=on&&on.getAttribute('data-ml');if(url)f.action=url;}"
+    "f.querySelectorAll('.nllang input').forEach(function(r){"
+    "r.addEventListener('change',function(){if(r.checked)pick();});});"
     "f.addEventListener('submit',function(e){e.preventDefault();if(f.dataset.busy)return;"
     "f.dataset.busy='1';btn.disabled=true;msg.hidden=true;f.classList.remove('is-err','is-ok');"
-    "var body=new URLSearchParams(new FormData(f));body.set('ajax','1');"
+    "pick();var body=new URLSearchParams(new FormData(f));body.delete('nl-lang');body.set('ajax','1');"
     "fetch(f.action,{method:'POST',headers:{'Accept':'application/json'},body:body})"
     ".then(function(r){return r.json().catch(function(){return null})})"
     ".then(function(j){if(j&&j.success){f.classList.add('is-ok');msg.hidden=false;"
@@ -4261,6 +4286,26 @@ def ml_hidden():
             '<input type="hidden" name="anticsrf" value="true">')
 
 
+def ml_lang_choice(lang, fid):
+    """English / Nederlands toggle. The page language starts selected.
+    The submit script points the form at that language's MailerLite endpoint."""
+    L = LANGS[lang]
+    page = "nl" if lang == "nl" else "en"
+    order = ("nl", "en") if page == "nl" else ("en", "nl")
+    label_id = f"{fid}-lang"
+    opts = []
+    for code in order:
+        checked = " checked" if code == page else ""
+        opts.append(
+            f'<label><input type="radio" name="nl-lang" value="{code}" '
+            f'data-group="{ML_GROUPS[code]}" data-ml="{ml_endpoint(code)}"{checked}>'
+            f'<span>{esc(L["lang_" + code])}</span></label>')
+    return (
+        f'<div class="nllang" role="radiogroup" aria-labelledby="{label_id}">'
+        f'<span class="nllang-l" id="{label_id}">{esc(L["lang_legend"])}</span>'
+        f'<div class="nllang-opts">{"".join(opts)}</div></div>')
+
+
 def ml_noscript(lang):
     L = LANGS[lang]
     return (f'<noscript><p class="mlfallback"><a href="{ml_share(lang)}" rel="nofollow noopener" target="_blank">'
@@ -4268,16 +4313,22 @@ def ml_noscript(lang):
 
 
 def ml_signup(lang, heading=True):
-    """Full MailerLite embed for /newsletter/ and /nl/nieuwsbrief/."""
+    """Signup on /newsletter/ and /nl/nieuwsbrief/. Same post as the article bar."""
     L = LANGS[lang]
-    form = ml_form(lang)
     label = "" if heading else f' aria-label="{esc(L["signup"])}"'
     head = f'<h2>{esc(L["signup_h"])}</h2>' if heading else ""
+    fid = f"nlpage-email-{lang}"
     return (
         f'<aside class="mlbox"{label}>{head}'
-        f'<div class="ml-embedded" data-form="{form["slug"]}"></div>'
-        f'<noscript><p class="mlfallback"><a href="{ml_share(lang)}" rel="nofollow noopener" target="_blank">'
-        f'{esc(L["signup_fallback"])}</a></p></noscript>{ml_script(lang)}</aside>'
+        f'<form class="nlbar-form" {ml_form_attrs(lang)}>'
+        f'<label class="nlbar-h" for="{fid}">{esc(L["bar_h"])}</label>'
+        f'{ml_lang_choice(lang, fid)}'
+        f'<input id="{fid}" type="email" name="fields[email]" required maxlength="200" '
+        f'autocomplete="email" inputmode="email" placeholder="{esc(L["news_email"])}">'
+        f'<button type="submit">{esc(L["news_btn"])}</button>'
+        f'{ml_hidden()}'
+        f'<p class="nlbar-msg" role="status" hidden></p></form>'
+        f'{ml_privacy(lang)}{ml_noscript(lang)}{ML_BAR_JS}</aside>'
     )
 
 
@@ -4300,6 +4351,7 @@ def ml_bar(lang, suffix=""):
         f'<aside class="nlbar" aria-label="{esc(L["signup"])}">'
         f'<form class="nlbar-form" {ml_form_attrs(lang)}>'
         f'<label class="nlbar-h" for="{fid}">{esc(L["bar_h"])}</label>'
+        f'{ml_lang_choice(lang, fid)}'
         f'<input id="{fid}" type="email" name="fields[email]" required maxlength="200" '
         f'autocomplete="email" inputmode="email" placeholder="{esc(L["news_email"])}">'
         f'<button type="submit">{esc(L["news_btn"])}</button>'
@@ -4320,6 +4372,7 @@ def rail_signup(lang, script=False):
         f'<h2>{esc(L["signup"])}</h2>'
         f'<form class="nlbar-form nlside-form" {ml_form_attrs(lang)}>'
         f'<label class="nlside-lead" for="{fid}">{esc(L["bar_h"])}</label>'
+        f'{ml_lang_choice(lang, fid)}'
         f'<input id="{fid}" type="email" name="fields[email]" required maxlength="200" '
         f'autocomplete="email" inputmode="email" placeholder="{esc(L["news_email"])}">'
         f'<button type="submit">{esc(L["news_btn"])}</button>'
@@ -8347,6 +8400,7 @@ def nl_sticky(lang):
         f'<aside class="nlstick" hidden>'
         f'<form class="nlbar-form" {ml_form_attrs(lang)}>'
         f'<label class="nlbar-h" for="{fid}">{esc(L["bar_h"])}</label>'
+        f'{ml_lang_choice(lang, fid)}'
         f'<input id="{fid}" type="email" name="fields[email]" required maxlength="200" '
         f'autocomplete="email" inputmode="email" placeholder="{esc(L["news_email"])}">'
         f'<div class="nlstick-actions"><button type="submit">{esc(L["news_btn"])}</button>'
@@ -8356,7 +8410,12 @@ def nl_sticky(lang):
         "var key='tt-nlstick';try{if(sessionStorage.getItem(key))return;}catch(e){}"
         "bar.hidden=false;function place(){var c=document.getElementById('consent');"
         "var base=(c&&!c.hidden)?c.offsetHeight+16:12;"
-        "bar.style.bottom='calc('+base+'px + env(safe-area-inset-bottom))';}place();"
+        "bar.style.bottom='calc('+base+'px + env(safe-area-inset-bottom))';}"
+        "function watch(){place();var c=document.getElementById('consent');"
+        "if(c&&'MutationObserver' in window&&!c.dataset.nlwatch){c.dataset.nlwatch='1';"
+        "new MutationObserver(place).observe(c,{attributes:true,attributeFilter:['hidden']});}}"
+        "watch();document.addEventListener('DOMContentLoaded',watch);"
+        "if(window.requestAnimationFrame)requestAnimationFrame(watch);"
         "bar.querySelector('.nlstick-x').addEventListener('click',function(){bar.hidden=true;"
         "try{sessionStorage.setItem(key,'1')}catch(e){}});"
         "var end=document.querySelector('aside.nlbar');"

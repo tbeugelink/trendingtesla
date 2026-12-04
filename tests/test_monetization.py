@@ -124,9 +124,11 @@ class AffiliateLogicTests(unittest.TestCase):
         for lang in ("en", "nl"):
             html = build.pv_article("b", article, arts, lang, live=True)
             side = build.rail_signup(lang)
+            other = "nl" if lang == "en" else "en"
             self.assertIn(f'action="{ML_ACTION[lang]}"', html)
             self.assertIn(f'action="{ML_ACTION[lang]}"', side)
-            self.assertNotIn(ML_ACTION["nl" if lang == "en" else "en"], html)
+            self.assertIn(ML_ACTION[other], html)
+            self.assertIn('class="nllang"', html)
             self.assertIn('class="nlbar"', html)
             start = html.find("<article")
             end = html.find("</article>")

@@ -1,0 +1,97 @@
+{
+  "slug": "tesla-starts-rolling-out-fsd-in-china",
+  "date": "2026-12-04",
+  "time": "13:32",
+  "category": "fsd",
+  "also": [
+    "software"
+  ],
+  "models": [
+    "model-3",
+    "model-y",
+    "model-s",
+    "model-x"
+  ],
+  "layer": "tesla",
+  "topic": "fsd",
+  "card": {
+    "en": "Tesla starts rolling out FSD in China",
+    "nl": "Tesla begint FSD uit te rollen in China"
+  },
+  "image": "topics/fsd-3.jpg",
+  "image_lock": true,
+  "images": [
+    "topics/fsd-3.jpg",
+    "topics/gigafactory-shanghai.jpg",
+    "lib/software-update-screen.jpg",
+    "topics/fsd-2.jpg",
+    "lib/fsd-screen-rain-night.jpg",
+    "lib/modely-front.jpg"
+  ],
+  "credits": [
+    {
+      "credit": "TrendingTesla library photos of a highway view from the driver's seat, Giga Shanghai, a software-update screen, a city driving view and a Model Y. Not photographs of the 4 December 2026 software push in China.",
+      "page": "https://trendingtesla.com/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "IT之家 — 6.4万元特斯拉 TAD 辅助驾驶面向中国大陆车主分批推送",
+      "url": "https://www.ithome.com/1/037/158.htm"
+    },
+    {
+      "title": "CarNewsChina — Tesla starts pushing its FSD-based driver assistance to owners in China, pulls EAP from its website",
+      "url": "https://carnewschina.com/2026/12/04/tesla-starts-pushing-its-fsd-based-driver-assistance-to-owners-in-china-pulls-eap-from-its-website/"
+    },
+    {
+      "title": "Tesla China — 特斯拉辅助驾驶",
+      "url": "https://www.tesla.cn/support/tesla-assisted-driving"
+    }
+  ],
+  "label": {
+    "style": "a",
+    "en": {
+      "sub": "CHINA",
+      "text": "FSD ROLLS OUT"
+    },
+    "nl": {
+      "sub": "CHINA",
+      "text": "FSD ROLT UIT"
+    }
+  },
+  "gen_image": {
+    "prompt": "Editorial view from the driver's seat of a current left-hand-drive Tesla on a multi-lane city highway at dusk, driving on the right side of the road, both hands on the steering wheel, the centre screen showing a simple driving visualisation with a blue path and a few cars and no readable text, the screen large and sharp in the horizontal centre, calm dark dashboard in the lower-left third, no face, no logos, no licence plate, no readable signs. A cabin scene, not a photograph of a software push and not a photograph of any person.",
+    "subject": "a current Tesla centre screen with the driving visualisation and both hands on the wheel, left-hand drive, on the right side of the road",
+    "refs": [
+      {
+        "src": "lib/fsd-screen-highway.jpg"
+      },
+      {
+        "src": "lib/fsd-screen-rain-night.jpg"
+      }
+    ],
+    "profile": "editorial",
+    "category": "A",
+    "describe": "From the driver's seat of a left-hand-drive Tesla on a city highway at dusk, both hands on the wheel, the centre screen showing the driving view. Not a photograph of the 4 December 2026 software push.",
+    "extra": [
+      {
+        "prompt": "Closer view of the same Tesla centre screen at dusk on a city street, left-hand drive, driving on the right, both hands on the steering wheel, a simple driving visualisation with a blue path and no readable text, no face, no logos, no licence plate, calm dark dashboard in the lower-left third",
+        "describe": "The same centre screen closer, both hands on the wheel, on a city street at dusk"
+      },
+      {
+        "prompt": "The same left-hand-drive Tesla cabin on a wet city road at night, driving on the right, both hands on the steering wheel, the centre screen showing the driving visualisation with a blue path and no readable text, rain on the glass, no face, no logos, no licence plate, calm darkness in the lower-left third",
+        "describe": "The same cabin at night in rain, both hands on the wheel, the driving view on the screen"
+      }
+    ]
+  },
+  "en": {
+    "title": "Tesla starts rolling out FSD in China",
+    "description": "On the evening of 4 December 2026, China time, Tesla began pushing Tesla Assisted Driving to owners in mainland China in batches. The package costs 64,000 yuan, and only cars with the AI4 computer qualify.",
+    "body": "<p>On the evening of 4 December 2026, China time, Tesla began pushing Tesla Assisted Driving to owners in mainland China. The push is going out in batches, in software versions 2026.26.300.12 and 2026.14.300.5. IT之家 and CarNewsChina both report that start. The package is the FSD-based driver assistance Tesla sells there under the name Tesla Assisted Driving, 特斯拉辅助驾驶. The new package has a price, and Enhanced Autopilot is no longer on the Tesla China website.</p>\n<h2>How much does Tesla Assisted Driving cost?</h2>\n<p><strong>64,000 yuan, about 9,600 US dollars.</strong> IT之家 and CarNewsChina both give that price for the package. At the same time, Tesla China took the Enhanced Autopilot option off its website. Enhanced Autopilot, also called EAP, had been listed at 32,000 yuan. Tesla Assisted Driving is the package that remains, at 64,000 yuan. The two reports agree on both prices and on the removal of EAP.</p>\n<p>A price on the website does not say which cars can take the software. The computer in the car decides that.</p>\n<h2>So which cars qualify?</h2>\n<p><strong>Only cars with the AI4 computer, also called HW4.</strong> The Tesla China page lists the cars, and CarNewsChina reports the same list. The dates below are the ones both of them give.</p>\n<ul>\n<li>Model 3 rear-wheel drive and Long Range all-wheel drive, built after October 2023</li>\n<li>Model 3 Performance, built after June 2024</li>\n<li>New Model Y Long Range all-wheel drive, built after February 2025</li>\n<li>Original Model Y rear-wheel drive and Long Range all-wheel drive, built from February 2024 to January 2025</li>\n<li>Model S and Model X, dual motor and Plaid, built after March 2023</li>\n</ul>\n<p>HW3 cars are not supported. A car with the older computer stays out of this rollout. <a href=\"/musk-says-hw3-owners-can-move-fsd/\">An earlier piece</a> covers HW3 owners on its own. An AI4 car on that list still needs the driver on the trip.</p>\n<h2>What can it do with a driver watching?</h2>\n<p><strong>It can change lanes, take forks and exits along the navigation route, steer around vehicles and obstacles, and turn left or right at intersections.</strong> IT之家, CarNewsChina and the Tesla China page all describe those features, and all three place them under driver supervision. The feature set corresponds to FSD V14. That is the version these reports tie to the China package. All three keep a driver watching for every one of those moves.</p>\n<p>The current version cannot pass a highway toll station, and the class of the system still keeps both hands on the wheel.</p>\n<h2>So what must the driver still do?</h2>\n<p><strong>Keep both hands on the wheel.</strong> Tesla Assisted Driving is classified as a Level 2 driver-assistance system under China's GB/T 40429-2021 standard. IT之家 and CarNewsChina both report that classification, and both report the rule that both hands stay on the wheel. The current version cannot pass a highway toll station. The driver has to take over before the car reaches one. Lane changes, forks, exits and turns stay on the feature list. The hands, and the toll station, stay with the person in the seat.</p>\n<p>The name on the Chinese package is not the only name Tesla uses for this software.</p>\n<h2>What is it called outside China?</h2>\n<p><strong>In Europe the same system is sold as Tesla Assisted Driving too, and elsewhere Tesla calls it FSD (Supervised).</strong> That naming is CarNewsChina's account. The same report says that in April 2025 Chinese regulators banned terms such as \"autonomous driving\" in ads. IT之家 and the Tesla China page name the package Tesla Assisted Driving. They do not restate the European name, and they do not restate the April 2025 rule on ads. <a href=\"/italy-approves-tesla-assisted-driving-before-the-eu/\">An earlier piece</a> follows Tesla Assisted Driving in Europe.</p>\n<p>A name in another market does not set when a delivered car in China can switch the software on.</p>\n<h2>When is a bought car ready to use it?</h2>\n<p><strong>In 2 to 6 weeks, for an eligible car that is already delivered and whose owner buys the package.</strong> The Tesla China page, IT之家 and CarNewsChina all give that window. The push on the evening of 4 December 2026 is the start of the batches, in versions 2026.26.300.12 and 2026.14.300.5. The window is the one those three sources give for delivered eligible cars whose owners buy Tesla Assisted Driving. HW3 cars remain outside it.</p>\n<p>The push on that evening is the start, not the moment every eligible car is switched on. Owners who buy the package for a delivered AI4 car on the list above should have it ready for activation in 2 to 6 weeks, with both hands on the wheel, and with a takeover before any highway toll station.</p>"
+  },
+  "nl": {
+    "title": "Tesla begint FSD uit te rollen in China",
+    "description": "Op de avond van 4 december 2026, Chinese tijd, begon Tesla met de uitrol van Tesla Assisted Driving naar eigenaren op het Chinese vasteland, in batches. Het pakket kost 64.000 yuan, en alleen auto's met de AI4-computer komen in aanmerking.",
+    "body": "<p>Op de avond van 4 december 2026, Chinese tijd, is Tesla begonnen met de uitrol van Tesla Assisted Driving naar eigenaren op het Chinese vasteland. De uitrol gaat in batches, in softwareversies 2026.26.300.12 en 2026.14.300.5. IT之家 en CarNewsChina melden dat begin allebei. Het pakket is de rijhulp op basis van FSD die Tesla daar verkoopt onder de naam Tesla Assisted Driving, 特斯拉辅助驾驶. Het nieuwe pakket heeft een prijs, en Enhanced Autopilot staat niet meer op de website van Tesla China.</p>\n<h2>Wat kost Tesla Assisted Driving?</h2>\n<p><strong>64.000 yuan, omgerekend zo'n 9.600 dollar.</strong> IT之家 en CarNewsChina noemen allebei dat bedrag voor het pakket. Tesla China haalde tegelijk de optie Enhanced Autopilot van de website. Enhanced Autopilot, ook EAP genoemd, stond daar op 32.000 yuan. Wat overblijft is Tesla Assisted Driving, voor 64.000 yuan. De twee berichten komen overeen over beide prijzen en over het schrappen van EAP.</p>\n<p>Een prijs op de site zegt nog niet welke auto de software aankan. Dat bepaalt de computer in de auto.</p>\n<h2>Dus welke auto's komen in aanmerking?</h2>\n<p><strong>Alleen auto's met de AI4-computer, ook HW4 genoemd.</strong> De pagina van Tesla China geeft de auto's, en CarNewsChina brengt dezelfde lijst. De bouwperiodes hieronder staan bij allebei.</p>\n<ul>\n<li>Model 3 met achterwielaandrijving en Long Range met vierwielaandrijving, gebouwd na oktober 2023</li>\n<li>Model 3 Performance, gebouwd na juni 2024</li>\n<li>Nieuwe Model Y Long Range met vierwielaandrijving, gebouwd na februari 2025</li>\n<li>Oorspronkelijke Model Y met achterwielaandrijving en Long Range met vierwielaandrijving, gebouwd van februari 2024 tot januari 2025</li>\n<li>Model S en Model X, dual motor en Plaid, gebouwd na maart 2023</li>\n</ul>\n<p>Auto's met HW3 worden niet ondersteund. Een auto met de oudere computer valt buiten deze uitrol. <a href=\"/nl/musk-says-hw3-owners-can-move-fsd/\">Een eerder stuk</a> gaat apart in op eigenaren met HW3. Ook een auto van die lijst heeft onderweg de bestuurder nog nodig.</p>\n<h2>Wat kan het terwijl de bestuurder meekijkt?</h2>\n<p><strong>De auto kan van rijstrook wisselen, aftakkingen en afritten nemen langs de navigatieroute, om voertuigen en obstakels heen sturen, en op kruispunten links of rechts afslaan.</strong> IT之家, CarNewsChina en de pagina van Tesla China beschrijven die functies alle drie, en zetten ze alle drie onder toezicht van de bestuurder. De functies komen overeen met FSD V14. Dat is de versie die deze berichten aan het Chinese pakket koppelen. Bij elke manoeuvre blijft de bestuurder meekijken.</p>\n<p>De huidige versie kan een tolstation op de snelweg niet passeren, en de klasse van het systeem houdt beide handen aan het stuur.</p>\n<h2>Dus wat moet de bestuurder nog doen?</h2>\n<p><strong>Beide handen aan het stuur houden.</strong> Tesla Assisted Driving geldt als een rijhulpsysteem van niveau 2 onder de Chinese norm GB/T 40429-2021. IT之家 en CarNewsChina melden die indeling allebei, en ook de regel dat beide handen aan het stuur blijven. De huidige versie kan een tolstation op de snelweg niet passeren. De bestuurder moet overnemen voordat de auto er een bereikt. Die manoeuvres blijven in het pakket zitten. De handen, en het tolstation, blijven bij de persoon achter het stuur.</p>\n<p>De naam op het Chinese pakket is niet de enige naam die Tesla voor deze software gebruikt.</p>\n<h2>Hoe heet het buiten China?</h2>\n<p><strong>In Europa wordt hetzelfde systeem ook verkocht als Tesla Assisted Driving, en elders noemt Tesla het FSD (Supervised).</strong> Die naamgeving is het verslag van CarNewsChina. Hetzelfde bericht schrijft dat Chinese toezichthouders in april 2025 termen als \"autonoom rijden\" in reclame hebben verboden. IT之家 en de pagina van Tesla China noemen het pakket Tesla Assisted Driving. Zij herhalen de Europese naam niet, en ook de reclameregel van april 2025 niet. <a href=\"/nl/italy-approves-tesla-assisted-driving-before-the-eu/\">Een eerder stuk</a> volgt Tesla Assisted Driving in Europa.</p>\n<p>Een naam in een andere markt zegt niet wanneer een afgeleverde auto in China de software kan inschakelen.</p>\n<h2>Wanneer is een gekochte auto er klaar voor?</h2>\n<p><strong>Binnen 2 tot 6 weken, voor een auto die al is afgeleverd, in aanmerking komt, en waarvan de eigenaar het pakket koopt.</strong> De pagina van Tesla China, IT之家 en CarNewsChina geven alle drie dat venster. Het uitsturen op de avond van 4 december 2026 is het begin van de batches, in softwareversies 2026.26.300.12 en 2026.14.300.5. Dat venster geldt voor afgeleverde auto's die in aanmerking komen en waarvan de eigenaar Tesla Assisted Driving koopt. Auto's met HW3 vallen erbuiten.</p>\n<p>Die uitrol van die avond is het begin, niet het moment waarop elke geschikte auto ook ingeschakeld is. Eigenaren die het pakket kopen voor een afgeleverde AI4-auto op de lijst hierboven, horen die auto binnen 2 tot 6 weken klaar te hebben voor activering, met beide handen aan het stuur en met een overname vóór elk tolstation op de snelweg.</p>"
+  }
+}

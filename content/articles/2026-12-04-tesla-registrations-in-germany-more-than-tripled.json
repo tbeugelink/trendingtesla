@@ -1,0 +1,98 @@
+{
+  "slug": "tesla-registrations-in-germany-more-than-tripled",
+  "date": "2026-12-04",
+  "time": "13:59",
+  "category": "news",
+  "layer": "tesla",
+  "topic": "cars",
+  "card": {
+    "en": "Tesla's German registrations more than tripled in November",
+    "nl": "Duitse Tesla-registraties zijn in november ruim verdrievoudigd"
+  },
+  "image": "models/myj-8.jpg",
+  "image_lock": true,
+  "images": [
+    "models/myj-8.jpg",
+    "lib/giga-berlin-forest.jpg",
+    "lib/modely-drive-away.jpg",
+    "lib/tesla-delivery-center.jpg",
+    "models/myj-6.jpg",
+    "lib/modely-front.jpg"
+  ],
+  "real_photos": [
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Tesla_Model_in_M%C3%BCnchen.jpg",
+      "describe": "A Tesla Model Y on a street in Munich. Not a photograph of the November 2026 registration count."
+    }
+  ],
+  "credits": [
+    {
+      "credit": "TrendingTesla library photos of a Model Y, Giga Berlin and a delivery hall. Not photographs of the November 2026 KBA registration count.",
+      "page": "https://trendingtesla.com/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "KBA — Fahrzeugzulassungen im November 2026, Pressemitteilung 48/2026",
+      "url": "https://www.kba.de/DE/Presse/Pressemitteilungen/Fahrzeugzulassungen/2026/pm48_2026_n_11_26_pm_komplett.html"
+    },
+    {
+      "title": "EVXL — Tesla Triples Its German Sales, Yet BYD's 2026 Lead Grows to 1,608",
+      "url": "https://evxl.co/2026/12/03/tesla-germany-registrations-triple-november-byd-lead-1608/"
+    },
+    {
+      "title": "TeslaNorth — Tesla More Than Triples Its Registrations in Germany",
+      "url": "https://teslanorth.com/2026/12/03/tesla-germany-november-2026-registrations/"
+    },
+    {
+      "title": "GoingElectric — Neuzulassungen November 2026: E-Autos bei 38 Prozent",
+      "url": "https://www.goingelectric.de/2026/12/03/news/neuzulassungen-november-2026/"
+    }
+  ],
+  "label": {
+    "style": "n",
+    "en": {
+      "sub": "GERMANY",
+      "text": "+256.9%"
+    },
+    "nl": {
+      "sub": "DUITSLAND",
+      "text": "+256,9%"
+    }
+  },
+  "gen_image": {
+    "prompt": "Editorial illustration of a white Tesla Model Y with the full-width front light bar, left-hand drive, driving on the right side of a quiet two-lane street in a German town, autumn trees, overcast afternoon light, the car large and sharp in the horizontal centre, calm pavement in the lower-left third, no logos, no readable licence plate, no readable signs, no people, no faces, no charts, no office, no documents. An illustration of the car, not a photograph of a registration office and not a photograph of any count.",
+    "subject": "a white Tesla Model Y with a full-width front light bar, left-hand drive",
+    "refs": [
+      {
+        "src": "lib/modely-front.jpg"
+      },
+      {
+        "src": "lib/modely-drive-away.jpg"
+      }
+    ],
+    "profile": "editorial",
+    "category": "A",
+    "describe": "Illustration of a white Model Y on a German street. Not a photograph of the November 2026 registration count.",
+    "extra": [
+      {
+        "prompt": "The same white Tesla Model Y with the full-width light bar, parked at the right-hand kerb of a quiet German residential street, left-hand drive, right-hand traffic, autumn light, the car large in the horizontal centre, calm space in the lower-left third, no logos, no readable plate, no readable signs, no people, no faces",
+        "describe": "The same white Model Y parked on a quiet German street"
+      },
+      {
+        "prompt": "The same white Tesla Model Y with the full-width light bar, seen from behind as it drives away in the right lane of a tree-lined road, left-hand drive, autumn afternoon, the car large in the horizontal centre, calm space in the lower-left third, no logos, no readable plate, no readable signs, no people, no faces",
+        "describe": "The same white Model Y driving away on a tree-lined road"
+      }
+    ]
+  },
+  "en": {
+    "title": "Tesla's German registrations more than tripled in November",
+    "description": "Tesla registered 6,292 new passenger cars in Germany in November 2026, up 256.9 percent from a year earlier, in the KBA release of 3 December. The brand's share was 2.4 percent, and January through November reached 54,034 cars, up 211.3 percent.",
+    "body": "<p>Tesla registered 6,292 new passenger cars in Germany in November 2026, up 256.9 percent from November 2025. A rise of 256.9 percent is more than a tripling of that month a year earlier. The Kraftfahrt-Bundesamt published the figure on 3 December 2026 in press release 48/2026. EVXL and TeslaNorth each reported the same 6,292 cars and the same 256.9 percent. The photos with this article show a Model Y, Giga Berlin and a delivery hall. They are library photos, separate from the cars in the November count. The percentage sets November 2026 beside November 2025. The brand's share of the whole German market is a different figure.</p>\n<h2>What share of German new-car registrations did Tesla take?</h2>\n<p><strong>2.4 percent of new passenger-car registrations in November 2026.</strong> The KBA brand table for November puts Tesla at 2.4 percent. TeslaNorth reports that share, and EVXL reports it as well. The 6,292 registrations are the count on the same line as that share. Germany registered 261,709 new passenger cars in November, the total in the KBA release, which GoingElectric also reports. The 2.4 percent is Tesla's place in that total for the month. One share figure does not say how fast the market around it moved.</p>\n<h2>How large was the German new-car market in November?</h2>\n<p><strong>261,709 new passenger cars, up 4.4 percent from November 2025.</strong> Press release 48/2026 gives that total and that rise. GoingElectric reports both, and EVXL and TeslaNorth report them too. Tesla's rise in the same month was 256.9 percent. The market's rise was 4.4 percent. The brand and the market are two lines in one release, and they did not move together. A brand that grew much faster than the market still has to be read against the other import brands in that release.</p>\n<h2>So which import brand grew the most?</h2>\n<p><strong>Tesla, among import brands with a share of at least 1.5 percent.</strong> The KBA states it in the press release. Among import brands with a new-registration share of 1.5 percent or more, Tesla had the largest increase in November, at 256.9 percent, with a share of 2.4 percent. GoingElectric reports the same threshold, the same largest increase, the same 6,292 cars, the same 256.9 percent and the same 2.4 percent. The group is import brands that reached 1.5 percent. Inside that group, Tesla's year-on-year increase was the largest in the KBA's November figures. BYD's share of the same month was larger than Tesla's.</p>\n<h2>How did BYD's November compare?</h2>\n<p><strong>BYD grew 90.8 percent and took a 2.9 percent share.</strong> The KBA press release gives both figures. GoingElectric gives both. EVXL also reports the 90.8 percent rise. Tesla's increase was 256.9 percent, and Tesla's share was 2.4 percent. BYD's increase was 90.8 percent, and BYD's share was 2.9 percent. The steeper percentage and the larger share belong to different brands in this release. A comparison with November 2025 still leaves October 2026, the month just before, standing on its own.</p>\n<h2>So how did November compare with October?</h2>\n<p><strong>Tesla more than doubled its October 2026 total of 2,932 registrations.</strong> TeslaNorth and EVXL both report that October count of 2,932, and both describe the November total as more than double it. November was 6,292. October was 2,932. Those two counts are the comparison. The KBA release of 3 December is the November figure both outlets use. A month that more than doubled, and a year-on-year rise of 256.9 percent, still leave the rest of 2026.</p>\n<h2>What did January through November add up to?</h2>\n<p><strong>54,034 Tesla registrations, up 211.3 percent from the same months of 2025.</strong> The KBA brand table lists 54,034 cars for January through November 2026 and a rise of 211.3 percent. TeslaNorth reports the 54,034 and the 211.3 percent. EVXL reports the 54,034. November's 6,292 sits inside that eleven-month total. The November rise was 256.9 percent. The eleven-month rise was 211.3 percent. The single month is the steeper of the two.</p>\n<p><a href=\"/model-y-was-frances-best-selling-car-in-november/\">An earlier account of November registrations in France</a> noted that Germany's count was still to come. This is that count. The KBA published it on 3 December 2026. Tesla registered 6,292 new passenger cars, a 2.4 percent share, and the largest increase among import brands with at least a 1.5 percent share. November more than doubled the 2,932 registrations of October. January through November reached 54,034 cars, up 211.3 percent. The German market those cars joined registered 261,709 new passenger cars, up 4.4 percent. BYD's November rise was 90.8 percent, with a 2.9 percent share.</p>"
+  },
+  "nl": {
+    "title": "Duitse Tesla-registraties zijn in november ruim verdrievoudigd",
+    "description": "Tesla registreerde in november 2026 6.292 nieuwe personenauto's in Duitsland, 256,9 procent meer dan een jaar eerder, in de KBA-publicatie van 3 december. Het aandeel was 2,4 procent, en van januari tot en met november kwam het merk op 54.034 auto's, een plus van 211,3 procent.",
+    "body": "<p>Tesla registreerde in november 2026 6.292 nieuwe personenauto's in Duitsland, 256,9 procent meer dan in november 2025. Een stijging van 256,9 procent is meer dan een verdrievoudiging van die maand een jaar eerder. Het Kraftfahrt-Bundesamt publiceerde het cijfer op 3 december 2026 in persbericht 48/2026. EVXL en TeslaNorth melden allebei dezelfde 6.292 auto's en dezelfde 256,9 procent. De foto's bij dit stuk tonen een Model Y, Giga Berlin en een afleverhal. Het zijn bibliotheekfoto's, los van de auto's in de novembertelling. Het percentage zet november 2026 naast november 2025. Het aandeel van het merk in de hele Duitse markt is een ander cijfer.</p>\n<h2>Welk aandeel had Tesla van de nieuwe registraties in Duitsland?</h2>\n<p><strong>2,4 procent van de nieuwe personenauto's in november 2026.</strong> In de merkentabel van het KBA staat Tesla die maand op 2,4 procent. TeslaNorth meldt dat aandeel, en EVXL meldt het ook. De 6.292 registraties zijn het aantal op dezelfde regel als dat aandeel. Duitsland registreerde in november 261.709 nieuwe personenauto's, het totaal uit de KBA-publicatie, dat GoingElectric ook meldt. Die 2,4 procent is de plek van Tesla in dat totaal voor die maand. Eén aandeel zegt nog niet hoe snel de markt eromheen bewoog.</p>\n<h2>Hoe groot was de Duitse markt voor nieuwe auto's in november?</h2>\n<p><strong>261.709 nieuwe personenauto's, 4,4 procent meer dan in november 2025.</strong> Persbericht 48/2026 noemt dat totaal en die stijging. GoingElectric meldt beide, en EVXL en TeslaNorth doen dat ook. Tesla zelf steeg in dezelfde maand met 256,9 procent. De markt steeg met 4,4 procent. Het merk en de markt staan als twee regels in één publicatie, en ze bewogen niet gelijk op. De andere importmerken in die publicatie staan daar nog naast.</p>\n<h2>Dus welk importmerk groeide het hardst?</h2>\n<p><strong>Tesla, onder de importmerken met een aandeel van minstens 1,5 procent.</strong> Het KBA schrijft het in het persbericht. Van de importmerken met een aandeel van 1,5 procent of meer had Tesla in november de grootste stijging, 256,9 procent, bij een aandeel van 2,4 procent. GoingElectric meldt dezelfde grens, dezelfde grootste stijging, dezelfde 6.292 auto's, dezelfde 256,9 procent en dezelfde 2,4 procent. De groep bestaat uit importmerken die aan 1,5 procent kwamen. Binnen die groep was de stijging van Tesla op jaarbasis de grootste in de novembercijfers van het KBA. Het aandeel van BYD was die maand groter dan dat van Tesla.</p>\n<h2>Hoe stond BYD er in november bij?</h2>\n<p><strong>BYD groeide met 90,8 procent en kwam op een aandeel van 2,9 procent.</strong> Het persbericht van het KBA geeft beide cijfers. GoingElectric geeft ze ook. EVXL meldt de stijging van 90,8 procent eveneens. Tesla steeg met 256,9 procent en had een aandeel van 2,4 procent. BYD steeg met 90,8 procent en had een aandeel van 2,9 procent. De steilere procentuele stijging en het grotere aandeel horen in deze publicatie bij verschillende merken. Een vergelijking met november 2025 laat oktober 2026, de maand direct ervoor, nog op zichzelf staan.</p>\n<h2>Dus hoe verhoudt november zich tot oktober?</h2>\n<p><strong>Tesla meer dan verdubbelde de 2.932 registraties van oktober 2026.</strong> TeslaNorth en EVXL melden allebei die 2.932 van oktober, en beide noemen het novembertotaal meer dan het dubbele daarvan. November was 6.292. Oktober was 2.932. Die twee aantallen zijn de vergelijking. De KBA-publicatie van 3 december is het novembercijfer dat beide stukken gebruiken. Een maand die meer dan verdubbelde, plus een stijging van 256,9 procent op jaarbasis, laat de rest van 2026 nog open.</p>\n<h2>Wat leverden januari tot en met november op?</h2>\n<p><strong>54.034 Tesla-registraties, 211,3 procent meer dan in dezelfde maanden van 2025.</strong> De merkentabel van het KBA zet 54.034 auto's voor januari tot en met november 2026, met een stijging van 211,3 procent. TeslaNorth meldt de 54.034 en de 211,3 procent. EVXL meldt de 54.034. De 6.292 van november zitten in dat totaal van elf maanden. De stijging van november was 256,9 procent. De stijging over elf maanden was 211,3 procent. De losse maand is de steilere van de twee.</p>\n<p><a href=\"/nl/model-y-was-frances-best-selling-car-in-november/\">Een eerder stuk over de novemberregistraties in Frankrijk</a> noteerde dat de Duitse telling nog moest komen. Dit is die telling. Het KBA publiceerde die op 3 december 2026. Tesla registreerde 6.292 nieuwe personenauto's, met een aandeel van 2,4 procent, en de grootste stijging onder importmerken met minstens 1,5 procent aandeel. November was meer dan het dubbele van de 2.932 registraties in oktober. Van januari tot en met november kwam het merk op 54.034 auto's, 211,3 procent meer. De Duitse markt waar die auto's bij kwamen, registreerde 261.709 nieuwe personenauto's, 4,4 procent meer. De stijging van BYD in november was 90,8 procent, bij een aandeel van 2,9 procent.</p>"
+  }
+}

@@ -1,6 +1,6 @@
 # What works on the TrendingTesla YouTube channel
 
-Updated 2026-12-03 03:46 UTC by tools/learn.py from daily YouTube statistics (77 videos at least 48 hours old). Do not edit by hand.
+Updated 2026-12-04 05:10 UTC by tools/learn.py from daily YouTube statistics (77 videos at least 48 hours old). Do not edit by hand.
 
 - Shorts: 46 videos, typical 884 views after 48 hours.
 - Long videos: 31 videos, typical 26 views after 48 hours.
@@ -13,21 +13,21 @@ Views after 48 hours compared with a typical video of the same kind (1.0x = typi
 - question: 1.1x views, watched -3 pts vs typical (n=4)
 - contrast: 1.0x views, watched +7 pts vs typical (n=19)
 - consequence: 1.0x views, watched +1 pts vs typical (n=13)
-- first: 1.0x views, watched +12 pts vs typical (n=9)
+- first: 1.0x views, watched +13 pts vs typical (n=9)
 - number: 0.8x views, watched +4 pts vs typical (n=10)
 - not tagged: 0.6x views, watched -1 pts vs typical (n=22)
 
 **about a specific car**
 - cybertruck, model-s, model-x: 2.4x views, watched -4 pts vs typical (n=2)
 - semi: 1.7x views, watched +5 pts vs typical (n=6)
-- model-3, model-y, model-y-l: 1.5x views, watched -5 pts vs typical (n=2)
+- model-3, model-y, model-y-l: 1.5x views, watched -4 pts vs typical (n=2)
 - cybertruck: 1.2x views, watched -10 pts vs typical (n=2)
 - roadster: 1.1x views, watched -6 pts vs typical (n=3)
 - model-x, model-x-classic: 1.0x views, watched -17 pts vs typical (n=1)
 - model-s, model-s-classic, model-s-plaid: 0.9x views, watched -14 pts vs typical (n=1)
 - no (company-wide): 0.7x views, watched +6 pts vs typical (n=54)
 - cybercab: 0.7x views, watched +1 pts vs typical (n=4)
-- model-3-classic: 0.5x views, watched -0 pts vs typical (n=2)
+- model-3-classic: 0.5x views, watched -1 pts vs typical (n=2)
 
 **explainer or news**
 - explainer: 1.1x views, watched +26 pts vs typical (n=2)
@@ -35,10 +35,10 @@ Views after 48 hours compared with a typical video of the same kind (1.0x = typi
 
 **label has a question**
 - yes: 0.9x views, watched +4 pts vs typical (n=36)
-- no: 0.8x views, watched +3 pts vs typical (n=41)
+- no: 0.8x views, watched +4 pts vs typical (n=41)
 
 **label starts with a number**
-- no: 0.9x views, watched +3 pts vs typical (n=65)
+- no: 0.9x views, watched +4 pts vs typical (n=65)
 - yes: 0.5x views, watched +4 pts vs typical (n=12)
 
 **label type**
@@ -51,7 +51,7 @@ Views after 48 hours compared with a typical video of the same kind (1.0x = typi
 - evening: 0.8x views, watched +1 pts vs typical (n=35)
 
 **title has a number**
-- yes: 1.2x views, watched +6 pts vs typical (n=20)
+- yes: 1.2x views, watched +7 pts vs typical (n=20)
 - no: 0.7x views, watched +3 pts vs typical (n=57)
 
 **title length**
@@ -88,7 +88,7 @@ Does well (prefer this when two stories are about equally newsworthy, and use th
 - topic: charging (people keep watching longer: +31 pts, n=3)
 - about a specific car: semi (1.7x, n=6)
 - topic: starlink (people keep watching longer: +20 pts, n=4)
-- Short hook type: first (people keep watching longer: +12 pts, n=9)
+- Short hook type: first (people keep watching longer: +13 pts, n=9)
 - topic: spacex (people keep watching longer: +10 pts, n=22)
 - topic: robotaxi (people keep watching longer: +9 pts, n=8)
 Does less well (still cover it when it is the important news, but give it a sharper hook):
@@ -107,41 +107,41 @@ Does less well (still cover it when it is the important news, but give it a shar
 
 ## What works at other Tesla / SpaceX / xAI channels
 
-Updated 2026-12-03 03:45 UTC by tools/scout.py (videos from the last 7 days, 34 judged, 471 API units). Do not edit by hand.
+Updated 2026-12-04 05:10 UTC by tools/scout.py (videos from the last 7 days, 33 judged, 469 API units). Do not edit by hand.
 
 Outlier = views divided by what that channel normally gets for the same kind of video. A 5x video shows a topic or angle that pulls viewers, regardless of channel size.
 
 ### Outliers
 
-- **956.2x** (600K views vs 627 usual, short, TERMO PARTNERS, 1K subs) - [Tesla Optimus Robot Hammering Nails in Wood Workshop | Robotics via Termo Partners #termopartners](https://youtu.be/bVXcJ1TC6N0)
-- **873.7x** (786K views vs 899 usual, long, TabletMagazine, 15K subs) - [God Coded, Episode 1: Elon Musk: Tesla and SpaceX Founder on God, AI, and the Future of Humanity](https://youtu.be/-c2zvob2TN0)
-- **789.6x** (159K views vs 201 usual, short, Advibezs, 132 subs) - [Elon Musk Destroyed Tesla’s Robots With Spray Paint… Here’s Why](https://youtu.be/r7zJF3sLNXY)
-- **124.0x** (537K views vs 4K usual, short, Ravate, 25K subs) - [Elon Musk Pentagon Se 15x Badi Building Kyun? 🤯 #Ravate](https://youtu.be/Th2FXvqrF_M)
-- **110.4x** (137K views vs 1K usual, short, ALPHA COSMIC ORBIT, 2K subs) - [How Astronauts Dock with the ISS at 28,000 km/h!](https://youtu.be/YGVo8MXTvQE)
-- **76.5x** (191K views vs 2K usual, short, Spaceflightpedia, 22K subs) - [A Starship came home from orbit - and drove past the crowd #shorts](https://youtu.be/IbKljsOCSfs)
-- **64.3x** (149K views vs 2K usual, short, Ferrante², 293 subs) - [SpaceX Wants a New Starship Every Day. This Is the Factory](https://youtu.be/e0bi2lTzsbk)
-- **20.6x** (89K views vs 4K usual, long, Tesla Tech Brief, 2K subs) - [Tesla Semi Redesigned for Mass Production… THE GENIUS DETAILS INSIDE!](https://youtu.be/i_ttv94k2VI)
-- **11.5x** (115K views vs 10K usual, short, Jesse Speaks, 982K subs) - [Elon’s New Million Satellite Plan 🛰️ #spacex #elonmusk](https://youtu.be/qCckUdNxj34)
-- **10.3x** (141K views vs 14K usual, short, UnderLoad, 1K subs) - [why starship's heat shield can crack like a coffee cup](https://youtu.be/13wMC2wxaEI)
-- **7.3x** (67K views vs 9K usual, long, TESLA CAR WORLD, 330K subs) - [Amazing New Elon Musk's Tesla Optimus Factory Shocked Everyone](https://youtu.be/z_XjX9c6mGI)
-- **4.6x** (968K views vs 212K usual, short, LarkyMotion, 2K subs) - [Are we be able to colonize Mars soon? 🚀 #SpaceX #Mars #ElonMusk](https://youtu.be/VUQtqoTmoJs)
+- **147.4x** (185K views vs 1K usual, short, Everything Elon, 7K subs) - [POV: Your Commute to a SpaceX Droneship 🌊](https://youtu.be/h2mPZdFRLs4)
+- **140.8x** (195K views vs 1K usual, short, Spaceflightpedia, 22K subs) - [A Starship came home from orbit - and drove past the crowd #shorts](https://youtu.be/IbKljsOCSfs)
+- **119.8x** (157K views vs 1K usual, short, ALPHA COSMIC ORBIT, 2K subs) - [How Astronauts Dock with the ISS at 28,000 km/h!](https://youtu.be/YGVo8MXTvQE)
+- **58.0x** (159K views vs 3K usual, short, Ferrante², 357 subs) - [SpaceX Wants a New Starship Every Day. This Is the Factory](https://youtu.be/e0bi2lTzsbk)
+- **50.6x** (634K views vs 13K usual, short, Ravate, 26K subs) - [Elon Musk Pentagon Se 15x Badi Building Kyun? 🤯 #Ravate](https://youtu.be/Th2FXvqrF_M)
+- **18.0x** (91K views vs 5K usual, long, Tesla Tech Brief, 2K subs) - [Tesla Semi Redesigned for Mass Production… THE GENIUS DETAILS INSIDE!](https://youtu.be/i_ttv94k2VI)
+- **15.9x** (232K views vs 15K usual, short, Auto4u, 64K subs) - [2027 Tesla Model 3 | 600 HP Electric Sedan With 830 KM Range #shorts](https://youtu.be/wU1AfoY-6fs)
+- **11.1x** (154K views vs 14K usual, short, UnderLoad, 1K subs) - [why starship's heat shield can crack like a coffee cup](https://youtu.be/13wMC2wxaEI)
+- **7.4x** (74K views vs 10K usual, short, EV Auto Alex, 91K subs) - [Tesla Buyer Might've Just Set A NEW RECORD 😯](https://youtu.be/jZKK2OmlJSE)
+- **6.6x** (70K views vs 11K usual, long, TESLA CAR WORLD, 330K subs) - [Amazing New Elon Musk's Tesla Optimus Factory Shocked Everyone](https://youtu.be/z_XjX9c6mGI)
+- **5.2x** (1.0M views vs 196K usual, short, LarkyMotion, 2K subs) - [Are we be able to colonize Mars soon? 🚀 #SpaceX #Mars #ElonMusk](https://youtu.be/VUQtqoTmoJs)
+- **4.5x** (262K views vs 58K usual, short, Algo Picks, 3K subs) - [How SpaceX hid the pipes inside Raptor 3](https://youtu.be/M_P-ZV1qAOY)
 
 ### Questions viewers asked that the creator did not answer
 
 Each is a possible article or video with proven interest (check first that it is still open and that the answer is factual and current).
 
+- "Why doesn’t the operator take the swing out of it?" (71 likes, under [POV: Your Commute to a SpaceX Droneship 🌊](https://youtu.be/h2mPZdFRLs4))
 - "Ek problem hai ismai , itna pure silica , rear earth elements kaha se aayenge ? Digging karke & purification karke" (15 likes, under [Elon Musk Pentagon Se 15x Badi Building Kyun? 🤯 #Ravate](https://youtu.be/Th2FXvqrF_M))
 - "How much visual AI slop could you have added to this?" (7 likes, under [How Astronauts Dock with the ISS at 28,000 km/h!](https://youtu.be/YGVo8MXTvQE))
-- "His speech has become so smooth and fluid! What happened to all of Elon's stutters and stammers?! Is this AI, or did Elon shake them off? I'm also thrilled to be alive at the same time, and to see his amazing work and evolution!" (6 likes, under [God Coded, Episode 1: Elon Musk: Tesla and SpaceX Founder on God, AI, and the Future of Humanity](https://youtu.be/-c2zvob2TN0))
+- "Surely the Space X guys should have a jet pack by now?" (3 likes, under [POV: Your Commute to a SpaceX Droneship 🌊](https://youtu.be/h2mPZdFRLs4))
+- "When do tickets go on sale? I want to go on this ride." (2 likes, under [POV: Your Commute to a SpaceX Droneship 🌊](https://youtu.be/h2mPZdFRLs4))
+- "Can you still remember that day when they say it is impossible? God bless you Mr Musk." (2 likes, under [A Starship came home from orbit - and drove past the crowd #shorts](https://youtu.be/IbKljsOCSfs))
 - "Still don't understand Why US. can't Land on the Moon again y???why??🤣🤣🤣🤣fake???" (2 likes, under [How Astronauts Dock with the ISS at 28,000 km/h!](https://youtu.be/YGVo8MXTvQE))
-- "Why not a nail gun ?" (1 likes, under [Tesla Optimus Robot Hammering Nails in Wood Workshop | Robotics via Termo Partners #termopartners](https://youtu.be/bVXcJ1TC6N0))
-- "Can that thing also smash the side windows of a Cybertruck?" (0 likes, under [Tesla Optimus Robot Hammering Nails in Wood Workshop | Robotics via Termo Partners #termopartners](https://youtu.be/bVXcJ1TC6N0))
-- "Se jako koukl na hodinky kdy mu končí směna?" (0 likes, under [Tesla Optimus Robot Hammering Nails in Wood Workshop | Robotics via Termo Partners #termopartners](https://youtu.be/bVXcJ1TC6N0))
-- "A ty plechy , které probíjel se tam teleportli ?" (0 likes, under [Tesla Optimus Robot Hammering Nails in Wood Workshop | Robotics via Termo Partners #termopartners](https://youtu.be/bVXcJ1TC6N0))
-- "And what does he say when he hits his finger with a hammer?" (0 likes, under [Tesla Optimus Robot Hammering Nails in Wood Workshop | Robotics via Termo Partners #termopartners](https://youtu.be/bVXcJ1TC6N0))
-- "AI. Where do the nails come from?" (0 likes, under [Tesla Optimus Robot Hammering Nails in Wood Workshop | Robotics via Termo Partners #termopartners](https://youtu.be/bVXcJ1TC6N0))
-- "Achha he, kabhi war hoga to ek bar me hi barbad ho jayega ek missile se hi? 😅" (0 likes, under [Elon Musk Pentagon Se 15x Badi Building Kyun? 🤯 #Ravate](https://youtu.be/Th2FXvqrF_M))
-- "bro, video aur script dono copy karliya ?😂😂" (0 likes, under [Elon Musk Pentagon Se 15x Badi Building Kyun? 🤯 #Ravate](https://youtu.be/Th2FXvqrF_M))
+- "Why? Why are we building all these ships?" (2 likes, under [SpaceX Wants a New Starship Every Day. This Is the Factory](https://youtu.be/e0bi2lTzsbk))
+- "Is that a new ride?" (1 likes, under [POV: Your Commute to a SpaceX Droneship 🌊](https://youtu.be/h2mPZdFRLs4))
+- "Thanks explaining.....no glue necessary ha ha ????" (1 likes, under [How Astronauts Dock with the ISS at 28,000 km/h!](https://youtu.be/YGVo8MXTvQE))
+- "I wonder why we need so many ships and multipal launches every day?" (1 likes, under [SpaceX Wants a New Starship Every Day. This Is the Factory](https://youtu.be/e0bi2lTzsbk))
+- "Dove lo trova,e quanto costa, tutto quel materiale x costruire queste astronavi? Io mi fido di lui,ma ogni tanto mi vengono dei dubbi😊😮" (1 likes, under [SpaceX Wants a New Starship Every Day. This Is the Factory](https://youtu.be/e0bi2lTzsbk))
 
 ### How to use this
 

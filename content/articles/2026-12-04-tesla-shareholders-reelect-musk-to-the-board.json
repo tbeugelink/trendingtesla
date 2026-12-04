@@ -1,0 +1,98 @@
+{
+  "slug": "tesla-shareholders-reelect-musk-to-the-board",
+  "date": "2026-12-04",
+  "time": "08:59",
+  "category": "news",
+  "also": [
+    "earnings",
+    "musk",
+    "spacex"
+  ],
+  "layer": "tesla",
+  "card": {
+    "en": "Tesla shareholders reelect Musk to the board",
+    "nl": "Aandeelhouders van Tesla herkiezen Musk in het bestuur"
+  },
+  "image": "topics/gigafactory-texas.jpg",
+  "image_lock": true,
+  "images": [
+    "topics/gigafactory-texas.jpg",
+    "lib/giga-texas-aerial.jpg",
+    "topics/gigafactory.jpg",
+    "topics/gigafactory-2.jpg",
+    "topics/gigafactory-3.jpg"
+  ],
+  "real_photos": [
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Gigafactory_Texas_Building_1_June_2022.jpg",
+      "describe": "Tesla Gigafactory Texas Building 1, a long factory building near Austin. Not a photograph of the 3 December 2026 shareholder meeting."
+    }
+  ],
+  "credits": [
+    {
+      "credit": "TrendingTesla library photos of Gigafactory Texas and a Tesla factory. Not photographs of the 3 December 2026 shareholder meeting.",
+      "page": "https://trendingtesla.com/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "CNBC — Tesla's 2026 shareholder meeting and the SpaceX talks, 3 December 2026",
+      "url": "https://www.cnbc.com/2026/12/03/tesla-sa.html"
+    },
+    {
+      "title": "Yahoo Finance — Tesla leaves shareholders in the dark on a potential SpaceX merger",
+      "url": "https://finance.yahoo.com/technology/article/tesla-leaves-shareholders-in-the-dark-on-potential-spacex-merger-225848049.html"
+    },
+    {
+      "title": "StockAnalysis — Tesla AGM 2026 transcript",
+      "url": "https://stockanalysis.com/stocks/tsla/transcripts/775937-agm-2026/"
+    },
+    {
+      "title": "Market Briefs — Tesla holders reelect the board trio and back the advisory pay vote",
+      "url": "https://www.briefs.co/news/tesla-holders-reelect-board-trio-back-advisory-pay-vote-incl/"
+    }
+  ],
+  "label": {
+    "style": "a",
+    "en": {
+      "sub": "THE BOARD",
+      "text": "MUSK STAYS"
+    },
+    "nl": {
+      "sub": "BESTUUR",
+      "text": "MUSK BLIJFT"
+    }
+  },
+  "gen_image": {
+    "prompt": "Editorial illustration of Tesla Gigafactory Texas, the same huge white factory as the reference, solar panels on the roof, a river along one side and a distant city skyline, golden hour, the building large and sharp in the horizontal centre, calm water in the lower-left third, no people, no faces, no stage, no podium, no crowd, no flags, no text, no logos. An illustration of the factory building, not a photograph of a shareholder meeting and not a photograph of any person.",
+    "subject": "Tesla Gigafactory Texas, a huge white factory with solar panels on the roof beside a river",
+    "refs": [
+      {
+        "src": "lib/giga-texas-aerial.jpg"
+      }
+    ],
+    "profile": "editorial",
+    "category": "A",
+    "describe": "Illustration of the Gigafactory Texas building beside the river. Not a photograph of the 3 December 2026 shareholder meeting and not a photograph of any person.",
+    "extra": [
+      {
+        "prompt": "Closer editorial illustration of the same Gigafactory Texas, the white roof with solar panels filling the centre, river along the near edge, golden hour, calm water in the lower-left third, no people, no faces, no stage, no crowd, no flags, no text, no logos",
+        "describe": "The same Gigafactory Texas building, closer on the roof and the river"
+      },
+      {
+        "prompt": "The same Gigafactory Texas seen from farther along the river at golden hour, the white factory still large in the horizontal centre, solar panels on the roof, distant skyline small, calm water in the lower-left third, no people, no faces, no stage, no crowd, no flags, no text, no logos",
+        "describe": "The same Gigafactory Texas building from farther along the river"
+      }
+    ]
+  },
+  "en": {
+    "title": "Tesla shareholders reelect Musk to the board",
+    "description": "Shareholders reelected Elon Musk, Robyn Denholm and JB Straubel as Class I directors for three-year terms at Tesla's annual meeting on 3 December 2026 at Gigafactory Texas. Chair Robyn Denholm said there is no SpaceX merger agreement yet, and that the meeting would not go further into it.",
+    "body": "<p>Tesla shareholders reelected Elon Musk, Robyn Denholm and JB Straubel as Class I directors for three-year terms. The result is preliminary. It comes from the 2026 annual shareholder meeting, held on Thursday 3 December 2026 at Gigafactory Texas in Austin. CNBC, Yahoo Finance, the StockAnalysis transcript of the meeting and Market Briefs all report the reelection. Denholm, who chairs the board, told the meeting there is no agreement yet on a combination with SpaceX, and that the topic would not be addressed further.</p>\n<h2>What did Denholm say about SpaceX?</h2>\n<p><strong>There is no agreement yet, and Tesla cannot guarantee that there will be one.</strong> Her words were: \"While we are making progress, we have not yet reached agreement, and we cannot guarantee that we will.\" Yahoo Finance, the meeting transcript and Market Briefs all carry that sentence. She said the topic would not be addressed further at the meeting.</p>\n<p>Denholm leads Tesla's special committee evaluating a possible combination with SpaceX. SpaceX has a special committee of its own. In October, Musk said both companies had formed those committees. CNBC, the transcript and Yahoo Finance describe that arrangement. The committees are the people looking at a combination. Her sentence on Thursday is that the work has not produced an agreement. How the committees stood before this meeting is in <a href=\"/five-directors-are-negotiating-the-tesla-spacex-merger/\">the earlier account of the negotiations</a> and in <a href=\"/wsj-says-spacex-and-tesla-near-a-merger/\">the later report on the talks</a>.</p>\n<p>The board result from the same day remains a preliminary count.</p>\n<h2>Who did shareholders reelect?</h2>\n<p><strong>Elon Musk, Robyn Denholm and JB Straubel, each as a Class I director for a three-year term.</strong> CNBC, Yahoo Finance, the transcript and Market Briefs all describe that preliminary result. The three names are the directors the meeting put back on the board. Each term runs for three years. Denholm is the chair who delivered the SpaceX sentence, and she returns with Musk and Straubel.</p>\n<p>The three names do not finish the ballot. Other votes were taken at the same meeting.</p>\n<h2>So what else did shareholders approve?</h2>\n<p><strong>The 2025 executive compensation, in a non-binding advisory vote, and PwC as Tesla's auditor for 2026.</strong> CNBC, Yahoo Finance and Market Briefs report the approval of the 2025 pay. The vote is a say-on-pay vote: advisory, and non-binding. Yahoo Finance and the transcript report the vote that ratified PwC. The approval of the pay does not by itself decide the 2025 compensation. PwC is the firm shareholders ratified for 2026.</p>\n<p>The ballot held three proposals in total, and none of them came from shareholders. Yahoo Finance and the transcript both record that. No shareholder proposal was on the paper. Earlier on 3 December, CNBC had already reported a timing for a possible deal.</p>\n<h2>What did CNBC report earlier that day?</h2>\n<p><strong>That the companies aim to announce a deal by Christmas.</strong> David Faber reported it on CNBC earlier on 3 December, citing sources. Yahoo Finance carried the same report. The Christmas timing is what those sources described. Denholm's sentence at the meeting is that no agreement has been reached, and that one cannot be guaranteed.</p>\n<p>CNBC also reported that Musk holds about 80% of SpaceX and about 20% of Tesla, and that a merger would need a majority of the outstanding Tesla shares voting in favor, plus regulatory approvals. The ownership figures and that voting requirement are CNBC's account. The transcript, Yahoo Finance's meeting report and Market Briefs do not restate them.</p>\n<p>A Christmas aim from sources and a chair who says there is no agreement yet both belong to 3 December. Musk had not spoken about that report at the meeting.</p>\n<h2>So did Musk address the merger?</h2>\n<p><strong>No. He did not address the merger, and no shareholder asked him about it.</strong> Yahoo Finance reports both points. Market Briefs reports that the meeting would not provide an update. Denholm had already said the topic would not be addressed further. The preliminary reelection stood without a merger answer from Musk.</p>\n<p>A separate report from this meeting is <a href=\"/musk-says-hw3-owners-can-move-fsd/\">the account published from the same day</a>. The preliminary totals still have to be filed.</p>\n<h2>When do the final totals appear?</h2>\n<p><strong>Tesla will publish final vote totals in an SEC filing.</strong> The transcript of the meeting is where that step is set out. The numbers from Thursday are the preliminary result. The filing is where the final totals go.</p>\n<p>Until that filing, the result in public is the one these reports describe. Shareholders reelected Musk, Denholm and Straubel as Class I directors for three-year terms. They approved the 2025 executive compensation in a non-binding advisory vote. They ratified PwC as the auditor for 2026. The ballot held three proposals, and none came from shareholders. Denholm leads the Tesla committee looking at a combination with SpaceX, SpaceX has its own committee, and she told the meeting that progress is not an agreement. The aim of announcing a deal by Christmas is what CNBC reported earlier on 3 December, from sources. Musk did not take the subject up, and no shareholder asked him to.</p>\n<p><em>This article is for information only and is not financial advice.</em></p>"
+  },
+  "nl": {
+    "title": "Aandeelhouders van Tesla herkiezen Musk in het bestuur",
+    "description": "Aandeelhouders herkozen Elon Musk, Robyn Denholm en JB Straubel voor drie jaar als Class I-bestuurders, op de jaarvergadering van Tesla op 3 december 2026 in Gigafactory Texas. Voorzitter Robyn Denholm zei dat er nog geen fusieakkoord met SpaceX is, en dat de vergadering daar niet verder op inging.",
+    "body": "<p>Aandeelhouders van Tesla hebben Elon Musk, Robyn Denholm en JB Straubel herkozen als Class I-bestuurders, voor een termijn van drie jaar. De uitslag is voorlopig. Die komt van de jaarlijkse aandeelhoudersvergadering van 2026, op donderdag 3 december 2026 in Gigafactory Texas in Austin. CNBC, Yahoo Finance, het transcript van StockAnalysis en Market Briefs melden alle vier de herverkiezing. Denholm, voorzitter van het bestuur, zei op de vergadering dat er nog geen akkoord is over een combinatie met SpaceX, en dat het onderwerp daar niet verder aan bod zou komen.</p>\n<h2>Wat zei Denholm over SpaceX?</h2>\n<p><strong>Er is nog geen akkoord, en Tesla kan niet garanderen dat er een komt.</strong> Haar woorden waren: \"While we are making progress, we have not yet reached agreement, and we cannot guarantee that we will.\" Yahoo Finance, het transcript en Market Briefs brengen die zin alle drie. Ze zei dat het onderwerp op de vergadering niet verder aan bod zou komen. Daarmee zei ze dat er vooruitgang is, dat er nog geen akkoord is, en dat ze niet kan garanderen dat er een komt.</p>\n<p>Denholm leidt de speciale commissie van Tesla die een mogelijke combinatie met SpaceX bekijkt. SpaceX heeft een eigen speciale commissie. In oktober zei Musk dat beide bedrijven die commissies hadden ingesteld. CNBC, het transcript en Yahoo Finance beschrijven die verdeling. De commissies zijn de mensen die naar een combinatie kijken. Haar zin van donderdag zegt dat dit werk nog geen akkoord heeft opgeleverd. Hoe die commissies er eerder voor stonden, staat in <a href=\"/nl/five-directors-are-negotiating-the-tesla-spacex-merger/\">het eerdere verslag van de onderhandelingen</a> en in <a href=\"/nl/wsj-says-spacex-and-tesla-near-a-merger/\">het latere verslag over de gesprekken</a>.</p>\n<p>De bestuursuitslag van dezelfde dag blijft een voorlopige telling.</p>\n<h2>Wie herkozen de aandeelhouders?</h2>\n<p><strong>Elon Musk, Robyn Denholm en JB Straubel, elk als Class I-bestuurder voor een termijn van drie jaar.</strong> CNBC, Yahoo Finance, het transcript en Market Briefs beschrijven die voorlopige uitslag alle vier. Dat zijn de drie bestuurders die een nieuwe termijn van drie jaar kregen. Denholm is de voorzitter die de zin over SpaceX uitsprak, en zij keert terug samen met Musk en Straubel.</p>\n<p>Met die drie namen is de vergadering niet uitgepraat. Op dezelfde dag is over meer gestemd dan alleen het bestuur.</p>\n<h2>Dus wat keurden ze nog meer goed?</h2>\n<p><strong>De beloning van het bestuur over 2025, in een niet-bindende adviesstemming, en PwC als accountant van Tesla voor 2026.</strong> CNBC, Yahoo Finance en Market Briefs melden de goedkeuring van die beloning. De stemming is adviserend en niet bindend. Yahoo Finance en het transcript melden de stemming die PwC bekrachtigde. Die goedkeuring beslist op zichzelf niet over de beloning van 2025. PwC is de accountant die de aandeelhouders voor 2026 bekrachtigden.</p>\n<p>Op de stembrief stonden in totaal drie voorstellen, en geen ervan kwam van aandeelhouders. Yahoo Finance en het transcript leggen dat allebei vast. Er stond geen voorstel van aandeelhouders op de brief. Eerder op 3 december had CNBC al een moment voor een mogelijk akkoord gemeld.</p>\n<h2>Wat meldde CNBC eerder die dag?</h2>\n<p><strong>Dat de bedrijven een akkoord tegen kerst willen aankondigen.</strong> David Faber meldde dat eerder op 3 december op CNBC, op basis van bronnen. Yahoo Finance nam dat bericht over. Die timing tegen kerst is wat die bronnen beschreven. De zin van Denholm op de vergadering is dat er nog geen akkoord is, en dat een akkoord niet gegarandeerd is.</p>\n<p>CNBC meldde ook dat Musk ongeveer 80 procent van SpaceX houdt en ongeveer 20 procent van Tesla, en dat voor een fusie een meerderheid van de uitstaande Tesla-aandelen vóór moet stemmen, plus goedkeuring van toezichthouders. Die aandelenverdeling en die stemdrempel zijn het verslag van CNBC. Het transcript, het vergaderverslag van Yahoo Finance en Market Briefs herhalen ze niet.</p>\n<p>Een kerstdatum uit bronnen en een voorzitter die zegt dat een akkoord er nog niet is, horen allebei bij 3 december. Musk had zich op de vergadering nog niet over dat bericht uitgelaten.</p>\n<h2>Dus sprak Musk over de fusie?</h2>\n<p><strong>Nee. Hij sprak er niet over, en geen aandeelhouder vroeg hem ernaar.</strong> Yahoo Finance meldt beide punten. Market Briefs meldt dat de vergadering geen update zou geven. Denholm had al gezegd dat het onderwerp niet verder aan bod zou komen. De voorlopige herverkiezing stond er zonder een antwoord van Musk over de fusie.</p>\n<p>Een apart verslag van deze vergadering is <a href=\"/nl/musk-says-hw3-owners-can-move-fsd/\">het stuk van dezelfde dag</a>. De voorlopige totalen moeten nog worden ingediend.</p>\n<h2>Wanneer komen de definitieve cijfers?</h2>\n<p><strong>Tesla publiceert de definitieve stemtotalen in een melding bij de SEC.</strong> Het transcript van de vergadering legt die stap vast. De cijfers van donderdag zijn de voorlopige uitslag. De melding is de plek waar de definitieve totalen komen.</p>\n<p>Tot die melding is de openbare uitslag wat deze berichten beschrijven. Aandeelhouders herkozen Musk, Denholm en Straubel voor drie jaar als Class I-bestuurders. Ze keurden de beloning over 2025 goed in een niet-bindende adviesstemming. Ze bekrachtigden PwC als accountant voor 2026. Op de stembrief stonden drie voorstellen, geen ervan van aandeelhouders. Denholm leidt de commissie van Tesla die een combinatie met SpaceX bekijkt, SpaceX heeft een eigen commissie, en zij zei dat vooruitgang nog geen akkoord is. Het voornemen om tegen kerst een akkoord aan te kondigen is wat CNBC eerder op 3 december meldde, op basis van bronnen. Musk nam het onderwerp niet op, en geen aandeelhouder vroeg het hem.</p>\n<p><em>Dit artikel is alleen bedoeld als informatie en is geen financieel advies.</em></p>"
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "slug": "new-york-times-sues-spacex-over-grok",
+  "date": "2026-12-08",
+  "time": "19:56",
+  "category": "xai",
+  "also": [
+    "spacex"
+  ],
+  "layer": "spacexsi",
+  "topic": "ai",
+  "card": {
+    "en": "The New York Times sues SpaceX over Grok",
+    "nl": "New York Times klaagt SpaceX aan om Grok"
+  },
+  "image": "lib/grok-screen-closeup.jpg",
+  "image_lock": true,
+  "images": [
+    "lib/grok-screen-closeup.jpg",
+    "lib/grok-screen-drive.jpg",
+    "topics/grok-1.jpg",
+    "topics/grok-2.jpg",
+    "topics/grok-car-voice.jpg",
+    "news/two-states-sue-spacex-over-grok-images-2.jpg"
+  ],
+  "credits": [
+    {
+      "file": "news/two-states-sue-spacex-over-grok-images-2.jpg",
+      "credit": "Steve Jurvetson, CC BY 2.0, via Wikimedia Commons. SpaceX headquarters in Hawthorne, California, with the company name on the building and a Falcon 9 beside it. Not a photograph of the copyright filing",
+      "page": "https://commons.wikimedia.org/wiki/File:The_SpaceX_Factory.jpg"
+    }
+  ],
+  "real_photos": [
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:The_SpaceX_Factory.jpg",
+      "describe": "SpaceX headquarters in Hawthorne, California, with the company name on the building and a Falcon 9 beside it, not a photograph of the copyright filing",
+      "file": "news/two-states-sue-spacex-over-grok-images-2.jpg",
+      "credit": "Steve Jurvetson, CC BY 2.0, Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Axios — New York Times sues SpaceX over Grok",
+      "url": "https://www.axios.com/2026/12/08/new-york-times-nyt-spacex-grok-lawsuit"
+    },
+    {
+      "title": "Bloomberg Law — New York Times sues SpaceX's AI unit for copyright infringement",
+      "url": "https://news.bloomberglaw.com/ip-law/new-york-times-sues-spacexs-ai-unit-for-copyright-infringement"
+    },
+    {
+      "title": "Variety — New York Times sues SpaceX over Grok",
+      "url": "https://variety.com/2026/digital/news/new-york-times-sues-elon-musk-spacex-grok-ai-1236968962/"
+    },
+    {
+      "title": "TechCrunch — The New York Times sues over training Grok on its copyrighted work",
+      "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/"
+    },
+    {
+      "title": "The Washington Post — NY Times sues SpaceX AI unit over alleged copyright violations",
+      "url": "https://www.washingtonpost.com/business/2026/12/08/ny-times-sues-ai-unit-musks-spacex-over-alleged-copyright-violations/"
+    },
+    {
+      "title": "Complaint — The New York Times Company copyright filing against SpaceXSI in the Northern District of California",
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.485993/gov.uscourts.cand.485993.1.0.pdf"
+    }
+  ],
+  "label": {
+    "style": "r",
+    "en": {
+      "text": "TIMES SUES"
+    },
+    "nl": {
+      "text": "TIMES KLAGT"
+    }
+  },
+  "gen_image": {
+    "prompt": "Editorial illustration of a Tesla centre screen at night in a left-hand-drive car on the right side of the road, one glowing blue abstract voice-assistant orb and a small microphone icon, no readable text, no faces, no people, no photographs on the screen, dark cabin, city lights only as soft bokeh through the windscreen, the screen large and sharp in the horizontal centre, calm dark dashboard in the lower-left third. An illustration of the screen, not a photograph of a courtroom, a filing or any person.",
+    "subject": "a Grok-style assistant on a Tesla centre screen: one glowing blue orb, the same kind of screen as the reference, with no picture of a person",
+    "refs": [
+      {
+        "src": "lib/grok-screen-closeup.jpg"
+      }
+    ],
+    "profile": "editorial",
+    "category": "A",
+    "describe": "A blue assistant orb on a car screen at night, the same kind of screen as the reference. Left-hand drive, right-hand traffic. No faces, no people, no text, and no courtroom.",
+    "extra": [
+      {
+        "prompt": "A closer view of the same glowing blue assistant orb on a dark Tesla centre screen at night, no readable text, no faces, no people, left-hand drive, calm darkness in the lower left",
+        "describe": "The same blue assistant orb, closer, on a dark screen"
+      },
+      {
+        "prompt": "The same blue assistant orb on a Tesla centre screen at dusk, left-hand-drive cabin, a quiet street on the right-hand side of the road seen through the windscreen, no readable text, no faces and no pictures of people on the screen",
+        "describe": "The same assistant orb on the centre screen at dusk"
+      }
+    ]
+  },
+  "en": {
+    "title": "The New York Times sues SpaceX over Grok",
+    "description": "On Monday 7 December 2026 The New York Times Company sued SpaceX's AI unit in federal court in San Francisco. The complaint says Grok was trained on millions of Times works and substitutes for its journalism.",
+    "body": "<p>The New York Times Company filed a copyright infringement lawsuit on Monday 7 December 2026 against SpaceX's AI unit, the maker of the Grok chatbot. The complaint names that unit SpaceXSI and SpaceX Super Intelligence LLC. The case is in the U.S. District Court for the Northern District of California, in San Francisco. <a href=\"https://www.axios.com/2026/12/08/new-york-times-nyt-spacex-grok-lawsuit\" rel=\"nofollow noopener\">Axios</a> and <a href=\"https://news.bloomberglaw.com/ip-law/new-york-times-sues-spacexs-ai-unit-for-copyright-infringement\" rel=\"nofollow noopener\">Bloomberg Law</a> both reported the filing, and the <a href=\"https://storage.courtlistener.com/recap/gov.uscourts.cand.485993/gov.uscourts.cand.485993.1.0.pdf\" rel=\"nofollow noopener\">complaint</a> is the court document. <a href=\"https://variety.com/2026/digital/news/new-york-times-sues-elon-musk-spacex-grok-ai-1236968962/\" rel=\"nofollow noopener\">Variety</a> reports that the complaint is 41 pages. <a href=\"https://www.washingtonpost.com/business/2026/12/08/ny-times-sues-ai-unit-musks-spacex-over-alleged-copyright-violations/\" rel=\"nofollow noopener\">The Washington Post</a> covers the same filing. The Times alleges that Grok models were trained on its copyrighted works and that Grok substitutes for that journalism by reproducing, reciting or closely summarizing it for users. The pictures with this story show a Grok-style assistant on a car screen and a SpaceX building. They are not photographs of the filing. The case turns on what the complaint says Grok did with Times work.</p>\n<h2>What does the Times say Grok did?</h2>\n<p><strong>The Times alleges that Grok models were trained on millions of its copyrighted works without permission or payment, and that Grok reproduces, recites or closely summarizes Times journalism for users, substituting for that journalism.</strong> Axios, Bloomberg Law and Variety all report that allegation. One part is about how the models were built. The Times says those millions of works were used in training without permission and without payment. The other part is about what a user then gets. The Times says Grok reproduces the journalism, recites it, or summarizes it so closely that the answer substitutes for the article.</p>\n<p>The complaint also reaches past straight news. Axios reports that the complaint cites examples across news and other content, including sports, cooking and consumer reviews, and alleges that Grok circumvented Times paywalls. Those examples and the paywall claim are allegations in the complaint. The Times has also said, in a spokesperson's statement, what it thinks that use is.</p>\n<h2>So what did the spokesperson say?</h2>\n<p><strong>That SpaceXSI has stolen millions of works without permission or compensation, and that this is illegal and not fair use.</strong> Axios and Variety both carry the statement: \"SpaceXSI has stolen millions of our copyrighted works without permission or compensation to operate commercial AI products and services that substitute for The Times's journalism.\" Both outlets also quote the spokesperson saying \"this is illegal and not fair use\".</p>\n<p>The statement names commercial products and services. It says those products take the place of Times journalism. The complaint puts the same dispute in a wider frame, as a risk to the revenue that pays for new reporting.</p>\n<h2>What does the complaint say is at stake?</h2>\n<p><strong>That if AI companies can copy the work for free, publishers lose revenue, news organizations cannot fund new articles, and everyone suffers.</strong> <a href=\"https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/\" rel=\"nofollow noopener\">TechCrunch</a> and Variety both quote this passage from the complaint: \"If AI companies can simply copy this work for free, depriving the original publishers of much-needed revenues, news organizations will be incapable of making the enormous investment required to create and publish new, expressive, original news articles ... Ultimately, everyone will suffer.\"</p>\n<p>The passage links unpaid copying to the cost of producing new articles. It ends on everyone, not only on the Times. The filing does not stop at that warning. It asks the court for a result.</p>\n<h2>So what is the Times asking for?</h2>\n<p><strong>A jury trial, damages and an injunction.</strong> The Washington Post reports that the Times seeks those three. The complaint is marked \"JURY TRIAL DEMANDED\". Damages are the money the Times is asking the court to award. An injunction is an order from the court. That marking is the Times asking that a jury hear the case.</p>\n<p>Those three are requests in the filing. SpaceX had not responded to requests for comment when the reports were published.</p>\n<h2>What has SpaceX said?</h2>\n<p><strong>Nothing in these reports. SpaceX had not responded to requests for comment at the time of reporting.</strong> Axios, Variety and TechCrunch each note that.</p>\n<p>The Times has made similar copyright claims against other AI companies. TechCrunch, the Washington Post and Axios report that the Times earlier sued OpenAI and Microsoft, a case running since 2023, and that it has sued Perplexity over similar claims. Grok faces other legal pressure as well, including state lawsuits over Grok images, in <a href=\"/two-states-sue-spacex-over-grok-images/\">the case brought by two states</a> and in <a href=\"/new-mexico-sues-xai-over-grok-images/\">the case New Mexico filed</a>. Those image cases are separate from this copyright filing. On this copyright case, the reports still contain no reply from SpaceX.</p>"
+  },
+  "nl": {
+    "title": "New York Times klaagt SpaceX aan om Grok",
+    "description": "Maandag 7 december 2026 heeft The New York Times Company de AI-tak van SpaceX aangeklaagd bij de federale rechtbank in San Francisco. De klacht stelt dat Grok is getraind op miljoenen werken van de Times en de plaats inneemt van haar journalistiek.",
+    "body": "<p>The New York Times Company heeft maandag 7 december 2026 een zaak wegens auteursrechtinbreuk aangespannen tegen de AI-tak van SpaceX, de maker van de chatbot Grok. In de klacht heet die tak SpaceXSI en SpaceX Super Intelligence LLC. De zaak ligt bij de U.S. District Court for the Northern District of California, in San Francisco. <a href=\"https://www.axios.com/2026/12/08/new-york-times-nyt-spacex-grok-lawsuit\" rel=\"nofollow noopener\">Axios</a> en <a href=\"https://news.bloomberglaw.com/ip-law/new-york-times-sues-spacexs-ai-unit-for-copyright-infringement\" rel=\"nofollow noopener\">Bloomberg Law</a> melden de indiening allebei, en de <a href=\"https://storage.courtlistener.com/recap/gov.uscourts.cand.485993/gov.uscourts.cand.485993.1.0.pdf\" rel=\"nofollow noopener\">klacht</a> is het stuk bij de rechtbank. <a href=\"https://variety.com/2026/digital/news/new-york-times-sues-elon-musk-spacex-grok-ai-1236968962/\" rel=\"nofollow noopener\">Variety</a> schrijft dat de klacht 41 pagina's telt. <a href=\"https://www.washingtonpost.com/business/2026/12/08/ny-times-sues-ai-unit-musks-spacex-over-alleged-copyright-violations/\" rel=\"nofollow noopener\">The Washington Post</a> bericht over dezelfde indiening. De Times stelt dat de modellen achter Grok zijn getraind op haar auteursrechtelijk beschermde werk en dat Grok die journalistiek voor gebruikers reproduceert of nauw samenvat. De foto's bij dit stuk tonen een assistent in de stijl van Grok op een autoscherm, en een gebouw van SpaceX. Het zijn geen foto's van de indiening. De zaak draait om wat de klacht zegt dat Grok met het werk van de Times heeft gedaan.</p>\n<h2>Wat zegt de Times dat Grok deed?</h2>\n<p><strong>De Times stelt dat Grok-modellen zijn getraind op miljoenen van haar auteursrechtelijk beschermde werken, zonder toestemming of betaling, en dat Grok journalistiek van de Times voor gebruikers reproduceert, naspreekt of nauw samenvat, zodat het antwoord de plaats inneemt van die journalistiek.</strong> Axios, Bloomberg Law en Variety melden die beschuldiging alle drie. Het ene deel gaat over hoe de modellen zijn gebouwd. De Times zegt dat miljoenen van haar werken erin zijn gegaan, zonder toestemming en zonder betaling. Het andere deel gaat over wat een gebruiker daarna terugkrijgt. Volgens de Times reproduceert Grok de journalistiek, spreekt die na, of vat die zo nauw samen dat het antwoord het artikel vervangt.</p>\n<p>De klacht blijft niet bij het nieuws zelf. Axios meldt dat de klacht voorbeelden noemt uit nieuws en uit andere inhoud, waaronder sport, koken en consumentenrecensies, en dat de klacht stelt dat Grok de betaalmuur van de Times heeft omzeild. Die voorbeelden en de bewering over de betaalmuur zijn beschuldigingen in de klacht. De Times heeft in een verklaring van een woordvoerder ook gezegd wat zij van dat gebruik vindt.</p>\n<h2>Dus wat zei de woordvoerder?</h2>\n<p><strong>Dat SpaceXSI miljoenen werken heeft gestolen, zonder toestemming of vergoeding, en dat dit illegaal is en geen fair use.</strong> Axios en Variety zetten allebei deze verklaring: „SpaceXSI heeft miljoenen van onze auteursrechtelijk beschermde werken gestolen, zonder toestemming of vergoeding, om commerciële AI-producten en diensten te laten draaien die de journalistiek van The Times vervangen.” Beide bronnen citeren de woordvoerder ook met de woorden dat dit illegaal is en geen fair use.</p>\n<p>De verklaring noemt commerciële producten en diensten. Die producten nemen volgens de woordvoerder de plaats in van de journalistiek van de Times. In de klacht staat hetzelfde geschil in een ruimer verband, als risico voor de inkomsten waarmee nieuw verslag wordt betaald.</p>\n<h2>Wat zegt de klacht dat er op het spel staat?</h2>\n<p><strong>Dat uitgevers hun inkomsten kwijtraken als AI-bedrijven het werk gratis mogen kopiëren, dat nieuwsorganisaties dan geen nieuw werk meer kunnen betalen, en dat iedereen daaronder lijdt.</strong> <a href=\"https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/\" rel=\"nofollow noopener\">TechCrunch</a> en Variety citeren allebei deze passage uit de klacht: „Als AI-bedrijven dit werk gewoon gratis kunnen kopiëren en de oorspronkelijke uitgevers zo de broodnodige inkomsten ontnemen, kunnen nieuwsorganisaties de enorme investering niet meer doen die nodig is om nieuwe, expressieve, originele nieuwsartikelen te maken en te publiceren ... Uiteindelijk lijdt iedereen daaronder.”</p>\n<p>De passage koppelt kopiëren zonder betaling aan de kosten van nieuwe artikelen. De passage eindigt bij iedereen, niet alleen bij de Times. De indiening blijft niet bij die waarschuwing. De indiening vraagt de rechter om een uitkomst.</p>\n<h2>Dus wat vraagt de Times?</h2>\n<p><strong>Een juryzaak, schadevergoeding en een gerechtelijk bevel.</strong> The Washington Post meldt dat de Times die drie vraagt. Op de klacht staat „JURY TRIAL DEMANDED”. Schadevergoeding is het geld dat de Times de rechter vraagt toe te kennen. Een gerechtelijk bevel is een opdracht van de rechter. De juryregel is het verzoek van de Times om de zaak door een jury te laten behandelen.</p>\n<p>Die drie punten zijn verzoeken in de indiening. SpaceX had niet gereageerd op verzoeken om commentaar toen de berichten verschenen.</p>\n<h2>Wat heeft SpaceX gezegd?</h2>\n<p><strong>Niets, in deze berichten. SpaceX had op het moment van publicatie niet gereageerd op verzoeken om commentaar.</strong> Axios, Variety en TechCrunch noteren dat alle drie.</p>\n<p>De Times heeft vergelijkbare auteursrechtclaims al tegen andere AI-bedrijven ingediend. TechCrunch, The Washington Post en Axios melden dat de Times eerder OpenAI en Microsoft heeft aangeklaagd, een zaak die sinds 2023 loopt, en dat zij Perplexity heeft aangeklaagd over vergelijkbare claims. Grok staat ook onder andere juridische druk, onder meer door staatszaken over Grok-beelden, in <a href=\"/nl/two-states-sue-spacex-over-grok-images/\">de zaak van twee staten</a> en in <a href=\"/nl/new-mexico-sues-xai-over-grok-images/\">de zaak die New Mexico aanspande</a>. Die beeldzaken staan los van deze auteursrechtzaak. In deze auteursrechtzaak bevatten de berichten nog altijd geen reactie van SpaceX.</p>"
+  }
+}

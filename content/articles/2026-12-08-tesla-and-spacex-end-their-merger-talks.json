@@ -1,0 +1,109 @@
+{
+  "slug": "tesla-and-spacex-end-their-merger-talks",
+  "date": "2026-12-08",
+  "time": "18:29",
+  "category": "spacex",
+  "also": [
+    "earnings",
+    "musk"
+  ],
+  "layer": "spacex",
+  "topic": "spacex",
+  "card": {
+    "en": "Tesla and SpaceX end their merger talks",
+    "nl": "Tesla en SpaceX stoppen hun fusiegesprekken"
+  },
+  "image": "lib/stock-phone-down.jpg",
+  "image_lock": true,
+  "images": [
+    "lib/stock-phone-down.jpg",
+    "lib/giga-texas-aerial.jpg",
+    "lib/starship-pad.jpg",
+    "news/spaceballs-joke-named-tesla-model-s-insane-ludicrous-plaid-1.jpg",
+    "news/spacex-relaunched-one-pad-after-32-hours-2.jpg",
+    "lib/ai-chip-closeup.jpg"
+  ],
+  "credits": [
+    {
+      "file": "news/spaceballs-joke-named-tesla-model-s-insane-ludicrous-plaid-1.jpg",
+      "credit": "CC0, via Wikimedia Commons. A Tesla Model S Plaid. Not a photograph of the merger talks",
+      "page": "https://commons.wikimedia.org/wiki/File:21_Tesla_Model_S_Plaid.jpg"
+    },
+    {
+      "file": "news/spacex-relaunched-one-pad-after-32-hours-2.jpg",
+      "credit": "U.S. Air Force, public domain, via Wikimedia Commons. A Falcon 9 lifting off at Vandenberg. Not a photograph of the merger talks",
+      "page": "https://commons.wikimedia.org/wiki/File:Falcon_9_launches_from_Vandenberg_Air_Force_Base_(3105284).jpg"
+    }
+  ],
+  "real_photos": [
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:21_Tesla_Model_S_Plaid.jpg",
+      "describe": "a Tesla Model S Plaid, not a photograph of the merger talks",
+      "file": "news/spaceballs-joke-named-tesla-model-s-insane-ludicrous-plaid-1.jpg",
+      "credit": "CC0, Wikimedia Commons"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Falcon_9_launches_from_Vandenberg_Air_Force_Base_(3105284).jpg",
+      "describe": "a Falcon 9 lifting off at Vandenberg, not a photograph of the merger talks",
+      "file": "news/spacex-relaunched-one-pad-after-32-hours-2.jpg",
+      "credit": "U.S. Air Force, public domain, Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Investing.com (Reuters) — Tesla and SpaceX end merger talks over valuation",
+      "url": "https://www.investing.com/news/stock-market-news/tesla-spacex-suddenly-end-megamerger-talks-over-valuation-deadlock-5073403"
+    },
+    {
+      "title": "Morningstar (MarketWatch) — Tesla and SpaceX merger talks are over",
+      "url": "https://www.morningstar.com/news/marketwatch/2026120838/elon-musks-tesla-spacex-merger-is-dead-a-resurrection-isnt-off-the-table"
+    },
+    {
+      "title": "Yahoo Finance — Tesla stock slides again as the SpaceX merger talks end",
+      "url": "https://finance.yahoo.com/markets/stocks/article/tesla-stock-slides-again-as-elon-musks-spacex-merger-dream-falls-apart-100741499.html"
+    }
+  ],
+  "label": {
+    "style": "a",
+    "en": {
+      "sub": "MERGER",
+      "text": "ENDS"
+    },
+    "nl": {
+      "sub": "FUSIE",
+      "text": "STOPT"
+    }
+  },
+  "gen_image": {
+    "prompt": "Editorial illustration of Tesla Gigafactory Texas, the same huge white factory as the reference, solar panels on the roof, a river along one side and a distant city skyline, golden hour, the building large and sharp in the horizontal centre, calm water in the lower-left third, no people, no faces, no meeting, no podium, no crowd, no flags, no text, no logos. An illustration of the factory building, not a photograph of merger talks and not a photograph of any person.",
+    "subject": "Tesla Gigafactory Texas, a huge white factory with solar panels on the roof beside a river",
+    "refs": [
+      {
+        "src": "lib/giga-texas-aerial.jpg"
+      }
+    ],
+    "profile": "editorial",
+    "category": "A",
+    "describe": "Illustration of the Gigafactory Texas building beside the river. Not a photograph of the merger talks and not a photograph of any person.",
+    "extra": [
+      {
+        "prompt": "Closer editorial illustration of the same Gigafactory Texas, the white roof with solar panels filling the centre, river along the near edge, golden hour, calm water in the lower-left third, no people, no faces, no meeting, no crowd, no flags, no text, no logos",
+        "describe": "The same Gigafactory Texas building, closer on the roof and the river"
+      },
+      {
+        "prompt": "The same Gigafactory Texas seen from farther along the river at golden hour, the white factory still large in the horizontal centre, solar panels on the roof, calm water in the lower left, no people, no faces, no meeting, no crowd, no flags, no text, no logos",
+        "describe": "The same Gigafactory Texas building from farther along the river"
+      }
+    ]
+  },
+  "en": {
+    "title": "Tesla and SpaceX end their merger talks",
+    "description": "On Monday 7 December 2026 Tesla and SpaceX disbanded the special committees formed in October after those committees failed to agree on terms, including valuation. Tesla shares fell about 10% that day and gave back the gains built since the talks became public.",
+    "body": "<p>Tesla and SpaceX called off their merger talks on Monday 7 December 2026 and disbanded the special committees each company formed in October 2026 to explore a business combination. Investing.com, citing Reuters, Morningstar, citing MarketWatch, and Yahoo Finance all reported the end of the talks. Those committees were the formal process <a href=\"/musk-tesla-spacex-merger-special-committees/\">described when they were formed</a>, and a later report had the two companies <a href=\"/wsj-says-spacex-and-tesla-near-a-merger/\">near a combination</a>. The Tesla share then gave back the gains those talks had built.</p>\n<h2>What did Tesla say about the terms?</h2>\n<p><strong>The committees could not agree on the terms, including the valuation.</strong> Tesla's statement, carried by Reuters, MarketWatch and Yahoo Finance, said: \"The special committees of both companies have been negotiating the terms of a potential business combination but have been unable to reach agreement on the terms, including among other things, with respect to valuation.\"</p>\n<p>Tesla shares moved on that news the same day.</p>\n<h2>So what happened to Tesla shares?</h2>\n<p><strong>Tesla shares fell about 10% on Monday, and Yahoo Finance and MarketWatch both put that drop at 10.3%.</strong> The fall wiped out the gains made since the talks became public. Reuters reported a rise of about 10% over the prior two months. On Tuesday 8 December the shares slid further, roughly 2 to 3% in early trading, Yahoo Finance and Investing.com reported.</p>\n<p>One broker has already changed its view of the stock.</p>\n<h2>What did analysts change?</h2>\n<p><strong>Baird lowered its Tesla rating to neutral after the collapse.</strong> MarketWatch and Investing.com both reported that cut. Macquarie, quoted by Yahoo Finance, said: \"With the special committees dissolved, any future combination would likely require a new formal process.\" MarketWatch reports that analysts do not expect the talks to resume soon.</p>\n<p>The two companies still share a project that does not depend on a merger.</p>\n<h2>So what still goes on between the companies?</h2>\n<p><strong>Tesla and SpaceX keep working together, including on Terafab, the chip plant they are jointly building in Texas.</strong> Reuters and MarketWatch both report that this joint work continues. The committees that had been at the table are the ones in <a href=\"/five-directors-are-negotiating-the-tesla-spacex-merger/\">the account of those negotiations</a>, and those committees are now disbanded.</p>\n<p>Owners and investors are left with a share price that has given those gains back.</p>\n<h2>What does this mean for owners and investors?</h2>\n<p><strong>For owners, these reports describe no change to the cars already on the road. For investors, Monday erased the gain built since the talks became public, and Tuesday opened with a further slide of roughly 2 to 3%.</strong> Macquarie says a later combination would need a new formal process.</p>\n<p><em>This article is for information only and is not financial advice.</em></p>"
+  },
+  "nl": {
+    "title": "Tesla en SpaceX stoppen hun fusiegesprekken",
+    "description": "Maandag 7 december 2026 ontbonden Tesla en SpaceX de speciale commissies uit oktober, nadat die het niet eens werden over de voorwaarden, waaronder de waardering. Het aandeel Tesla daalde die dag ongeveer 10 procent en leverde de koerswinst in die sinds het bekend worden van de gesprekken was opgebouwd.",
+    "body": "<p>Tesla en SpaceX hebben maandag 7 december 2026 hun fusiegesprekken gestaakt en de speciale commissies ontbonden die beide bedrijven in oktober 2026 hadden ingesteld om een combinatie te onderzoeken. Investing.com (naar Reuters), Morningstar (naar MarketWatch) en Yahoo Finance melden alle drie dat de gesprekken voorbij zijn. Die commissies waren het formele spoor uit <a href=\"/nl/musk-tesla-spacex-merger-special-committees/\">het verslag van oktober</a>, en een later bericht zag de twee bedrijven <a href=\"/nl/wsj-says-spacex-and-tesla-near-a-merger/\">dicht bij een combinatie</a>. Het aandeel Tesla heeft de koerswinst die die gesprekken hadden opgebouwd weer ingeleverd.</p>\n<h2>Wat zei Tesla over de voorwaarden?</h2>\n<p><strong>De commissies werden het niet eens over de voorwaarden, waaronder de waardering.</strong> Tesla zei, volgens Reuters, MarketWatch en Yahoo Finance: \"De speciale commissies van beide bedrijven hebben onderhandeld over de voorwaarden van een mogelijke bedrijfscombinatie, maar ze zijn het niet eens geworden over die voorwaarden, onder meer over de waardering.\"</p>\n<p>De beurs rekende dat dezelfde dag door in de koers.</p>\n<h2>Dus wat deed het aandeel Tesla?</h2>\n<p><strong>Het aandeel Tesla daalde maandag ongeveer 10 procent, en Yahoo Finance en MarketWatch zetten die daling allebei op 10,3 procent.</strong> Daarmee is de winst weg die sinds het bekend worden van de gesprekken was opgebouwd. Reuters meldde een stijging van ongeveer 10 procent in de twee maanden daarvoor. Dinsdag 8 december zakte het aandeel verder, grofweg 2 tot 3 procent in de vroege handel, melden Yahoo Finance en Investing.com.</p>\n<p>Een analistenhuis heeft zijn advies al bijgesteld.</p>\n<h2>Wat veranderden analisten?</h2>\n<p><strong>Baird verlaagde zijn advies voor Tesla naar neutraal na het stuklopen van de gesprekken.</strong> MarketWatch en Investing.com melden die stap allebei. Macquarie zei, geciteerd door Yahoo Finance: \"Nu de speciale commissies zijn ontbonden, zou een latere combinatie waarschijnlijk een nieuw formeel proces vragen.\" MarketWatch schrijft dat analisten niet verwachten dat de gesprekken snel hervat worden.</p>\n<p>De twee bedrijven werken nog wel samen aan iets dat niet van een fusie afhangt.</p>\n<h2>Dus wat loopt er nog tussen de bedrijven?</h2>\n<p><strong>Tesla en SpaceX blijven samenwerken, ook aan Terafab, de chipfabriek die ze samen in Texas bouwen.</strong> Reuters en MarketWatch melden allebei dat dat gezamenlijke werk doorgaat. De commissies die aan tafel zaten, staan in <a href=\"/nl/five-directors-are-negotiating-the-tesla-spacex-merger/\">het eerdere verslag van de onderhandelingen</a>, en die commissies zijn nu ontbonden.</p>\n<p>Rijders en beleggers kijken naar een koers waar die winst uit is.</p>\n<h2>Wat betekent dit voor rijders en beleggers?</h2>\n<p><strong>Voor rijders beschrijven deze berichten geen verandering aan de auto's die al op de weg zijn. Voor beleggers heeft maandag de winst sinds het bekend worden van de gesprekken uit de koers gehaald, en dinsdag opende het aandeel nog eens grofweg 2 tot 3 procent lager.</strong> Volgens Macquarie heeft een latere combinatie een nieuw formeel proces nodig.</p>\n<p><em>Dit artikel is alleen bedoeld als informatie en is geen financieel advies.</em></p>"
+  }
+}

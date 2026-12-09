@@ -1,0 +1,104 @@
+{
+  "slug": "older-model-3-and-y-finally-get-grok",
+  "date": "2026-12-09",
+  "time": "09:03",
+  "category": "software",
+  "also": [
+    "fsd",
+    "xai"
+  ],
+  "models": [
+    "model-3",
+    "model-y"
+  ],
+  "layer": "tesla",
+  "topic": "fsd",
+  "card": {
+    "en": "Older Model 3 and Y finally get Grok",
+    "nl": "Oudere Model 3 en Y krijgen eindelijk Grok"
+  },
+  "image": "lib/grok-screen-drive.jpg",
+  "image_lock": true,
+  "images": [
+    "lib/grok-screen-drive.jpg",
+    "models/m3c-1.jpg",
+    "models/myc-1.jpg",
+    "lib/fsd-screen-rain-night.jpg",
+    "lib/software-update-screen.jpg",
+    "topics/grok-1.jpg"
+  ],
+  "credits": [
+    {
+      "credit": "TrendingTesla library photos of a Model 3 cabin screen, an older Model 3, an older Model Y, an FSD visualisation and a software-update screen. Not a photograph of the Holiday Release post",
+      "page": "https://trendingtesla.com/"
+    }
+  ],
+  "real_photos": [
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:The_Model_3_Interior.jpg",
+      "describe": "the centre screen and bare dashboard of a 2017 production Tesla Model 3, not a photograph of the Holiday Release post",
+      "credit": "Steve Jurvetson, CC BY 2.0, Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Electrek — Tesla's 2026 Holiday Update brings FSD v15 and Grok on Intel cars",
+      "url": "https://electrek.co/2026/12/08/tesla-2026-holiday-update-fsd-v15-grok-intel/"
+    },
+    {
+      "title": "Not a Tesla App — Tesla announces the 2026 Holiday Update, with FSD v15 and Grok on Intel",
+      "url": "https://www.notateslaapp.com/news/5156/tesla-announces-2026-holiday-update-fsd-v15-grok-on-intel-car-decals-more"
+    },
+    {
+      "title": "TeslaNorth — Tesla unveils its 2026 Holiday Update, with FSD v15 and Grok upgrades",
+      "url": "https://teslanorth.com/2026/12/08/tesla-unveils-its-2026-holiday-update-fsd-v15-and-big-grok-upgrades/"
+    },
+    {
+      "title": "Teslant — The 2026 Holiday Update, Grok on Intel cars, and FSD v15 for Europe",
+      "url": "https://teslant.com/en/news/tesla-2026-holiday-update-grok-intel-fsd-v15-xl-font-europe-2026-12"
+    }
+  ],
+  "label": {
+    "style": "a",
+    "en": {
+      "sub": "INTEL 3 AND Y",
+      "text": "GET GROK"
+    },
+    "nl": {
+      "sub": "INTEL 3 EN Y",
+      "text": "KRIJGEN GROK"
+    }
+  },
+  "gen_image": {
+    "prompt": "Editorial illustration inside a left-hand-drive Tesla Model 3 on the right side of a city street at dusk, the centre touchscreen showing only a glowing blue voice-assistant orb and no readable text, the screen large and sharp in the horizontal centre, calm dark dashboard in the lower-left third, hands on the wheel with no face visible, no logos, no licence plate, no readable signs. An illustration of the cabin screen, not a photograph of a software announcement and not a photograph of any person.",
+    "subject": "the centre touchscreen of a left-hand-drive Tesla Model 3, showing a glowing voice-assistant orb",
+    "refs": [
+      {
+        "src": "lib/grok-screen-drive.jpg"
+      }
+    ],
+    "profile": "editorial",
+    "category": "A",
+    "describe": "The centre screen of a left-hand-drive Model 3 shows a voice-assistant orb, on the right side of the road. An illustration of the cabin, not a photograph of the Holiday Release post.",
+    "extra": [
+      {
+        "prompt": "Closer editorial illustration of the same Tesla centre screen at night, the glowing blue voice-assistant orb large in the horizontal centre, left-hand drive, rain on the windscreen, city lights ahead on the right side of the road, no readable text, no logos, no face, calm darkness in the lower-left third",
+        "describe": "The same centre screen closer, the voice-assistant orb in the rain at night"
+      },
+      {
+        "prompt": "The same left-hand-drive Tesla Model 3 cabin in daylight, centre screen with the same glowing voice-assistant orb and no readable text, driving on the right, the screen large in the horizontal centre, no logos, no face, no licence plate, calm dash in the lower left",
+        "describe": "The same Model 3 centre screen and voice-assistant orb in daylight"
+      }
+    ]
+  },
+  "en": {
+    "title": "Older Model 3 and Y finally get Grok",
+    "description": "On 8 December 2026 Tesla posted the full list for its 2026 Holiday Release and said it is rolling out shortly. Grok reaches Intel-based Model 3 and Model Y cars, and FSD (Supervised) v15 goes to a wider release on HW4 vehicles.",
+    "body": "<p>Older Intel-based Model 3 and Model Y cars finally get Grok. On 8 December 2026 Tesla posted the full feature list of its 2026 Holiday Release as an article on X and said the release is rolling out shortly. FSD (Supervised) v15 leads that list and is going to a wider release. Tesla named no exact date and no software version number. The cars that receive Grok are not the cars that receive v15.</p>\n<h2>Which cars get Grok?</h2>\n<p><strong>Intel-based Model 3 and Model Y cars.</strong> Grok previously required the AMD Ryzen infotainment computer. Electrek, Not a Tesla App and TeslaNorth all report that this Holiday Release brings Grok to the Intel cars in those two models. Intel Model S and Intel Model X are not on the list, and those reports do not mention them. An owner of an Intel Model 3 or Model Y has been outside the assistant until this post. An owner of an Intel Model S or Model X is still outside it.</p>\n<p>The assistant that arrives can also send a message, and the new way of talking to it is specific.</p>\n<h2>So what can Grok do in this release?</h2>\n<p><strong>Grok can send text messages for you, including emojis, and each Grok Bot can be spoken to directly, with a status view.</strong> Electrek, Not a Tesla App and TeslaNorth all put those two additions on the same list. A message sent through Grok can include an emoji. Each bot has a status view, and you speak to that bot directly. The driving item at the top of the list does not follow every car that gets this assistant.</p>\n<h2>What does FSD v15 change?</h2>\n<p><strong>Tesla claims v15 upgrades every part of the end-to-end driving network and gives 25 times better handling of safety critical cases.</strong> Electrek, TeslaNorth and Not a Tesla App all carry that claim. Tesla gave no baseline for the 25 times figure and no explanation of how it was counted. The number stands as Tesla's claim, without a comparison a reader can check.</p>\n<p>The same reports list what v15 adds on the road.</p>\n<ul>\n<li><strong>Tesla Reality View</strong> is a live visualization of the drive. It lets you see and control what FSD plans to do.</li>\n<li><strong>Route choice</strong> at the start of a trip and at the end of a trip is learned from fleet preferences.</li>\n<li><strong>Detection</strong> of signs, animals, debris, potholes and standing water is better.</li>\n<li><strong>Speed cameras:</strong> the car slows for them.</li>\n<li><strong>Bike Rack Mode</strong> is for use with hitch accessories.</li>\n<li><strong>Supervision</strong> stays. FSD still requires the driver to supervise.</li>\n</ul>\n<p>Tesla first sent v15 to <a href=\"/tesla-starts-rolling-out-fsd-v15-to-testers/\">a first wave of owners on 21 November 2026</a>. Musk had said the wide release would come the following month, in December. That is what he said. The post on 8 December is the list Tesla published, with v15 at the top and a wider release attached to it. A wider release still leaves one hardware branch on another version.</p>\n<h2>So which cars get v15?</h2>\n<p><strong>HW4 vehicles, also called AI4. HW3 cars run a separate FSD v14 Lite branch, and no v15 build for them is announced.</strong> Electrek and Not a Tesla App both draw that line. A car that gets Grok because it has an Intel computer is not, on that fact alone, a car that gets v15. The computer in the dashboard and the computer that runs FSD are two different limits.</p>\n<p>European cars stay outside the v15 item for now. Teslant says the FSD v15 item does not reach European cars yet. Not a Tesla App lists the expected availability of v15 as HW4 vehicles in North America. The rest of the same post is a cabin list.</p>\n<h2>What else is on the list?</h2>\n<p><strong>Santa Mode returns, a new arcade game arrives, and the cabin gets a set of display and seat controls.</strong> Electrek, TeslaNorth and Not a Tesla App include the same set.</p>\n<ul>\n<li>Santa Mode returns. The sleigh has rocket thrusters that scale with speed, and Optimus handles the turn signals.</li>\n<li>Tesla Arcade adds the game Roadster Stunt Arena.</li>\n<li>The Tesla app can act as a game controller.</li>\n<li>A Decal Editor puts stickers and decals on the car's 3D render.</li>\n<li>HBO Max and Disney+ join Tesla Theater.</li>\n<li>Model 3 and Model Y get an XL font option, with English first.</li>\n<li>On Model 3 and Model Y, the rear view camera stays visible when the blind-spot camera is on.</li>\n<li>Seat and mirror adjustment is on the touchscreen.</li>\n<li>The rear display can be turned off entirely.</li>\n</ul>\n<p>None of those lines names a day. The post only says the release is rolling out shortly.</p>\n<h2>When does the release reach a car?</h2>\n<p><strong>Tesla said the 2026 Holiday Release is rolling out shortly.</strong> The article on X, posted on 8 December 2026, is the full feature list. It gives no exact date and no software version number. Electrek, Not a Tesla App and TeslaNorth all report that limit. An Intel Model 3 or Model Y is on the Grok line of this release. An HW3 car still has no announced v15 build. A car in Europe is outside the v15 item in the reports that cover this list.</p>"
+  },
+  "nl": {
+    "title": "Oudere Model 3 en Y krijgen eindelijk Grok",
+    "description": "Op 8 december 2026 zette Tesla de volledige lijst van de 2026 Holiday Release online en schreef dat die binnenkort uitrolt. Grok komt naar Model 3 en Model Y met een Intel-computer, en FSD (Supervised) v15 gaat naar een bredere release op HW4-auto's.",
+    "body": "<p>Oudere Model 3's en Model Y's met een Intel-computer krijgen eindelijk Grok. Op 8 december 2026 zette Tesla de volledige lijst van de 2026 Holiday Release als artikel op X en schreef dat de update binnenkort uitrolt. FSD (Supervised) v15 staat bovenaan die lijst en gaat naar een bredere release. Een exacte datum noemde Tesla niet, en een softwareversie evenmin. De auto's die Grok krijgen, zijn niet de auto's die v15 krijgen.</p>\n<h2>Welke auto's krijgen Grok?</h2>\n<p><strong>Model 3 en Model Y met een Intel-computer.</strong> Grok had tot nu toe de infotainmentcomputer met een AMD Ryzen nodig. Electrek, Not a Tesla App en TeslaNorth melden alle drie dat deze Holiday Release Grok naar de Intel-uitvoering van die twee modellen brengt. De Intel-uitvoering van Model S en Model X staat er niet bij, en die berichten noemen die auto's niet. Een Intel Model 3 of Model Y had tot deze post geen Grok. Een Intel Model S of Model X heeft dat nog steeds niet.</p>\n<p>De assistent die meekomt kan ook een bericht sturen, en je spreekt hem op een nieuwe manier aan.</p>\n<h2>Dus wat kan Grok in deze update?</h2>\n<p><strong>Grok kan tekstberichten voor je sturen, inclusief emoji's, en elke Grok Bot is rechtstreeks aan te spreken, met een statusweergave.</strong> Electrek, Not a Tesla App en TeslaNorth zetten die twee toevoegingen op dezelfde lijst. Een bericht via Grok kan een emoji bevatten. Elke bot heeft een statusweergave, en je spreekt die bot rechtstreeks aan. Het rijpunt bovenaan de lijst geldt niet voor elke auto die deze assistent krijgt.</p>\n<h2>Wat verandert FSD v15?</h2>\n<p><strong>Tesla stelt dat v15 elk onderdeel van het end-to-end-netwerk voor het rijden verbetert en veiligheidskritische gevallen 25 keer beter afhandelt.</strong> Electrek, TeslaNorth en Not a Tesla App brengen die claim alle drie. Tesla gaf geen basis voor het getal 25 en geen uitleg over de telling. Het getal staat als claim van Tesla, zonder een vergelijking die een lezer kan narekenen.</p>\n<p>Dezelfde berichten noemen wat v15 op de weg toevoegt.</p>\n<ul>\n<li><strong>Tesla Reality View</strong> is een live weergave van de rit. Je ziet wat FSD van plan is en je kunt dat plan bijsturen.</li>\n<li><strong>De routekeuze</strong> aan het begin en aan het eind van een rit leert de auto uit voorkeuren van het wagenpark.</li>\n<li><strong>Herkenning</strong> van borden, dieren, puin, kuilen en stilstaand water is beter.</li>\n<li><strong>Flitspalen:</strong> de auto mindert vaart ervoor.</li>\n<li><strong>Bike Rack Mode</strong> is bedoeld voor gebruik met accessoires op de trekhaak.</li>\n<li><strong>Toezicht</strong> blijft. FSD vraagt nog steeds dat de bestuurder meekijkt.</li>\n</ul>\n<p>Tesla stuurde v15 op 21 november 2026 eerst naar <a href=\"/nl/tesla-starts-rolling-out-fsd-v15-to-testers/\">een eerste golf eigenaren</a>. Musk had gezegd dat de brede release de maand erna zou komen, in december. Dat is wat hij zei. De post van 8 december is de lijst die Tesla publiceerde, met v15 bovenaan en een bredere release eraan vast. Ook bij een bredere release blijft één hardwaregroep op een andere versie.</p>\n<h2>Dus welke auto's krijgen v15?</h2>\n<p><strong>Auto's met HW4, ook AI4 genoemd. HW3-auto's rijden op een aparte tak, FSD v14 Lite, en een v15-build voor hen is niet aangekondigd.</strong> Electrek en Not a Tesla App trekken die grens allebei. Een auto die Grok krijgt omdat er een Intel-computer in zit, is daarmee nog geen auto die v15 krijgt. De computer in het dashboard en de computer die FSD draait, zijn twee verschillende grenzen.</p>\n<p>Europese auto's blijven voorlopig buiten het v15-punt. Teslant schrijft dat het FSD v15-punt Europese auto's nog niet bereikt. Not a Tesla App zet de verwachte beschikbaarheid van v15 op HW4-auto's in Noord-Amerika. De rest van diezelfde post is een lijst voor de cabine.</p>\n<h2>Wat staat er nog meer op de lijst?</h2>\n<p><strong>Santa Mode keert terug, er komt een nieuw arcadespel, en de cabine krijgt een reeks scherm- en stoelbedieningen.</strong> Electrek, TeslaNorth en Not a Tesla App noemen dezelfde set.</p>\n<ul>\n<li>Santa Mode keert terug. De slee heeft stuwraketten die meeschalen met de snelheid, en Optimus bedient de richtingaanwijzers.</li>\n<li>Tesla Arcade krijgt het spel Roadster Stunt Arena.</li>\n<li>De Tesla-app kan als gamecontroller dienen.</li>\n<li>Een Decal Editor zet stickers en decals op de 3D-weergave van de auto.</li>\n<li>HBO Max en Disney+ komen in Tesla Theater.</li>\n<li>Model 3 en Model Y krijgen een XL-lettertype, eerst in het Engels.</li>\n<li>Bij Model 3 en Model Y blijft de achteruitrijcamera in beeld als de dodehoekcamera aanstaat.</li>\n<li>Stoel en spiegels stel je bij op het touchscreen.</li>\n<li>Het achterdisplay kan helemaal uit.</li>\n</ul>\n<p>Geen van die regels noemt een dag. De post zegt alleen dat de release binnenkort uitrolt.</p>\n<h2>Wanneer bereikt de release een auto?</h2>\n<p><strong>Tesla zei dat de 2026 Holiday Release binnenkort uitrolt.</strong> Het artikel op X, geplaatst op 8 december 2026, is de volledige lijst. Er staat geen exacte datum in en geen softwareversie. Electrek, Not a Tesla App en TeslaNorth melden die grens alle drie. Een Intel Model 3 of Model Y staat op de Grok-regel van deze release. Een HW3-auto heeft nog geen aangekondigde v15-build. Een auto in Europa valt buiten het v15-punt in de berichten over deze lijst.</p>"
+  }
+}

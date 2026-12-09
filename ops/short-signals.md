@@ -1,4 +1,4 @@
-# Short signals (updated 2026-12-08 15:28 UTC)
+# Short signals (updated 2026-12-09 17:53 UTC)
 
 Goals (8 Nov 2026): stayed > 70% (viewed vs swiped), watched >= 90% with loops (over 100%),
 likes and shares up. 'stayed' = engaged views / views. Length in seconds is estimated from the stats.
@@ -24,6 +24,6 @@ Average of Shorts with 300+ views: stayed 53%, watched 75%, length 44 s.
 | 2026-11-11 [ghOeIQMu52g](https://youtu.be/ghOeIQMu52g) | 1168 | 49% | 115.1% | 7.7 | 34 s | consequence | Musk fired almost his entire Supercharger team. |
 | 2026-11-11 [xPEE5cuhXUU](https://youtu.be/xPEE5cuhXUU) | 966 | 44% | 78.2% | 5.2 | 28 s | contrast | The first Tesla ran on laptop batteries. |
 | 2026-11-10 [XGHbcr_AZ5U](https://youtu.be/XGHbcr_AZ5U) | 1473 | 51% | 105.5% | 14.9 | 43 s | number | Starship's very first flight lasted just four minutes. |
-| 2026-11-10 [AmOobBQIMtI](https://youtu.be/AmOobBQIMtI) | 1242 | 50% | 128.3% | 10.5 | 30 s | first | Tesla's next wiper might be a laser. |
+| 2026-11-10 [AmOobBQIMtI](https://youtu.be/AmOobBQIMtI) | 1244 | 50% | 128.3% | 10.5 | 30 s | first | Tesla's next wiper might be a laser. |
 | 2026-11-09 [yAWhiqNtI-I](https://youtu.be/yAWhiqNtI-I) | 1498 | 56% | 67.0% | 9.3 | 34 s | number | Catch six million dollars falling from space. |
 | 2026-11-09 [Zdj6nBF4pis](https://youtu.be/Zdj6nBF4pis) | 1246 | 58% | 98.6% | 16.9 | 31 s | contrast | 30 engines doomed the Soviet Moon rocket. SpaceX uses 33. |

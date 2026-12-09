@@ -1,0 +1,99 @@
+{
+  "slug": "spacex-ships-the-first-starship-booster-to-florida",
+  "date": "2026-12-09",
+  "time": "13:56",
+  "category": "spacex",
+  "also": [
+    "starlink"
+  ],
+  "layer": "spacex",
+  "topic": "starship",
+  "card": {
+    "en": "SpaceX ships the first Starship booster to Florida",
+    "nl": "SpaceX verscheept eerste Starship-booster naar Florida"
+  },
+  "image": "lib/starship-booster-catch.jpg",
+  "image_lock": true,
+  "images": [
+    "lib/starship-booster-catch.jpg",
+    "lib/starship-launch.jpg",
+    "lib/starship-pad.jpg",
+    "topics/spacex-7.jpg",
+    "topics/spacex-1.jpg",
+    "topics/spacex-4.jpg"
+  ],
+  "credits": [
+    {
+      "credit": "TrendingTesla library photos of a Super Heavy booster, a Starship liftoff and a launch tower. Not a photograph of the barge trip from Brownsville",
+      "page": "https://trendingtesla.com/"
+    }
+  ],
+  "real_photos": [
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Apollo_11_Saturn_V_lifting_off_on_July_16,_1969.jpg",
+      "describe": "a Saturn V lifting off from Kennedy Space Center Launch Complex 39A, not a photograph of the Starship booster shipment",
+      "credit": "NASA, public domain, Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "title": "SpaceX — Starship to Florida",
+      "url": "https://www.spacex.com/updates/starship-to-florida"
+    },
+    {
+      "title": "Space Coast Wire — First Starship booster shipping from Texas to Kennedy Space Center",
+      "url": "https://spacecoastwire.com/story/kennedy-space-center-first-starship-booster-shipping-from-texas-dec-7"
+    },
+    {
+      "title": "Central Florida Public Media — SpaceX ships Starship parts to Florida ahead of the first Space Coast launch",
+      "url": "https://www.cfpublic.org/2026-12-08/spacex-ships-starship-parts-to-florida-ahead-of-first-space-coast-launch"
+    },
+    {
+      "title": "Aviation Week — SpaceX targets first Starship flight from KSC in January: Musk",
+      "url": "https://aviationweek.com/space/operations-safety/spacex-targets-first-starship-flight-ksc-january-musk"
+    }
+  ],
+  "label": {
+    "style": "a",
+    "en": {
+      "sub": "TO FLORIDA",
+      "text": "NO ENGINES"
+    },
+    "nl": {
+      "sub": "NAAR FLORIDA",
+      "text": "ZONDER MOTOREN"
+    }
+  },
+  "gen_image": {
+    "prompt": "Cinematic illustration of a stainless Super Heavy booster standing beside its launch tower at blue hour, the same soot-marked booster and tower as the reference, the booster large and sharp in the horizontal centre, calm dark ground in the lower-left third, floodlights on the steel, no barge, no tug, no people, no faces, no text, no logos. An illustration of the booster and tower, not a photograph of a shipment and not a photograph of any person.",
+    "subject": "a Super Heavy booster standing beside its launch tower",
+    "refs": [
+      {
+        "src": "lib/starship-booster-catch.jpg"
+      }
+    ],
+    "profile": "cinematic",
+    "category": "A",
+    "describe": "Illustration of a Super Heavy booster beside its launch tower. Not a photograph of the shipment from Brownsville and not a photograph of any person.",
+    "extra": [
+      {
+        "prompt": "Closer cinematic illustration of the same Super Heavy booster and launch tower at blue hour, the steel cylinder filling the horizontal centre, tower arms above, calm dark ground in the lower-left third, no barge, no people, no faces, no text, no logos",
+        "describe": "The same Super Heavy booster and tower, closer on the steel stage"
+      },
+      {
+        "prompt": "The same Super Heavy booster and launch tower seen from farther along the pad at blue hour, the booster still large in the horizontal centre, floodlit steel, calm dark foreground in the lower left, no barge, no people, no faces, no text, no logos",
+        "describe": "The same Super Heavy booster and tower from farther along the pad"
+      }
+    ]
+  },
+  "en": {
+    "title": "SpaceX ships the first Starship booster to Florida",
+    "description": "On 7 December 2026 SpaceX said the Super Heavy booster for the first Florida Starship launch was preparing to leave Brownsville for Kennedy Space Center. The booster travels without its 33 engines, and SpaceX has not announced a launch date.",
+    "body": "<p>SpaceX is shipping the Super Heavy booster for the first Starship launch from Florida. On Monday 7 December 2026 the company said that booster was preparing to leave the Port of Brownsville, Texas, for NASA's Kennedy Space Center. The stage goes on a barge that has no engines of its own, and the booster itself goes without the engines that will fly it.</p>\n<h2>How does the booster travel?</h2>\n<p><strong>It rides You'll Thank Me Later, a modified roll-on/roll-off barge with no engines of its own, moved by tugboats.</strong> SpaceX shortens that name to YTML. SpaceX, Space Coast Wire and Central Florida Public Media all describe the same ship. The trip is expected to take less than a week. How long it actually takes depends on the tugs and on the weather. That expectation is not an arrival time, and the barge still has to reach one dock on the Florida side.</p>\n<h2>Where does the barge dock?</h2>\n<p><strong>In Florida the barge is towed through Port Canaveral and up the Banana River to the turn basin dock at Kennedy Space Center.</strong> SpaceX and Space Coast Wire both give that route. The pad beyond the dock is Pad 39A, the historic pad where NASA launched Saturn V rockets and Space Shuttle missions. SpaceX has leased Pad 39A since 2014. Central Florida Public Media reports that history and that lease. A booster at the turn basin is not a booster that can leave the pad.</p>\n<h2>So why are the engines missing?</h2>\n<p><strong>The booster ships without its 33 Raptor 3 engines.</strong> SpaceX says the stage is tested at the launch site first. Space Coast Wire sets out the same order, and Central Florida Public Media also reports that the booster travels without its engines and that tests come before a flight.</p>\n<ul>\n<li>The first tests are at Pad 39A. They cover the pad and propellant loading.</li>\n<li>The 33 Raptor 3 engines are installed after that, in the Gigabay.</li>\n<li>The booster then returns to Pad 39A for a static fire of all 33 engines.</li>\n</ul>\n<p>A static fire is still a test on the ground. The ship that carries this booster can take only one stage on a trip.</p>\n<h2>When does the upper stage follow?</h2>\n<p><strong>You'll Thank Me Later carries one stage at a time, so a full Starship needs two trips.</strong> The Starship upper stage for the first Florida flight is still being tested at Starbase, and SpaceX says that stage will follow in January. Space Coast Wire and Central Florida Public Media report the same plan. SpaceX also says a second roll-on/roll-off barge, YTML 2, is under construction to support a higher launch cadence. A second hull still being built does not put a date on the first Florida launch.</p>\n<h2>What is the first Florida flight for?</h2>\n<p><strong>The first Florida launch is planned to carry Starlink V3 satellites, and a full wet dress rehearsal is planned before launch.</strong> SpaceX and Space Coast Wire both say that. In the same update, SpaceX says Starship V3 has launched successfully four times to date from Pad 2 at Starbase, Texas. The <a href=\"/spacex-caught-starship-after-22-hours/\">November ship catch</a> is earlier coverage from Starbase. SpaceX has not announced a launch date from Florida.</p>\n<h2>So when is the launch?</h2>\n<p><strong>Musk says he is targeting a Starship launch from Florida in January. SpaceX has not announced a launch date.</strong> Central Florida Public Media and Aviation Week both report that January target as Musk's statement. Space Coast Wire reports that SpaceX itself has not announced a date. The upper stage is still being tested at Starbase. The booster still has to finish the pad and propellant-loading tests, take its 33 Raptor 3 engines in the Gigabay, and return to Pad 39A for the 33-engine static fire. A full wet dress rehearsal is still planned before anyone calls it a launch.</p>"
+  },
+  "nl": {
+    "title": "SpaceX verscheept eerste Starship-booster naar Florida",
+    "description": "Op 7 december 2026 liet SpaceX weten dat de Super Heavy-booster voor de eerste Starship-lancering vanuit Florida klaarstond om Brownsville te verlaten, op weg naar het Kennedy Space Center. De booster reist zonder zijn 33 motoren, en SpaceX heeft geen lanceringsdatum genoemd.",
+    "body": "<p>SpaceX verscheept de Super Heavy-booster voor de eerste Starship-lancering vanaf Florida. Op maandag 7 december 2026 liet het bedrijf weten dat die booster zich klaarmaakte om de haven van Brownsville in Texas te verlaten, met als bestemming het Kennedy Space Center van NASA. De trap gaat op een schip dat zelf geen motoren heeft, en de booster gaat zonder de motoren waarmee hij moet vliegen.</p>\n<h2>Hoe reist de booster?</h2>\n<p><strong>Hij vaart mee op You'll Thank Me Later, een omgebouwd roll-on/roll-offschip zonder eigen motoren, voortgetrokken door sleepboten.</strong> SpaceX kort die naam af tot YTML. SpaceX, Space Coast Wire en Central Florida Public Media beschrijven alle drie hetzelfde schip. De reis duurt naar verwachting minder dan een week. Hoe lang het echt wordt, hangt af van de sleepboten en van het weer. Die verwachting is geen aankomsttijd, en aan de kant van Florida moet het schip nog één kade bereiken.</p>\n<h2>Waar legt het schip aan?</h2>\n<p><strong>In Florida wordt het door Port Canaveral gesleept en de Banana River op, naar de kade van het turn basin op het Kennedy Space Center.</strong> SpaceX en Space Coast Wire noemen die route allebei. Het platform achter die kade is pad 39A, het historische platform waarvan NASA Saturn V-raketten en Space Shuttle-missies lanceerde. SpaceX huurt pad 39A sinds 2014. Central Florida Public Media brengt die geschiedenis en die huur. Een booster aan het turn basin is nog geen booster die van het platform kan vertrekken.</p>\n<h2>Dus waarom ontbreken de motoren?</h2>\n<p><strong>De booster vertrekt zonder zijn 33 Raptor 3-motoren.</strong> SpaceX zegt dat de trap eerst op het lanceerterrein wordt getest. Space Coast Wire zet dezelfde volgorde uiteen, en Central Florida Public Media meldt ook dat de booster zonder motoren reist en dat er tests komen vóór een vlucht.</p>\n<ul>\n<li>De eerste tests zijn op pad 39A. Ze gaan over het platform en over het laden van stuwstof.</li>\n<li>De 33 Raptor 3-motoren komen er daarna op, in de Gigabay.</li>\n<li>De booster gaat dan terug naar pad 39A voor een static fire met alle 33 motoren, een testbrand op het platform.</li>\n</ul>\n<p>Een static fire blijft een test op de grond. Het schip dat deze booster brengt, neemt per reis maar één trap mee.</p>\n<h2>Wanneer volgt de bovenste trap?</h2>\n<p><strong>You'll Thank Me Later neemt één trap per keer mee, dus een complete Starship heeft twee reizen nodig.</strong> De bovenste trap voor de eerste vlucht vanuit Florida wordt nog getest op Starbase, en SpaceX zegt dat die trap in januari volgt. Space Coast Wire en Central Florida Public Media melden hetzelfde plan. SpaceX zegt ook dat een tweede roll-on/roll-offschip, YTML 2, in aanbouw is om een hoger lanceertempo mogelijk te maken. Een tweede schip dat nog gebouwd wordt, zet geen datum op de eerste lancering vanuit Florida.</p>\n<h2>Waarvoor is die eerste vlucht?</h2>\n<p><strong>De eerste lancering vanuit Florida moet Starlink V3-satellieten meenemen, en vóór de lancering staat een volledige wet dress rehearsal gepland, de generale repetitie met brandstof aan boord.</strong> SpaceX en Space Coast Wire zeggen dat allebei. In dezelfde update schrijft SpaceX dat Starship V3 tot nu toe vier keer succesvol is gelanceerd vanaf Pad 2 op Starbase in Texas. De <a href=\"/nl/spacex-caught-starship-after-22-hours/\">vangst van het schip in november</a> is eerder nieuws vanaf Starbase. Een lanceringsdatum vanuit Florida heeft SpaceX niet bekendgemaakt.</p>\n<h2>Dus wanneer is de lancering?</h2>\n<p><strong>Musk zegt dat hij mikt op een Starship-lancering vanuit Florida in januari. SpaceX heeft geen lanceringsdatum bekendgemaakt.</strong> Central Florida Public Media en Aviation Week brengen dat doel voor januari als uitspraak van Musk. Space Coast Wire meldt dat SpaceX zelf geen datum heeft genoemd. De bovenste trap staat nog in de test op Starbase. De booster moet nog de tests van platform en brandstofladen afronden, zijn 33 Raptor 3-motoren in de Gigabay krijgen en terug naar pad 39A voor de static fire met 33 motoren. Een volledige wet dress rehearsal staat nog op de planning vóór iemand het een lancering noemt.</p>"
+  }
+}

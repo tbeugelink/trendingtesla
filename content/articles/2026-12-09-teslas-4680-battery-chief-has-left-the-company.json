@@ -1,0 +1,106 @@
+{
+  "slug": "teslas-4680-battery-chief-has-left-the-company",
+  "date": "2026-12-09",
+  "time": "19:55",
+  "category": "factories",
+  "models": [
+    "cybertruck",
+    "cybercab",
+    "semi",
+    "model-y"
+  ],
+  "also_topics": [
+    "semi",
+    "robotaxi"
+  ],
+  "layer": "tesla",
+  "topic": "cars",
+  "card": {
+    "en": "Tesla's 4680 battery chief has left the company",
+    "nl": "Tesla's baas van de 4680-accu is vertrokken"
+  },
+  "image": "gen/why-tesla-batteries-use-thousands-of-small-cells-18650-2170-4680-explained.jpg",
+  "image_lock": true,
+  "images": [
+    "gen/why-tesla-batteries-use-thousands-of-small-cells-18650-2170-4680-explained.jpg",
+    "lib/giga-texas-aerial.jpg",
+    "news/tesla-cancels-every-cybertruck-reservation-in-taiwan-2.jpg",
+    "lib/cybercab-rear-battery.jpg",
+    "lib/semi-highway.jpg",
+    "lib/modely-front.jpg"
+  ],
+  "credits": [
+    {
+      "file": "news/tesla-cancels-every-cybertruck-reservation-in-taiwan-2.jpg",
+      "credit": "S5A-0043, CC BY 4.0, Wikimedia Commons. A Tesla Cybertruck on a road. Not a photograph of production ending and not a photograph of any person",
+      "page": "https://commons.wikimedia.org/wiki/File:(USA-Massachusetts)_Private_Tesla_Cybertruck_MA-Electric-VE73xx_2024-06-12.jpg"
+    }
+  ],
+  "real_photos": [
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:(USA-Massachusetts)_Private_Tesla_Cybertruck_MA-Electric-VE73xx_2024-06-12.jpg",
+      "describe": "a Tesla Cybertruck on a road, not a photograph of production ending and not a photograph of any person",
+      "file": "news/tesla-cancels-every-cybertruck-reservation-in-taiwan-2.jpg",
+      "credit": "S5A-0043, CC BY 4.0, Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Reuters via Investing.com — Tesla battery chief leaves EV maker, Bloomberg News reports",
+      "url": "https://www.investing.com/news/stock-market-news/tesla-battery-chief-leaves-ev-maker-bloomberg-news-reports-5071978"
+    },
+    {
+      "title": "Electrek — Tesla 4680 battery chief Bonne Eggleston leaves",
+      "url": "https://electrek.co/2026/12/08/tesla-4680-battery-chief-bonne-eggleston-leaves/"
+    },
+    {
+      "title": "electrive — Tesla loses head of battery production",
+      "url": "https://www.electrive.com/2026/12/09/tesla-loses-head-of-battery-production/"
+    },
+    {
+      "title": "Automotive World — Tesla's 4680 battery production chief leaves the company",
+      "url": "https://www.automotiveworld.com/news/teslas-4680-battery-production-chief-leaves-the-company/"
+    }
+  ],
+  "label": {
+    "style": "r",
+    "en": {
+      "text": "4680 CHIEF LEFT"
+    },
+    "nl": {
+      "text": "4680-BAAS WEG"
+    }
+  },
+  "gen_image": {
+    "prompt": "Editorial illustration of the same huge white factory as the reference, solar panels on the roof, beside a river with a city skyline far behind, golden hour, seen from the air, the factory large and sharp in the horizontal centre, no people, no faces, no readable signs, no logos, calm darker ground in the lower-left third. An illustration of the Texas factory in the reference, not a photograph of a departure and not a photograph of any person.",
+    "subject": "the huge white factory with a solar roof beside a river, city skyline far behind, as in the reference",
+    "refs": [
+      {
+        "src": "lib/giga-texas-aerial.jpg"
+      }
+    ],
+    "profile": "editorial",
+    "category": "A",
+    "describe": "The Texas factory from the reference, beside the river at golden hour. An illustration of the plant, not a photograph of a departure and not a photograph of any person.",
+    "extra": [
+      {
+        "prompt": "Closer editorial illustration of the same white factory with the solar roof beside the river, the roof large in the horizontal centre, golden hour, no people, no faces, no logos, no readable signs, calm darker ground in the lower left",
+        "describe": "The same factory roof closer, beside the river"
+      },
+      {
+        "prompt": "The same white factory with the solar roof beside the river, from a lower aerial angle in late daylight, the building large in the horizontal centre, skyline far behind, no people, no faces, no logos, no readable signs, calm darker ground in the lower left",
+        "describe": "The same factory from a lower aerial angle in late daylight"
+      }
+    ]
+  },
+  "en": {
+    "title": "Tesla's 4680 battery chief has left the company",
+    "description": "Bloomberg reported on 7 December 2026, citing people familiar with the matter, that Bonne Eggleston has left Tesla. He oversaw production of the in-house 4680 cells and had left about a month earlier.",
+    "body": "<p>Bonne Eggleston, the Tesla vice president who oversaw production of Tesla's in-house 4680 battery cells, has left the company. Bloomberg reported the departure on Monday 7 December 2026, citing people familiar with the matter. Reuters, via Investing.com, and Electrek, electrive and Automotive World all carried that account. He left about a month before the report. The reason is unclear, and neither Tesla nor Eggleston has commented.</p>\n<h2>Why is the reason still unknown?</h2>\n<p><strong>Because neither Tesla nor Eggleston has given one.</strong> Reuters, electrive, Automotive World and Electrek all report that the reason for the departure is unclear, and that neither Tesla nor Eggleston commented. Bloomberg's report, the one those outlets carried, cites people familiar with the matter. The departure it describes happened about a month before 7 December 2026. The same Monday also carried a separate announcement from Tesla and SpaceX.</p>\n<p>The battery report came the same day Tesla and SpaceX said they had ended talks to combine the two companies. Reuters and Electrek both place the two announcements on that day. The end of the talks is the subject of <a href=\"/tesla-and-spacex-end-their-merger-talks/\">Tesla and SpaceX end their merger talks</a>. It is a separate announcement from the 4680 departure. The battery reports still give no reason for Eggleston leaving. What they do fix is when he joined Tesla, and when the 4680 program became his job.</p>\n<h2>When did he take charge of the 4680 program?</h2>\n<p><strong>In 2024, after Drew Baglino left Tesla in April 2024.</strong> Electrek and Automotive World report that Eggleston took charge of the 4680 program in 2024. Baglino was the engineering executive who presented the 4680 at Battery Day in 2020, and he left Tesla in April 2024. Eggleston joined Tesla in 2017. Reuters, electrive, Electrek and Automotive World all report that year. The role he left is the one Electrek and Automotive World describe: he was in charge of the 4680 program. The cells in that program are the in-house 4680 cells, and Tesla has already said it is still raising output of them.</p>\n<h2>So which vehicles is the extra output for?</h2>\n<p><strong>The Cybercab, the Tesla Semi and the Model Y.</strong> In October 2026 Tesla said it was continuing to raise 4680 output to support those three. Reuters, electrive, Automotive World and Electrek all report that statement. The output in question is production of Tesla's in-house 4680 cells, the production Eggleston oversaw until he left. As those outlets report the statement, Tesla names the Cybercab, the Semi and the Model Y as the vehicles that extra output is meant to support. That plan runs into a limit Tesla's own management has already stated.</p>\n<h2>What has Tesla said limits vehicle production?</h2>\n<p><strong>Battery availability.</strong> Electrek, electrive and Automotive World report that Tesla management has said battery availability limits its vehicle production. The same reports give the scale of 4680 production in Texas: a capacity of more than 40 GWh a year. That figure is the capacity of the Texas line. The cell built there is also set beside a Panasonic cell in two of those reports, and the comparison is on energy per kilogram.</p>\n<h2>So how does the Texas cell compare with Panasonic's?</h2>\n<p><strong>The Texas-built 4680 reaches about 244 Wh/kg. Panasonic's 2170 cell reaches about 269 Wh/kg.</strong> Electrek and Automotive World both report those two figures. Watt-hours per kilogram is the energy a cell holds for a given weight. On that measure the Panasonic 2170 is the higher number, about 269 Wh/kg against about 244 Wh/kg for the Texas 4680. The vehicle the 4680 is best known for is leaving production while that comparison stands.</p>\n<h2>What is happening to the Cybertruck?</h2>\n<p><strong>The Cybertruck is being phased out, and production is ending.</strong> Electrek, electrive and Automotive World call the Cybertruck the best-known 4680 vehicle, and they report that it is being phased out. Production of that truck is ending. The October 2026 statement about raising 4680 output named the Cybercab, the Tesla Semi and the Model Y. It did not name the Cybertruck. Eggleston, the vice president who oversaw production of the in-house 4680 cells, left about a month before Bloomberg reported the departure on Monday 7 December 2026, citing people familiar with the matter. The reason is still unclear, because neither Tesla nor Eggleston has commented.</p>"
+  },
+  "nl": {
+    "title": "Tesla's baas van de 4680-accu is vertrokken",
+    "description": "Bloomberg meldde op 7 december 2026, op basis van mensen die bekend zijn met de kwestie, dat Bonne Eggleston bij Tesla is vertrokken. Hij leidde de productie van de eigen 4680-cellen en was ongeveer een maand eerder al weg.",
+    "body": "<p>Bonne Eggleston, de vicepresident die bij Tesla de productie van de eigen 4680-cellen leidde, is bij het bedrijf weg. Bloomberg meldde dat vertrek op maandag 7 december 2026, op basis van mensen die bekend zijn met de kwestie. Reuters via Investing.com, Electrek, electrive en Automotive World namen dat bericht alle vier over. Hij was ongeveer een maand eerder al vertrokken. De reden is onduidelijk, en noch Tesla noch Eggleston heeft gereageerd.</p>\n<h2>Waarom is de reden nog onbekend?</h2>\n<p><strong>Omdat noch Tesla noch Eggleston er een heeft gegeven.</strong> Reuters, electrive, Automotive World en Electrek schrijven alle vier dat de reden onduidelijk is en dat noch Tesla noch Eggleston commentaar gaf. Het bericht van Bloomberg, dat zij overnamen, steunt op mensen die bekend zijn met de kwestie. Volgens dat bericht was hij ongeveer een maand eerder al vertrokken. Op diezelfde maandag kwam er nog een mededeling van Tesla en SpaceX naar buiten.</p>\n<p>Het bericht over de 4680 viel op dezelfde dag als de mededeling dat Tesla en SpaceX de gesprekken over een samenvoeging van de twee bedrijven hadden beëindigd. Reuters en Electrek zetten beide aankondigingen op die dag. Het einde van die gesprekken staat in <a href=\"/nl/tesla-and-spacex-end-their-merger-talks/\">Tesla en SpaceX stoppen hun fusiegesprekken</a>. Dat is een aparte mededeling, los van het vertrek bij de 4680. Een reden voor het vertrek van Eggleston staat in die berichten nog steeds niet. Wel leggen ze vast wanneer hij bij Tesla begon, en wanneer het 4680-programma zijn taak werd.</p>\n<h2>Wanneer kreeg hij de leiding over het 4680-programma?</h2>\n<p><strong>In 2024, nadat Drew Baglino in april 2024 bij Tesla was vertrokken.</strong> Electrek en Automotive World melden dat Eggleston in 2024 de leiding over het 4680-programma kreeg. Baglino was de technische leidinggevende die de 4680 tijdens Battery Day in 2020 presenteerde, en hij vertrok in april 2024 bij Tesla. Eggleston kwam in 2017 in dienst. Dat jaar noemen Reuters, electrive, Electrek en Automotive World alle vier. De functie die hij achterliet, is de leiding over dat 4680-programma. De cellen in dat programma zijn Tesla's eigen 4680-cellen, en Tesla heeft al gezegd dat het de productie daarvan nog steeds opvoert.</p>\n<h2>Dus voor welke voertuigen is die extra productie bedoeld?</h2>\n<p><strong>Voor de Cybercab, de Tesla Semi en de Model Y.</strong> In oktober 2026 zei Tesla dat het de productie van 4680-cellen bleef opvoeren om die drie te ondersteunen. Reuters, electrive, Automotive World en Electrek melden die uitspraak alle vier. Het gaat om de eigen 4680-cellen, de productie die Eggleston leidde tot zijn vertrek. Zoals die media de uitspraak weergeven, noemt Tesla de Cybercab, de Semi en de Model Y als de voertuigen waar die extra productie voor bedoeld is. Dat plan loopt tegen een grens aan die de leiding van Tesla zelf al heeft genoemd.</p>\n<h2>Wat heeft Tesla genoemd als grens aan de voertuigproductie?</h2>\n<p><strong>De beschikbaarheid van batterijen.</strong> Electrek, electrive en Automotive World melden dat de leiding van Tesla heeft gezegd dat de beschikbaarheid van batterijen de productie van voertuigen beperkt. Diezelfde berichten geven de omvang van de 4680-productie in Texas: een capaciteit van meer dan 40 GWh per jaar. Dat cijfer is de capaciteit van de lijn in Texas. Twee van die media zetten de cel van die lijn ook naast een cel van Panasonic, en de vergelijking gaat over energie per kilogram.</p>\n<h2>Dus hoe staat de 4680 uit Texas tegenover de 2170 van Panasonic?</h2>\n<p><strong>De 4680 uit Texas haalt ongeveer 244 Wh/kg. De 2170-cel van Panasonic haalt ongeveer 269 Wh/kg.</strong> Electrek en Automotive World noemen beide cijfers. Wh/kg is de energie die een cel per kilogram vasthoudt. Op die maat ligt de 2170 van Panasonic hoger: ongeveer 269 Wh/kg tegen ongeveer 244 Wh/kg voor de 4680 uit Texas. Het voertuig dat het meest met de 4680 wordt geassocieerd, verdwijnt intussen uit productie.</p>\n<h2>Wat gebeurt er met de Cybertruck?</h2>\n<p><strong>De Cybertruck wordt uitgefaseerd, en de productie stopt.</strong> Electrek, electrive en Automotive World noemen de Cybertruck het bekendste 4680-voertuig, en ze melden dat de truck wordt uitgefaseerd en dat de productie stopt. De uitspraak van oktober 2026 over het opvoeren van de 4680-productie noemde de Cybercab, de Tesla Semi en de Model Y. De Cybertruck stond daar niet bij. Eggleston, de vicepresident die de productie van de eigen 4680-cellen leidde, was ongeveer een maand eerder al weg toen Bloomberg het vertrek op maandag 7 december 2026 meldde, op basis van mensen die bekend zijn met de kwestie. De reden is nog steeds onduidelijk, want noch Tesla noch Eggleston heeft gereageerd.</p>"
+  }
+}

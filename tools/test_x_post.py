@@ -400,8 +400,49 @@ class OAuth2Tests(unittest.TestCase):
 
     def test_refresh_form_encodes_reserved_characters(self):
         form = x_post.refresh_form("abc+def/ghi==")
-        self.assertEqual(form, "grant_type=refresh_token&refresh_token=abc%2Bdef%2Fghi%3D%3D")
+        decoded = urllib.parse.unquote_plus(form)
+        self.assertIn("grant_type=refresh_token", form)
+        self.assertIn("refresh_token=abc%2Bdef%2Fghi%3D%3D", form)
         self.assertNotIn("abc+def/ghi==", form)
+        self.assertIn("media.write", decoded)
+        self.assertIn("offline.access", decoded)
+        bare = x_post.refresh_form("abc+def/ghi==", scope="")
+        self.assertEqual(bare, "grant_type=refresh_token&refresh_token=abc%2Bdef%2Fghi%3D%3D")
+
+    def test_rejected_media_scope_retries_with_the_previous_scopes(self):
+        code, out, err, calls, gh_calls, events = run_main(
+            ["--slug", WSJ_SLUG],
+            sample_env(),
+            [
+                (400, json.dumps({
+                    "error": "invalid_scope",
+                    "error_description": "The requested scope is invalid, unknown, or malformed.",
+                })),
+                (200, token_json()),
+                created("55"),
+            ],
+        )
+        self.assertEqual(code, 0, out + err)
+        self.assertEqual(http_urls(events)[:2], [x_post.TOKEN_URL, x_post.TOKEN_URL])
+        first = urllib.parse.unquote_plus(calls[0].data.decode())
+        second = urllib.parse.unquote_plus(calls[1].data.decode())
+        self.assertIn("media.write", first)
+        self.assertNotIn("media.write", second)
+        self.assertIn("offline.access", second)
+        self.assertIn("::notice::X refresh rejected media.write", out)
+        assert_gh_saves_rotated(self, gh_calls)
+        self.assertEqual(calls[2].full_url, x_post.TWEETS_URL)
+
+    def test_invalid_grant_does_not_retry_the_refresh(self):
+        code, out, err, calls, gh_calls, events = run_main(
+            ["--slug", WSJ_SLUG],
+            sample_env(),
+            [(400, json.dumps({"error": "invalid_grant", "error_description": "token"}))],
+        )
+        self.assertEqual(code, 1, out + err)
+        self.assertEqual(http_urls(events), [x_post.TOKEN_URL])
+        self.assertEqual(gh_calls, [])
+        self.assertNotIn("Retrying", out)
 
     def test_refresh_request_shape_and_bearer_reuse(self):
         refresh = "abc+def/ghi=="
@@ -423,6 +464,7 @@ class OAuth2Tests(unittest.TestCase):
         decoded = base64.b64decode(req.get_header("Authorization").split(" ", 1)[1])
         self.assertEqual(decoded, f"{SAMPLE['X_CLIENT_ID']}:{SAMPLE['X_CLIENT_SECRET']}".encode())
         self.assertEqual(req.data.decode(), x_post.refresh_form(refresh))
+        self.assertIn("media.write", urllib.parse.unquote_plus(req.data.decode()))
         self.assertNotIn(SAMPLE["X_CLIENT_ID"], req.data.decode())
         self.assertNotIn(SAMPLE["X_CLIENT_SECRET"], req.data.decode())
         self.assertNotIn(SAMPLE["GH_SECRETS_TOKEN"], req.data.decode())

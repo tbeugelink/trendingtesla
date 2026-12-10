@@ -36,11 +36,12 @@ ops/videos-paused is not read. Pausing YouTube and Shorts does not pause this po
 The main post is the English title and one sentence from the English description.
 It has no link. When the token's scope includes media.write, the article's hero
 photo is uploaded with POST https://api.x.com/2/media/upload and attached.
-A self-reply then says "Full story: <url>". The refresh request does not ask for
-media.write: a token issued without that scope would fail the refresh, and the
-refresh token is single-use once the token endpoint accepts it. If media.write
-is missing, or the upload is refused, the run posts the previous text (title,
-sentence and link, no photo) and logs a notice. No byline and no personal name
+A self-reply then says "Full story: <url>". The refresh asks for
+tweet.read, tweet.write, users.read, offline.access and media.write. If X
+rejects media.write, one more refresh uses the previous four scopes, so a token
+from before re-authorization still posts. When the access token includes
+media.write, the hero photo is attached. If it does not, or the upload is
+refused, the run posts the title, the sentence and the link, and logs a notice. No byline and no personal name
 is added. X counts every URL as 23 characters (t.co). The text stays within 280
 on that scale. The title is never cut and never given an ellipsis.
 """
@@ -64,6 +65,9 @@ TWEETS_URL = "https://api.x.com/2/tweets"
 USERS_ME_URL = "https://api.x.com/2/users/me"
 MEDIA_URL = "https://api.x.com/2/media/upload"
 MEDIA_SCOPE = "media.write"
+# Full set after re-authorization. The base set is the grant from before media.write.
+OAUTH_SCOPES = "tweet.read tweet.write users.read offline.access media.write"
+OAUTH_SCOPES_BASE = "tweet.read tweet.write users.read offline.access"
 # One-shot upload is for images. Larger files use the chunked initialize/append/finalize calls.
 SIMPLE_MEDIA_MAX = 5 * 1024 * 1024
 NO_MEDIA_NOTICE = (
@@ -105,12 +109,21 @@ def basic_authorization(client_id, client_secret):
     return "Basic " + base64.b64encode(blob).decode("ascii")
 
 
-def refresh_form(refresh_token):
-    """application/x-www-form-urlencoded body. The refresh token is percent-encoded."""
-    return urllib.parse.urlencode((
+def refresh_form(refresh_token, scope=None):
+    """application/x-www-form-urlencoded body. The refresh token is percent-encoded.
+
+    scope defaults to the full set, including media.write. Pass an empty string
+    to omit the scope field.
+    """
+    if scope is None:
+        scope = OAUTH_SCOPES
+    fields = [
         ("grant_type", "refresh_token"),
         ("refresh_token", refresh_token),
-    ))
+    ]
+    if scope:
+        fields.append(("scope", scope))
+    return urllib.parse.urlencode(fields)
 
 
 def credentials():
@@ -261,8 +274,25 @@ def open_request(req, creds, extra=()):
         return 0, redact(str(exc.reason), creds, extra)
 
 
-def token_request(creds):
-    form = refresh_form(creds["X_REFRESH_TOKEN"])
+def scope_rejected(status, body):
+    """True when X refused the requested scope and did not rotate the refresh token."""
+    if status != 400 or not body:
+        return False
+    try:
+        data = json.loads(body)
+    except ValueError:
+        return False
+    if not isinstance(data, dict) or "refresh_token" in data:
+        return False
+    error = str(data.get("error") or "")
+    description = str(data.get("error_description") or "").lower()
+    if error == "invalid_scope":
+        return True
+    return error == "invalid_request" and "scope" in description
+
+
+def token_request(creds, scope=None):
+    form = refresh_form(creds["X_REFRESH_TOKEN"], scope)
     req = urllib.request.Request(
         TOKEN_URL,
         data=form.encode("utf-8"),
@@ -350,14 +380,19 @@ def refresh_access_token(creds, action):
     exit_code 1 means the token endpoint or the secret save failed.
     On failure the access token is dropped so the caller cannot post.
     scope is None when the token response did not include a scope field.
-    The refresh body does not send a scope, so media.write is not added here.
+    The refresh asks for media.write. A token issued without that scope is
+    refreshed once more with the previous scopes. A rejected scope does not
+    rotate the refresh token, so the retry still presents the stored token.
     """
     missing = missing_for_refresh(creds)
     if missing:
         print(missing_secrets_warning(missing, action))
         return None, [], 0, None
     mask_held_secrets(creds)
-    status, body = token_request(creds)
+    status, body = token_request(creds, OAUTH_SCOPES)
+    if scope_rejected(status, body):
+        print("::notice::X refresh rejected media.write. Retrying with the previous scopes.")
+        status, body = token_request(creds, OAUTH_SCOPES_BASE)
     if status == 0:
         print(f"::error::X token request failed: {body}")
         return None, [], 1, None

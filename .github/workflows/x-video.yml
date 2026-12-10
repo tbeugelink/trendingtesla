@@ -1,6 +1,11 @@
 name: Post a Short video on X
 
-# Manual only. Posts one rendered Short to @TrendingTeslaCo as a native video.
+# Manual, or a file ops/x-video/<slug> on main.
+# The file is:
+#   run_id: <Make YouTube videos run id>
+#   title: <Short title, no link>
+#   youtube_url: https://youtu.be/...
+# Posts one rendered Short to @TrendingTeslaCo as a native video.
 # The main post is the title, with no link. A reply carries the YouTube and article links.
 # Uses the same OAuth 2.0 user-context secrets as "Post articles to X".
 # If media.write is missing or the upload fails, the run stops and does not post a link.
@@ -24,9 +29,13 @@ on:
         description: "Artifact name. Empty uses story-<slug>."
         required: false
         default: ""
+  push:
+    branches: [main]
+    paths:
+      - ops/x-video/**
 
 permissions:
-  contents: read
+  contents: write
   actions: read
 
 concurrency:
@@ -39,15 +48,43 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+      - name: Read the request
+        id: req
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          set -euo pipefail
+          if [ "$GITHUB_EVENT_NAME" = "push" ]; then
+            f="$(git diff --name-only --diff-filter=AM "$BEFORE" "$GITHUB_SHA" -- ops/x-video | head -1 || true)"
+            if [ -z "$f" ] || [ ! -f "$f" ]; then
+              echo "skip=1" >> "$GITHUB_OUTPUT"
+              echo "::notice::No new ops/x-video file in this push"
+              exit 0
+            fi
+            echo "slug=$(basename "$f")" >> "$GITHUB_OUTPUT"
+            echo "run_id=$(sed -n 's/^run_id: //p' "$f")" >> "$GITHUB_OUTPUT"
+            echo "title=$(sed -n 's/^title: //p' "$f")" >> "$GITHUB_OUTPUT"
+            echo "youtube_url=$(sed -n 's/^youtube_url: //p' "$f")" >> "$GITHUB_OUTPUT"
+            echo "file=$f" >> "$GITHUB_OUTPUT"
+          else
+            echo "slug=${{ github.event.inputs.slug }}" >> "$GITHUB_OUTPUT"
+            echo "run_id=${{ github.event.inputs.run_id }}" >> "$GITHUB_OUTPUT"
+            echo "title=${{ github.event.inputs.title }}" >> "$GITHUB_OUTPUT"
+            echo "youtube_url=${{ github.event.inputs.youtube_url }}" >> "$GITHUB_OUTPUT"
+          fi
       - name: Download the Short
+        if: steps.req.outputs.skip != '1'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           name="${{ github.event.inputs.artifact }}"
-          [ -n "$name" ] || name="story-${{ github.event.inputs.slug }}"
-          gh run download "${{ github.event.inputs.run_id }}" -n "$name" -D video/out
+          [ -n "$name" ] || name="story-${{ steps.req.outputs.slug }}"
+          gh run download "${{ steps.req.outputs.run_id }}" -n "$name" -D video/out
           ls -l video/out
       - name: Post the video on X
+        if: steps.req.outputs.skip != '1'
         env:
           X_CLIENT_ID: ${{ secrets.X_CLIENT_ID }}
           X_CLIENT_SECRET: ${{ secrets.X_CLIENT_SECRET }}
@@ -56,5 +93,15 @@ jobs:
           GITHUB_REPOSITORY: ${{ github.repository }}
         run: |
           video=$(ls video/out/*-short.mp4 | head -1)
-          reply=$(printf '%s\n%s' "${{ github.event.inputs.youtube_url }}" "https://trendingtesla.com/${{ github.event.inputs.slug }}/")
-          python3 tools/x_video_post.py --video "$video" --text "${{ github.event.inputs.title }}" --reply "$reply"
+          reply=$(printf '%s\n%s' "${{ steps.req.outputs.youtube_url }}" "https://trendingtesla.com/${{ steps.req.outputs.slug }}/")
+          python3 tools/x_video_post.py --video "$video" --text "${{ steps.req.outputs.title }}" --reply "$reply"
+      - name: Remove the X video trigger
+        if: success() && github.event_name == 'push' && steps.req.outputs.skip != '1' && steps.req.outputs.file != ''
+        run: |
+          set -euo pipefail
+          git config user.name "TrendingTesla bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git pull --rebase origin main
+          git rm -f "${{ steps.req.outputs.file }}"
+          git commit -m "Remove the spent X video trigger"
+          git push origin HEAD:main

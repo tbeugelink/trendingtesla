@@ -1,0 +1,16 @@
+{
+ "title": "Cybercab Rides Start in Miami Today",
+ "beats": [
+  {"say": "Cybercab rides start in Miami today.", "cap": "Cybercab rides / start in Miami / today."},
+  {"say": "It's the third city, after Austin and Dallas.", "cap": "It's the third city, / after Austin / and Dallas."},
+  {"say": "And the first one outside Texas.", "cap": "And the first one / outside Texas."},
+  {"say": "Rides begin at eleven a.m. Eastern.", "cap": "Rides begin / at 11 a.m. / Eastern."},
+  {"say": "The car has two seats, butterfly doors, and no steering wheel.", "cap": "The car has / two seats, / butterfly doors, / and no steering wheel."},
+  {"say": "But you can't pick it in the app.", "cap": "But you can't / pick it / in the app."},
+  {"say": "Tesla's Model Y robotaxis have driven in Miami since July.", "cap": "Tesla's Model Y robotaxis / have driven in Miami / since July."},
+  {"say": "So your ride could be either car.", "cap": "So your ride / could be / either car."},
+  {"say": "Tesla hasn't published Cybercab fares for Miami.", "cap": "Tesla hasn't published / Cybercab fares / for Miami."},
+  {"say": "Waymo has operated there since January.", "cap": "Waymo has operated / there / since January."},
+  {"say": "Would you ride the Cybercab?", "cap": "Would you ride / the Cybercab?"}
+ ]
+}

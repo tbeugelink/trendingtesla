@@ -41,5 +41,27 @@ class ApprovedRenderTests(unittest.TestCase):
         self.assertIn("No re-render", report)
 
 
+
+
+class ApprovedCybercabRenderTests(unittest.TestCase):
+    SLUG = "cybercab-rides-start-in-miami-today"
+
+    def tearDown(self):
+        out = ROOT / "video/out"
+        for name in (f"{self.SLUG}-en-short.mp4", f"{self.SLUG}-en-short.txt", f"{self.SLUG}-en-short-report.txt"):
+            (out / name).unlink(missing_ok=True)
+
+    def test_the_approved_cybercab_file_is_copied_unchanged(self):
+        src = ROOT / "video/cybercab-miami/render-out/cybercab-rides-start-in-miami-today-short.mp4"
+        self.assertTrue(src.is_file())
+        self.assertTrue(short.use_approved_render(self.SLUG, "en"))
+        dest = ROOT / "video/out" / f"{self.SLUG}-en-short.mp4"
+        self.assertEqual(hashlib.sha256(dest.read_bytes()).digest(), hashlib.sha256(src.read_bytes()).digest())
+        text = dest.with_suffix(".txt").read_text(encoding="utf-8")
+        self.assertIn("TITLE:\nCybercab Rides Start in Miami Today #Shorts\n", text)
+        self.assertIn("@robotaxi", text)
+        self.assertNotIn("SpaceX", text)
+
+
 if __name__ == "__main__":
     unittest.main()

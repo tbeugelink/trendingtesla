@@ -174,6 +174,7 @@ class ExchangeTests(unittest.TestCase):
         self.assertEqual(code, 0, out + err)
         self.assertEqual(calls[0].full_url, x_post.TOKEN_URL)
         self.assertIn("code_verifier=", calls[0].data.decode())
+        self.assertTrue(calls[0].get_header("Authorization").startswith("Basic "))
         form = urllib.parse.parse_qs(calls[0].data.decode())
         self.assertEqual(form["code"], ["the-auth-code"])
         self.assertEqual(form["grant_type"], ["authorization_code"])
@@ -188,6 +189,26 @@ class ExchangeTests(unittest.TestCase):
             self.assertNotIn(secret, visible)
         self.assertIn("media.write", out)
         self.assertIn("@TrendingTeslaCo", out)
+
+    def test_public_client_retries_with_client_id_in_the_body(self):
+        code, out, err, calls, gh = self.run_exchange([
+            (401, json.dumps({"error": "invalid_client"})),
+            (200, token_body()),
+            (200, users_me()),
+        ])
+        self.assertEqual(code, 0, out + err)
+        self.assertTrue((calls[0].get_header("Authorization") or "").startswith("Basic "))
+        self.assertNotIn("client_id=", calls[0].data.decode())
+        self.assertFalse((calls[1].get_header("Authorization") or "").startswith("Basic "))
+        form = urllib.parse.parse_qs(calls[1].data.decode())
+        self.assertEqual(form["client_id"], [CLIENT])
+        self.assertEqual(form["grant_type"], ["authorization_code"])
+        self.assertEqual(gh[0]["input"], REFRESH)
+        self.assertIn("client_id in the form body", out)
+        visible = "\n".join(line for line in (out + err).splitlines() if not line.startswith("::add-mask::"))
+        self.assertNotIn(REFRESH, visible)
+        self.assertNotIn(ACCESS, visible)
+        self.assertNotIn(SECRET, visible)
 
     def test_wrong_state_is_not_exchanged(self):
         self.code.write_text("code: the-auth-code\nstate: not-the-state\n", encoding="utf-8")

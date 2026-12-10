@@ -166,21 +166,42 @@ def authorize():
     return 0
 
 
-def post_token(client_id, secret, code, redirect, verifier, creds):
-    form = urllib.parse.urlencode((
+def client_auth_failed(status, body):
+    """True when X refused the client authentication and did not return tokens."""
+    if status in (401, 403):
+        return True
+    if status != 400 or not body:
+        return False
+    try:
+        import json
+        data = json.loads(body)
+    except ValueError:
+        return False
+    if not isinstance(data, dict) or x_post.token_field(data, "access_token"):
+        return False
+    return str(data.get("error") or "") in ("invalid_client", "unauthorized_client")
+
+
+def post_token(client_id, secret, code, redirect, verifier, creds, basic=True):
+    """Confidential clients use Basic auth. A native public client sends client_id in the body."""
+    fields = [
         ("grant_type", "authorization_code"),
         ("code", code),
         ("redirect_uri", redirect),
         ("code_verifier", verifier),
-    ))
+    ]
+    headers = {
+        "Content-Type": "application/x-www-form-urlencoded",
+        "Accept": "application/json",
+    }
+    if basic and secret:
+        headers["Authorization"] = x_post.basic_authorization(client_id, secret)
+    else:
+        fields.append(("client_id", client_id))
     req = urllib.request.Request(
         x_post.TOKEN_URL,
-        data=form.encode("utf-8"),
-        headers={
-            "Authorization": x_post.basic_authorization(client_id, secret),
-            "Content-Type": "application/x-www-form-urlencoded",
-            "Accept": "application/json",
-        },
+        data=urllib.parse.urlencode(fields).encode("utf-8"),
+        headers=headers,
         method="POST",
     )
     return x_post.open_request(req, creds)
@@ -219,7 +240,10 @@ def exchange():
     if not same(state, expected):
         print("::error::OAuth state does not match this nonce. The code was not exchanged.")
         return 1
-    status, body = post_token(client_id, secret, code, redirect, verifier, creds)
+    status, body = post_token(client_id, secret, code, redirect, verifier, creds, basic=True)
+    if client_auth_failed(status, body):
+        print("::notice::X rejected Basic client authentication. Retrying with client_id in the form body.")
+        status, body = post_token(client_id, secret, code, redirect, verifier, creds, basic=False)
     leaked = x_post.token_secrets(body)
     for value in leaked:
         x_post.mask_value(value)

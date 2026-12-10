@@ -1,0 +1,83 @@
+{
+  "slug": "cybercab-rides-start-in-miami-today",
+  "date": "2026-12-10",
+  "time": "13:55",
+  "category": "robotaxi",
+  "models": [
+    "cybercab",
+    "model-y"
+  ],
+  "layer": "tesla",
+  "topic": "robotaxi",
+  "card": {
+    "en": "Cybercab rides start in Miami",
+    "nl": "Cybercab start met ritten in Miami"
+  },
+  "image": "lib/cybercab.jpg",
+  "image_lock": true,
+  "images": [
+    "lib/cybercab.jpg",
+    "lib/cybercab-dash-install.jpg",
+    "topics/robotaxi-vs-cybercab.jpg",
+    "topics/robotaxi-my-1.jpg",
+    "topics/cybercab-fleet.jpg",
+    "topics/robotaxi-app.jpg"
+  ],
+  "sources": [
+    {
+      "title": "CBS Miami — Tesla Cybercab launch in Miami, the third city",
+      "url": "https://www.cbsnews.com/miami/news/tesla-cybercab-launch-miami-third-city-robotaxi-riders-county-officials-waymo/"
+    },
+    {
+      "title": "Miami Herald — Tesla Cybercab rides in Miami-Dade",
+      "url": "https://www.miamiherald.com/news/local/community/miami-dade/article318442932.html"
+    },
+    {
+      "title": "Tesla North — Tesla Cybercab Miami rides start time",
+      "url": "https://teslanorth.com/2026/12/10/tesla-cybercab-miami-rides-start-time/"
+    }
+  ],
+  "label": {
+    "style": "a",
+    "en": {
+      "sub": "MIAMI",
+      "text": "CITY 3"
+    },
+    "nl": {
+      "sub": "MIAMI",
+      "text": "STAD 3"
+    }
+  },
+  "gen_image": {
+    "prompt": "Editorial illustration of one gold Tesla Cybercab, a low two-seat car with both butterfly doors swung up, no steering wheel and no pedals, driving on the right side of a wide city street in clear daylight, left-hand drive, no driver visible, no people, no logos, no readable text, no licence plate, calm open space in the lower-left third. An illustration of the car on a road, not a photograph of a launch, not a photograph of Miami, and not a photograph of any social-media post.",
+    "subject": "a gold Tesla Cybercab with butterfly doors and no steering wheel",
+    "refs": [
+      {
+        "src": "lib/cybercab.jpg"
+      }
+    ],
+    "profile": "editorial",
+    "category": "A",
+    "describe": "Illustration of one gold Cybercab with butterfly doors and no steering wheel. Not a photograph of the Miami launch on 10 December 2026 and not a photograph of any social-media teaser.",
+    "extra": [
+      {
+        "prompt": "Closer front three-quarter of the same gold Tesla Cybercab with both butterfly doors swung up, no steering wheel visible in the cabin, in the right-hand lane of a city street, daylight, left-hand drive, no people, no logos, no readable text, no licence plate, calm space in the lower-left third",
+        "describe": "Closer illustration of the same gold Cybercab with the doors up and no steering wheel"
+      },
+      {
+        "prompt": "The same gold Tesla Cybercab stopped at a kerb on the right side of an empty city street, butterfly doors swung up, two seats and a screen visible, no steering wheel, daylight, no people, no logos, no readable text, no licence plate, calm space in the lower-left third",
+        "describe": "Illustration of the same gold Cybercab stopped at a kerb with the doors up"
+      }
+    ]
+  },
+  "en": {
+    "title": "Cybercab rides start in Miami",
+    "description": "Tesla starts Cybercab rides in Miami on Thursday 10 December 2026. Miami is the third US city for the driverless two-seater, after Austin and Dallas, and the first outside Texas.",
+    "body": "<p>Tesla starts Cybercab rides in Miami on Thursday 10 December 2026. Miami is the third US city for the driverless two-seater, after Austin and Dallas, and the first outside Texas. CBS Miami, the Miami Herald and Tesla North each reported the launch. The company has put a clock time on the opening in a social post from the night before.</p>\n<h2>When do the Miami Cybercab rides start?</h2>\n<p><strong>Tesla said the rides start at 11 a.m. Eastern on Thursday 10 December 2026, which is 17:00 CET.</strong> The time was in a post from Tesla's Robotaxi account on Wednesday night. Tesla North reported that post. Tesla also sent invitations to a launch event. Tesla teased the launch on social media. The Miami Herald described the teaser as a gold Cybercab under palm-tree shadows. The hour is what Tesla said about the opening. An invitation is for an event, and a teaser is a picture of the car. Neither one is a fare, and neither one is a map of the streets where a Cybercab will stop. The car those rides use is built for the service, and it is not the Model Y that has already been carrying passengers in the city.</p>\n<h2>What is the Cybercab?</h2>\n<p><strong>A two-seat electric car with butterfly doors and no steering wheel or pedals, built for the ride-hailing service.</strong> The Miami Herald and Tesla North both describe it that way. Two seats, doors that open upward, and a cabin with no wheel and no pedals. The Herald's teaser was a gold Cybercab, and that is the car this service was built around. It is the vehicle Tesla pointed at for 10 December in <a href=\"/tesla-sets-december-10-for-cybercab-in-miami/\">Tesla sets December 10 for Cybercab in Miami</a>. What that date left open was the car Miami was already using for paid Tesla rides, and the ground that service already covered.</p>\n<h2>So what was already running in Miami?</h2>\n<p><strong>Tesla's Model Y robotaxis have operated in Miami since July 2026, and on Monday 7 December Tesla expanded that service area across Miami-Dade, including Miami Beach.</strong> CBS Miami, the Miami Herald and Tesla North each report the July start and the December expansion. Tesla North reports the Miami Beach part of that wider map. The Miami Herald also places downtown Miami, Brickell, Wynwood and Little Havana inside the county area. The Cybercab therefore joins a city where a Tesla robotaxi was already a Model Y, and where that Model Y's area had just grown to the beach and, on the Herald's account, through those four neighbourhoods. The two cars are not the same product. One is the two-seater with no wheel and no pedals. The other is the Model Y that has been taking paid trips since the summer. A person booking the next ride cannot choose which of them arrives.</p>\n<h2>So can a rider choose a Cybercab?</h2>\n<p><strong>No. Riders book in the Robotaxi app, and at the start the vehicle depends on availability and on how many passengers are going.</strong> The Miami Herald and Tesla North both report that limit. Tesla has not published Cybercab fares. Tesla has not published the exact Cybercab service area for Miami. A request in the app can come back as either car. The rider does not get to name the Cybercab. Passenger count is one of the two things that decide the vehicle, and availability is the other. The reports stop there. They do not list a Miami price, and they do not draw a line that belongs only to the Cybercab. The only fare figure in the coverage is what rides cost in the two Texas cities, and that figure is not a Miami price.</p>\n<h2>What do rides cost in Austin and Dallas?</h2>\n<p><strong>The Miami Herald reports that rides in Austin and Dallas typically cost about $5 to $12 for about four miles.</strong> That range is the Herald's, for those two cities. Tesla has not published a Cybercab fare for Miami, so the Texas range is a reference and not a price list for this launch. About four miles at about $5 to $12 is the comparison the Herald offers. It does not say what a trip in Miami will cost, and it does not say the Cybercab will match a Model Y on the same street. Another company is already giving driverless rides in the same city.</p>\n<h2>Who else gives driverless rides in Miami?</h2>\n<p><strong>Waymo has operated in Miami since January and gave public rides from April.</strong> The Miami Herald reports that timeline. CBS Miami says Waymo currently dominates Florida's autonomous-vehicle market, citing Robotaxi Tracker. The Miami Herald reports that Zoox is testing in the area. Miami-Dade County's transport department says it gets no routing or ridership data from autonomous-vehicle companies and has not changed signals or road markings for them, CBS Miami reported. The Cybercab fare and the exact area that car will cover are still unpublished.</p>"
+  },
+  "nl": {
+    "title": "Cybercab start met ritten in Miami",
+    "description": "Tesla start op donderdag 10 december 2026 met Cybercab-ritten in Miami. Miami is de derde Amerikaanse stad voor de tweezitter zonder bestuurder, na Austin en Dallas, en de eerste buiten Texas.",
+    "body": "<p>Tesla start op donderdag 10 december 2026 met Cybercab-ritten in Miami. Miami is de derde Amerikaanse stad voor de tweezitter zonder bestuurder, na Austin en Dallas, en de eerste buiten Texas. CBS Miami, de Miami Herald en Tesla North schreven alle drie over die start. Het tijdstip staat in een bericht van de avond ervoor.</p>\n<h2>Wanneer starten de Cybercab-ritten in Miami?</h2>\n<p><strong>Tesla zei dat de ritten op donderdag 10 december 2026 om 11.00 uur Eastern beginnen, om 17.00 uur Midden-Europese tijd.</strong> Dat tijdstip stond in een bericht van het Robotaxi-account, op woensdagavond. Tesla North schreef daarover. Tesla stuurde ook uitnodigingen voor een startbijeenkomst. Op sociale media deelde Tesla een teaser van de start. De Miami Herald beschreef die teaser als een gouden Cybercab onder de schaduw van palmbomen. Dat tijdstip is wat Tesla zelf over de opening zei. Een uitnodiging hoort bij een bijeenkomst, en een teaser is een beeld van de auto. Geen van beide is een tarief, en geen van beide is een kaart van de straten waar een Cybercab stopt. De auto voor die ritten is voor de dienst gebouwd. Het is niet de Model Y die in de stad al passagiers ophaalt.</p>\n<h2>Wat is de Cybercab?</h2>\n<p><strong>Een elektrische tweezitter met vleugeldeuren, zonder stuur en zonder pedalen, gebouwd om ritten mee te rijden.</strong> De Miami Herald en Tesla North beschrijven de auto allebei zo. Twee zitplaatsen, deuren die omhoog openen, en een cabine zonder stuur en zonder pedalen. De teaser bij de Herald was een gouden Cybercab, en dat is de auto waar deze dienst omheen is gebouwd. Het is de auto die Tesla voor 10 december aanwees in <a href=\"/nl/tesla-sets-december-10-for-cybercab-in-miami/\">Tesla kiest 10 december voor Cybercab in Miami</a>. Wat die datum openliet, was de auto waarmee Miami al betaalde Tesla-ritten reed, en het gebied dat die dienst al bestreek.</p>\n<h2>Dus wat reed er al in Miami?</h2>\n<p><strong>De Model Y-robotaxi's van Tesla rijden in Miami sinds juli 2026, en op maandag 7 december vergrootte Tesla dat gebied over Miami-Dade, inclusief Miami Beach.</strong> CBS Miami, de Miami Herald en Tesla North melden alle drie de start in juli en de uitbreiding in december. Tesla North noemt Miami Beach als deel van die ruimere kaart. De Miami Herald plaatst ook downtown Miami, Brickell, Wynwood en Little Havana in Miami-Dade. De Cybercab komt dus in een stad waar een Tesla-robotaxi al een Model Y was, en waar dat gebied net tot het strand was gegroeid en, volgens de Herald, door die vier wijken. De twee auto's zijn niet hetzelfde product. De ene is de tweezitter zonder stuur en zonder pedalen. De andere is de Model Y die sinds de zomer betaalde ritten rijdt. Wie de volgende rit boekt, kan niet kiezen welke van de twee voorrijdt.</p>\n<h2>Dus kan een passagier een Cybercab kiezen?</h2>\n<p><strong>Nee. Boeken gaat via de Robotaxi-app, en in het begin hangt de auto af van beschikbaarheid en van het aantal passagiers.</strong> De Miami Herald en Tesla North melden die grens allebei. Tesla heeft geen Cybercab-tarieven gepubliceerd. Het precieze Cybercab-gebied voor Miami staat er ook niet. Een aanvraag in de app kan als de ene of als de andere auto terugkomen. De passagier wijst de Cybercab niet aan. Het aantal passagiers is een van de twee dingen die de auto bepalen, en beschikbaarheid is het andere. Daar houden de berichten op. Ze noemen geen prijs voor Miami, en ze tekenen geen lijn die alleen bij de Cybercab hoort. Het enige tarief in de berichtgeving is wat ritten in de twee Texaanse steden kosten, en dat getal is geen prijs voor Miami.</p>\n<h2>Wat kosten ritten in Austin en Dallas?</h2>\n<p><strong>De Miami Herald meldt dat ritten in Austin en Dallas doorgaans ongeveer 5 tot 12 dollar kosten, voor ongeveer vier mijl.</strong> Die vork komt van de Herald en geldt voor die twee steden. Tesla heeft geen Cybercab-tarief voor Miami gepubliceerd, dus de Texaanse bedragen zijn een vergelijking en geen prijslijst voor deze start. Ongeveer vier mijl voor ongeveer 5 tot 12 dollar is wat de Herald ernaast legt. Die vergelijking zegt niet wat een rit in Miami kost, en ook niet dat een Cybercab hetzelfde kost als een Model Y in dezelfde straat. Een ander bedrijf geeft in dezelfde stad al ritten zonder bestuurder.</p>\n<h2>Wie geeft er nog meer ritten zonder bestuurder in Miami?</h2>\n<p><strong>Waymo rijdt in Miami sinds januari en gaf vanaf april ritten aan het publiek.</strong> De Miami Herald meldt die volgorde. CBS Miami zegt dat Waymo op dit moment de markt voor autonome voertuigen in Florida domineert, volgens Robotaxi Tracker. De Miami Herald meldt dat Zoox in de omgeving test. Het vervoersdepartement van Miami-Dade County zegt dat het geen route- of ritgegevens krijgt van bedrijven met autonome voertuigen, en dat het stoplichten en wegmarkeringen niet voor die voertuigen heeft aangepast, meldde CBS Miami. Het Cybercab-tarief en het precieze gebied van die auto zijn nog niet gepubliceerd.</p>"
+  }
+}

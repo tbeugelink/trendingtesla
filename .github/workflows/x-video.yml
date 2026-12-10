@@ -5,6 +5,7 @@ name: Post a Short video on X
 #   run_id: <Make YouTube videos run id>
 #   title: <Short title, no link>
 #   youtube_url: https://youtu.be/...
+#   artifact: <optional artifact name; otherwise story-<slug>>
 # Posts one rendered Short to @TrendingTeslaCo as a native video.
 # The main post is the title, with no link. A reply carries the YouTube and article links.
 # Uses the same OAuth 2.0 user-context secrets as "Post articles to X".
@@ -67,6 +68,7 @@ jobs:
             echo "run_id=$(sed -n 's/^run_id: //p' "$f")" >> "$GITHUB_OUTPUT"
             echo "title=$(sed -n 's/^title: //p' "$f")" >> "$GITHUB_OUTPUT"
             echo "youtube_url=$(sed -n 's/^youtube_url: //p' "$f")" >> "$GITHUB_OUTPUT"
+            echo "artifact=$(sed -n 's/^artifact: //p' "$f")" >> "$GITHUB_OUTPUT"
             echo "file=$f" >> "$GITHUB_OUTPUT"
           else
             echo "slug=${{ github.event.inputs.slug }}" >> "$GITHUB_OUTPUT"
@@ -79,7 +81,8 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          name="${{ github.event.inputs.artifact }}"
+          name="${{ steps.req.outputs.artifact }}"
+          [ -n "$name" ] || name="${{ github.event.inputs.artifact }}"
           [ -n "$name" ] || name="story-${{ steps.req.outputs.slug }}"
           gh run download "${{ steps.req.outputs.run_id }}" -n "$name" -D video/out
           ls -l video/out

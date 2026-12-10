@@ -49,9 +49,11 @@ Only English videos are built (`langs=en`).
 
 ### Which articles get a video
 
-A push, pull request, or the 15-minute site sync does not start this workflow. A manual run uses the `slug` input.
+An article push, a pull request, or the 15-minute site sync does not start this workflow. A manual run uses the `slug` input.
 
-The file still contains the old push path: it diffs `github.event.before`..`HEAD` (`fetch-depth: 0`) and keeps added files under `content/articles/` (`--diff-filter=A`). That path does not run, because the `push` trigger is gone.
+A file `ops/preview-once/<slug>` on main renders that one Short and keeps the video as an artifact. A file `ops/publish-once/<slug>` uploads that one Short, then the workflow deletes the file. `ops/videos-paused` stays, so every other slug is still paused. A slug that is already on the upload ledger is not uploaded again.
+
+The file still contains the old article-push path: it diffs `github.event.before`..`HEAD` (`fetch-depth: 0`) and keeps added files under `content/articles/` (`--diff-filter=A`). That path does not run, because an article push is not a trigger.
 
 - `short` present, and the slug is not already uploaded → Short (`video/story.py` when `short.story` is set).
 - `video.en` present, and the slug is not already in `content/videos.json` → long video, after the Short.

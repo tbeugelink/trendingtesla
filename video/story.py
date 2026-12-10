@@ -995,6 +995,10 @@ def main():
     tmp = OUT / f"story-{slug}"
     tmp.mkdir(exist_ok=True)
     beats = beats_from(a, lang)
+    if S.free_tts_selected("short"):
+        print("::notice::Short voice: Kokoro am_fenrir at speed 1.1")
+    else:
+        print("::notice::Short voice: ElevenLabs")
     # the end card speaks the slogan; a script that ends with its own "for the full story..." / "like and
     # subscribe" would say it twice (5 Nov 2026), so such closing sentences are taken out of the last beat
     outro = re.compile(r"\s*(?:[^.!?]*\b(?:full story|like and subscribe|trending ?tesla(?:\.com| dot com)|"

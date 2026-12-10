@@ -14,14 +14,8 @@ def duration(path):
 
 def frames(path, dest, dur):
     dest.mkdir(parents=True, exist_ok=True)
-    marks = [0.0]
-    step = max(dur / 6, 0.5)
-    t = step
-    while t < dur - 0.25:
-        marks.append(t)
-        t += step
-    if dur > 0.4:
-        marks.append(max(0.0, dur - 0.15))
+    count = 16
+    marks = [0.0 if i == 0 else min(dur * i / (count - 1), max(0.0, dur - 0.08)) for i in range(count)]
     written = []
     for i, mark in enumerate(marks):
         jpg = dest / f"review-{i:02d}.jpg"

@@ -533,6 +533,10 @@ def bind_shots(shots, beats, article, w, h, fps, shot_max=2.0):
         beat = beats[sh["beat"]] if sh.get("beat") is not None and sh["beat"] < len(beats) else {}
         text = " ".join(str(beat.get(k) or "") for k in ("text", "visual", "overlay"))
         total += sh["dur"]
+        # A beat that names its own pictures and sets stock false stays on those pictures.
+        if beat.get("stock") is False:
+            sh["footage"] = None
+            continue
         forced = stock_topic_for_photo(Path(str(sh.get("img") or "")).name)
         if forced:
             clip = choose(text, models, category, used, portrait, held, topic=forced)

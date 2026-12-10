@@ -73,6 +73,23 @@ class OutputTests(unittest.TestCase):
         self.assertIn("thumb=0", lines)
 
 
+class PinnedStillTests(unittest.TestCase):
+    def test_stock_false_does_not_fetch_a_clip(self):
+        sys.path.insert(0, str(ROOT / "video"))
+        import clips
+        def boom(*_a, **_k):
+            raise AssertionError("stock clip was requested")
+        old = clips.choose
+        clips.choose = boom
+        try:
+            shots = [{"beat": 0, "dur": 1.2, "img": "megapack-row-sunset.jpg"}]
+            beats = [{"stock": False, "text": "372 Megapacks are going up in one Dutch port."}]
+            clips.bind_shots(shots, beats, {"models": [], "category": "energy"}, 1080, 1920, 30)
+        finally:
+            clips.choose = old
+        self.assertIsNone(shots[0]["footage"])
+
+
 class WorkflowTests(unittest.TestCase):
     def test_push_paths_and_the_pause_file(self):
         text = (ROOT / ".github/workflows/shorts.yml").read_text(encoding="utf-8")

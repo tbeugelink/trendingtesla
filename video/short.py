@@ -895,6 +895,13 @@ APPROVED_RENDERS = {
         "title": "Starship's Booster Is Days Away From Florida",
         "seconds": 29.3,
     },
+    "cybercab-rides-start-in-miami-today": {
+        "file": "cybercab-miami/render-out/cybercab-rides-start-in-miami-today-short.mp4",
+        "title": "Cybercab Rides Start in Miami Today",
+        "seconds": 29.67,
+        "credit": "Footage and map: official @robotaxi posts (Miami teaser of 2 Dec 2026, Miami service-area map of 7 Dec 2026, Austin fleet and Giga Texas films).",
+        "tags": ["Tesla", "TrendingTesla", "Cybercab", "Robotaxi", "Miami"],
+    },
 }
 
 
@@ -928,8 +935,8 @@ def use_approved_render(slug, lang):
     article = load(slug)
     url = f"https://{SITE}/{article['slug']}/"
     note = "Voice-over generated with AI (Kokoro); script written and checked by TrendingTesla."
-    credit = "Photos: official SpaceX photos from @SpaceX posts of 5 and 7 Dec 2026."
-    tags = ["Tesla", "TrendingTesla", "SpaceX", "Starship"]
+    credit = spec.get("credit", "Photos: official SpaceX photos from @SpaceX posts of 5 and 7 Dec 2026.")
+    tags = spec.get("tags", ["Tesla", "TrendingTesla", "SpaceX", "Starship"])
     dest.with_suffix(".txt").write_text(
         f"TITLE:\n{claim}\n\nDESCRIPTION:\n{article['en']['description']}\n\n"
         f"Read the full article: {url}\n\n{credit}\n\n{note}\n\nTAGS:\n{', '.join(tags)}\n",

@@ -1,0 +1,399 @@
+{
+ "duration": 29.65,
+ "shots": [
+  {
+   "file": "teaser-1210.mp4",
+   "ss": 0.2,
+   "t0": 0.0,
+   "t1": 2.55,
+   "cx0": 0.5,
+   "cx1": 0.5,
+   "z0": 1.0,
+   "z1": 1.04,
+   "stretch": 1.0,
+   "shows": "Official Miami teaser: top-down gold Cybercab, CYBERCAB MIAMI (hook, thumbnail)"
+  },
+  {
+   "file": "austin300-4k.mp4",
+   "ss": 27.5,
+   "t0": 2.55,
+   "t1": 4.8,
+   "cx0": 0.5,
+   "cx1": 0.5,
+   "z0": 1.0,
+   "z1": 1.06,
+   "stretch": 1.0,
+   "shows": "Gold Cybercabs lined up in Austin (after Austin and Dallas)"
+  },
+  {
+   "file": "teaser-1210.mp4",
+   "ss": 6.0,
+   "t0": 4.8,
+   "t1": 7.3,
+   "cx0": 0.5,
+   "cx1": 0.5,
+   "z0": 1.04,
+   "z1": 1.0,
+   "stretch": 1.0,
+   "shows": "Miami teaser again (first one outside Texas)"
+  },
+  {
+   "file": "giga-4k.mp4",
+   "ss": 18.45,
+   "t0": 7.3,
+   "t1": 10.05,
+   "cx0": 0.46,
+   "cx1": 0.5,
+   "z0": 1.0,
+   "z1": 1.05,
+   "stretch": 1.1,
+   "shows": "Gold Cybercab driving toward camera (rides begin)"
+  },
+  {
+   "file": "giga-4k.mp4",
+   "ss": 13.5,
+   "t0": 10.05,
+   "t1": 12.45,
+   "cx0": 0.55,
+   "cx1": 0.55,
+   "z0": 1.0,
+   "z1": 1.05,
+   "stretch": 1.0,
+   "shows": "Butterfly door up, passenger seated (two seats, butterfly doors)"
+  },
+  {
+   "file": "giga-4k.mp4",
+   "ss": 31.5,
+   "t0": 12.45,
+   "t1": 13.75,
+   "cx0": 0.5,
+   "cx1": 0.5,
+   "z0": 1.0,
+   "z1": 1.05,
+   "stretch": 1.0,
+   "shows": "Cabin POV with screen and no steering wheel"
+  },
+  {
+   "file": "austin300-4k.mp4",
+   "ss": 27.55,
+   "t0": 13.75,
+   "t1": 15.62,
+   "cx0": 0.55,
+   "cx1": 0.55,
+   "z0": 1.0,
+   "z1": 1.06,
+   "stretch": 1.0,
+   "shows": "Gold Cybercabs lined up, Austin (cannot pick it)"
+  },
+  {
+   "file": "miami-serving.jpg",
+   "ss": 0,
+   "t0": 15.62,
+   "t1": 19.65,
+   "cx0": 0.255,
+   "cx1": 0.28,
+   "z0": 1.0,
+   "z1": 1.06,
+   "stretch": 1.0,
+   "shows": "Official Miami service-area map (Model Y robotaxis since July, area grown 7 Dec)"
+  },
+  {
+   "file": "giga-4k.mp4",
+   "ss": 22.6,
+   "t0": 19.65,
+   "t1": 21.95,
+   "cx0": 0.55,
+   "cx1": 0.55,
+   "z0": 1.0,
+   "z1": 1.05,
+   "stretch": 1.15,
+   "shows": "Cybercab with door up, passenger seated (either car)"
+  },
+  {
+   "file": "austin300-4k.mp4",
+   "ss": 0.4,
+   "t0": 21.95,
+   "t1": 24.7,
+   "cx0": 0.5,
+   "cx1": 0.5,
+   "z0": 1.0,
+   "z1": 1.08,
+   "stretch": 1.0,
+   "shows": "Cybercab on the Giga Texas line gantry (fares not published)"
+  },
+  {
+   "file": "austin300-4k.mp4",
+   "ss": 36.3,
+   "t0": 24.7,
+   "t1": 27.65,
+   "cx0": 0.55,
+   "cx1": 0.55,
+   "z0": 1.0,
+   "z1": 1.06,
+   "stretch": 1.0,
+   "shows": "Overhead gold Cybercab lot (Waymo line)"
+  },
+  {
+   "file": "teaser-1210.mp4",
+   "ss": 12.0,
+   "t0": 27.65,
+   "t1": 99.0,
+   "cx0": 0.5,
+   "cx1": 0.5,
+   "z0": 1.0,
+   "z1": 1.05,
+   "stretch": 1.0,
+   "shows": "Miami teaser, end loop to the hook"
+  }
+ ],
+ "captions": [
+  [
+   2.62,
+   3.4,
+   [
+    "It's",
+    "the",
+    "third",
+    "city,"
+   ]
+  ],
+  [
+   3.4,
+   4.2,
+   [
+    "after",
+    "Austin"
+   ]
+  ],
+  [
+   4.2,
+   4.86,
+   [
+    "and",
+    "Dallas."
+   ]
+  ],
+  [
+   4.86,
+   5.74,
+   [
+    "And",
+    "the",
+    "first",
+    "one"
+   ]
+  ],
+  [
+   5.74,
+   7.32,
+   [
+    "outside",
+    "Texas."
+   ]
+  ],
+  [
+   7.32,
+   7.96,
+   [
+    "Rides",
+    "begin"
+   ]
+  ],
+  [
+   7.96,
+   9.84,
+   [
+    "at",
+    "11",
+    "a.m."
+   ]
+  ],
+  [
+   9.84,
+   10.14,
+   [
+    "Eastern."
+   ]
+  ],
+  [
+   10.14,
+   10.74,
+   [
+    "The",
+    "car",
+    "has"
+   ]
+  ],
+  [
+   10.74,
+   11.44,
+   [
+    "two",
+    "seats,"
+   ]
+  ],
+  [
+   11.44,
+   12.2,
+   [
+    "butterfly",
+    "doors,"
+   ]
+  ],
+  [
+   12.2,
+   13.82,
+   [
+    "and",
+    "no",
+    "steering",
+    "wheel."
+   ]
+  ],
+  [
+   13.82,
+   14.28,
+   [
+    "But",
+    "you",
+    "can't"
+   ]
+  ],
+  [
+   14.28,
+   14.6,
+   [
+    "pick",
+    "it"
+   ]
+  ],
+  [
+   14.6,
+   15.68,
+   [
+    "in",
+    "the",
+    "app."
+   ]
+  ],
+  [
+   15.68,
+   17.22,
+   [
+    "Tesla's",
+    "Model",
+    "Y",
+    "robotaxis"
+   ]
+  ],
+  [
+   17.22,
+   18.46,
+   [
+    "have",
+    "driven",
+    "in",
+    "Miami"
+   ]
+  ],
+  [
+   18.46,
+   19.76,
+   [
+    "since",
+    "July."
+   ]
+  ],
+  [
+   19.76,
+   20.42,
+   [
+    "So",
+    "your",
+    "ride"
+   ]
+  ],
+  [
+   20.42,
+   20.82,
+   [
+    "could",
+    "be"
+   ]
+  ],
+  [
+   20.82,
+   22.16,
+   [
+    "either",
+    "car."
+   ]
+  ],
+  [
+   22.16,
+   22.74,
+   [
+    "Tesla",
+    "hasn't",
+    "published"
+   ]
+  ],
+  [
+   22.74,
+   23.78,
+   [
+    "Cybercab",
+    "fares"
+   ]
+  ],
+  [
+   23.78,
+   24.88,
+   [
+    "for",
+    "Miami."
+   ]
+  ],
+  [
+   24.88,
+   25.98,
+   [
+    "Waymo",
+    "has",
+    "operated"
+   ]
+  ],
+  [
+   25.98,
+   26.32,
+   [
+    "there"
+   ]
+  ],
+  [
+   26.32,
+   27.7,
+   [
+    "since",
+    "January."
+   ]
+  ],
+  [
+   27.7,
+   28.04,
+   [
+    "Would",
+    "you",
+    "ride"
+   ]
+  ],
+  [
+   28.04,
+   29.65,
+   [
+    "the",
+    "Cybercab?"
+   ]
+  ]
+ ]
+}

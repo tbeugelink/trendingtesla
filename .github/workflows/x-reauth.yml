@@ -16,6 +16,15 @@ name: Re-authorize X
 # checks @TrendingTeslaCo, writes X_REFRESH_TOKEN, and deletes the code file.
 # Tokens are not printed.
 #
+# Push ops/x-reauth/pubkey to publish the Actions secrets public key as
+# ops/x-reauth/public-key.json ({key_id, key}) and delete the trigger file.
+# Push ops/x-reauth/sealed.json ({key_id, encrypted_value}) to store that
+# ciphertext as X_REFRESH_TOKEN. encrypted_value is standard base64 of a
+# libsodium sealed box (crypto_box_seal) of the refresh token. The file is
+# deleted, then a new run checks the token and prints only the username and
+# scopes. A push from this workflow's GITHUB_TOKEN does not start that run,
+# so the check is workflow_dispatch from this job.
+#
 # Shares the refresh-token lock with the article poster.
 on:
   push:
@@ -23,9 +32,19 @@ on:
     paths:
       - ops/x-reauth/start
       - ops/x-reauth/code
+      - ops/x-reauth/pubkey
+      - ops/x-reauth/sealed.json
+      - ops/x-reauth/check
+  workflow_dispatch:
+    inputs:
+      task:
+        description: "check"
+        required: false
+        default: check
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: x-post-oauth2
@@ -120,5 +139,163 @@ jobs:
           fi
           git rm ops/x-reauth/code
           git commit -m "Remove the spent X authorization code"
+          git pull --rebase origin main
+          git push origin HEAD:main
+
+  publish-key:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: See whether the pubkey trigger changed
+        id: gate
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          set -euo pipefail
+          if [ "$GITHUB_EVENT_NAME" != "push" ]; then
+            echo "run=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          if ! git cat-file -e "$BEFORE^{commit}" 2>/dev/null; then
+            echo "run=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          status="$(git diff --name-status "$BEFORE" "$GITHUB_SHA" -- ops/x-reauth/pubkey || true)"
+          if printf '%s\n' "$status" | grep -Eq '^[AM][[:space:]]+ops/x-reauth/pubkey$'; then
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "run=false" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Fetch the Actions secrets public key
+        if: steps.gate.outputs.run == 'true'
+        env:
+          GH_SECRETS_TOKEN: ${{ secrets.GH_SECRETS_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: python3 tools/x_reauth.py publish-public-key
+      - name: Commit the public key and delete the trigger
+        if: steps.gate.outputs.run == 'true'
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ops/x-reauth/public-key.json
+          if [ -f ops/x-reauth/pubkey ]; then
+            git rm -f ops/x-reauth/pubkey
+          fi
+          if git diff --cached --quiet; then
+            echo "Public key is unchanged."
+            exit 0
+          fi
+          git commit -m "Publish the Actions secrets public key"
+          git pull --rebase origin main
+          git push origin HEAD:main
+
+  install-sealed:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: See whether a sealed token was added
+        id: gate
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          set -euo pipefail
+          if [ "$GITHUB_EVENT_NAME" != "push" ]; then
+            echo "run=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          if ! git cat-file -e "$BEFORE^{commit}" 2>/dev/null; then
+            echo "run=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          status="$(git diff --name-status "$BEFORE" "$GITHUB_SHA" -- ops/x-reauth/sealed.json || true)"
+          if printf '%s\n' "$status" | grep -Eq '^[AM][[:space:]]+ops/x-reauth/sealed.json$'; then
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "run=false" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Store the sealed refresh token
+        if: steps.gate.outputs.run == 'true'
+        env:
+          GH_SECRETS_TOKEN: ${{ secrets.GH_SECRETS_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: python3 tools/x_reauth.py install-sealed
+      - name: Delete the sealed file
+        if: steps.gate.outputs.run == 'true'
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ ! -f ops/x-reauth/sealed.json ]; then
+            exit 0
+          fi
+          git rm -f ops/x-reauth/sealed.json
+          git commit -m "Remove the sealed X refresh token"
+          git pull --rebase origin main
+          git push origin HEAD:main
+      - name: Start the token check
+        if: steps.gate.outputs.run == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run x-reauth.yml --ref main -f task=check
+
+  check:
+    if: github.event_name == 'workflow_dispatch' || github.event_name == 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: See whether this run should check the token
+        id: gate
+        env:
+          BEFORE: ${{ github.event.before }}
+          TASK: ${{ github.event.inputs.task }}
+        run: |
+          set -euo pipefail
+          if [ "$GITHUB_EVENT_NAME" = "workflow_dispatch" ]; then
+            echo "run=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          if ! git cat-file -e "$BEFORE^{commit}" 2>/dev/null; then
+            echo "run=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          status="$(git diff --name-status "$BEFORE" "$GITHUB_SHA" -- ops/x-reauth/check || true)"
+          if printf '%s\n' "$status" | grep -Eq '^[AM][[:space:]]+ops/x-reauth/check$'; then
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "run=false" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Refresh and confirm the account
+        if: steps.gate.outputs.run == 'true'
+        env:
+          X_CLIENT_ID: ${{ secrets.X_CLIENT_ID }}
+          X_CLIENT_SECRET: ${{ secrets.X_CLIENT_SECRET }}
+          X_REFRESH_TOKEN: ${{ secrets.X_REFRESH_TOKEN }}
+          GH_SECRETS_TOKEN: ${{ secrets.GH_SECRETS_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: python3 tools/x_reauth.py check
+      - name: Delete the check trigger
+        if: steps.gate.outputs.run == 'true' && github.event_name == 'push'
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ ! -f ops/x-reauth/check ]; then
+            exit 0
+          fi
+          git rm -f ops/x-reauth/check
+          git commit -m "Remove the X token check trigger"
           git pull --rebase origin main
           git push origin HEAD:main

@@ -6,9 +6,10 @@ name: Post articles to X
 # photo is attached when the token includes media.write, via
 # POST https://api.x.com/2/media/upload. A reply then carries "Full story: <url>".
 # The refresh asks for tweet.read tweet.write users.read offline.access media.write.
-# If X rejects media.write, one more refresh uses the previous scopes. A token
-# that includes media.write gets the hero photo. Otherwise the post is the
-# title, the sentence and the link, and the log says so.
+# If Basic auth is rejected, the refresh is sent again with client_id in the body
+# (native public client). If X rejects media.write, one more refresh uses the
+# previous scopes. A token that includes media.write gets the hero photo.
+# Otherwise the post is the title, the sentence and the link, and the log says so.
 # The user token is refreshed once per run at POST https://api.x.com/2/oauth2/token.
 # X refresh tokens are single-use, so the new X_REFRESH_TOKEN is written back to
 # GitHub Actions secrets before GET /2/users/me or POST /2/tweets.

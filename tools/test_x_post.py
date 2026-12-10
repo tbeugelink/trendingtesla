@@ -433,6 +433,27 @@ class OAuth2Tests(unittest.TestCase):
         assert_gh_saves_rotated(self, gh_calls)
         self.assertEqual(calls[2].full_url, x_post.TWEETS_URL)
 
+    def test_public_client_refresh_sends_client_id_without_basic_auth(self):
+        code, out, err, calls, gh_calls, events = run_main(
+            ["--slug", WSJ_SLUG],
+            sample_env(),
+            [
+                (401, json.dumps({"error": "invalid_client", "error_description": "Client authentication failed."})),
+                (200, token_json()),
+                created("77"),
+            ],
+        )
+        self.assertEqual(code, 0, out + err)
+        self.assertTrue((calls[0].get_header("Authorization") or "").startswith("Basic "))
+        self.assertNotIn("client_id=", calls[0].data.decode())
+        self.assertFalse((calls[1].get_header("Authorization") or "").startswith("Basic "))
+        form = urllib.parse.parse_qs(calls[1].data.decode())
+        self.assertEqual(form["client_id"], [SAMPLE["X_CLIENT_ID"]])
+        self.assertEqual(form["grant_type"], ["refresh_token"])
+        self.assertIn("client_id in the form body", out)
+        assert_gh_saves_rotated(self, gh_calls)
+        self.assertEqual(http_urls(events)[2], x_post.TWEETS_URL)
+
     def test_invalid_grant_does_not_retry_the_refresh(self):
         code, out, err, calls, gh_calls, events = run_main(
             ["--slug", WSJ_SLUG],

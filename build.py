@@ -1108,11 +1108,11 @@ footer .nrow{flex-direction:column}
 article .prose .nlin{display:block;margin:0 14px 1.15em}
 article .prose .nlin p{margin:0;text-align:left}
 article .prose .nlin .nlbar-form{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0;padding:8px 10px;border:1px solid #2a3646;border-left:1px solid #2a3646;border-radius:10px;background:transparent;box-shadow:none}
-article .prose .nlin .nlbar-h{flex:1 1 12rem;margin:0;font-size:.9rem;font-weight:700;line-height:1.3}
-article .prose .nlin .nllang{flex:0 1 auto}
-article .prose .nlin input[type=email]{flex:1 1 9rem;width:auto;min-width:0;height:40px}
-article .prose .nlin .nlbar-form>button{height:40px}
-@media (max-width:600.98px){article .prose .nlin{display:block;margin-left:4px;margin-right:4px}article .prose .nlin .nlbar-h{flex:1 1 100%}}
+article .prose .nlin .nlbar-h{flex:1 0 100%;margin:0;font-size:.9rem;font-weight:700;line-height:1.3}
+article .prose .nlin .nllang{flex:0 0 auto}
+article .prose .nlin input[type=email]{flex:1 1 8rem;width:auto;min-width:0;height:40px}
+article .prose .nlin .nlbar-form>button{flex:none;height:40px}
+@media (max-width:600.98px){article .prose .nlin{display:block;margin-left:4px;margin-right:4px}}
 nav.seq{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:26px 0 8px}
 nav.seq a{display:flex;flex-direction:column;gap:4px;text-decoration:none;border:1px solid var(--border2);border-radius:12px;padding:12px 14px;min-height:88px;color:inherit;font-weight:400;white-space:normal}
 nav.seq a.next{text-align:right;align-items:flex-end}

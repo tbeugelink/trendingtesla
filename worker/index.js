@@ -245,7 +245,7 @@ export default {
 const LONG_CACHE = "public, max-age=31536000, immutable";
 const SHORT_CACHE = "public, max-age=0, must-revalidate";
 const LONG_FILE = /\.(?:avif|webp|jpe?g|png|gif|svg|ico|woff2?|ttf|otf|css|js|mjs)$/i;
-const FEED_NOINDEX = new Set(["/feed.xml", "/nl/feed.xml", "/news-sitemap.xml"]);
+const FEED_NOINDEX = new Set(["/feed.xml", "/nl/feed.xml"]);
 
 function cacheControl(pathname) {
   return LONG_FILE.test(pathname) ? LONG_CACHE : SHORT_CACHE;

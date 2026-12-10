@@ -7,5 +7,6 @@ While this file exists:
 - articles are written without a "short" or "video" key, and tools/check_article.py accepts that.
 
 Nothing goes to YouTube, not even unlisted, unless the owner asks for it explicitly.
-Only a manual "Make YouTube videos" run whose paused_override input equals that one slug, and whose slug or preview_slug is the same slug, still renders or uploads it. upload=yes uploads that slug. A preview_slug only renders it and does not upload.
+A file ops/preview-once/<slug> renders that one Short and does not upload. A file ops/publish-once/<slug> uploads that one Short, thumbnail at the first frame, then the workflow deletes the file.
+A manual run whose paused_override input equals that one slug still works the same way.
 Remove this file only when the owner turns videos back on.

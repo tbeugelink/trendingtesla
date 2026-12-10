@@ -1,7 +1,11 @@
 name: Make YouTube videos
 
-# Manual only, by the owner's decision. A push, pull request, or the 15-minute site
-# sync must not upload to YouTube. Run it from the Actions tab. This workflow has no schedule.
+# Manual, or one file under ops/preview-once/ or ops/publish-once/.
+# An article push, a pull request, or the 15-minute site sync must not upload to YouTube.
+# This workflow has no schedule.
+# ops/preview-once/<slug> renders that one Short and uploads the artifact only.
+# ops/publish-once/<slug> uploads that one Short, then deletes the file.
+# ops/videos-paused stays. Every other slug stays paused.
 on:
   workflow_dispatch:
     inputs:
@@ -32,9 +36,18 @@ on:
         description: "Kokoro sample only: one sentence, no video, no YouTube, no Buffer (yes/no)"
         required: false
         default: "no"
+  push:
+    branches: [main]
+    paths:
+      - "ops/preview-once/**"
+      - "ops/publish-once/**"
 
 permissions:
   contents: write
+
+concurrency:
+  group: make-youtube-videos
+  cancel-in-progress: false
 
 jobs:
   voice:
@@ -127,6 +140,8 @@ jobs:
       - name: Find articles
         id: find
         run: |
+          once_slug=
+          once_kind=
           if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ -n "${{ github.event.inputs.preview_slug }}" ]; then
             echo "slugs=${{ github.event.inputs.preview_slug }}" >> "$GITHUB_OUTPUT"
             echo "langs=en" >> "$GITHUB_OUTPUT"
@@ -147,6 +162,12 @@ jobs:
             line="${{ github.event.inputs.slug }}"
             if [ "${{ github.event.inputs.upload }}" = "yes" ]; then line="$line --upload"; fi
             python3 tools/queue_story.py "$line" >> "$GITHUB_OUTPUT"
+          elif [ "${{ github.event_name }}" = "push" ]; then
+            # One file under ops/preview-once or ops/publish-once. A deletion does nothing.
+            python3 tools/once_video.py "${{ github.event.before }}" "${{ github.sha }}" > "$RUNNER_TEMP/once.out"
+            cat "$RUNNER_TEMP/once.out" >> "$GITHUB_OUTPUT"
+            once_slug=$(sed -n 's/^slugs=//p' "$RUNNER_TEMP/once.out")
+            once_kind=$(sed -n 's/^once=//p' "$RUNNER_TEMP/once.out")
           else
             # tools/find_push_articles.py diffs the whole push (before..HEAD), not only
             # HEAD~1. It lives in its own file: a script at column 0 here ends the YAML
@@ -169,13 +190,15 @@ jobs:
           fi
           # ops/videos-paused: articles still get their photos, but no Shorts or long videos are made, uploaded or
           # posted. This holds for article pushes, video/queue.txt pushes and watchdog (slug=queue) runs alike.
-          # Only a manual run whose paused_override names this one slug, with upload=yes or a preview, goes ahead.
+          # Only one slug gets through the pause: a manual paused_override, or the once-file slug.
           if [ -f ops/videos-paused ]; then
             override="${{ github.event.inputs.paused_override }}"
             preview_in="${{ github.event.inputs.preview_slug }}"
             slug_in="${{ github.event.inputs.slug }}"
             if [ -n "$preview_in" ]; then asked="$preview_in"; else asked="$slug_in"; fi
-            if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ -n "$override" ] && [ "$override" = "$asked" ] && [ "$asked" != "queue" ] && \
+            if [ "${{ github.event_name }}" = "push" ] && [ -n "$once_slug" ] && [ "$once_slug" != "queue" ]; then
+              echo "::notice::Videos are paused. One-off ${once_kind} for ${once_slug} only"
+            elif [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ -n "$override" ] && [ "$override" = "$asked" ] && [ "$asked" != "queue" ] && \
                { [ "${{ github.event.inputs.upload }}" = "yes" ] || [ -n "$preview_in" ]; }; then
               echo "::notice::Videos are paused. One-off override for ${override} only"
             else
@@ -184,7 +207,7 @@ jobs:
             fi
           fi
       - name: Generate article photos (Nano Banana) and publish them first
-        if: steps.find.outputs.slugs != '' && steps.find.outputs.queue != '1' && github.event_name != 'workflow_dispatch'
+        if: steps.find.outputs.slugs != '' && steps.find.outputs.queue != '1' && steps.find.outputs.once == '' && github.event_name != 'workflow_dispatch'
         continue-on-error: true
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -201,7 +224,7 @@ jobs:
           git commit -qm "Photo: new image for ${{ steps.find.outputs.slugs }}"
           for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && exit 0; sleep 10; done
       - name: Add real, freely licensed news photos and publish them first
-        if: steps.find.outputs.slugs != '' && steps.find.outputs.queue != '1' && github.event_name != 'workflow_dispatch'
+        if: steps.find.outputs.slugs != '' && steps.find.outputs.queue != '1' && steps.find.outputs.once == '' && github.event_name != 'workflow_dispatch'
         continue-on-error: true
         run: |
           python3 tools/real_photos.py ${{ steps.find.outputs.slugs }}
@@ -254,6 +277,7 @@ jobs:
             echo '```'
           } >> "$GITHUB_STEP_SUMMARY"
       - name: Upload Shorts to YouTube
+        id: upload
         if: steps.find.outputs.slugs != '' && steps.find.outputs.preview != '1' && steps.find.outputs.full != '1' && (steps.find.outputs.queue != '1' || steps.find.outputs.qstory == '1') && (github.event_name != 'workflow_dispatch' || github.event.inputs.upload == 'yes' || steps.find.outputs.qstory == '1') && steps.find.outputs.paused != '1'
         continue-on-error: true
         env:
@@ -263,7 +287,8 @@ jobs:
           YT_PRIVACY: ${{ vars.YT_PRIVACY }}
         run: |
           if [ -z "$YT_REFRESH_TOKEN" ]; then echo "::warning::YouTube secrets missing, skipping upload"; exit 0; fi
-          thumb="${{ github.event.inputs.thumb_at }}"
+          thumb="${{ steps.find.outputs.thumb }}"
+          [ -n "$thumb" ] || thumb="${{ github.event.inputs.thumb_at }}"
           [ -n "$thumb" ] || thumb=0.2
           for f in video/out/*-en-short.mp4; do
             [ -f "$f" ] || continue
@@ -370,6 +395,9 @@ jobs:
             sleep $((10 + RANDOM % 20))
           done
           exit 1
+      - name: Remove the publish-once trigger
+        if: steps.find.outputs.once == 'publish' && (steps.find.outputs.already == '1' || steps.upload.outcome == 'success')
+        run: python3 tools/once_video.py --drop "${{ steps.find.outputs.drop }}"
       - name: Upload preview Short
         if: always() && steps.find.outputs.preview == '1'
         uses: actions/upload-artifact@v5

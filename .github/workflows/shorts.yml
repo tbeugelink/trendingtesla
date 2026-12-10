@@ -109,6 +109,7 @@ jobs:
           key: kokoro-v1.0
       - name: Set listed videos private
         if: hashFiles('video/make-private.txt') != ''
+        continue-on-error: true
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}

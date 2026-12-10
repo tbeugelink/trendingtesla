@@ -63,13 +63,14 @@ Shorts are uploaded public only from a manual run. `tools/story_approve.py` does
 
 ### Voice and picture constants
 
-Picture timing is an estimate, kept as named constants. Shorts use Tony Smyles. Long videos still use Noah. `ELEVENLABS_VOICE_ID` overrides Tony only when it is some other id; Noah's id does not. The workflow sets `STORY_VOICE=1`.
+Picture timing is an estimate, kept as named constants. Shorts use Kokoro `am_fenrir` at speed 1.1. Long videos still use Noah. `TTS_ENGINE=elevenlabs` keeps the old Tony Smyles Short voice; Noah's id does not override that fallback. The workflow sets `TTS_ENGINE=kokoro`, `FREE_TTS_SPEED=1.1` and `STORY_VOICE=1`.
 
 | Constant | File | Value |
 |---|---|---|
-| Short voice | `video/short.py` `TONY_VOICE_ID` | `q1OMOTZNtqpS50TIQtu4` (Tony Smyles) |
-| Short model | `video/short.py` `short_narration_body` | `eleven_multilingual_v2` |
-| Short stability / similarity / style / speed | `video/short.py` | 0.45 / 0.8 / 0.3 / 1.07, speaker boost on, no delivery tag |
+| Short voice | `video/free_tts.py` | Kokoro `am_fenrir`, speed 1.1 (owner approved 10 Dec 2026) |
+| Short fallback | `video/short.py` `TONY_VOICE_ID` | `q1OMOTZNtqpS50TIQtu4` (Tony Smyles), only when `TTS_ENGINE=elevenlabs` |
+| Short model | `video/short.py` `short_narration_body` | `eleven_multilingual_v2` (ElevenLabs fallback only) |
+| Short stability / similarity / style / speed | `video/short.py` | 0.45 / 0.8 / 0.3 / 1.07, speaker boost on, no delivery tag (ElevenLabs fallback only) |
 | Long-video voice | `video/short.py` `NOAH_VOICE_ID` | `9hb1f7xQcMLB90qbYSY3` (Noah), `eleven_v4`, stability 0, similarity 0, clone strength 0, tag `[enthousiast]` |
 | `XFADE` | `video/story.py` | 0.15 s |
 | `SHOT_MAX` | `video/story.py` | 2.0 s |

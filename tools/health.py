@@ -163,7 +163,7 @@ def main():
             for pat, what in (("prepayment credits are depleted", "The Google Gemini credit is EMPTY (photo checks, new "
                                "photos and the moving hook do not work): top it up at https://ai.studio/projects"),
                               ("insufficient_quota", "The OpenAI credit or limit is used up (no new article photos)"),
-                              ("quota_exceeded", "The ElevenLabs voice credit is used up (no voice for the videos)")):
+                              ("quota_exceeded", "The ElevenLabs voice credit is used up (no voice for the long videos; Shorts use Kokoro)")):
                 if pat in log:
                     problems.append(what + ".")
         except Exception as e:

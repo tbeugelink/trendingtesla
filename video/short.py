@@ -4,9 +4,10 @@ Usage:  python3 video/short.py <slug> [en|nl] [--voice piper|elevenlabs]
 
 The spoken text is the article's "short" field ({"en": "...", "nl": "..."}): a 45-60 second
 script, one sentence per scene. Without it the script is built from the title and description.
-Voice: ElevenLabs when ELEVENLABS_API_KEY is set. ELEVENLABS_VOICE_ID overrides the
-default narrator; otherwise Noah is used. A delivery tag is added before each spoken
-sentence and removed again before captions. Captions are synced with the word timestamps.
+Voice: Shorts use Kokoro (video/free_tts.py), am_fenrir at speed 1.1, unless TTS_ENGINE=elevenlabs.
+Long videos call tts_elevenlabs without preset="short" and stay on ElevenLabs Noah.
+A delivery tag is added before each spoken ElevenLabs sentence and removed again before captions.
+Captions are synced with the word timestamps.
 Output: video/out/<slug>-<lang>.mp4 and a matching .txt with the YouTube title, description and tags.
 """
 import base64
@@ -230,7 +231,7 @@ def spoken(text, lang):
 
 # Noah, the long-form narrator. Shorts do not use this voice.
 NOAH_VOICE_ID = "9hb1f7xQcMLB90qbYSY3"
-# Tony Smyles, the English Short voice from before Noah. Owner confirmed 26 Nov 2026.
+# Tony Smyles, the ElevenLabs Short voice from before Kokoro. Used only when TTS_ENGINE=elevenlabs.
 TONY_VOICE_ID = "q1OMOTZNtqpS50TIQtu4"
 # Long videos: Eleven v4, stability 0%, similarity 0%, clone strength 0%, English.
 # [enthousiast] is a delivery tag. Speech-to-text on the N1 sample did not speak it.
@@ -246,7 +247,7 @@ def narration_voice():
 
 
 def short_voice():
-    """The voice for a Short. Tony Smyles. A stored Noah id does not override it."""
+    """ElevenLabs fallback for a Short when TTS_ENGINE=elevenlabs. Tony Smyles. A stored Noah id does not override it."""
     raw = (os.environ.get("ELEVENLABS_VOICE_ID") or "").strip()
     if not raw or raw == NOAH_VOICE_ID:
         return TONY_VOICE_ID
@@ -415,7 +416,22 @@ def concat_audio(parts, dest):
     listing.unlink(missing_ok=True)
 
 
+def free_tts_selected(preset=None):
+    """Kokoro speaks Shorts only. Long videos (any other preset, including none) stay on ElevenLabs Noah."""
+    video_dir = str(Path(__file__).resolve().parent)
+    if video_dir not in sys.path:
+        sys.path.insert(0, video_dir)
+    import free_tts
+    return free_tts.selected(preset)
+
+
 def tts_elevenlabs(text, out_mp3, speed=None, voice=None, preset=None):
+    if free_tts_selected(preset):
+        video_dir = str(Path(__file__).resolve().parent)
+        if video_dir not in sys.path:
+            sys.path.insert(0, video_dir)
+        import free_tts  # free local voice (Kokoro): same return value, no API key, no cost
+        return free_tts.tts_free(text, out_mp3, speed=speed, voice=voice, preset=preset)
     if voice is None:
         voice = short_voice() if preset == "short" else narration_voice()
         if LANG[0] == "nl" and os.environ.get("USE_NL_VOICE") == "1" and os.environ.get("ELEVENLABS_VOICE_ID_NL"):  # off: English voice for Dutch too
@@ -849,6 +865,8 @@ def meta(a, lang, out):
     read = {"en": "Read the full article", "nl": "Lees het hele artikel"}[lang]
     note = {"en": "Voice-over generated with AI (ElevenLabs); script written and checked by TrendingTesla.",
             "nl": "Voice-over gemaakt met AI (ElevenLabs); tekst geschreven en gecontroleerd door TrendingTesla."}[lang]
+    if free_tts_selected("short"):
+        note = note.replace("ElevenLabs", "Kokoro")
     # One claim from short.yt_title_*. The article headline stays on the site and is never cut into a lede.
     import tools.check_article as titles
     if PORTRAIT:
@@ -880,7 +898,7 @@ def main():
     o1, _, o2 = outro.rpartition(". ")  # last sentence gets its own pause, so it is not swallowed after ".com"
     pieces = [spoken(x, lang) for x in (title, text, o1 + ".", o2)]
     audio = None
-    have_voice = bool(os.environ.get("ELEVENLABS_API_KEY"))
+    have_voice = free_tts_selected("short") or bool(os.environ.get("ELEVENLABS_API_KEY"))
     if have_voice:
         # one request for everything, so the title has the same pace and tone as the rest; then cut it in three
         mp3 = OUT / f"{slug}-{lang}-all.mp3"
@@ -890,7 +908,8 @@ def main():
             body = err.read().decode("utf-8", "replace")[:300]
             print(f"::error::ElevenLabs HTTP {err.code}: {body}")
             raise SystemExit(1)
-        print(f"::notice::ElevenLabs ok for {slug}-{lang} after {time.time() - T0:.0f}s")
+        engine = "Kokoro" if free_tts_selected("short") else "ElevenLabs"
+        print(f"::notice::{engine} ok for {slug}-{lang} after {time.time() - T0:.0f}s")
         full = duration(mp3)
         joined = " ".join(pieces)
         if len(chars) != len(joined):  # should not happen; map positions proportionally

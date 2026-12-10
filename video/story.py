@@ -9,7 +9,8 @@ The script comes from the article's "short":
 Rules of the first story Shorts (Falcon 1, Cybercab): no still image anywhere, subjects kept horizontally centred,
 a hard opening (punch-in + shake + impact), launches move top-to-bottom so the rocket seems to rise ("rise"),
 closing shots zoom in with a light tremble, emphasis via capitals and commas, no artificial cartoon effects.
-Needs ELEVENLABS_API_KEY. Shorts use Tony Smyles (video/short.py short_voice). A stored Noah id does not override that. The voice preset lives in short.py.
+Shorts speak with Kokoro (am_fenrir, speed 1.1, video/free_tts.py) unless TTS_ENGINE=elevenlabs.
+That fallback uses Tony Smyles (video/short.py short_voice). A stored Noah id does not override it. Long videos stay on Noah.
 """
 import base64
 import hashlib
@@ -33,11 +34,11 @@ OUT = S.OUT
 KEY = os.environ.get("ELEVENLABS_API_KEY", "")
 VOICE = (os.environ.get(f"ELEVENLABS_VOICE_ID_{os.environ.get('STORY_VOICE', '1')}") or
          os.environ.get("ELEVENLABS_VOICE_ID") or
-         S.TONY_VOICE_ID).strip()  # empty falls back to Tony Smyles
+         S.TONY_VOICE_ID).strip()  # ElevenLabs fallback only; Kokoro ignores this id
 if VOICE == S.NOAH_VOICE_ID:
     VOICE = S.TONY_VOICE_ID
 CAPTIONS = os.environ.get("STORY_CAPTIONS", "0") == "1"  # running subtitles off: only key words pop in
-# Picture pace. The spoken pace is speed 1.07 inside the Tony request, not these numbers.
+# Picture pace. The spoken pace is FREE_TTS_SPEED (1.1, Kokoro am_fenrir), not these numbers.
 SPEED = {"hook": 1.05, "tension": 1.05, "payoff": 1.05}
 GAP = {"hook": 0.35, "tension": 0.12, "payoff": 0.3}
 SFX_VOL, BED_VOL = 0.45, 0.14
@@ -1107,7 +1108,10 @@ def main():
     report.append(CL.describe(footage))
     plan, ai_beats = footage_plan(beats)
     report.extend(plan)
-    own_photo_clips(beats, shots, tmp, slug, report, ai_beats)
+    if (a.get("short") or {}).get("hook_clip") is False:
+        report.append("own-photo clip not used: switched off for this article (short.hook_clip = false)")
+    else:
+        own_photo_clips(beats, shots, tmp, slug, report, ai_beats)
     # one paid clip only: the own-photo hook above. Do not also build the older hook clip.
     clip = None if (preview or shots[0].get("footage") or 0 in ai_beats) else hook_clip(a, beats, shots, tmp, slug, report)
     for i, b in enumerate(beats):

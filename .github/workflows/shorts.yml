@@ -20,12 +20,64 @@ on:
         description: "Render this Short as a preview artifact only. Does not upload or edit content/shorts.json."
         required: false
         default: ""
+      paused_override:
+        description: "While ops/videos-paused exists, the only slug allowed to render or upload. Must match slug or preview_slug."
+        required: false
+        default: ""
+      thumb_at:
+        description: "YouTube thumbnail time in seconds. 0 is the first frame."
+        required: false
+        default: "0.2"
+      voice_check:
+        description: "Kokoro sample only: one sentence, no video, no YouTube, no Buffer (yes/no)"
+        required: false
+        default: "no"
 
 permissions:
   contents: write
 
 jobs:
+  voice:
+    if: github.event.inputs.voice_check == 'yes'
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v5
+      - name: Install tools
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          pip install --quiet pillow num2words
+          pip install --quiet kokoro-onnx faster-whisper librosa soundfile  # free local voice (video/free_tts.py)
+      - name: Cache free voice model (Kokoro, about 350 MB)
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/trendingtesla-tts
+          key: kokoro-v1.0
+      - name: Kokoro sample (no upload)
+        env:
+          TTS_ENGINE: kokoro
+          FREE_TTS_SPEED: "1.1"
+          FREE_TTS_VOICE: am_fenrir
+          PYTHONUNBUFFERED: "1"
+        run: |
+          mkdir -p video/out
+          python3 -u tools/kokoro_check.py video/out/kokoro-check.mp3
+          {
+            echo "### Kokoro voice check"
+            echo '```'
+            cat video/out/kokoro-check-transcript.txt
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+      - name: Upload Kokoro sample
+        uses: actions/upload-artifact@v4
+        with:
+          name: kokoro-voice-check
+          path: |
+            video/out/kokoro-check.mp3
+            video/out/kokoro-check-transcript.txt
+          retention-days: 7
   shorts:
+    if: github.event.inputs.voice_check != 'yes'
     runs-on: ubuntu-latest
     timeout-minutes: 110
     steps:
@@ -36,6 +88,12 @@ jobs:
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
           pip install --quiet pillow num2words
+          pip install --quiet kokoro-onnx faster-whisper librosa soundfile  # free local voice (video/free_tts.py)
+      - name: Cache free voice model (Kokoro, about 350 MB)
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/trendingtesla-tts
+          key: kokoro-v1.0
       - name: Set listed videos private
         if: hashFiles('video/make-private.txt') != ''
         env:
@@ -86,6 +144,9 @@ jobs:
           elif [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             echo "slugs=${{ github.event.inputs.slug }}" >> "$GITHUB_OUTPUT"
             echo "langs=${{ github.event.inputs.langs }}" >> "$GITHUB_OUTPUT"
+            line="${{ github.event.inputs.slug }}"
+            if [ "${{ github.event.inputs.upload }}" = "yes" ]; then line="$line --upload"; fi
+            python3 tools/queue_story.py "$line" >> "$GITHUB_OUTPUT"
           else
             # tools/find_push_articles.py diffs the whole push (before..HEAD), not only
             # HEAD~1. It lives in its own file: a script at column 0 here ends the YAML
@@ -108,11 +169,15 @@ jobs:
           fi
           # ops/videos-paused: articles still get their photos, but no Shorts or long videos are made, uploaded or
           # posted. This holds for article pushes, video/queue.txt pushes and watchdog (slug=queue) runs alike.
-          # Only a manual run with an explicit slug and upload=yes, or a preview (artifact only), goes ahead.
+          # Only a manual run whose paused_override names this one slug, with upload=yes or a preview, goes ahead.
           if [ -f ops/videos-paused ]; then
-            if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ github.event.inputs.slug }}" != "queue" ] && \
-               { [ "${{ github.event.inputs.upload }}" = "yes" ] || [ -n "${{ github.event.inputs.preview_slug }}" ]; }; then
-              echo "::notice::Videos are paused, but this manual run asked for it explicitly"
+            override="${{ github.event.inputs.paused_override }}"
+            preview_in="${{ github.event.inputs.preview_slug }}"
+            slug_in="${{ github.event.inputs.slug }}"
+            if [ -n "$preview_in" ]; then asked="$preview_in"; else asked="$slug_in"; fi
+            if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ -n "$override" ] && [ "$override" = "$asked" ] && [ "$asked" != "queue" ] && \
+               { [ "${{ github.event.inputs.upload }}" = "yes" ] || [ -n "$preview_in" ]; }; then
+              echo "::notice::Videos are paused. One-off override for ${override} only"
             else
               echo "paused=1" >> "$GITHUB_OUTPUT"
               echo "::notice::Videos are paused (ops/videos-paused): nothing is rendered, uploaded or posted"
@@ -157,10 +222,14 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           STORY_VOICE: "1"
+          TTS_ENGINE: kokoro  # free local voice, no ElevenLabs credits (video/free_tts.py). Long videos ignore this.
+          FREE_TTS_SPEED: "1.1"
+          FREE_TTS_VOICE: am_fenrir
           PYTHONUNBUFFERED: "1"
         run: |
-          if [ -z "$ELEVENLABS_API_KEY" ]; then echo "::error::Secret ELEVENLABS_API_KEY is empty or missing"; fi
-          # Shorts use Tony Smyles. A stored Noah id must not override that default.
+          if [ "${{ steps.find.outputs.full }}" = "1" ] && [ -z "$ELEVENLABS_API_KEY" ]; then echo "::error::Secret ELEVENLABS_API_KEY is empty or missing (long videos use ElevenLabs Noah)"; fi
+          if [ "$TTS_ENGINE" != "kokoro" ] && [ -z "$ELEVENLABS_API_KEY" ]; then echo "::error::Secret ELEVENLABS_API_KEY is empty or missing"; fi
+          # Kokoro is the Short voice. A stored Noah id must not select the old ElevenLabs Short voice either.
           if [ "$ELEVENLABS_VOICE_ID" = "9hb1f7xQcMLB90qbYSY3" ]; then unset ELEVENLABS_VOICE_ID; fi
           # A preview renders the same one hook clip as a real Short (about $0.40). Upload stays off.
           fail=0
@@ -174,6 +243,16 @@ jobs:
             done
           done
           exit $fail
+      - name: Frames and transcript for review
+        if: steps.find.outputs.preview == '1'
+        run: |
+          python3 tools/short_review.py video/out/*-short.mp4
+          {
+            echo "### Review transcript"
+            echo '```'
+            cat video/out/review-transcript.txt
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
       - name: Upload Shorts to YouTube
         if: steps.find.outputs.slugs != '' && steps.find.outputs.preview != '1' && steps.find.outputs.full != '1' && (steps.find.outputs.queue != '1' || steps.find.outputs.qstory == '1') && (github.event_name != 'workflow_dispatch' || github.event.inputs.upload == 'yes' || steps.find.outputs.qstory == '1') && steps.find.outputs.paused != '1'
         continue-on-error: true
@@ -184,11 +263,13 @@ jobs:
           YT_PRIVACY: ${{ vars.YT_PRIVACY }}
         run: |
           if [ -z "$YT_REFRESH_TOKEN" ]; then echo "::warning::YouTube secrets missing, skipping upload"; exit 0; fi
+          thumb="${{ github.event.inputs.thumb_at }}"
+          [ -n "$thumb" ] || thumb=0.2
           for f in video/out/*-en-short.mp4; do
             [ -f "$f" ] || continue
             if [ -f "${f%.mp4}.story" ]; then  # story Short: public immediately, title as thumbnail
               s=$(basename "$f" -en-short.mp4)
-              YT_PRIVACY=public THUMB_AT=0.2 python3 video/upload.py "$f" en | tee up.txt
+              YT_PRIVACY=public THUMB_AT="$thumb" python3 video/upload.py "$f" en | tee up.txt
               id=$(grep -o 'youtu.be/[A-Za-z0-9_-]*' up.txt | head -1 | cut -d/ -f2)
               [ -n "$id" ] && echo "$id $s" >> "$RUNNER_TEMP/story-review"
             else
@@ -297,6 +378,7 @@ jobs:
           path: |
             video/out/*.mp4
             video/out/*.txt
+            video/out/review-*.jpg
           retention-days: 14
       - name: Upload videos
         if: always() && steps.find.outputs.slugs != '' && steps.find.outputs.preview != '1' && steps.find.outputs.paused != '1'

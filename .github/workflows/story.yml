@@ -27,6 +27,12 @@ jobs:
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
           pip install --quiet pillow num2words
+          pip install --quiet kokoro-onnx faster-whisper librosa soundfile  # free local voice (video/free_tts.py)
+      - name: Cache free voice model (Kokoro, about 350 MB)
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/trendingtesla-tts
+          key: kokoro-v1.0
       - name: Make the story Short
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
@@ -35,8 +41,11 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           STORY_VOICE: "1"
+          TTS_ENGINE: kokoro
+          FREE_TTS_SPEED: "1.1"
+          FREE_TTS_VOICE: am_fenrir
         run: |
-          # Shorts use Tony Smyles. A stored Noah id must not override that default.
+          # Kokoro is the Short voice. A stored Noah id must not select the old ElevenLabs Short voice either.
           if [ "$ELEVENLABS_VOICE_ID" = "9hb1f7xQcMLB90qbYSY3" ]; then unset ELEVENLABS_VOICE_ID; fi
           python3 video/story.py "${{ github.event.inputs.slug }}" en
       - name: Keep the generated scene photos (so a re-render does not pay for them again)

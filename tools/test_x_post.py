@@ -398,6 +398,11 @@ class OAuth2Tests(unittest.TestCase):
         self.assertEqual(base64.b64decode(header.split(" ", 1)[1]), b"id:sec/ret+")
         self.assertNotIn("sec/ret+", header)
 
+    def test_media_scope_name_counts_as_media_access(self):
+        self.assertTrue(x_post.has_media_write("offline.access tweet.write media users.read tweet.read"))
+        self.assertTrue(x_post.has_media_write("tweet.read media.write"))
+        self.assertFalse(x_post.has_media_write("tweet.read tweet.write users.read offline.access"))
+
     def test_refresh_form_encodes_reserved_characters(self):
         form = x_post.refresh_form("abc+def/ghi==")
         decoded = urllib.parse.unquote_plus(form)

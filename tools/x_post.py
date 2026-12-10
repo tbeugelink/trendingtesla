@@ -65,8 +65,9 @@ TWEETS_URL = "https://api.x.com/2/tweets"
 USERS_ME_URL = "https://api.x.com/2/users/me"
 MEDIA_URL = "https://api.x.com/2/media/upload"
 MEDIA_SCOPE = "media.write"
-# Full set after re-authorization. The base set is the grant from before media.write.
+# X names upload access "media" on a native app and "media.write" on a confidential app.
 OAUTH_SCOPES = "tweet.read tweet.write users.read offline.access media.write"
+OAUTH_SCOPES_MEDIA = "tweet.read tweet.write users.read offline.access media"
 OAUTH_SCOPES_BASE = "tweet.read tweet.write users.read offline.access"
 # One-shot upload is for images. Larger files use the chunked initialize/append/finalize calls.
 SIMPLE_MEDIA_MAX = 5 * 1024 * 1024
@@ -393,7 +394,9 @@ def granted_scope(data):
 
 
 def has_media_write(scope):
-    return MEDIA_SCOPE in set(str(scope or "").split())
+    """True when this grant can upload media. X reports that as media or media.write."""
+    granted = set(str(scope or "").replace(",", " ").split())
+    return "media.write" in granted or "media" in granted
 
 
 def refresh_access_token(creds, action):
@@ -405,11 +408,11 @@ def refresh_access_token(creds, action):
     exit_code 1 means the token endpoint or the secret save failed.
     On failure the access token is dropped so the caller cannot post.
     scope is None when the token response did not include a scope field.
-    The refresh asks for media.write. A token issued without that scope is
-    refreshed once more with the previous scopes. A native public client has
-    no secret on the token request: if Basic auth is rejected, the same refresh
-    token is sent again with client_id in the form body. A rejected scope or
-    client does not rotate the refresh token, so the retry still presents it.
+    The refresh asks for media.write, then for the native-app scope media.
+    A token with neither is refreshed once more with the previous scopes.
+    A native public client has no secret on the token request: if Basic auth
+    is rejected, the same refresh token is sent again with client_id in the
+    form body. A rejected scope or client does not rotate the refresh token.
     """
     missing = missing_for_refresh(creds)
     if missing:
@@ -423,7 +426,10 @@ def refresh_access_token(creds, action):
         basic = False
         status, body = token_request(creds, OAUTH_SCOPES, basic=False)
     if scope_rejected(status, body):
-        print("::notice::X refresh rejected media.write. Retrying with the previous scopes.")
+        print("::notice::X refresh rejected media.write. Retrying with the media scope.")
+        status, body = token_request(creds, OAUTH_SCOPES_MEDIA, basic=basic)
+    if scope_rejected(status, body):
+        print("::notice::X refresh rejected the media scope. Retrying with the previous scopes.")
         status, body = token_request(creds, OAUTH_SCOPES_BASE, basic=basic)
     if status == 0:
         print(f"::error::X token request failed: {body}")
@@ -439,6 +445,10 @@ def refresh_access_token(creds, action):
     except ValueError:
         print(f"::error::X token response was not JSON: {public_body(body, creds)}")
         return None, [], 1, None
+    if basic:
+        print("::notice::X refresh used Basic client authentication.")
+    else:
+        print("::notice::X refresh used client_id in the form body.")
     access = token_field(data, "access_token")
     rotated = token_field(data, "refresh_token")
     scope = granted_scope(data)

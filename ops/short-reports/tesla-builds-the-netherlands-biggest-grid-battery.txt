@@ -1,0 +1,15 @@
+real footage 0% of screen time (0.0s of 33.6s, 0 clips). Target is 70%. Stills fill the rest.
+beat 1: pinned still (energy.jpg, megapack-row-sunset.jpg) — 372 Megapacks are going up in one Dutch port.
+beat 2: pinned still (megapack-3.jpg, energy.jpg) — It is described as the biggest grid battery in the Netherlands.
+beat 3: pinned still (megapack-row-sunset.jpg, energy.jpg) — The site is called Mufasa, in the port of Vlissingen.
+beat 4: pinned still (energy.jpg, megapack-3.jpg) — Tesla rates it at 350 megawatts.
+beat 5: pinned still (megapack-3.jpg, megapack-row-sunset.jpg) — That is one point four gigawatt hours, about four hours at full output.
+beat 6: pinned still (energy.jpg, megapack-row-sunset.jpg) — Tesla is the main contractor for Dutch storage firm Return.
+beat 7: pinned still (megapack-row-sunset.jpg, megapack-3.jpg) — It reuses the grid connection of a former coal plant.
+beat 8: pinned still (energy.jpg, megapack-3.jpg) — The investment is above 350 million euros.
+beat 9: pinned still (megapack-row-sunset.jpg, energy.jpg) — It is expected online in 2027.
+own-photo clip not used: switched off for this article (short.hook_clip = false)
+beat 1: 4.7 s (rule 2.5-4 s)
+beat 5: 4.4 s (rule 2.5-4 s)
+loop: "It is expected online in 2027." -> "372 Megapacks are going up in one Dutch port."
+contrast band added behind the text on bright photos in beat(s) 1, 2, 3, 4, 5, 6, 8, 9

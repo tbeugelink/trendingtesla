@@ -1,0 +1,82 @@
+{
+  "slug": "tesla-builds-the-netherlands-biggest-grid-battery",
+  "date": "2026-12-10",
+  "time": "08:52",
+  "category": "energy",
+  "layer": "tesla-energy",
+  "topic": "megapack",
+  "card": {
+    "en": "Tesla builds the Netherlands' biggest grid battery",
+    "nl": "Tesla bouwt de grootste netbatterij van Nederland"
+  },
+  "image": "lib/megapack-row-sunset.jpg",
+  "image_lock": true,
+  "images": [
+    "lib/megapack-row-sunset.jpg",
+    "lib/megapack-aerial.jpg",
+    "megapack-3.jpg",
+    "energy-2.jpg",
+    "energy.jpg",
+    "megapack-1.jpg"
+  ],
+  "sources": [
+    {
+      "title": "Electrek — Tesla is installing 372 Megapacks in a 1.4 GWh Dutch grid battery",
+      "url": "https://electrek.co/2026/12/09/tesla-megapack-netherlands-mufasa-1-4-gwh-battery/"
+    },
+    {
+      "title": "heise online — Tesla installs 372 Megapacks at Dutch 1.4 GWh storage site",
+      "url": "https://www.heise.de/en/news/Tesla-installs-372-Megapacks-at-Dutch-1-4-GWh-storage-site-11554244.html"
+    },
+    {
+      "title": "Construction Review Online — Tesla Installs 372 Megapacks at €350M Mufasa BESS in Vlissingen",
+      "url": "https://constructionreviewonline.com/tesla-installs-372-megapacks-at-e350m-mufasa-bess-in-vlissingen/"
+    }
+  ],
+  "label": {
+    "style": "n",
+    "en": {
+      "sub": "MEGAPACKS",
+      "text": "372"
+    },
+    "nl": {
+      "sub": "MEGAPACKS",
+      "text": "372"
+    }
+  },
+  "gen_image": {
+    "prompt": "Editorial illustration of the same white Megapack battery cabinets as the references, a long row of them on gravel beside a high-voltage substation, late afternoon, the cabinets large and sharp in the horizontal centre, calm open gravel in the lower-left third, no people, no faces, no readable signs, no logos, no text, no cars. An illustration of the battery cabinets, not a photograph of a named port and not a photograph of any person.",
+    "subject": "white Megapack battery cabinets in a row on gravel beside a substation, as in the references",
+    "refs": [
+      {
+        "src": "lib/megapack-row-sunset.jpg"
+      },
+      {
+        "src": "lib/megapack-aerial.jpg"
+      }
+    ],
+    "profile": "editorial",
+    "category": "A",
+    "describe": "Illustration of white Megapack cabinets beside a substation. Not a photograph of the Mufasa site in Vlissingen.",
+    "extra": [
+      {
+        "prompt": "The same white Megapack battery cabinets seen from the air, neat rows on gravel with a substation at the edge of the site, late afternoon, the rows large in the horizontal centre, calm ground in the lower-left third, no people, no faces, no readable signs, no logos, no text",
+        "describe": "The same white Megapack cabinets in rows, seen from the air, with a substation at the edge"
+      },
+      {
+        "prompt": "A closer view of a few of the same white Megapack battery cabinets on gravel, with transformers beside them, warm late light, the cabinets large in the horizontal centre, calm gravel in the lower-left third, no people, no faces, no readable signs, no logos, no text",
+        "describe": "A closer view of the same white Megapack cabinets with transformers beside them"
+      }
+    ]
+  },
+  "en": {
+    "title": "Tesla builds the Netherlands' biggest grid battery",
+    "description": "Tesla is supplying and installing 372 Megapacks for Mufasa in the port of Vlissingen, rated at 350 MW and 1.4 GWh. Return is building the project under its Lion Storage brand, and it is expected online in 2027.",
+    "body": "<p>Tesla is supplying and installing 372 Megapacks for the Mufasa battery storage project in the port of Vlissingen. Tesla rates the site at 350 MW and 1.4 GWh. The project is described as the Netherlands' biggest grid battery, and as one of the largest battery storage facilities in Europe. Tesla Megapack posted the site update on X on Tuesday 8 December 2026. Electrek and heise reported that update on 9 December 2026. The rating Tesla gives now and the rating from the permit stage are two different pairs of numbers.</p>\n<h2>What size is Mufasa rated at?</h2>\n<p><strong>350 MW and 1.4 GWh, in the figures Tesla gives.</strong> That is the rating Tesla attaches to Mufasa. At the permit stage, Return and Lion Storage published 364 MW and 1,457 MWh. The pairs sit close together. At full output, the storage is about four hours. Tesla's pair is 350 MW and 1.4 GWh. The permit-stage pair is 364 MW and 1,457 MWh. Both pairs are about four hours at full output. Those ratings still leave the cabinets themselves to be named.</p>\n<h2>So which Megapacks is Tesla installing?</h2>\n<p><strong>372 Megapack 2 XL units, with LFP cells.</strong> LFP is lithium iron phosphate. The count of 372 is the number Tesla Megapack posted for this project. Every unit in that count is a Megapack 2 XL, and the cells in those units are LFP. Tesla supplies the battery units. Tesla also supplies the transformers and the control rooms that go with them. Together that is the battery units, the transformers and the control rooms, 372 Megapacks in all. Naming the cabinets still leaves the construction contract to be stated.</p>\n<h2>Who is building the site?</h2>\n<p><strong>Tesla holds the full EPC contract and is the main contractor.</strong> EPC is engineering, procurement and construction. On Mufasa, Tesla holds all three, and Tesla is the main contractor. The construction partner is SPIE, a French contractor. SPIE does the installation and the electrical work, and it does that work to Tesla's specifications. The scope named for that work is the high-voltage switchyard, fire detection, fire water, fencing and cameras. The battery units, the transformers and the control rooms stay with Tesla. A main contractor and a construction partner work for a customer.</p>\n<h2>So who is the customer?</h2>\n<p><strong>Return, a Dutch energy storage company based in Amsterdam.</strong> Return is building Mufasa under its Lion Storage brand. The project name is Mufasa. The brand the developer uses for it is Lion Storage, and the company behind that brand is Return, based in Amsterdam. Tesla's part is the supply, the installation and the EPC contract. Return's part is the customer. The customer is a storage company. The point where the power meets the Dutch grid is still to be named.</p>\n<h2>Where does Mufasa connect to the grid?</h2>\n<p><strong>At Borssele, on the grid connection of a former coal-fired power plant.</strong> The project reuses that connection. A cable link of about 3 km runs to TenneT substations. The storage project is in the port of Vlissingen. The connection point named for it is Borssele, and the cable to the TenneT substations is about 3 km. A point on the high-voltage grid still leaves the financing open, and it leaves the way the battery earns open as well.</p>\n<h2>Who is paying for Mufasa?</h2>\n<p><strong>The investment is above €350 million, and Macquarie Capital is the lead equity investor.</strong> Financial close was in February 2025. The financing is non-recourse project financing. With Macquarie Capital are TINC and six banks. The battery will run merchant. There is no long-term offtake contract. It earns from the Dutch power market and from balancing markets. Eneco handles the day-to-day optimisation and the day-to-day operation. The project is expected to come online in 2027.</p>\n<p><a href=\"/green-turtle-belgium-largest-battery-640-megapack-3-construction/\">An earlier piece followed a Megapack project in Belgium</a>, and <a href=\"/tesla-megapack-nearly-sold-out-2027-data-centers/\">another followed Megapacks and the year 2027</a>. Mufasa is its own project: 372 Megapack 2 XL units in the port of Vlissingen, for Return under the Lion Storage brand, with Tesla as main contractor and SPIE as construction partner. It is expected to come online in 2027.</p>"
+  },
+  "nl": {
+    "title": "Tesla bouwt de grootste netbatterij van Nederland",
+    "description": "Tesla levert en installeert 372 Megapacks voor Mufasa in de haven van Vlissingen, met een opgave van 350 MW en 1,4 GWh. Return bouwt het project onder het merk Lion Storage, en ingebruikname wordt in 2027 verwacht.",
+    "body": "<p>Tesla levert en installeert 372 Megapacks voor het opslagproject Mufasa in de haven van Vlissingen. Tesla zet het project op 350 MW en 1,4 GWh. Het geldt als de grootste netbatterij van Nederland en als een van de grootste batterijopslagen van Europa. Tesla Megapack zette daarover een bericht op X, op dinsdag 8 december 2026. Electrek en heise schreven er op 9 december 2026 over. De opgave die Tesla nu geeft en de opgave uit de vergunningsfase zijn twee verschillende getallenparen.</p>\n<h2>Hoe groot is Mufasa op papier?</h2>\n<p><strong>350 MW en 1,4 GWh, volgens Tesla.</strong> Dat is de opgave die Tesla aan Mufasa koppelt. In de vergunningsfase kwamen Return en Lion Storage uit op 364 MW en 1.457 MWh. De paren liggen dicht bij elkaar. Op vol vermogen hoort er ongeveer vier uur opslag bij. Het paar van Tesla is 350 MW en 1,4 GWh. Het paar uit de vergunningsfase is 364 MW en 1.457 MWh. Beide paren komen uit op ongeveer vier uur opslag op vol vermogen. Met die cijfers alleen is nog niet gezegd welke kasten er op het terrein komen.</p>\n<h2>Dus welke Megapacks plaatst Tesla?</h2>\n<p><strong>372 Megapack 2 XL-eenheden, met LFP-cellen.</strong> LFP staat voor lithium-ijzerfosfaat. Het aantal van 372 is het getal dat Tesla Megapack voor dit project noemde. Elke eenheid in die telling is een Megapack 2 XL, en de cellen zijn LFP. Tesla levert de accukasten. Tesla levert ook de transformatoren en de controlekamers die daarbij horen. De hardware is daarmee de accukasten, de transformatoren en de controlekamers, samen 372 Megapacks. De naam van de kasten laat het bouwcontract nog open.</p>\n<h2>Wie bouwt het terrein?</h2>\n<p><strong>Tesla heeft het volledige EPC-contract en is hoofdaannemer.</strong> EPC dekt ontwerp, inkoop en bouw. Op Mufasa liggen die drie bij Tesla, en Tesla is de hoofdaannemer. De bouwpartner is het Franse SPIE. SPIE doet de installatie en het elektrotechnische werk, naar de specificaties van Tesla. In die scope zitten het hoogspanningsschakelveld, de branddetectie, het bluswater, het hekwerk en de camera's. De accukasten, de transformatoren en de controlekamers blijven bij Tesla. Een hoofdaannemer en een bouwpartner werken voor een opdrachtgever.</p>\n<h2>Dus wie is de opdrachtgever?</h2>\n<p><strong>Return, een Nederlands energieopslagbedrijf uit Amsterdam.</strong> Return bouwt Mufasa onder het merk Lion Storage. De projectnaam is Mufasa. Het merk dat de ontwikkelaar ervoor gebruikt is Lion Storage, en het bedrijf daarachter is Return, gevestigd in Amsterdam. Tesla levert, installeert en voert het EPC-contract uit. Return is de klant. De klant is een opslagbedrijf. De plek waar het vermogen het Nederlandse net op gaat, moet nog worden genoemd.</p>\n<h2>Waar sluit Mufasa op het net aan?</h2>\n<p><strong>In Borssele, op de netaansluiting van een voormalige kolencentrale.</strong> Het project hergebruikt die aansluiting. Een kabel van ongeveer 3 kilometer legt de verbinding met onderstations van TenneT. Het opslagproject ligt in de haven van Vlissingen. Het aansluitpunt is Borssele, en de kabel naar de onderstations van TenneT is ongeveer 3 kilometer. Een punt op het hoogspanningsnet laat de financiering nog open, en het laat ook open hoe de batterij haar geld verdient.</p>\n<h2>Wie betaalt Mufasa?</h2>\n<p><strong>De investering ligt boven 350 miljoen euro, en Macquarie Capital is de leidende equity-investeerder.</strong> De financiering is in februari 2025 gesloten. Het is non-recourse projectfinanciering, financiering die op het project zelf rust. Naast Macquarie Capital zitten TINC en zes banken in de financiering. Mufasa draait merchant. Er is geen langlopend afnamecontract. De inkomsten komen uit de Nederlandse stroommarkt en uit de balanceringsmarkten. Eneco doet de dagelijkse optimalisatie en de dagelijkse bedrijfsvoering. Het project moet in 2027 online komen.</p>\n<p><a href=\"/nl/green-turtle-belgium-largest-battery-640-megapack-3-construction/\">Een eerder stuk ging over een Megapack-project in België</a>, en <a href=\"/nl/tesla-megapack-nearly-sold-out-2027-data-centers/\">een ander over Megapacks en het jaar 2027</a>. Mufasa is een eigen project: 372 Megapack 2 XL-eenheden in de haven van Vlissingen, voor Return onder het merk Lion Storage, met Tesla als hoofdaannemer en SPIE als bouwpartner. Ingebruikname wordt in 2027 verwacht.</p>"
+  }
+}

@@ -9,6 +9,10 @@ on:
   schedule:
     - cron: "*/15 * * * *"
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ops/buffer-once/**
 
 permissions:
   contents: write

@@ -1,0 +1,27 @@
+{
+ "title": "Starship's Booster Is Days Away From Florida",
+ "fact": "Kennedy Space Center director Brian Hughes said on Wed 9 Dec 2026 that the Starship booster on the barge from Texas will arrive at KSC this weekend, and that a late-January launch from the Space Coast is possible if the next Texas launch goes well.",
+ "facts_sources": [
+  "https://www.clickorlando.com/news/local/2026/12/09/kennedy-space-center-director-says-starship-hardware-arriving-this-weekend-launch-possible-by-late-january/",
+  "https://www.spacex.com/updates/starship-to-florida",
+  "https://www.expressnews.com/business/article/spacex-starship-booster-texas-florida-first-launch-22573298.php",
+  "https://starshipdesk.com/vessels/youll-thank-me-later/"
+ ],
+ "pictures": {
+  "sx1-sx9": {"post": "https://x.com/SpaceX/status/2130051577142538496", "date": "2026-12-07", "files": {
+    "sx1.jpg": "https://pbs.twimg.com/media/HY92YGlXMAABBJj.jpg?name=orig",
+    "sx3.jpg": "https://pbs.twimg.com/media/HY92boKWwAAp_l6.jpg?name=orig",
+    "sx4.jpg": "https://pbs.twimg.com/media/HY92dA0W0AAPYRE.jpg?name=orig",
+    "sx5.jpg": "https://pbs.twimg.com/media/HY92elgXYAAx_eh.jpg?name=orig",
+    "sx6.jpg": "https://pbs.twimg.com/media/HY92gfZXYAAvJsl.jpg?name=orig",
+    "sx7.jpg": "https://pbs.twimg.com/media/HY92jgxW8AESvlK.jpg?name=orig",
+    "sx8.jpg": "https://pbs.twimg.com/media/HY92jg5XMAA06jM.jpg?name=orig",
+    "sx9.jpg": "https://pbs.twimg.com/media/HY92jg8WQAAiRj1.jpg?name=orig"}},
+  "gb1-gb2": {"post": "https://x.com/SpaceX/status/2129243969599254697", "date": "2026-12-05", "files": {
+    "gb1.jpg": "https://pbs.twimg.com/media/HYyYBBoXMAE55x9.jpg?name=orig",
+    "gb2.jpg": "https://pbs.twimg.com/media/HYyYC_KXMAATQz0.jpg?name=orig"}}
+ },
+ "voice": "Kokoro am_fenrir, speed 1.1 (video/free_tts.py, TTS_ENGINE=kokoro). No ElevenLabs.",
+ "audio": "voice only: no music, no sound effects",
+ "status": "preview for owner approval; not uploaded anywhere"
+}

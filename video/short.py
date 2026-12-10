@@ -11,9 +11,11 @@ Captions are synced with the word timestamps.
 Output: video/out/<slug>-<lang>.mp4 and a matching .txt with the YouTube title, description and tags.
 """
 import base64
+import hashlib
 import json
 import os
 import re
+import shutil
 import subprocess
 import sys
 import urllib.error
@@ -886,11 +888,68 @@ def meta(a, lang, out):
     out.with_suffix(".txt").write_text(txt, encoding="utf-8")
 
 
+# Owner-approved renders. short.py copies the file and does not pick stock or speak a new take.
+APPROVED_RENDERS = {
+    "spacex-ships-the-first-starship-booster-to-florida": {
+        "file": "starship-florida/render-out/starship-booster-days-from-florida-short.mp4",
+        "title": "Starship's Booster Is Days Away From Florida",
+        "seconds": 29.3,
+    },
+}
+
+
+def use_approved_render(slug, lang):
+    """Copy one reviewed MP4 into the upload path. Any other slug renders as usual."""
+    spec = APPROVED_RENDERS.get(slug) if lang == "en" else None
+    if not spec:
+        return False
+    src = Path(__file__).resolve().parent / spec["file"]
+    if not src.is_file():
+        raise SystemExit(f"::error::approved render missing for {slug}")
+    probe = subprocess.check_output(
+        ["ffprobe", "-v", "error", "-select_streams", "v:0",
+         "-show_entries", "stream=width,height", "-show_entries", "format=duration",
+         "-of", "json", str(src)], text=True)
+    info = json.loads(probe)
+    stream = (info.get("streams") or [{}])[0]
+    duration = float((info.get("format") or {}).get("duration") or 0)
+    if int(stream.get("width") or 0) != 1080 or int(stream.get("height") or 0) != 1920:
+        raise SystemExit(f"::error::approved render for {slug} is not 1080x1920")
+    if abs(duration - float(spec["seconds"])) > 0.2:
+        raise SystemExit(f"::error::approved render for {slug} is {duration:.2f}s, not {spec['seconds']}s")
+    OUT.mkdir(parents=True, exist_ok=True)
+    dest = OUT / f"{slug}-{lang}-short.mp4"
+    shutil.copyfile(src, dest)
+    if hashlib.sha256(dest.read_bytes()).digest() != hashlib.sha256(src.read_bytes()).digest():
+        dest.unlink(missing_ok=True)
+        raise SystemExit(f"::error::approved render copy for {slug} does not match the source file")
+    import tools.check_article as titles
+    claim = titles.youtube_line(spec["title"], "short")
+    article = load(slug)
+    url = f"https://{SITE}/{article['slug']}/"
+    note = "Voice-over generated with AI (Kokoro); script written and checked by TrendingTesla."
+    credit = "Photos: official SpaceX photos from @SpaceX posts of 5 and 7 Dec 2026."
+    tags = ["Tesla", "TrendingTesla", "SpaceX", "Starship"]
+    dest.with_suffix(".txt").write_text(
+        f"TITLE:\n{claim}\n\nDESCRIPTION:\n{article['en']['description']}\n\n"
+        f"Read the full article: {url}\n\n{credit}\n\n{note}\n\nTAGS:\n{', '.join(tags)}\n",
+        encoding="utf-8")
+    (OUT / f"{slug}-{lang}-short-report.txt").write_text(
+        f"Approved render copied unchanged ({duration:.2f}s, 1080x1920). No re-render and no stock.\n"
+        f"title: {spec['title']}\n", encoding="utf-8")
+    print(f"::notice::Using the approved render for {slug}. Nothing was re-rendered.")
+    print(dest, f"{duration:.1f}s", "approved")
+    return True
+
+
 def main():
     import time
     T0 = time.time()
     args = [x for x in sys.argv[1:] if not x.startswith("--")]
     slug, lang = args[0], (args[1] if len(args) > 1 else "en")
+    if use_approved_render(slug, lang):
+        print(f"::notice::Video ready after {time.time() - T0:.0f}s")
+        return
     LANG[0] = lang
     a = load(slug)
     OUT.mkdir(parents=True, exist_ok=True)

@@ -299,7 +299,12 @@ jobs:
               id=$(grep -o 'youtu.be/[A-Za-z0-9_-]*' up.txt | head -1 | cut -d/ -f2)
               [ -n "$id" ] && echo "$id $s" >> "$RUNNER_TEMP/story-review"
             else
-              python3 video/upload.py "$f" en
+              if [ "${{ steps.find.outputs.once }}" = "publish" ]; then
+                # publish-once: public, first frame as the thumbnail. Buffer still runs below.
+                YT_PRIVACY=public THUMB_AT="$thumb" python3 video/upload.py "$f" en | tee up.txt
+              else
+                python3 video/upload.py "$f" en
+              fi
             fi
           done
           [ -f "$RUNNER_TEMP/story-review" ] || exit 0

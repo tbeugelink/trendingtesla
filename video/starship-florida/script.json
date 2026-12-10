@@ -1,0 +1,45 @@
+{
+ "title": "Starship's Booster Is Days Away From Florida",
+ "beats": [
+  {
+   "say": "This Starship booster is days away from Florida.",
+   "cap": "This Starship booster / is days away / from Florida."
+  },
+  {
+   "say": "It left Texas inside a barge called You'll Thank Me Later.",
+   "cap": "It left Texas / inside a barge / called / You'll Thank Me Later."
+  },
+  {
+   "say": "The barge has no engines. Tugboats pull it across the Gulf.",
+   "cap": "The barge / has no engines. / Tugboats pull it / across the Gulf."
+  },
+  {
+   "say": "The booster has no engines either.",
+   "cap": "The booster / has no engines either."
+  },
+  {
+   "say": "Its thirty-three Raptors get installed in Florida.",
+   "cap": "Its 33 Raptors / get installed / in Florida."
+  },
+  {
+   "say": "Kennedy's director says it arrives this weekend.",
+   "cap": "Kennedy's director says / it arrives / this weekend."
+  },
+  {
+   "say": "Its pad is thirty-nine A, where Apollo and the Shuttle launched.",
+   "cap": "Its pad is 39A, / where Apollo / and the Shuttle / launched."
+  },
+  {
+   "say": "A first Florida launch could come in late January,",
+   "cap": "A first Florida launch / could come / in late January,"
+  },
+  {
+   "say": "if the next Texas flight goes well.",
+   "cap": "if the next / Texas flight / goes well."
+  },
+  {
+   "say": "Until then, it's still out at sea.",
+   "cap": "Until then, / it's still / out at sea."
+  }
+ ]
+}

@@ -258,21 +258,87 @@ class AuthorizeFileTests(unittest.TestCase):
         folder.rmdir()
 
 
+class SecretKeyTests(unittest.TestCase):
+    def test_publish_public_key_writes_key_id_and_key(self):
+        folder = ROOT / "ops" / "x-reauth-test"
+        folder.mkdir(parents=True, exist_ok=True)
+        key_file = folder / "public-key.json"
+        calls = []
+
+        def urlopen(req, timeout=None):
+            calls.append(req)
+            return ok_response(200, json.dumps({"key_id": "key123", "key": "aabb"}))
+
+        buf = StringIO()
+        env = {"GH_SECRETS_TOKEN": GH, "GITHUB_REPOSITORY": REPO}
+        with redirect_stdout(buf), mock.patch.dict(os.environ, env, clear=True), \
+                mock.patch.object(x_reauth, "PUBLIC_KEY_FILE", key_file), \
+                mock.patch.object(x_post.urllib.request, "urlopen", urlopen):
+            code = x_reauth.publish_public_key()
+        self.assertEqual(code, 0, buf.getvalue())
+        self.assertEqual(json.loads(key_file.read_text(encoding="utf-8")), {"key_id": "key123", "key": "aabb"})
+        self.assertIn("key_id: key123", buf.getvalue())
+        self.assertNotIn(GH, buf.getvalue().replace("::add-mask::" + GH, ""))
+        self.assertIn("/actions/secrets/public-key", calls[0].full_url)
+        key_file.unlink()
+        folder.rmdir()
+
+    def test_install_sealed_puts_the_ciphertext_and_hides_it(self):
+        folder = ROOT / "ops" / "x-reauth-test"
+        folder.mkdir(parents=True, exist_ok=True)
+        sealed = folder / "sealed.json"
+        blob = "QUJDREVGR0g="
+        sealed.write_text(json.dumps({"key_id": "key123", "encrypted_value": blob}), encoding="utf-8")
+        calls = []
+
+        def urlopen(req, timeout=None):
+            calls.append(req)
+            if req.get_method() == "GET":
+                return ok_response(200, json.dumps({"key_id": "key123", "key": "aabb"}))
+            return ok_response(201, "")
+
+        buf = StringIO()
+        env = {"GH_SECRETS_TOKEN": GH, "GITHUB_REPOSITORY": REPO}
+        with redirect_stdout(buf), mock.patch.dict(os.environ, env, clear=True), \
+                mock.patch.object(x_reauth, "SEALED_FILE", sealed), \
+                mock.patch.object(x_post.urllib.request, "urlopen", urlopen):
+            code = x_reauth.install_sealed()
+        self.assertEqual(code, 0, buf.getvalue())
+        self.assertEqual(calls[1].get_method(), "PUT")
+        self.assertIn("/actions/secrets/X_REFRESH_TOKEN", calls[1].full_url)
+        sent = json.loads(calls[1].data.decode())
+        self.assertEqual(sent, {"encrypted_value": blob, "key_id": "key123"})
+        visible = "\n".join(line for line in buf.getvalue().splitlines() if not line.startswith("::add-mask::"))
+        self.assertNotIn(blob, visible)
+        self.assertNotIn(GH, visible)
+        self.assertIn("Saved X_REFRESH_TOKEN", visible)
+        sealed.unlink()
+        folder.rmdir()
+
+
 class WorkflowTests(unittest.TestCase):
     def test_workflow_is_push_triggered_and_does_not_print_tokens(self):
         text = (ROOT / ".github" / "workflows" / "x-reauth.yml").read_text(encoding="utf-8")
         self.assertIn("ops/x-reauth/start", text)
         self.assertIn("ops/x-reauth/code", text)
+        self.assertIn("ops/x-reauth/pubkey", text)
+        self.assertIn("ops/x-reauth/sealed.json", text)
+        self.assertIn("ops/x-reauth/public-key.json", text)
         self.assertIn("branches: [main]", text)
-        self.assertNotIn("workflow_dispatch", text)
+        self.assertIn("workflow_dispatch", text)
         self.assertIn("secrets.X_CLIENT_ID", text)
         self.assertIn("secrets.X_CLIENT_SECRET", text)
         self.assertIn("secrets.GH_SECRETS_TOKEN", text)
+        self.assertIn("secrets.X_REFRESH_TOKEN", text)
         self.assertIn("group: x-post-oauth2", text)
         self.assertIn("contents: write", text)
         self.assertIn("tools/x_reauth.py authorize", text)
         self.assertIn("tools/x_reauth.py exchange", text)
+        self.assertIn("tools/x_reauth.py publish-public-key", text)
+        self.assertIn("tools/x_reauth.py install-sealed", text)
+        self.assertIn("tools/x_reauth.py check", text)
         self.assertIn("git rm ops/x-reauth/code", text)
+        self.assertIn("git rm -f ops/x-reauth/sealed.json", text)
         self.assertIn("http://127.0.0.1/callback", text)
         self.assertNotIn("videos-paused", text)
         script = (ROOT / "tools" / "x_reauth.py").read_text(encoding="utf-8")

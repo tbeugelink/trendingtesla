@@ -109,11 +109,12 @@ def basic_authorization(client_id, client_secret):
     return "Basic " + base64.b64encode(blob).decode("ascii")
 
 
-def refresh_form(refresh_token, scope=None):
+def refresh_form(refresh_token, scope=None, client_id=None):
     """application/x-www-form-urlencoded body. The refresh token is percent-encoded.
 
     scope defaults to the full set, including media.write. Pass an empty string
-    to omit the scope field.
+    to omit the scope field. client_id is set for a native public client, which
+    does not send a Basic header.
     """
     if scope is None:
         scope = OAUTH_SCOPES
@@ -121,6 +122,8 @@ def refresh_form(refresh_token, scope=None):
         ("grant_type", "refresh_token"),
         ("refresh_token", refresh_token),
     ]
+    if client_id:
+        fields.append(("client_id", client_id))
     if scope:
         fields.append(("scope", scope))
     return urllib.parse.urlencode(fields)
@@ -291,16 +294,38 @@ def scope_rejected(status, body):
     return error == "invalid_request" and "scope" in description
 
 
-def token_request(creds, scope=None):
-    form = refresh_form(creds["X_REFRESH_TOKEN"], scope)
+def client_auth_failed(status, body):
+    """True when X refused client authentication and did not rotate the refresh token."""
+    if status not in (400, 401, 403) or not body:
+        return False
+    try:
+        data = json.loads(body)
+    except ValueError:
+        return status in (401, 403)
+    if not isinstance(data, dict) or "refresh_token" in data or token_field(data, "access_token"):
+        return False
+    error = str(data.get("error") or "")
+    if error in ("invalid_client", "unauthorized_client"):
+        return True
+    return status in (401, 403) and error != "invalid_scope"
+
+
+def token_request(creds, scope=None, basic=True):
+    form = refresh_form(
+        creds["X_REFRESH_TOKEN"],
+        scope,
+        client_id=None if basic else creds.get("X_CLIENT_ID", ""),
+    )
+    headers = {
+        "Content-Type": "application/x-www-form-urlencoded",
+        "Accept": "application/json",
+    }
+    if basic:
+        headers["Authorization"] = basic_authorization(creds["X_CLIENT_ID"], creds["X_CLIENT_SECRET"])
     req = urllib.request.Request(
         TOKEN_URL,
         data=form.encode("utf-8"),
-        headers={
-            "Authorization": basic_authorization(creds["X_CLIENT_ID"], creds["X_CLIENT_SECRET"]),
-            "Content-Type": "application/x-www-form-urlencoded",
-            "Accept": "application/json",
-        },
+        headers=headers,
         method="POST",
     )
     return open_request(req, creds)
@@ -381,18 +406,25 @@ def refresh_access_token(creds, action):
     On failure the access token is dropped so the caller cannot post.
     scope is None when the token response did not include a scope field.
     The refresh asks for media.write. A token issued without that scope is
-    refreshed once more with the previous scopes. A rejected scope does not
-    rotate the refresh token, so the retry still presents the stored token.
+    refreshed once more with the previous scopes. A native public client has
+    no secret on the token request: if Basic auth is rejected, the same refresh
+    token is sent again with client_id in the form body. A rejected scope or
+    client does not rotate the refresh token, so the retry still presents it.
     """
     missing = missing_for_refresh(creds)
     if missing:
         print(missing_secrets_warning(missing, action))
         return None, [], 0, None
     mask_held_secrets(creds)
-    status, body = token_request(creds, OAUTH_SCOPES)
+    basic = True
+    status, body = token_request(creds, OAUTH_SCOPES, basic=True)
+    if client_auth_failed(status, body):
+        print("::notice::X rejected Basic client authentication. Refreshing with client_id in the form body.")
+        basic = False
+        status, body = token_request(creds, OAUTH_SCOPES, basic=False)
     if scope_rejected(status, body):
         print("::notice::X refresh rejected media.write. Retrying with the previous scopes.")
-        status, body = token_request(creds, OAUTH_SCOPES_BASE)
+        status, body = token_request(creds, OAUTH_SCOPES_BASE, basic=basic)
     if status == 0:
         print(f"::error::X token request failed: {body}")
         return None, [], 1, None

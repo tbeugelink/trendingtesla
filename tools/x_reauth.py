@@ -20,6 +20,7 @@ code. A redirect_uri line in the start file overrides the default.
 """
 import hashlib
 import hmac
+import json
 import os
 import sys
 import urllib.parse
@@ -33,6 +34,9 @@ import x_post  # noqa: E402
 START = ROOT / "ops" / "x-reauth" / "start"
 CODE = ROOT / "ops" / "x-reauth" / "code"
 URL_FILE = ROOT / "ops" / "x-reauth" / "authorize-url.txt"
+PUBLIC_KEY_FILE = ROOT / "ops" / "x-reauth" / "public-key.json"
+SEALED_FILE = ROOT / "ops" / "x-reauth" / "sealed.json"
+GITHUB_API = "https://api.github.com"
 # Official OAuth 2.0 authorize endpoint. x.com serves the same consent screen.
 AUTHORIZE_ENDPOINT = "https://twitter.com/i/oauth2/authorize"
 # Not recorded anywhere in the repo. Loopback, so the browser address bar keeps
@@ -298,13 +302,147 @@ def exchange():
     return 0
 
 
+def github_json(method, path, token, payload=None):
+    headers = {
+        "Authorization": f"Bearer {token}",
+        "Accept": "application/vnd.github+json",
+        "X-GitHub-Api-Version": "2022-11-28",
+        "User-Agent": "trendingtesla-reauth",
+    }
+    data = None
+    if payload is not None:
+        data = json.dumps(payload).encode("utf-8")
+        headers["Content-Type"] = "application/json"
+    req = urllib.request.Request(GITHUB_API + path, data=data, headers=headers, method=method)
+    return x_post.open_request(req, {})
+
+
+def fetch_public_key(token, repo):
+    status, body = github_json("GET", f"/repos/{repo}/actions/secrets/public-key", token)
+    if not (200 <= status < 300):
+        print(f"::error::GitHub public key HTTP {status}: {x_post.public_body(body, {}, ())}")
+        return None
+    try:
+        data = json.loads(body)
+    except ValueError:
+        print("::error::GitHub public key response was not JSON.")
+        return None
+    key_id = str(data.get("key_id") or "").strip()
+    key = str(data.get("key") or "").strip()
+    if not key_id or not key:
+        print("::error::GitHub public key response was incomplete.")
+        return None
+    return {"key_id": key_id, "key": key}
+
+
+def publish_public_key():
+    token = read_secret("GH_SECRETS_TOKEN")
+    repo = x_post.repository()
+    if not token or not repo:
+        print("::error::Missing GH_SECRETS_TOKEN or GITHUB_REPOSITORY.")
+        return 1
+    x_post.mask_value(token)
+    found = fetch_public_key(token, repo)
+    if not found:
+        return 1
+    PUBLIC_KEY_FILE.parent.mkdir(parents=True, exist_ok=True)
+    PUBLIC_KEY_FILE.write_text(json.dumps(found, indent=2) + "\n", encoding="utf-8")
+    print(f"key_id: {found['key_id']}")
+    print(f"key: {found['key']}")
+    return 0
+
+
+def install_sealed():
+    token = read_secret("GH_SECRETS_TOKEN")
+    repo = x_post.repository()
+    if not token or not repo:
+        print("::error::Missing GH_SECRETS_TOKEN or GITHUB_REPOSITORY.")
+        return 1
+    x_post.mask_value(token)
+    try:
+        sealed = json.loads(SEALED_FILE.read_text(encoding="utf-8"))
+    except (OSError, ValueError) as exc:
+        print(f"::error::ops/x-reauth/sealed.json could not be read: {exc}")
+        return 1
+    if not isinstance(sealed, dict):
+        print("::error::ops/x-reauth/sealed.json must be an object.")
+        return 1
+    key_id = str(sealed.get("key_id") or "").strip()
+    encrypted = str(sealed.get("encrypted_value") or "").strip()
+    if not key_id or not encrypted:
+        print("::error::ops/x-reauth/sealed.json needs key_id and encrypted_value.")
+        return 1
+    current = fetch_public_key(token, repo)
+    if not current:
+        return 1
+    if key_id != current["key_id"]:
+        print("::error::sealed.json key_id does not match the current Actions secrets public key.")
+        return 1
+    status, body = github_json(
+        "PUT",
+        f"/repos/{repo}/actions/secrets/X_REFRESH_TOKEN",
+        token,
+        {"encrypted_value": encrypted, "key_id": key_id},
+    )
+    if encrypted:
+        body = body.replace(encrypted, "[redacted]")
+    if status not in (201, 204):
+        print(f"::error::GitHub secret update HTTP {status}: {x_post.public_body(body, {}, ())}")
+        return 1
+    print("::notice::Saved X_REFRESH_TOKEN to GitHub repository secrets")
+    return 0
+
+
+def check():
+    """Refresh once and print only the username and the granted scopes."""
+    creds = x_post.credentials()
+    access, extra, code, scope = x_post.refresh_access_token(creds, "Cannot check X auth")
+    if not access:
+        return 1 if code == 0 else code
+    status, body = x_post.api_request("GET", x_post.USERS_ME_URL, access, creds, extra=extra)
+    leaked = x_post.token_secrets(body)
+    for value in leaked:
+        x_post.mask_value(value)
+    secrets = [access, *extra, *leaked]
+    if status == 0 or not (200 <= status < 300):
+        shown = body if status == 0 else x_post.public_body(body, creds, secrets)
+        print(f"::error::X users/me failed ({status}): {shown}")
+        return 1
+    try:
+        username = str(json.loads(body)["data"]["username"]).strip().lstrip("@")
+    except (ValueError, KeyError, TypeError):
+        print(f"::error::X users/me had no username: {x_post.public_body(body, creds, secrets)}")
+        return 1
+    print(f"username: @{username}")
+    if scope is None:
+        print("scopes: (not listed)")
+    else:
+        print(f"scopes: {scope}")
+    if x_post.has_media_write(scope):
+        print("::notice::The token includes media.write.")
+    else:
+        print("::notice::The token does not list media.write.")
+    expected = x_post.expected_username()
+    if not x_post.same_username(username, expected):
+        print(f"::error::Authenticated as @{username}, expected @{expected}.")
+        return 1
+    print(f"::notice::X auth OK for @{username}")
+    return 0
+
+
 def main(argv=None):
     command = (argv[0] if argv else "") or (sys.argv[1] if len(sys.argv) > 1 else "")
     if command == "authorize":
         return authorize()
     if command == "exchange":
         return exchange()
-    print("::error::Use authorize or exchange.")
+    if command == "publish-public-key":
+        return publish_public_key()
+    if command == "install-sealed":
+        return install_sealed()
+    if command == "check":
+        return check()
+    print("::error::Use authorize, exchange, publish-public-key, install-sealed, or check.")
     return 1
 
 

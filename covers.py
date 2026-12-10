@@ -1,8 +1,9 @@
 """Generates a cover image (1200x630 JPEG) for each article and language.
 
 The images are original graphics (title, category colour and an abstract motif),
-so they carry no third-party copyright. They are used on the site and as the
-social-media preview image (og:image).
+so they carry no third-party copyright. The titled card is twitter:image, and the
+image Facebook, Instagram and link-card posts attach. Article og:image uses the
+hero photo when that photo is at least 1200 pixels wide.
 """
 import math
 from pathlib import Path

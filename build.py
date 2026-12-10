@@ -33,11 +33,13 @@ tools/check_article.py ignores "products". Ads and affiliate tags come from
 content/monetization.json and stay hidden while those values are empty. The optional
 footer newsletter form uses that file too and stays hidden while its action
 URL is empty. Article pages show a compact bar that posts to the MailerLite form
-(double opt-in). The right rail uses that same form in place of the topic list.
-That rail form is hidden while the rail stacks under the story (max-width 900px),
-so a phone keeps only the bar. /newsletter/ (Dutch: /nl/nieuwsbrief/) uses that
-same form and leaves the rail slot empty. Every form asks for the newsletter
-language and posts to the matching MailerLite form. Dutch pages keep Dutch headings.
+(double opt-in), plus the same form inside the article after the third paragraph.
+The inline form stays visible on a phone. The right rail uses that same form in
+place of the topic list. That rail form is hidden while the rail stacks under the
+story, so a phone does not get a second copy of the rail form. /newsletter/
+(Dutch: /nl/nieuwsbrief/) uses that same form and leaves the rail slot empty.
+Every form asks for the newsletter language and posts to the matching MailerLite
+form. Dutch pages keep Dutch headings. English pages start on English.
 The "Handy for your Tesla" box is separate: content/affiliate.json holds amazon_nl_tag,
 amazon_com_tag and a search-link catalog. The live account is an amazon.nl Associates tag,
 so both English and Dutch pages link to amazon.nl and use amazon_nl_tag. A .com tag would
@@ -1102,6 +1104,15 @@ footer .nrow{flex-direction:column}
 .nlbar .nlfallback a{color:var(--blue2)}
 @media (min-width:601px){.nlbar-form{flex-wrap:wrap}.nlbar-form.is-err{flex-wrap:wrap}}
 @media (max-width:600.98px){.nlbar-form{flex-wrap:wrap;row-gap:8px}.nlbar-h,.nllang{flex:1 0 100%}.nlbar-form input[type=email]{flex:1 1 140px}.nllang-opts span{padding:7px 10px}}
+/* Inline signup: one compact row in the article. The end bar keeps the note and the heavier card. */
+article .prose .nlin{display:block;margin:0 14px 1.15em}
+article .prose .nlin p{margin:0;text-align:left}
+article .prose .nlin .nlbar-form{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0;padding:8px 10px;border:1px solid #2a3646;border-left:1px solid #2a3646;border-radius:10px;background:transparent;box-shadow:none}
+article .prose .nlin .nlbar-h{flex:1 1 12rem;margin:0;font-size:.9rem;font-weight:700;line-height:1.3}
+article .prose .nlin .nllang{flex:0 1 auto}
+article .prose .nlin input[type=email]{flex:1 1 9rem;width:auto;min-width:0;height:40px}
+article .prose .nlin .nlbar-form>button{height:40px}
+@media (max-width:600.98px){article .prose .nlin{display:block;margin-left:4px;margin-right:4px}article .prose .nlin .nlbar-h{flex:1 1 100%}}
 nav.seq{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:26px 0 8px}
 nav.seq a{display:flex;flex-direction:column;gap:4px;text-decoration:none;border:1px solid var(--border2);border-radius:12px;padding:12px 14px;min-height:88px;color:inherit;font-weight:400;white-space:normal}
 nav.seq a.next{text-align:right;align-items:flex-end}
@@ -1386,6 +1397,7 @@ article.money .lmeta a.lname:hover{text-decoration:underline}
 .sheet:has(.arel) .arel{grid-area:side}
 .sheet:has(.arel) .pv-side:not(.arel){grid-area:rest}
 .nlside{display:none}
+.nlin{display:block}
 }
 @media (min-width:768px){
 .sheet>.pv-side,.sheet:has(.arel)>.sheet-rail{align-self:stretch}
@@ -2284,6 +2296,100 @@ def img_size(src, default=(1200, 630)):
     return _DIM[src]
 
 
+# Google Discover and NewsArticle want a photo at least this wide. A narrower
+# file, or the generated visual in /img/v/, falls back to the titled card.
+DISCOVER_MIN_WIDTH = 1200
+_HERO_FILES = None
+
+
+def discover_hero(a):
+    """Hero photo for og:image when it is at least 1200px wide. None means use the card."""
+    src = site_img(a)
+    if not isinstance(src, str) or not src.startswith("/img/") or src.startswith("/img/v/"):
+        return None
+    path = OUT / src.lstrip("/")
+    if not path.is_file():
+        path = STATIC / src.lstrip("/")
+    if not path.is_file():
+        return None
+    width, height = img_size(src, default=(0, 0))
+    if width < DISCOVER_MIN_WIDTH or height < 1:
+        return None
+    return src, width, height
+
+
+def discover_ld_images(src, width, height):
+    """The hero photo, plus any built size that is still at least 1200px wide."""
+    items = [{
+        "@type": "ImageObject",
+        "url": SITE + src,
+        "width": width,
+        "height": height,
+    }]
+    info = _opt_variants(src)
+    if info:
+        key, widths = info
+        for variant in widths:
+            if variant < DISCOVER_MIN_WIDTH or variant == width:
+                continue
+            items.append({
+                "@type": "ImageObject",
+                "url": f"{SITE}/img/opt/{key}/{variant}.webp",
+                "width": variant,
+                "height": max(1, round(height * variant / width)),
+            })
+    if len(items) == 1:
+        return items[0]
+    return items
+
+
+def _hero_file_from_src(src):
+    """Real photo file for one site path. The generated visual and the text card are not photos."""
+    if not isinstance(src, str) or not src.startswith("/img/") or src.startswith("/img/v/"):
+        return None
+    if Path(src).suffix.lower() not in {".jpg", ".jpeg", ".png", ".webp"}:
+        return None
+    for base in (STATIC, OUT):
+        path = base / src.lstrip("/")
+        if path.is_file() and path.stat().st_size > 0:
+            return path
+    return None
+
+
+def hero_files():
+    """slug -> hero photo path, using the same choice the article page shows."""
+    global _HERO_FILES
+    if _HERO_FILES is not None:
+        return _HERO_FILES
+    saved = (dict(CHOSEN), dict(PHOTO_ORDER), dict(GALLERY_ORDER))
+    try:
+        arts = load_articles()
+        seen = {}
+        for item in sorted(arts, key=published):
+            PHOTO_ORDER[item["slug"]] = seen.get(item["category"], 0)
+            seen[item["category"]] = PHOTO_ORDER[item["slug"]] + 1
+            if item.get("models"):
+                family = MODELS[item["models"][0]].get("parent") or item["models"][0]
+                key = "g:" + family
+                GALLERY_ORDER[item["slug"]] = seen.get(key, 0)
+                seen[key] = GALLERY_ORDER[item["slug"]] + 1
+        assign_photos(arts)
+        found = {}
+        for item in arts:
+            path = _hero_file_from_src(CHOSEN.get(item["slug"]))
+            if path is not None:
+                found[item["slug"]] = path
+        _HERO_FILES = found
+    finally:
+        CHOSEN.clear()
+        CHOSEN.update(saved[0])
+        PHOTO_ORDER.clear()
+        PHOTO_ORDER.update(saved[1])
+        GALLERY_ORDER.clear()
+        GALLERY_ORDER.update(saved[2])
+    return _HERO_FILES
+
+
 def resp_img(src, alt, sizes, *, high=False, lazy=True, width=1200, height=630, cls=""):
     """AVIF and WebP srcset, with the original file as the fallback src."""
     cls_attr = f' class="{cls}"' if cls else ""
@@ -2309,7 +2415,7 @@ def read_time(a, lang):
     return max(1, round(len(html.unescape(a[lang]["body"]).split()) / 220))
 
 
-def page(lang, path, title, description, body, og_type="website", extra_head="", image=None, active=None, robots=None, canonical=True, bar=None, alt_path=None):
+def page(lang, path, title, description, body, og_type="website", extra_head="", image=None, active=None, robots=None, canonical=True, bar=None, alt_path=None, twitter_image=None, image_width=None, image_height=None):
     L = LANGS[lang]
     alt = other(lang)
     # alt_path is the other language's slug when it differs (newsletter/ vs nieuwsbrief/).
@@ -2333,7 +2439,11 @@ def page(lang, path, title, description, body, og_type="website", extra_head="",
         # A page with no URL of its own (the 404 template) must not claim the homepage.
         canon_links = ""
         og_url_meta = ""
-    img = SITE + (image or f"/img/default-{lang}.jpg")
+    og_path = image or f"/img/default-{lang}.jpg"
+    img = SITE + og_path
+    tw_img = SITE + (twitter_image or og_path)
+    og_w = image_width or 1200
+    og_h = image_height or 630
     menu = "".join(
         f'<a href="{url(lang, "category/" + k + "/")}"{" class=\"on\"" if k == active else ""}>{c[lang]}</a>'
         for k, c in CATEGORIES.items() if c["menu"])
@@ -2450,13 +2560,13 @@ def page(lang, path, title, description, body, og_type="website", extra_head="",
 <meta property="og:type" content="{og_type}">
 {og_url_meta}
 <meta property="og:image" content="{img}">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
+<meta property="og:image:width" content="{og_w}">
+<meta property="og:image:height" content="{og_h}">
 <meta property="og:locale" content="{L['locale']}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{esc(title)}">
 <meta name="twitter:description" content="{esc(description)}">
-<meta name="twitter:image" content="{img}">
+<meta name="twitter:image" content="{tw_img}">
 <meta name="theme-color" content="#03050a">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon-48.png" sizes="48x48" type="image/png">
@@ -4361,6 +4471,24 @@ def ml_bar(lang, suffix=""):
     )
 
 
+def ml_inline(lang):
+    """Compact signup after the third paragraph. Same forms and language toggle.
+    The end bar keeps the privacy line, the noscript link and the shared script."""
+    L = LANGS[lang]
+    fid = f"nlin-email-{lang}"
+    return (
+        f'<aside class="nlin" aria-label="{esc(L["signup"])}">'
+        f'<form class="nlbar-form" {ml_form_attrs(lang)}>'
+        f'<label class="nlbar-h" for="{fid}">{esc(L["bar_h"])}</label>'
+        f'{ml_lang_choice(lang, fid)}'
+        f'<input id="{fid}" type="email" name="fields[email]" required maxlength="200" '
+        f'autocomplete="email" inputmode="email" placeholder="{esc(L["news_email"])}">'
+        f'<button type="submit">{esc(L["news_btn"])}</button>'
+        f'{ml_hidden()}'
+        f'<p class="nlbar-msg" role="status" hidden></p></form></aside>'
+    )
+
+
 def rail_signup(lang, script=False):
     """Rail block that posts with the same handler as the article bar.
     CSS hides it while the rail stacks under the story."""
@@ -5624,7 +5752,7 @@ def page_side(arts, lang, kind="home", current=None, skip=None, tail="", signup=
         parts.insert(0, slot)
     if signup:
         # The rail form is in the HTML for desktop. At the stack breakpoint
-        # CSS hides .nlside, so a phone keeps only the article bar.
+        # CSS hides .nlside. The inline form in the article stays visible on a phone.
         parts.append(rail_signup(lang, script=not tail))
     hubs = evergreen_side(lang)
     if hubs:
@@ -6501,7 +6629,7 @@ def pv_article(variant, a, arts, lang, live=False):
     L = LANGS[lang]
     t = a[lang]
     toc, body = enrich(a, lang, with_toc=True)
-    body = insert_mid(body, ad_html("mid_article", lang))
+    body = insert_mid(body, ad_html("mid_article", lang) + ml_inline(lang))
     media = article_media(a, lang) if variant != "a" else (
         f'<div class="hi">{resp_img(site_img(a), t["title"], SIZES_HERO, lazy=False, cls="hero-img")}</div>')
     # Variant A keeps a still photo. B and C use the player when a video exists.
@@ -9434,12 +9562,19 @@ def build():
             og = str(a.get("og_image") or "").strip()
             if not og.startswith("/img/"):
                 og = social_img(a, lang)
-            cover = SITE + og
+            hero = discover_hero(a)
+            if hero:
+                photo, photo_w, photo_h = hero
+                ld_image = discover_ld_images(photo, photo_w, photo_h)
+                page_image, tw_image, og_w, og_h = photo, og, photo_w, photo_h
+            else:
+                ld_image = {"@type": "ImageObject", "url": SITE + og, "width": 1200, "height": 630}
+                page_image, tw_image, og_w, og_h = og, og, 1200, 630
             kind = ["NewsArticle", "LiveBlogPosting"] if a.get("type") == "live" else "NewsArticle"
             ld = {
                 "@context": "https://schema.org", "@type": kind,
                 "headline": t["title"], "description": t["description"],
-                "image": {"@type": "ImageObject", "url": cover, "width": 1200, "height": 630},
+                "image": ld_image,
                 "datePublished": published(a).isoformat(),
                 "dateModified": mod_dt.isoformat(),
                 "inLanguage": lang, "articleSection": c[lang],
@@ -9474,7 +9609,8 @@ def build():
             head = ld_script(ld) + ld_script(crumb_ld)
             write(url(lang, a["slug"] + "/"),
                   page(lang, a["slug"] + "/", t["title"], t["description"], body, "article", head,
-                       image=og, active=a["category"]))
+                       image=page_image, twitter_image=tw_image, image_width=og_w, image_height=og_h,
+                       active=a["category"]))
 
         def search_row(x):
             src, portrait = short_visual(x)

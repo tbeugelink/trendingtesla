@@ -33,9 +33,16 @@ case-insensitive) and does not post.
 
 ops/videos-paused is not read. Pausing YouTube and Shorts does not pause this post.
 
-The post is the English title, one sentence from the English description, and the live URL.
-No byline and no personal name is added. X counts every URL as 23 characters (t.co).
-The text stays within 280 on that scale. The title is never cut and never given an ellipsis.
+The main post is the English title and one sentence from the English description.
+It has no link. When the token's scope includes media.write, the article's hero
+photo is uploaded with POST https://api.x.com/2/media/upload and attached.
+A self-reply then says "Full story: <url>". The refresh request does not ask for
+media.write: a token issued without that scope would fail the refresh, and the
+refresh token is single-use once the token endpoint accepts it. If media.write
+is missing, or the upload is refused, the run posts the previous text (title,
+sentence and link, no photo) and logs a notice. No byline and no personal name
+is added. X counts every URL as 23 characters (t.co). The text stays within 280
+on that scale. The title is never cut and never given an ellipsis.
 """
 import argparse
 import base64
@@ -55,6 +62,16 @@ ROOT = Path(__file__).resolve().parent.parent
 TOKEN_URL = "https://api.x.com/2/oauth2/token"
 TWEETS_URL = "https://api.x.com/2/tweets"
 USERS_ME_URL = "https://api.x.com/2/users/me"
+MEDIA_URL = "https://api.x.com/2/media/upload"
+MEDIA_SCOPE = "media.write"
+# One-shot upload is for images. Larger files use the chunked initialize/append/finalize calls.
+SIMPLE_MEDIA_MAX = 5 * 1024 * 1024
+NO_MEDIA_NOTICE = (
+    "::notice::X token has no media.write scope, so this post uses the title, lead and link without a photo."
+)
+UPLOAD_DENIED_NOTICE = (
+    "::notice::X refused the media upload (media.write). Posting the title, lead and link without a photo."
+)
 SITE = "https://trendingtesla.com"
 DEFAULT_USERNAME = "TrendingTeslaCo"
 SECRET_NAMES = (
@@ -308,44 +325,63 @@ def save_refresh_token(token, repo, gh_token, creds, extra):
     return True
 
 
+def granted_scope(data):
+    """Scope string from a token response. None when the field was omitted."""
+    if not isinstance(data, dict) or "scope" not in data:
+        return None
+    raw = data.get("scope")
+    if isinstance(raw, str):
+        return raw.strip()
+    if isinstance(raw, list):
+        return " ".join(str(part).strip() for part in raw if str(part).strip())
+    return ""
+
+
+def has_media_write(scope):
+    return MEDIA_SCOPE in set(str(scope or "").split())
+
+
 def refresh_access_token(creds, action):
     """Refresh once. Persist a new refresh token before returning.
 
-    Returns (access_token, extra_secrets, exit_code).
+    Returns (access_token, extra_secrets, exit_code, scope).
     access_token is None when the caller must stop. exit_code 0 with no token
     means the refresh was refused because a required value was missing.
     exit_code 1 means the token endpoint or the secret save failed.
     On failure the access token is dropped so the caller cannot post.
+    scope is None when the token response did not include a scope field.
+    The refresh body does not send a scope, so media.write is not added here.
     """
     missing = missing_for_refresh(creds)
     if missing:
         print(missing_secrets_warning(missing, action))
-        return None, [], 0
+        return None, [], 0, None
     mask_held_secrets(creds)
     status, body = token_request(creds)
     if status == 0:
         print(f"::error::X token request failed: {body}")
-        return None, [], 1
+        return None, [], 1, None
     if not (200 <= status < 300):
         leaked = token_secrets(body)
         for value in leaked:
             mask_value(value)
         print(f"::error::X token HTTP {status}: {public_body(body, creds, leaked)}")
-        return None, leaked, 1
+        return None, leaked, 1, None
     try:
         data = json.loads(body)
     except ValueError:
         print(f"::error::X token response was not JSON: {public_body(body, creds)}")
-        return None, [], 1
+        return None, [], 1, None
     access = token_field(data, "access_token")
     rotated = token_field(data, "refresh_token")
+    scope = granted_scope(data)
     mask_value(access)
     mask_value(rotated)
     extra = [value for value in (access, rotated) if value]
     if rotated:
-        # Save before GET /2/users/me or POST /2/tweets. The old token is already dead.
+        # Save before GET /2/users/me, media upload, or POST /2/tweets. The old token is already dead.
         if not save_refresh_token(rotated, repository(), creds.get("GH_SECRETS_TOKEN", ""), creds, extra):
-            return None, extra, 1
+            return None, extra, 1, None
         print("::notice::Saved rotated X_REFRESH_TOKEN to GitHub repository secrets")
     else:
         print(
@@ -354,8 +390,8 @@ def refresh_access_token(creds, action):
         )
     if not access:
         print(f"::error::X token response had no access_token: {public_body(body, creds, extra)}")
-        return None, extra, 1
-    return access, extra, 0
+        return None, extra, 1, None
+    return access, extra, 0, scope
 
 
 def char_weight(ch):
@@ -509,24 +545,53 @@ def lead_budget(title, url):
     return LIMIT - x_length(join_post(title, "", url)) - 2
 
 
-def compose(article):
-    """English title, one-sentence lead, and the article URL. Title is never ellipsized."""
+def _title_lead(article):
     en = article.get("en") or {}
     title = clean_space(en.get("title") or "")
     slug = clean_space(article.get("slug") or "")
     if not title or not slug:
         raise ValueError("article needs an English title and a slug")
-    url = article_url(slug)
-    lead = first_sentence(lead_source(article))
-    budget = lead_budget(title, url)
+    return title, slug, first_sentence(lead_source(article))
+
+
+def _fit_lead(title, lead, budget):
     if lead and x_length(lead) > budget:
         lead = trim_sentence(lead, budget)
         if len(lead) < 40:
             lead = ""
+    return lead
+
+
+def compose(article):
+    """Fallback post: English title, one-sentence lead, and the article URL. Title is never ellipsized."""
+    title, slug, lead = _title_lead(article)
+    url = article_url(slug)
+    lead = _fit_lead(title, lead, lead_budget(title, url))
     text = join_post(title, lead, url)
     if x_length(text) > LIMIT:
         text = join_post(title, "", url)
     return text
+
+
+def compose_native(article):
+    """Main post when a photo is attached: title and one sentence, no link."""
+    title, _slug, lead = _title_lead(article)
+    budget = LIMIT - x_length(title) - 2
+    lead = _fit_lead(title, without_links(lead), budget)
+    text = title if not lead else f"{title}\n\n{lead}"
+    if x_length(text) > LIMIT:
+        text = title
+    return text
+
+
+def compose_reply(article):
+    """Self-reply that carries the only link."""
+    _title, slug, _lead = _title_lead(article)
+    return f"Full story: {article_url(slug)}"
+
+
+def without_links(text):
+    return clean_space(URL_RE.sub(" ", text or ""))
 
 
 def git(root, *args):
@@ -636,9 +701,167 @@ def push_articles(root):
     return articles_from_files(root, paths)
 
 
+_HERO_CACHE = {}
+
+
+def hero_file(article):
+    """Hero photo on disk, or None when this article has no real photo."""
+    slug = clean_space((article or {}).get("slug") or "")
+    if not slug:
+        return None
+    if slug in _HERO_CACHE:
+        return _HERO_CACHE[slug]
+    if str(ROOT) not in sys.path:
+        sys.path.insert(0, str(ROOT))
+    import build as site
+    path = site.hero_files().get(slug)
+    _HERO_CACHE[slug] = path
+    return path
+
+
+def media_type_for(path):
+    return {".png": "image/png", ".webp": "image/webp"}.get(path.suffix.lower(), "image/jpeg")
+
+
+def encode_multipart(fields, filename, content_type, payload):
+    boundary = "ttx" + os.urandom(8).hex()
+    chunks = []
+    for name, value in fields:
+        chunks.append(
+            f'--{boundary}\r\nContent-Disposition: form-data; name="{name}"\r\n\r\n{value}\r\n'.encode("utf-8")
+        )
+    safe_name = filename.replace('"', "").replace("\r", "").replace("\n", "") or "photo.jpg"
+    chunks.append(
+        (
+            f'--{boundary}\r\nContent-Disposition: form-data; name="media"; filename="{safe_name}"\r\n'
+            f"Content-Type: {content_type}\r\n\r\n"
+        ).encode("utf-8")
+    )
+    chunks.append(payload)
+    chunks.append(f"\r\n--{boundary}--\r\n".encode("utf-8"))
+    return b"".join(chunks), boundary
+
+
+def bearer_request(method, url, access_token, creds, data=None, content_type=None, extra=()):
+    headers = {
+        "Authorization": f"Bearer {access_token}",
+        "Accept": "application/json",
+    }
+    if content_type:
+        headers["Content-Type"] = content_type
+    req = urllib.request.Request(url, data=data, headers=headers, method=method.upper())
+    return open_request(req, creds, [access_token, *(extra or ())])
+
+
+def media_id_from(body):
+    try:
+        data = json.loads(body)
+    except ValueError:
+        return ""
+    if not isinstance(data, dict):
+        return ""
+    block = data.get("data") if isinstance(data.get("data"), dict) else data
+    if not isinstance(block, dict):
+        return ""
+    value = block.get("id") or block.get("media_id_string") or block.get("media_id") or ""
+    return str(value).strip()
+
+
+def upload_outcome(status, body, creds, extra):
+    """(media_id, denied). denied is a 401 or 403, which means the token cannot upload."""
+    secrets = list(extra or ())
+    if status == 0:
+        print(f"::warning::X media upload failed: {body}")
+        return "", False
+    if status in (401, 403):
+        return "", True
+    if not (200 <= status < 300):
+        print(f"::warning::X media upload HTTP {status}: {public_body(body, creds, secrets)}")
+        return "", False
+    media_id = media_id_from(body)
+    if not media_id:
+        print(f"::warning::X media upload HTTP {status}: response had no media id: {public_body(body, creds, secrets)}")
+        return "", False
+    return media_id, False
+
+
+def upload_simple(name, payload, content_type, access, creds, extra):
+    body, boundary = encode_multipart(
+        (("media_category", "tweet_image"), ("media_type", content_type)),
+        name, content_type, payload,
+    )
+    status, raw = bearer_request(
+        "POST", MEDIA_URL, access, creds, body,
+        f"multipart/form-data; boundary={boundary}", extra,
+    )
+    return upload_outcome(status, raw, creds, [access, *(extra or ())])
+
+
+def upload_chunked(name, payload, content_type, access, creds, extra):
+    status, raw = api_request("POST", MEDIA_URL + "/initialize", access, creds, {
+        "media_type": content_type,
+        "total_bytes": len(payload),
+        "media_category": "tweet_image",
+    }, extra)
+    media_id, denied = upload_outcome(status, raw, creds, [access, *(extra or ())])
+    if denied or not media_id:
+        return "", denied
+    offset = 0
+    segment = 0
+    chunk = 4 * 1024 * 1024
+    while offset < len(payload):
+        piece = payload[offset:offset + chunk]
+        body, boundary = encode_multipart((("segment_index", str(segment)),), name, content_type, piece)
+        status, raw = bearer_request(
+            "POST", f"{MEDIA_URL}/{media_id}/append", access, creds, body,
+            f"multipart/form-data; boundary={boundary}", extra,
+        )
+        if status in (401, 403):
+            return "", True
+        if not (200 <= status < 300):
+            print(f"::warning::X media append HTTP {status}: {public_body(raw, creds, [access, *(extra or ())])}")
+            return "", False
+        offset += len(piece)
+        segment += 1
+    status, raw = bearer_request("POST", f"{MEDIA_URL}/{media_id}/finalize", access, creds, extra=extra)
+    if status in (401, 403):
+        return "", True
+    if not (200 <= status < 300):
+        print(f"::warning::X media finalize HTTP {status}: {public_body(raw, creds, [access, *(extra or ())])}")
+        return "", False
+    final_id = media_id_from(raw) or media_id
+    return final_id, False
+
+
+def upload_media(path, access, creds, extra):
+    payload = Path(path).read_bytes()
+    content_type = media_type_for(Path(path))
+    name = Path(path).name
+    if len(payload) <= SIMPLE_MEDIA_MAX:
+        return upload_simple(name, payload, content_type, access, creds, extra)
+    return upload_chunked(name, payload, content_type, access, creds, extra)
+
+
 def show_post(article):
-    text = compose(article)
+    photo = hero_file(article)
     print(f"slug: {article['slug']}")
+    if photo:
+        text = compose_native(article)
+        reply = compose_reply(article)
+        print("::notice::Without media.write this run posts the title, lead and link, and attaches no photo.")
+        print(f"photo: {photo}")
+        print(f"POST {MEDIA_URL}")
+        print(f"x_length: {x_length(text)}/{LIMIT}")
+        print(text)
+        print(f"POST {TWEETS_URL}")
+        print(json.dumps({"text": text, "media": {"media_ids": ["<hero>"]}}, ensure_ascii=False))
+        print(f"x_length: {x_length(reply)}/{LIMIT}")
+        print(reply)
+        print(f"POST {TWEETS_URL}")
+        print(json.dumps({"text": reply, "reply": {"in_reply_to_tweet_id": "<main>"}}, ensure_ascii=False))
+        return text
+    text = compose(article)
+    print(f"::notice::No hero photo for {article.get('slug')}. Posting the title, lead and link without a photo.")
     print(f"x_length: {x_length(text)}/{LIMIT}")
     print(text)
     print(f"POST {TWEETS_URL}")
@@ -646,28 +869,34 @@ def show_post(article):
     return text
 
 
-def publish(text, access_token, creds, slug, extra=()):
-    status, body = api_request("POST", TWEETS_URL, access_token, creds, {"text": text}, extra)
+def send_tweet(payload, access_token, creds, slug, extra=()):
+    """POST /2/tweets. Returns (ok, tweet_id). A duplicate is ok with an empty id."""
+    status, body = api_request("POST", TWEETS_URL, access_token, creds, payload, extra)
     secrets = [access_token, *(extra or ())]
     if status == 0:
         print(f"::error::X API request failed for {slug}: {body}")
-        return False
+        return False, ""
     if is_duplicate(status, body):
         print(f"::warning::X API HTTP 403 duplicate content for {slug}: {public_body(body, creds, secrets)}")
-        return True
+        return True, ""
     if not (200 <= status < 300):
         print(f"::error::X API HTTP {status} for {slug}: {public_body(body, creds, secrets)}")
-        return False
+        return False, ""
     try:
         tweet_id = str(json.loads(body)["data"]["id"])
     except (ValueError, KeyError, TypeError):
         print(f"::error::X API HTTP {status} for {slug}: response had no tweet id: {public_body(body, creds, secrets)}")
-        return False
+        return False, ""
     if not tweet_id:
         print(f"::error::X API HTTP {status} for {slug}: response had no tweet id: {public_body(body, creds, secrets)}")
-        return False
+        return False, ""
     print(f"::notice::{status_url(tweet_id)}")
-    return True
+    return True, tweet_id
+
+
+def publish(text, access_token, creds, slug, extra=()):
+    ok, _tweet_id = send_tweet({"text": text}, access_token, creds, slug, extra)
+    return ok
 
 
 def prepare(articles):
@@ -676,34 +905,85 @@ def prepare(articles):
     for article in articles:
         slug = article.get("slug") or ""
         try:
-            text = compose(article)
+            linked = compose(article)
+            native = compose_native(article)
         except ValueError as exc:
             print(f"::warning::skip {slug}: {exc}")
             failed += 1
             continue
-        if x_length(text) > LIMIT:
-            print(f"::warning::skip {slug}: post is {x_length(text)} > {LIMIT}")
+        if x_length(linked) > LIMIT and x_length(native) > LIMIT:
+            longest = linked if x_length(linked) >= x_length(native) else native
+            print(f"::warning::skip {slug}: post is {x_length(longest)} > {LIMIT}")
             failed += 1
             continue
-        prepared.append((slug, text))
+        prepared.append(article)
     return prepared, failed
+
+
+def post_article(article, access, creds, extra, state):
+    slug = article.get("slug") or ""
+    photo = hero_file(article) if state["media"] else None
+    if state["media"] and photo:
+        media_id, denied = upload_media(photo, access, creds, extra)
+        if media_id:
+            text = compose_native(article)
+            if x_length(text) > LIMIT:
+                print(f"::warning::skip {slug}: post is {x_length(text)} > {LIMIT}")
+                return False
+            print(f"slug: {slug}")
+            print(f"x_length: {x_length(text)}/{LIMIT}")
+            ok, tweet_id = send_tweet(
+                {"text": text, "media": {"media_ids": [media_id]}},
+                access, creds, slug, extra,
+            )
+            if not ok:
+                return False
+            if not tweet_id:
+                return True
+            reply = compose_reply(article)
+            print(f"x_length: {x_length(reply)}/{LIMIT}")
+            ok, _reply_id = send_tweet(
+                {"text": reply, "reply": {"in_reply_to_tweet_id": tweet_id}},
+                access, creds, slug, extra,
+            )
+            return ok
+        if denied and not state["told"]:
+            print(UPLOAD_DENIED_NOTICE)
+            state["told"] = True
+            state["media"] = False
+        elif denied:
+            state["media"] = False
+        else:
+            print(f"::warning::X media upload failed for {slug}. Posting the title, lead and link without a photo.")
+    elif state["media"] and not photo:
+        print(f"::notice::No hero photo for {slug}. Posting the title, lead and link without a photo.")
+    text = compose(article)
+    if x_length(text) > LIMIT:
+        print(f"::warning::skip {slug}: post is {x_length(text)} > {LIMIT}")
+        return False
+    print(f"slug: {slug}")
+    print(f"x_length: {x_length(text)}/{LIMIT}")
+    return publish(text, access, creds, slug, extra)
 
 
 def deliver(articles):
     creds = credentials()
     if missing_for_refresh(creds):
-        _, _, code = refresh_access_token(creds, "Skipping X")
+        _access, _extra, code, _scope = refresh_access_token(creds, "Skipping X")
         return code
     prepared, failed = prepare(articles)
     if not prepared:
         return 1 if failed else 0
-    access, extra, code = refresh_access_token(creds, "Skipping X")
+    access, extra, code, scope = refresh_access_token(creds, "Skipping X")
     if not access:
         return code
-    for slug, text in prepared:
-        print(f"slug: {slug}")
-        print(f"x_length: {x_length(text)}/{LIMIT}")
-        if not publish(text, access, creds, slug, extra):
+    allow_media = scope is None or has_media_write(scope)
+    state = {"media": allow_media, "told": False}
+    if scope is not None and not allow_media:
+        print(NO_MEDIA_NOTICE)
+        state["told"] = True
+    for article in prepared:
+        if not post_article(article, access, creds, extra, state):
             failed += 1
     return 1 if failed else 0
 
@@ -721,7 +1001,7 @@ def run_check_auth(dry, slug):
         return 0
     if not missing_for_refresh(creds) and slug:
         print("::notice::check_auth is set, so this run only verifies the account and does not post")
-    access, extra, code = refresh_access_token(creds, "Cannot check X auth")
+    access, extra, code, _scope = refresh_access_token(creds, "Cannot check X auth")
     if not access:
         return code
     status, body = api_request("GET", USERS_ME_URL, access, creds, extra=extra)

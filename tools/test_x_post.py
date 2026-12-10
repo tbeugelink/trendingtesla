@@ -50,16 +50,26 @@ def sample_env(**extra):
     return env
 
 
-def token_json(access=ACCESS, refresh=ROTATED, include_refresh=True):
+def token_json(access=ACCESS, refresh=ROTATED, include_refresh=True, scope="tweet.read tweet.write users.read offline.access", include_scope=True):
     data = {
         "token_type": "bearer",
         "expires_in": 7200,
         "access_token": access,
-        "scope": "tweet.read tweet.write users.read offline.access",
     }
+    if include_scope:
+        data["scope"] = scope
     if include_refresh:
         data["refresh_token"] = refresh
     return json.dumps(data)
+
+
+MEDIA_SCOPE = "tweet.read tweet.write users.read offline.access media.write"
+
+
+def media_created(media_id="777"):
+    return (200, json.dumps({
+        "data": {"id": str(media_id), "media_key": f"3_{media_id}", "expires_after_secs": 86400},
+    }))
 
 
 def created(tweet_id):
@@ -230,19 +240,25 @@ class FormatTests(unittest.TestCase):
         )
 
     def test_post_shape_and_limit(self):
-        text = x_post.compose(article(
+        raw = article(
             "WSJ says SpaceX and Tesla near a merger",
             "The Wall Street Journal reported a combination. A second sentence is left out.",
             "wsj-says-spacex-and-tesla-near-a-merger",
-        ))
+        )
+        text = x_post.compose_native(raw)
         lines = text.split("\n")
         self.assertEqual(lines[0], "WSJ says SpaceX and Tesla near a merger")
         self.assertEqual(lines[1], "")
         self.assertEqual(lines[2], "The Wall Street Journal reported a combination.")
         self.assertNotIn("second sentence", text.lower())
-        self.assertEqual(lines[-1], "https://trendingtesla.com/wsj-says-spacex-and-tesla-near-a-merger/")
+        self.assertNotIn("http", text.lower())
         self.assertLessEqual(x_post.x_length(text), x_post.LIMIT)
         self.assertNotIn("#", text)
+        reply = x_post.compose_reply(raw)
+        self.assertEqual(reply, "Full story: https://trendingtesla.com/wsj-says-spacex-and-tesla-near-a-merger/")
+        fallback = x_post.compose(raw)
+        self.assertEqual(fallback.split("\n")[-1], "https://trendingtesla.com/wsj-says-spacex-and-tesla-near-a-merger/")
+        self.assertLessEqual(x_post.x_length(fallback), x_post.LIMIT)
 
     def test_overlong_lead_ends_on_a_clause(self):
         title = "Tesla owes 161700 Canadian dollars after the fire"
@@ -324,6 +340,14 @@ class RealArticleTests(unittest.TestCase):
             self.assertEqual(text.strip().splitlines()[-1], url)
             self.assertLessEqual(x_post.x_length(text), 280, raw["slug"])
             self.assertNotIn("#", text, raw["slug"])
+            native = x_post.compose_native(raw)
+            self.assertEqual(native.split("\n", 1)[0], title, raw["slug"])
+            self.assertNotIn(url, native, raw["slug"])
+            self.assertNotIn("https://", native, raw["slug"])
+            self.assertNotIn("http://", native, raw["slug"])
+            self.assertLessEqual(x_post.x_length(native), 280, raw["slug"])
+            self.assertEqual(x_post.compose_reply(raw), f"Full story: {url}")
+            self.assertLessEqual(x_post.x_length(x_post.compose_reply(raw)), 280, raw["slug"])
             if "\n\n" in text[len(title):]:
                 lead = text.split("\n\n")[1]
                 if lead != url:
@@ -347,11 +371,18 @@ class RealArticleTests(unittest.TestCase):
             self.assertIn(raw["en"]["title"], out)
             self.assertIn(f"https://trendingtesla.com/{slug}/", out)
             self.assertIn("POST https://api.x.com/2/tweets", out)
-            payload = json.loads(out.strip().splitlines()[-1])
-            self.assertEqual(set(payload), {"text"})
-            self.assertIn(raw["en"]["title"], payload["text"])
-            self.assertIn(f"https://trendingtesla.com/{slug}/", payload["text"])
-            self.assertLessEqual(x_post.x_length(payload["text"]), 280, slug)
+            payloads = [json.loads(line) for line in out.splitlines() if line.startswith("{")]
+            self.assertGreaterEqual(len(payloads), 1, slug)
+            main = payloads[0]
+            self.assertIn(raw["en"]["title"], main["text"])
+            self.assertLessEqual(x_post.x_length(main["text"]), 280, slug)
+            if "media" in main:
+                self.assertNotIn(f"https://trendingtesla.com/{slug}/", main["text"])
+                self.assertEqual(payloads[1]["text"], f"Full story: https://trendingtesla.com/{slug}/")
+                self.assertEqual(payloads[1]["reply"]["in_reply_to_tweet_id"], "<main>")
+            else:
+                self.assertIn(f"https://trendingtesla.com/{slug}/", main["text"])
+            payload = main
             for name in x_post.SECRET_NAMES:
                 self.assertIn(name, out)
             self.assertIn("::warning::Missing X API secret(s):", out)
@@ -422,6 +453,8 @@ class OAuth2Tests(unittest.TestCase):
         self.assertIn("::notice::https://x.com/TrendingTeslaCo/status/998877", out)
         text = x_post.compose(json.loads((ROOT / "content/articles" / "2026-11-30-wsj-says-spacex-and-tesla-near-a-merger.json").read_text(encoding="utf-8")))
         self.assertEqual(json.loads(calls[1].data.decode()), {"text": text})
+        self.assertIn(x_post.NO_MEDIA_NOTICE, out)
+        self.assertNotIn(x_post.MEDIA_URL, " ".join(http_urls(events)))
         assert_hidden(self, out + err, [ACCESS, ROTATED])
 
     def test_missing_gh_token_does_not_refresh(self):
@@ -498,9 +531,13 @@ class OAuth2Tests(unittest.TestCase):
         self.assertNotIn(x_post.TOKEN_URL, out)
         self.assertNotIn("::warning::Missing", out)
         self.assertIn("POST https://api.x.com/2/tweets", out)
-        payload = json.loads(out.strip().splitlines()[-1])
-        self.assertEqual(set(payload), {"text"})
-        self.assertLessEqual(x_post.x_length(payload["text"]), 280)
+        self.assertIn(x_post.MEDIA_URL, out)
+        payloads = [json.loads(line) for line in out.splitlines() if line.startswith("{")]
+        self.assertGreaterEqual(len(payloads), 1)
+        self.assertLessEqual(x_post.x_length(payloads[0]["text"]), 280)
+        self.assertNotIn("https://trendingtesla.com/", payloads[0]["text"])
+        self.assertIn("media", payloads[0])
+        self.assertEqual(payloads[-1]["text"][:12], "Full story: ")
         assert_hidden(self, out + err, [ACCESS, ROTATED])
 
     def test_dry_run_from_workflow_inputs(self):
@@ -1066,6 +1103,83 @@ class DiffTests(unittest.TestCase):
         self.assertNotIn("content/articles/2026-01-01-one.json", added)
 
 
+class MediaTests(unittest.TestCase):
+    def test_media_write_uploads_the_photo_and_replies_with_the_link(self):
+        raw = article("Tesla opens a new site", "The site is in Texas. A second sentence stays out.", "quoted-title")
+        with tempfile.TemporaryDirectory() as folder:
+            photo = Path(folder) / "hero.jpg"
+            photo.write_bytes(b"\xff\xd8\xff\xd9")
+            with mock.patch("x_post.hero_file", return_value=photo):
+                code, out, err, calls, gh_calls, events = run_deliver(
+                    [raw],
+                    sample_env(),
+                    [(200, token_json(scope=MEDIA_SCOPE)), media_created("777"), created("11"), created("12")],
+                )
+        self.assertEqual(code, 0, out + err)
+        self.assertEqual(http_urls(events), [x_post.TOKEN_URL, x_post.MEDIA_URL, x_post.TWEETS_URL, x_post.TWEETS_URL])
+        assert_gh_saves_rotated(self, gh_calls)
+        upload = calls[1]
+        self.assertEqual(upload.get_method(), "POST")
+        self.assertEqual(upload.get_header("Authorization"), f"Bearer {ACCESS}")
+        self.assertIn("multipart/form-data", upload.get_header("Content-type"))
+        self.assertIn(b"tweet_image", upload.data)
+        self.assertIn(b"image/jpeg", upload.data)
+        self.assertIn(b"\xff\xd8\xff\xd9", upload.data)
+        self.assertNotIn(ACCESS.encode(), upload.data)
+        main = json.loads(calls[2].data.decode())
+        self.assertEqual(main["media"]["media_ids"], ["777"])
+        self.assertEqual(main["text"].split("\n", 1)[0], "Tesla opens a new site")
+        self.assertNotIn("http", main["text"])
+        self.assertIn("The site is in Texas.", main["text"])
+        self.assertNotIn("second sentence", main["text"].lower())
+        reply = json.loads(calls[3].data.decode())
+        self.assertEqual(reply["text"], "Full story: https://trendingtesla.com/quoted-title/")
+        self.assertEqual(reply["reply"]["in_reply_to_tweet_id"], "11")
+        self.assertIn("::notice::https://x.com/TrendingTeslaCo/status/11", out)
+        self.assertIn("::notice::https://x.com/TrendingTeslaCo/status/12", out)
+        assert_hidden(self, out + err, [ACCESS, ROTATED])
+
+    def test_refused_upload_falls_back_to_the_linked_post(self):
+        raw = article("Tesla opens a new site", "The site is in Texas.", "quoted-title")
+        with tempfile.TemporaryDirectory() as folder:
+            photo = Path(folder) / "hero.jpg"
+            photo.write_bytes(b"\xff\xd8\xff\xd9")
+            with mock.patch("x_post.hero_file", return_value=photo):
+                code, out, err, calls, gh_calls, events = run_deliver(
+                    [raw],
+                    sample_env(),
+                    [
+                        (200, token_json(scope=MEDIA_SCOPE)),
+                        (403, '{"title":"Forbidden","detail":"Your client app is not configured with the appropriate oauth1 app permissions for this endpoint. media.write"}'),
+                        created("44"),
+                    ],
+                )
+        self.assertEqual(code, 0, out + err)
+        self.assertEqual(http_urls(events), [x_post.TOKEN_URL, x_post.MEDIA_URL, x_post.TWEETS_URL])
+        self.assertIn(x_post.UPLOAD_DENIED_NOTICE, out)
+        body = json.loads(calls[2].data.decode())
+        self.assertEqual(set(body), {"text"})
+        self.assertIn("https://trendingtesla.com/quoted-title/", body["text"])
+        self.assertEqual(len(gh_calls), 1)
+        assert_hidden(self, out + err, [ACCESS, ROTATED])
+
+    def test_missing_scope_field_tries_the_upload(self):
+        raw = article("Tesla opens a new site", "The site is in Texas.", "quoted-title")
+        with tempfile.TemporaryDirectory() as folder:
+            photo = Path(folder) / "hero.jpg"
+            photo.write_bytes(b"\xff\xd8\xff\xd9")
+            with mock.patch("x_post.hero_file", return_value=photo):
+                code, out, err, calls, _gh, events = run_deliver(
+                    [raw],
+                    sample_env(),
+                    [(200, token_json(include_scope=False)), media_created("9"), created("8"), created("9")],
+                )
+        self.assertEqual(code, 0, out + err)
+        self.assertEqual(http_urls(events)[1], x_post.MEDIA_URL)
+        self.assertEqual(json.loads(calls[2].data.decode())["media"]["media_ids"], ["9"])
+        self.assertNotIn(x_post.NO_MEDIA_NOTICE, out)
+
+
 class WorkflowTests(unittest.TestCase):
     def test_workflow_posts_on_main_and_ignores_the_video_pause(self):
         text = (ROOT / ".github" / "workflows" / "x-post.yml").read_text(encoding="utf-8")
@@ -1086,6 +1200,8 @@ class WorkflowTests(unittest.TestCase):
         self.assertIn("X_POST_WAIT=240", text)
         self.assertIn('if [ "$GITHUB_EVENT_NAME" = "push" ]', text)
         self.assertIn("https://api.x.com/2/tweets", text)
+        self.assertIn("https://api.x.com/2/media/upload", text)
+        self.assertIn("media.write", text)
         self.assertIn("https://api.x.com/2/users/me", text)
         self.assertIn("https://api.x.com/2/oauth2/token", text)
         self.assertLess(text.index("\nconcurrency:\n"), text.index("\njobs:\n"))
@@ -1110,6 +1226,8 @@ class WorkflowTests(unittest.TestCase):
         self.assertNotIn("import hmac", script)
         self.assertIn("https://api.x.com/2/oauth2/token", script)
         self.assertIn("https://api.x.com/2/tweets", script)
+        self.assertIn("https://api.x.com/2/media/upload", script)
+        self.assertIn("media.write", script)
         self.assertIn("https://api.x.com/2/users/me", script)
         self.assertIn("Bearer", script)
         self.assertIn("grant_type", script)

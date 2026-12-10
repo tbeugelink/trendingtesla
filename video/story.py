@@ -470,6 +470,9 @@ def footage_plan(beats):
         for im in (b.get("_imgs") or [b.get("_img")]):
             if im:
                 names.append(Path(str(im)).name)
+        if b.get("stock") is False:
+            lines.append(f"beat {i + 1}: pinned still ({', '.join(names[:4])}) — {(b.get('text') or '').strip()}")
+            continue
         stock = [n for n in names if CL.stock_topic_for_photo(n)]
         own = [n for n in names if n not in stock]
         parts = []

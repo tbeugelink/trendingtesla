@@ -112,9 +112,10 @@
         "text": "372 Megapacks are going up in one Dutch port.",
         "overlay": "372 Megapacks in one Dutch port",
         "img": [
-          "lib/megapack-row-sunset.jpg",
-          "lib/megapack-aerial.jpg"
-        ]
+          "topics/energy.jpg",
+          "lib/megapack-row-sunset.jpg"
+        ],
+        "stock": false
       },
       {
         "part": "tension",
@@ -123,61 +124,68 @@
         "img": [
           "topics/megapack-3.jpg",
           "topics/energy.jpg"
-        ]
+        ],
+        "stock": false
       },
       {
         "part": "tension",
         "text": "The site is called Mufasa, in the port of Vlissingen.",
         "overlay": "Mufasa, in the port of Vlissingen",
         "img": [
-          "lib/megapack-aerial.jpg",
-          "topics/energy-2.jpg"
-        ]
+          "lib/megapack-row-sunset.jpg",
+          "topics/energy.jpg"
+        ],
+        "stock": false
       },
       {
         "part": "tension",
         "text": "Tesla rates it at 350 megawatts.",
         "overlay": "Rated at 350 MW",
         "img": [
-          "topics/megapack-1.jpg",
-          "topics/megapack-2.jpg"
-        ]
+          "topics/energy.jpg",
+          "topics/megapack-3.jpg"
+        ],
+        "stock": false
       },
       {
         "part": "tension",
-        "text": "That is 1.4 gigawatt-hours, about four hours at full output.",
+        "text": "That is one point four gigawatt hours, about four hours at full output.",
         "overlay": "1.4 GWh, about 4 hours full",
         "img": [
-          "topics/energy.jpg",
-          "topics/megapack-3.jpg"
-        ]
+          "topics/megapack-3.jpg",
+          "lib/megapack-row-sunset.jpg"
+        ],
+        "stock": false
       },
       {
         "part": "tension",
         "text": "Tesla is the main contractor for Dutch storage firm Return.",
         "overlay": "Tesla builds it for Return",
         "img": [
-          "topics/megapack-1.jpg",
-          "topics/energy.jpg"
-        ]
+          "topics/energy.jpg",
+          "lib/megapack-row-sunset.jpg"
+        ],
+        "stock": false
       },
       {
         "part": "payoff",
         "text": "It reuses the grid connection of a former coal plant.",
         "overlay": "Reuses a coal plant grid connection",
         "img": [
-          "lib/megapack-aerial.jpg",
-          "lib/megapack-row-sunset.jpg"
-        ]
+          "lib/megapack-row-sunset.jpg",
+          "topics/megapack-3.jpg"
+        ],
+        "stock": false
       },
       {
         "part": "payoff",
         "text": "The investment is above 350 million euros.",
         "overlay": "Investment above €350 million",
         "img": [
-          "topics/energy-2.jpg",
-          "topics/megapack-2.jpg"
-        ]
+          "topics/energy.jpg",
+          "topics/megapack-3.jpg"
+        ],
+        "stock": false
       },
       {
         "part": "payoff",
@@ -185,11 +193,12 @@
         "overlay": "Expected online in 2027",
         "img": [
           "lib/megapack-row-sunset.jpg",
-          "topics/megapack-3.jpg"
-        ]
+          "topics/energy.jpg"
+        ],
+        "stock": false
       }
     ],
-    "en": "372 Megapacks are going up in one Dutch port. It is described as the biggest grid battery in the Netherlands. The site is called Mufasa, in the port of Vlissingen. Tesla rates it at 350 megawatts. That is 1.4 gigawatt-hours, about four hours at full output. Tesla is the main contractor for Dutch storage firm Return. It reuses the grid connection of a former coal plant. The investment is above 350 million euros. It is expected online in 2027.",
+    "en": "372 Megapacks are going up in one Dutch port. It is described as the biggest grid battery in the Netherlands. The site is called Mufasa, in the port of Vlissingen. Tesla rates it at 350 megawatts. That is one point four gigawatt hours, about four hours at full output. Tesla is the main contractor for Dutch storage firm Return. It reuses the grid connection of a former coal plant. The investment is above 350 million euros. It is expected online in 2027.",
     "nl": "372 Megapacks komen in één Nederlandse haven. Het geldt als de grootste netbatterij van Nederland. De locatie heet Mufasa, in de haven van Vlissingen. Tesla zet hem op 350 megawatt. Dat is 1,4 gigawattuur, ongeveer vier uur op vol vermogen. Tesla is hoofdaannemer voor het Nederlandse opslagbedrijf Return. Het project hergebruikt de netaansluiting van een voormalige kolencentrale. De investering ligt boven 350 miljoen euro. Ingebruikname wordt in 2027 verwacht."
   }
 }

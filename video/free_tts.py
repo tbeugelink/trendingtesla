@@ -28,6 +28,9 @@ SPEED = float(os.environ.get("FREE_TTS_SPEED", "1.1"))
 _K, _W = [], []
 
 # Spoken respellings only. Captions and overlays keep the spelling in the script.
+# Vlissingen: local Kokoro plus Whisper (the same ffmpeg path as a Short) heard
+# "Flissingen" exactly. "Flissing-uh", "Flissinghen" and "Flih-sing-un" came out
+# further from Flissingen, so the plain respelling stays.
 PRONOUNCE = {
     "vlissingen": "Flissingen",
     "borssele": "Borsayla",

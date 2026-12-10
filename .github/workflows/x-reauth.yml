@@ -1,0 +1,124 @@
+name: Re-authorize X
+
+# Push ops/x-reauth/start to build the OAuth 2.0 PKCE authorize URL.
+# The start file is:
+#   nonce: <any stable token>
+#   redirect_uri: http://127.0.0.1/callback
+# redirect_uri is optional. The default is that loopback URL because the
+# registered callback is not in the repo, in tools/x_post.py, or in PR 199,
+# and trendingtesla.com drops query strings.
+# The job prints the authorize URL and commits ops/x-reauth/authorize-url.txt.
+#
+# Push ops/x-reauth/code to exchange it. The file is a callback URL, or:
+#   code: <code>
+#   state: <state>
+# code= and state= lines are also accepted. The job re-derives the verifier,
+# checks @TrendingTeslaCo, writes X_REFRESH_TOKEN, and deletes the code file.
+# Tokens are not printed.
+#
+# Shares the refresh-token lock with the article poster.
+on:
+  push:
+    branches: [main]
+    paths:
+      - ops/x-reauth/start
+      - ops/x-reauth/code
+
+permissions:
+  contents: write
+
+concurrency:
+  group: x-post-oauth2
+  cancel-in-progress: false
+
+jobs:
+  authorize:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: See whether the start file changed
+        id: gate
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          set -euo pipefail
+          if ! git cat-file -e "$BEFORE^{commit}" 2>/dev/null; then
+            echo "run=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          status="$(git diff --name-status "$BEFORE" "$GITHUB_SHA" -- ops/x-reauth/start || true)"
+          if printf '%s\n' "$status" | grep -Eq '^[AM][[:space:]]+ops/x-reauth/start$'; then
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "run=false" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Build the authorize URL
+        if: steps.gate.outputs.run == 'true'
+        env:
+          X_CLIENT_ID: ${{ secrets.X_CLIENT_ID }}
+          X_CLIENT_SECRET: ${{ secrets.X_CLIENT_SECRET }}
+        run: python3 tools/x_reauth.py authorize
+      - name: Commit the authorize URL
+        if: steps.gate.outputs.run == 'true'
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ops/x-reauth/authorize-url.txt
+          if git diff --cached --quiet; then
+            echo "Authorize URL is unchanged."
+            exit 0
+          fi
+          git commit -m "Record the X authorize URL"
+          git pull --rebase origin main
+          git push origin HEAD:main
+
+  exchange:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: See whether a code file was added
+        id: gate
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          set -euo pipefail
+          if ! git cat-file -e "$BEFORE^{commit}" 2>/dev/null; then
+            echo "run=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          status="$(git diff --name-status "$BEFORE" "$GITHUB_SHA" -- ops/x-reauth/code || true)"
+          if printf '%s\n' "$status" | grep -Eq '^[AM][[:space:]]+ops/x-reauth/code$'; then
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "run=false" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Exchange the code
+        if: steps.gate.outputs.run == 'true'
+        env:
+          X_CLIENT_ID: ${{ secrets.X_CLIENT_ID }}
+          X_CLIENT_SECRET: ${{ secrets.X_CLIENT_SECRET }}
+          GH_SECRETS_TOKEN: ${{ secrets.GH_SECRETS_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: python3 tools/x_reauth.py exchange
+      - name: Delete the code file
+        if: steps.gate.outputs.run == 'true'
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ ! -f ops/x-reauth/code ]; then
+            exit 0
+          fi
+          git rm ops/x-reauth/code
+          git commit -m "Remove the spent X authorization code"
+          git pull --rebase origin main
+          git push origin HEAD:main

@@ -419,9 +419,9 @@ def check():
     else:
         print(f"scopes: {scope}")
     if x_post.has_media_write(scope):
-        print("::notice::The token includes media.write.")
+        print("::notice::The token includes media access.")
     else:
-        print("::notice::The token does not list media.write.")
+        print("::notice::The token does not list media access.")
     expected = x_post.expected_username()
     if not x_post.same_username(username, expected):
         print(f"::error::Authenticated as @{username}, expected @{expected}.")

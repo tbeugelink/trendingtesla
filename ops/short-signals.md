@@ -1,4 +1,4 @@
-# Short signals (updated 2026-12-11 20:49 UTC)
+# Short signals (updated 2026-12-12 19:36 UTC)
 
 Goals (8 Nov 2026): stayed > 70% (viewed vs swiped), watched >= 90% with loops (over 100%),
 likes and shares up. 'stayed' = engaged views / views. Length in seconds is estimated from the stats.
@@ -7,9 +7,9 @@ Average of Shorts with 300+ views: stayed 53%, watched 75%, length 44 s.
 
 | published | views | stayed | watched | likes/1000 | length | hook type | hook (first line) |
 |---|---|---|---|---|---|---|---|
-| 2026-12-10 [fVoW5GuI69k](https://youtu.be/fVoW5GuI69k) | 314 | - | - | 6.4 | - | - |  |
-| 2026-12-10 [8ohxkqZWKRA](https://youtu.be/8ohxkqZWKRA) | 1250 | - | - | 12.8 | - | - |  |
-| 2026-12-10 [BL5Ob6mRPVQ](https://youtu.be/BL5Ob6mRPVQ) | 191 | - | - | 10.5 | - | number | 372 Megapacks are going up in one Dutch port. |
+| 2026-12-10 [fVoW5GuI69k](https://youtu.be/fVoW5GuI69k) | 359 | - | - | 11.1 | - | - |  |
+| 2026-12-10 [8ohxkqZWKRA](https://youtu.be/8ohxkqZWKRA) | 1262 | - | - | 12.7 | - | - |  |
+| 2026-12-10 [BL5Ob6mRPVQ](https://youtu.be/BL5Ob6mRPVQ) | 221 | - | - | 18.1 | - | number | 372 Megapacks are going up in one Dutch port. |
 | 2026-11-26 [qJEXQ25NvVU](https://youtu.be/qJEXQ25NvVU) | 325 | 15% | 42.8% | 0.0 | 26 s | - |  |
 | 2026-11-23 [gmasTYrO4gM](https://youtu.be/gmasTYrO4gM) | 578 | 56% | 74.8% | 8.7 | 47 s | - |  |
 | 2026-11-23 [Z26d8TpsgwM](https://youtu.be/Z26d8TpsgwM) | 1694 | 55% | 67.9% | 10.0 | 25 s | - |  |

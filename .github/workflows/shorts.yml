@@ -261,7 +261,12 @@ jobs:
             for l in ${{ steps.find.outputs.langs }}; do
               if [ "${{ steps.find.outputs.full }}" = "1" ]; then script=video/full.py; fmt=""; else script=video/short.py; fmt="--portrait"; fi
               if [ "$l" = "en" ] && [ "${{ steps.find.outputs.full }}" != "1" ] && echo " ${{ steps.find.outputs.story }} " | grep -q " $s "; then
-                script=video/story.py; fmt=""; touch "video/out/$s-en-short.story" 2>/dev/null || { mkdir -p video/out; touch "video/out/$s-en-short.story"; }
+                # An approved render is copied by short.py. story.py must not replace that file.
+                if SLUG="$s" python3 -c "import os,sys; sys.path.insert(0,'tools'); import once_video; raise SystemExit(0 if once_video.approved_render(os.environ['SLUG']) else 1)"; then
+                  echo "::notice::$s has an approved render. short.py copies that file."
+                else
+                  script=video/story.py; fmt=""; touch "video/out/$s-en-short.story" 2>/dev/null || { mkdir -p video/out; touch "video/out/$s-en-short.story"; }
+                fi
               fi
               python3 -u $script "$s" "$l" $fmt 2> err.txt || { fail=1; echo "::error::$script $s $l failed: $(tail -c 600 err.txt | tr '\n' ' ')"; }
             done

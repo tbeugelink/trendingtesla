@@ -902,6 +902,13 @@ APPROVED_RENDERS = {
         "credit": "Footage and map: official @robotaxi posts (Miami teaser of 2 Dec 2026, Miami service-area map of 7 Dec 2026, Austin fleet and Giga Texas films).",
         "tags": ["Tesla", "TrendingTesla", "Cybercab", "Robotaxi", "Miami"],
     },
+    "eu-approves-tesla-assisted-driving-for-all-members": {
+        "file": "eu-assisted-driving/render-out/eu-approves-tesla-assisted-driving-for-all-members-short.mp4",
+        "title": "The EU Approved Tesla Assisted Driving",
+        "seconds": 29.5,
+        "credit": "Photos: TrendingTesla library images of a Model Y by the European Commission in Brussels, of an Amsterdam canal street, and of the driving screen. Not photographs of the 15 December vote.",
+        "tags": ["Tesla", "TrendingTesla", "FSD", "Assisted Driving", "Europe"],
+    },
 }
 
 
@@ -944,6 +951,9 @@ def use_approved_render(slug, lang):
     (OUT / f"{slug}-{lang}-short-report.txt").write_text(
         f"Approved render copied unchanged ({duration:.2f}s, 1080x1920). No re-render and no stock.\n"
         f"title: {spec['title']}\n", encoding="utf-8")
+    # The publish step may already have marked this as a story Short. That marker would
+    # upload a re-render and skip Buffer. This file is the approved copy.
+    (OUT / f"{slug}-{lang}-short.story").unlink(missing_ok=True)
     print(f"::notice::Using the approved render for {slug}. Nothing was re-rendered.")
     print(dest, f"{duration:.1f}s", "approved")
     return True

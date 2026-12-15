@@ -63,5 +63,60 @@ class ApprovedCybercabRenderTests(unittest.TestCase):
         self.assertNotIn("SpaceX", text)
 
 
+class ApprovedEuAssistedDrivingRenderTests(unittest.TestCase):
+    SLUG = "eu-approves-tesla-assisted-driving-for-all-members"
+    SHA = "0e98bf20210f3e537f794a217c9f4340fb56aa75b7671549b61bcdc88c068003"
+
+    def tearDown(self):
+        out = ROOT / "video/out"
+        for name in (
+            f"{self.SLUG}-en-short.mp4",
+            f"{self.SLUG}-en-short.txt",
+            f"{self.SLUG}-en-short-report.txt",
+            f"{self.SLUG}-en-short.story",
+        ):
+            (out / name).unlink(missing_ok=True)
+
+    def test_the_approved_eu_file_is_copied_unchanged(self):
+        src = ROOT / "video/eu-assisted-driving/render-out/eu-approves-tesla-assisted-driving-for-all-members-short.mp4"
+        self.assertTrue(src.is_file())
+        self.assertEqual(hashlib.sha256(src.read_bytes()).hexdigest(), self.SHA)
+        self.assertFalse(short.use_approved_render(self.SLUG, "nl"))
+        self.assertTrue(short.use_approved_render(self.SLUG, "en"))
+        dest = ROOT / "video/out" / f"{self.SLUG}-en-short.mp4"
+        self.assertEqual(hashlib.sha256(dest.read_bytes()).hexdigest(), self.SHA)
+        text = dest.with_suffix(".txt").read_text(encoding="utf-8")
+        self.assertIn("TITLE:\nThe EU Approved Tesla Assisted Driving #Shorts\n", text)
+        self.assertIn("European Commission in Brussels", text)
+        self.assertIn("Not photographs of the 15 December vote", text)
+        self.assertIn("Kokoro", text)
+        self.assertNotIn("SpaceX", text)
+        self.assertNotIn("robotaxi", text.lower())
+        self.assertFalse((ROOT / "video/out" / f"{self.SLUG}-en-short.story").exists())
+        report = (ROOT / "video/out" / f"{self.SLUG}-en-short-report.txt").read_text(encoding="utf-8")
+        self.assertIn("No re-render", report)
+
+    def test_story_py_copies_the_approved_file(self):
+        sys.path.insert(0, str(ROOT / "video"))
+        import story
+        out = ROOT / "video/out"
+        out.mkdir(exist_ok=True)
+        marker = out / f"{self.SLUG}-en-short.story"
+        marker.write_text("story\n", encoding="utf-8")
+        old = sys.argv
+        sys.argv = ["story.py", self.SLUG, "en"]
+        try:
+            story.main()
+        finally:
+            sys.argv = old
+        dest = out / f"{self.SLUG}-en-short.mp4"
+        self.assertEqual(hashlib.sha256(dest.read_bytes()).hexdigest(), self.SHA)
+        self.assertFalse(marker.exists())
+        text = dest.with_suffix(".txt").read_text(encoding="utf-8")
+        self.assertIn("TITLE:\nThe EU Approved Tesla Assisted Driving #Shorts\n", text)
+        self.assertNotIn("SpaceX", text)
+        self.assertNotIn("robotaxi", text.lower())
+
+
 if __name__ == "__main__":
     unittest.main()

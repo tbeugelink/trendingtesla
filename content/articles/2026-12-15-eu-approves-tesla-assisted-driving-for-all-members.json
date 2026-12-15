@@ -157,10 +157,10 @@
         "t": "5-8s",
         "text": "The Dutch RDW approved it in April 2026.",
         "overlay": "RDW approved it in April 2026",
-        "visual": "An Amsterdam canal from the driver's seat, then the Model Y by the EU flags.",
+        "visual": "A white Model Y by the EU flags, then a European roundabout from the driver's seat.",
         "img": [
-          "topics/fsd-4.jpg",
-          "lib/eu-brussels-tesla.jpg"
+          "lib/eu-brussels-tesla.jpg",
+          "topics/fsd-roundabout-eu.jpg"
         ],
         "stock": false
       },
@@ -191,11 +191,12 @@
       {
         "part": "tension",
         "t": "14-17s",
-        "text": "The driver need not hold the wheel.",
-        "overlay": "The driver need not hold the wheel",
-        "visual": "Hands off the wheel in a Tesla, the driving visualisation on the centre screen.",
+        "text": "The driver need not hold the wheel at all.",
+        "overlay": "Need not hold the wheel at all",
+        "visual": "The driving screen in a European old town, the system steering while the driver stays in the seat.",
         "img": [
-          "lib/fsd-screen-city.jpg"
+          "lib/eu-oldtown-fsd.jpg",
+          "topics/fsd-roundabout-eu.jpg"
         ],
         "stock": false
       },
@@ -240,15 +241,15 @@
         "t": "25-28s",
         "text": "The Commission still has to publish the approval.",
         "overlay": "The Commission must publish it",
-        "visual": "The Model Y in front of the Commission, then the Amsterdam canal the Dutch authority already knows.",
+        "visual": "A European roundabout from the driver's seat, then the white Model Y in front of the Commission.",
         "img": [
-          "lib/eu-brussels-tesla.jpg",
-          "topics/fsd-4.jpg"
+          "topics/fsd-roundabout-eu.jpg",
+          "lib/eu-brussels-tesla.jpg"
         ],
         "stock": false
       }
     ],
-    "en": "The EU approved Tesla Assisted Driving. It was allowed in only twelve countries. The Dutch RDW approved it in April 2026. Tesla limited speed and tightened driver monitoring. The car steers, accelerates and brakes. The driver need not hold the wheel. Constant supervision stays with the driver. France welcomed the vote after earlier objections. Tesla says the software is ready to go. The Commission still has to publish the approval.",
-    "nl": "De EU heeft Tesla Assisted Driving goedgekeurd. Het mocht tot nu toe in maar twaalf landen. De Nederlandse RDW keurde het in april 2026 als eerste goed. Tesla beperkte de snelheid en verscherpte het toezicht op de bestuurder. De auto stuurt, geeft gas en remt. De bestuurder hoeft het stuur niet vast te houden. Het toezicht blijft bij de bestuurder. Frankrijk verwelkomde de stemming na eerdere bezwaren. Tesla zegt dat de software klaarstaat. De Commissie moet de goedkeuring nog publiceren."
+    "en": "The EU approved Tesla Assisted Driving. It was allowed in only twelve countries. The Dutch RDW approved it in April 2026. Tesla limited speed and tightened driver monitoring. The car steers, accelerates and brakes. The driver need not hold the wheel at all. Constant supervision stays with the driver. France welcomed the vote after earlier objections. Tesla says the software is ready to go. The Commission still has to publish the approval.",
+    "nl": "De EU heeft Tesla Assisted Driving goedgekeurd. Het mocht tot nu toe in maar twaalf landen. De Nederlandse RDW keurde het in april 2026 als eerste goed. Tesla beperkte de snelheid en verscherpte het toezicht op de bestuurder. De auto stuurt, geeft gas en remt. De bestuurder hoeft het stuur helemaal niet vast te houden. Het toezicht blijft bij de bestuurder. Frankrijk verwelkomde de stemming na eerdere bezwaren. Tesla zegt dat de software klaarstaat. De Commissie moet de goedkeuring nog publiceren."
   }
 }

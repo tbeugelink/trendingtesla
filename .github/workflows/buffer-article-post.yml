@@ -63,6 +63,6 @@ jobs:
           # A push waits until Cloudflare has the new page and the OG image.
           # A manual run posts a page that is already live.
           if [ "$GITHUB_EVENT_NAME" = "push" ]; then
-            export BUFFER_POST_WAIT=240
+            export BUFFER_POST_WAIT=420
           fi
           python3 tools/buffer_article_post.py

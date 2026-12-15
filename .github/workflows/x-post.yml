@@ -73,4 +73,4 @@ jobs:
           if [ "$GITHUB_EVENT_NAME" = "push" ]; then
             export X_POST_WAIT=240
           fi
-          run: pip install pillow && python tools/x_post.py
+          pip install pillow && python tools/x_post.py

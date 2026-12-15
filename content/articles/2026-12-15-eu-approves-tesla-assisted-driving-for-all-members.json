@@ -1,0 +1,254 @@
+{
+  "slug": "eu-approves-tesla-assisted-driving-for-all-members",
+  "date": "2026-12-15",
+  "time": "20:04",
+  "category": "fsd",
+  "layer": "tesla",
+  "topic": "fsd",
+  "card": {
+    "en": "EU approves Tesla Assisted Driving for all members",
+    "nl": "Alle EU-lidstaten keuren Tesla Assisted Driving goed"
+  },
+  "image": "lib/eu-brussels-tesla.jpg",
+  "image_lock": true,
+  "images": [
+    "lib/eu-brussels-tesla.jpg",
+    "topics/fsd-4.jpg",
+    "topics/fsd-roundabout-eu.jpg",
+    "lib/eu-oldtown-fsd.jpg",
+    "lib/fsd-screen-city.jpg"
+  ],
+  "credits": [
+    {
+      "credit": "TrendingTesla library images of a Model Y by the European Commission in Brussels, of an Amsterdam canal street, and of the driving screen. Not photographs of the 15 December vote",
+      "page": "https://trendingtesla.com/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "TechCrunch — Tesla gets green light to sell its assisted driving software across the EU",
+      "url": "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/"
+    },
+    {
+      "title": "BBC News — EU member states approve Tesla's assisted driving system",
+      "url": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo"
+    },
+    {
+      "title": "CNBC — Tesla's assisted driving in the EU",
+      "url": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html"
+    },
+    {
+      "title": "Reuters via Investing.com — EU countries approve Tesla assisted driving across Europe",
+      "url": "https://www.investing.com/news/stock-market-news/eu-countries-approve-teslaassisted-driving-across-europe-5086909"
+    }
+  ],
+  "label": {
+    "style": "a",
+    "en": {
+      "sub": "WHOLE EU",
+      "text": "APPROVED"
+    },
+    "nl": {
+      "sub": "HELE EU",
+      "text": "GOEDGEKEURD"
+    }
+  },
+  "gen_image": {
+    "prompt": "Editorial illustration of the same white Model Y as the references, left-hand drive, driving on the right side of a wet European street, a row of EU flags and a curved glass office building behind it, the car large and sharp in the horizontal centre, calm wet asphalt in the lower-left third, late daylight, no people, no faces, no readable signs, no logos other than the car's own mark, no text, no licence plate. An illustration of the car and the flags, not a photograph of a vote, a meeting or any person.",
+    "subject": "white Model Y, left-hand drive, on a wet European street with EU flags, as in the Brussels reference",
+    "refs": [
+      {
+        "src": "lib/eu-brussels-tesla.jpg"
+      },
+      {
+        "src": "lib/modely-front.jpg"
+      }
+    ],
+    "profile": "editorial",
+    "category": "A",
+    "describe": "Illustration of a white Model Y by EU flags. Not a photograph of the 15 December 2026 vote.",
+    "extra": [
+      {
+        "prompt": "Inside the same white Model Y, left-hand drive, the driver's hands off the wheel and resting ready, the centre screen showing a blue driving path and the cars ahead, a European street through the windscreen, no readable text on the screen, no faces, no logos other than the wheel mark",
+        "describe": "The same Model Y cabin, hands off the wheel, driving visualisation on the screen"
+      },
+      {
+        "prompt": "The same white Model Y seen from the front three-quarter on a wet European boulevard, left-hand drive, right side of the road, EU flags further down the street, the car large in the horizontal centre, calm wet road in the lower-left third, no people, no faces, no readable signs, no text, no licence plate",
+        "describe": "The same white Model Y on a wet European boulevard with EU flags further along the street"
+      }
+    ]
+  },
+  "en": {
+    "title": "EU approves Tesla Assisted Driving for all members",
+    "description": "On 15 December 2026 EU member states voted to approve Tesla Assisted Driving for the whole European Union. The European Commission still has to authorise the Netherlands to grant the EU type-approval, a step expected in January 2027.",
+    "body": "<p>EU member states voted on 15 December 2026 to approve Tesla's assisted driving system for the entire European Union. In Europe the system is called Tesla Assisted Driving. It is the same system the company still sells in the United States as Full Self-Driving (Supervised). The vote covers every member state, including the countries that had not allowed the software. A yes from the member states does not, by itself, start the rollout. The European Commission still has to adopt a decision that authorises the Netherlands to grant an EU type-approval.</p>\n<h2>What did the member states approve?</h2>\n<p><strong>Tesla's supervised system, for every country in the Union.</strong> TechCrunch, the BBC, CNBC and Reuters all reported the vote of 15 December 2026. Until that vote the system was allowed in twelve European countries. The BBC named them, and Reuters, in the report carried by Investing.com, described the same reach as a dozen countries:</p>\n<ul>\n<li>the Netherlands</li>\n<li>Belgium</li>\n<li>Croatia</li>\n<li>the Czech Republic</li>\n<li>Denmark</li>\n<li>Estonia</li>\n<li>Finland</li>\n<li>Italy</li>\n<li>Latvia</li>\n<li>Lithuania</li>\n<li>Slovakia</li>\n<li>Slovenia</li>\n</ul>\n<p>Those twelve were the map. The other member states were still outside it. A yes from the member states still leaves the Commission's decision unwritten.</p>\n<h2>So what has to happen before the software rolls out?</h2>\n<p><strong>The European Commission adopts a decision that authorises the Netherlands to grant an EU type-approval.</strong> CNBC reported that this step is expected in January. Reuters, via Investing.com, reported that it is expected by the end of January 2027. Both point at the same next document. They differ only on how late in January it might land. Tesla posted on X: \"Rollout will begin once the European Commission publishes approval – the software is ready to go.\" That line is Tesla's own statement about timing. The publication is a step the Commission has not taken. The decision the Commission would adopt names the Netherlands as the country that grants the type-approval.</p>\n<h2>Why does that type-approval run through the Dutch RDW?</h2>\n<p><strong>The Netherlands was the first country to approve the system, in April 2026, and the RDW is the approval authority.</strong> TechCrunch and the BBC both place that first approval in April 2026. TechCrunch reported that the decision followed technical consultations between Tesla, the RDW and EU member states. The RDW is the Dutch vehicle authority. The Commission's coming decision would authorise the Netherlands to turn the member-state vote into an EU type-approval. <a href=\"/rdw-approves-tesla-fsd-supervised-netherlands-first-in-europe/\">An earlier report covered the Dutch approval</a>, when the permission was still a national one. <a href=\"/latvia-tenth-eu-country-tesla-fsd-supervised-why-december-vote-needs-big-four/\">Another followed Latvia on the earlier national list</a>. That list is now the twelve countries named above. A type-approval for the whole Union is a different document, and the Netherlands would grant it only after the Commission authorises that step.</p>\n<h2>So why is the European name no longer Full Self-Driving?</h2>\n<p><strong>In October 2026 Tesla renamed Full Self-Driving (Supervised) to Tesla Assisted Driving in Europe, after German authorities called the old name misleading.</strong> It is the same system. The name in the United States did not change. TechCrunch, the BBC, CNBC and Reuters all reported the rename and the German objection to the old name. The name the member states voted on is Tesla Assisted Driving. The rename was not the only change Tesla made before the vote.</p>\n<h2>What did Tesla change, and what does the driver still do?</h2>\n<p><strong>Tesla added limits on speed and stricter driver monitoring, and the driver still has to supervise the car.</strong> TechCrunch and Reuters reported those adjustments. The system steers, accelerates and brakes. It requires constant driver supervision. It is sold as a subscription. The driver need not hold the wheel, and the driver must be ready to take over. TechCrunch, the BBC and CNBC all describe that split. The product rules are separate from the argument over how the vote was taken.</p>\n<h2>Who welcomed the decision, and who criticised the process?</h2>\n<p><strong>Elon Musk thanked the member countries, France's transport minister welcomed the vote, and the European Transport Safety Council criticised the process.</strong> Musk wrote on X: \"Thank you to the European Union member countries who voted overwhelmingly to approve Tesla supervised FSD in Europe (called Assisted Driving there)!\" The BBC and Reuters both carried that post. France had objections at first. Its transport minister then welcomed the decision on X, the BBC and Reuters reported. The European Transport Safety Council criticised the approval. The BBC reported that the council called it an experiment road users did not choose. Reuters, via Investing.com, reported that the council said the process lacked transparency. Tesla shares rose roughly 1.5 to 2 percent on the day, CNBC and Reuters reported. The software still waits on the Commission decision that would let the Netherlands grant the EU type-approval.</p>\n<p><em>This article is for information only and is not financial advice.</em></p>"
+  },
+  "nl": {
+    "title": "Alle EU-lidstaten keuren Tesla Assisted Driving goed",
+    "description": "Op 15 december 2026 stemden de EU-lidstaten in met Tesla Assisted Driving voor de hele Europese Unie. De Europese Commissie moet Nederland nog machtigen om de Europese typegoedkeuring af te geven, een stap die in januari 2027 wordt verwacht.",
+    "body": "<p>De lidstaten van de Europese Unie hebben op 15 december 2026 ingestemd met Tesla's rijhulpsysteem, voor de hele unie. In Europa heet dat systeem Tesla Assisted Driving. Het is hetzelfde systeem dat Tesla in de Verenigde Staten nog Full Self-Driving (Supervised) noemt. De stemming geldt voor elke lidstaat, ook voor de landen waar de software tot die dag niet mocht. Een ja van de lidstaten zet de uitrol nog niet in gang. De Europese Commissie moet nog een besluit nemen waarmee Nederland een Europese typegoedkeuring mag afgeven.</p>\n<h2>Wat hebben de lidstaten goedgekeurd?</h2>\n<p><strong>Het begeleide systeem van Tesla, voor elk land in de unie.</strong> TechCrunch, de BBC, CNBC en Reuters schreven alle vier over de stemming van 15 december 2026. Tot die stemming mocht het systeem in twaalf Europese landen. De BBC noemde ze bij naam. Reuters, in het stuk dat Investing.com overnam, sprak over hetzelfde bereik als een dozijn landen:</p>\n<ul>\n<li>Nederland</li>\n<li>België</li>\n<li>Kroatië</li>\n<li>Tsjechië</li>\n<li>Denemarken</li>\n<li>Estland</li>\n<li>Finland</li>\n<li>Italië</li>\n<li>Letland</li>\n<li>Litouwen</li>\n<li>Slowakije</li>\n<li>Slovenië</li>\n</ul>\n<p>Dat dozijn was de kaart. De andere lidstaten stonden er nog buiten. Een ja van de lidstaten laat het besluit van de Commissie nog ongeschreven.</p>\n<h2>Dus wat moet er gebeuren voor de uitrol?</h2>\n<p><strong>De Europese Commissie neemt een besluit waarmee Nederland een Europese typegoedkeuring mag afgeven.</strong> CNBC verwacht die stap in januari. Reuters, via Investing.com, verwacht hem uiterlijk eind januari 2027. Beide bronnen wijzen naar hetzelfde document. Ze verschillen alleen over hoe laat in januari het kan landen. Tesla zette op X: \"Rollout will begin once the European Commission publishes approval – the software is ready to go.\" De uitrol begint pas als de Commissie de goedkeuring publiceert, en Tesla zegt dat de software klaarstaat. Dat is een uitspraak van Tesla over de planning. De publicatie zelf heeft de Commissie nog niet gedaan. Het besluit dat de Commissie zou nemen, wijst Nederland aan als het land dat de typegoedkeuring afgeeft.</p>\n<h2>Waarom loopt die typegoedkeuring via de RDW?</h2>\n<p><strong>Nederland was in april 2026 het eerste land dat het systeem goedkeurde, en de RDW is de keuringsinstantie.</strong> TechCrunch en de BBC leggen die eerste goedkeuring allebei in april 2026. TechCrunch schreef dat het besluit volgde op technisch overleg tussen Tesla, de RDW en de EU-lidstaten. De RDW is de Nederlandse voertuigautoriteit. Het komende besluit van de Commissie zou Nederland de bevoegdheid geven om de stemming van de lidstaten om te zetten in een Europese typegoedkeuring. <a href=\"/nl/rdw-approves-tesla-fsd-supervised-netherlands-first-in-europe/\">Een eerder verslag ging over die Nederlandse goedkeuring</a>, toen de toelating nog nationaal was. <a href=\"/nl/latvia-tenth-eu-country-tesla-fsd-supervised-why-december-vote-needs-big-four/\">Een ander volgde Letland op de eerdere nationale lijst</a>. Die lijst telt nu de twaalf landen hierboven. Een typegoedkeuring voor de hele unie is een ander document, en Nederland mag dat pas afgeven nadat de Commissie die stap toestaat.</p>\n<h2>Dus waarom heet het in Europa geen Full Self-Driving meer?</h2>\n<p><strong>In oktober 2026 hernoemde Tesla Full Self-Driving (Supervised) in Europa tot Tesla Assisted Driving, nadat Duitse autoriteiten de oude naam misleidend noemden.</strong> Het is hetzelfde systeem. De naam in de Verenigde Staten bleef staan. TechCrunch, de BBC, CNBC en Reuters schreven alle vier over de naamsverandering en over het Duitse bezwaar tegen de oude naam. De naam waarover de lidstaten stemden, is Tesla Assisted Driving. De nieuwe naam was niet de enige aanpassing die Tesla voor de stemming deed.</p>\n<h2>Wat paste Tesla aan, en wat doet de bestuurder nog?</h2>\n<p><strong>Tesla stelde grenzen aan de snelheid en verscherpte het toezicht op de bestuurder, en die bestuurder moet de auto blijven bewaken.</strong> TechCrunch en Reuters schreven over die aanpassingen. Het systeem stuurt, geeft gas en remt. Het vraagt voortdurend toezicht van de bestuurder. Het wordt verkocht als abonnement. De bestuurder hoeft het stuur niet vast te houden, maar moet klaar zijn om over te nemen. TechCrunch, de BBC en CNBC beschrijven die splitsing alle drie. De regels van het product staan los van de discussie over hoe de stemming tot stand kwam.</p>\n<h2>Wie verwelkomde het besluit, en wie had kritiek op de procedure?</h2>\n<p><strong>Elon Musk bedankte de lidstaten, de Franse minister van Transport verwelkomde de stemming, en de European Transport Safety Council had kritiek op de procedure.</strong> Musk schreef op X: \"Thank you to the European Union member countries who voted overwhelmingly to approve Tesla supervised FSD in Europe (called Assisted Driving there)!\" De BBC en Reuters namen die post allebei over. Frankrijk had eerst bezwaren. De minister van Transport verwelkomde het besluit daarna op X, meldden de BBC en Reuters. De European Transport Safety Council bekritiseerde de goedkeuring. De BBC schreef dat de raad het een experiment noemde waar weggebruikers niet zelf voor kozen. Reuters, via Investing.com, schreef dat de raad zei dat het proces transparantie miste. Het aandeel Tesla steeg die dag met ongeveer 1,5 tot 2 procent, volgens CNBC en Reuters. De software wacht nog op het besluit van de Commissie waarmee Nederland de Europese typegoedkeuring mag afgeven.</p>\n<p><em>Dit artikel is alleen bedoeld als informatie en is geen financieel advies.</em></p>"
+  },
+  "short": {
+    "hook": "claim",
+    "hook_clip": false,
+    "hook_motion": "The white Model Y continues along the wet street in front of the EU flags. The flags shift slightly. The camera holds steady. No new objects.",
+    "yt_title_en": "The EU Approved Tesla Assisted Driving",
+    "yt_title_nl": "De EU keurde Tesla Assisted Driving goed",
+    "hooks": [
+      {
+        "text": "The EU approved Tesla Assisted Driving.",
+        "type": "claim"
+      },
+      {
+        "text": "Twelve countries were not the whole EU.",
+        "type": "number"
+      },
+      {
+        "text": "The Dutch RDW approved it in April.",
+        "type": "place"
+      }
+    ],
+    "hook_pick": {
+      "index": 0,
+      "why": "The vote is the claim, and the first picture is a Tesla by the EU flags."
+    },
+    "loop": {
+      "last": "The Commission still has to publish the approval.",
+      "how": "The unpublished Commission decision runs on into the vote that approved Assisted Driving when the Short restarts."
+    },
+    "proof": {
+      "source": "TechCrunch and BBC News, 15 December 2026",
+      "why": "Both report that EU member states voted to approve the system for the whole Union."
+    },
+    "learning": {
+      "test": "Open on the EU vote, then pay it off with the Commission step that still has to be published."
+    },
+    "signals": {
+      "hook": "claim",
+      "note": "A vote claim, paid off by the unpublished Commission decision."
+    },
+    "story": [
+      {
+        "part": "hook",
+        "t": "0-2s",
+        "text": "The EU approved Tesla Assisted Driving.",
+        "overlay": "EU approved Tesla Assisted Driving",
+        "visual": "A white Model Y driving on the wet street in front of the European Commission, EU flags along the facade.",
+        "img": [
+          "lib/eu-brussels-tesla.jpg"
+        ],
+        "sfx": "tyres on a wet street",
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "2-5s",
+        "text": "It was allowed in only twelve countries.",
+        "overlay": "Allowed in only 12 countries",
+        "visual": "The driving screen in a European old town, then a European roundabout with the blue path on the screen.",
+        "img": [
+          "lib/eu-oldtown-fsd.jpg",
+          "topics/fsd-roundabout-eu.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "5-8s",
+        "text": "The Dutch RDW approved it in April 2026.",
+        "overlay": "RDW approved it in April 2026",
+        "visual": "An Amsterdam canal from the driver's seat, then the Model Y by the EU flags.",
+        "img": [
+          "topics/fsd-4.jpg",
+          "lib/eu-brussels-tesla.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "8-11s",
+        "text": "Tesla limited speed and tightened driver monitoring.",
+        "overlay": "Speed limits and stricter monitoring",
+        "visual": "The driving screen on a European roundabout, the view the driver still has to watch.",
+        "img": [
+          "topics/fsd-roundabout-eu.jpg",
+          "lib/eu-oldtown-fsd.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "11-14s",
+        "text": "The car steers, accelerates and brakes.",
+        "overlay": "It steers, accelerates and brakes",
+        "visual": "The blue path on the driving screen through a European roundabout and an old-town street.",
+        "img": [
+          "topics/fsd-roundabout-eu.jpg",
+          "lib/eu-oldtown-fsd.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "14-17s",
+        "text": "The driver need not hold the wheel.",
+        "overlay": "The driver need not hold the wheel",
+        "visual": "Hands off the wheel in a Tesla, the driving visualisation on the centre screen.",
+        "img": [
+          "lib/fsd-screen-city.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "17-19s",
+        "text": "Constant supervision stays with the driver.",
+        "overlay": "Supervision stays with the driver",
+        "visual": "A driver in the seat on a European street, watching the road while the screen shows the path.",
+        "img": [
+          "lib/eu-oldtown-fsd.jpg",
+          "topics/fsd-roundabout-eu.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "19-22s",
+        "text": "France welcomed the vote after earlier objections.",
+        "overlay": "France then welcomed the vote",
+        "visual": "The white Model Y by the row of EU flags at the Commission.",
+        "img": [
+          "lib/eu-brussels-tesla.jpg",
+          "topics/fsd-roundabout-eu.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "22-25s",
+        "text": "Tesla says the software is ready to go.",
+        "overlay": "Tesla says the software is ready",
+        "visual": "The driving visualisation on the screen in a European street, the software the company says is ready.",
+        "img": [
+          "lib/eu-oldtown-fsd.jpg",
+          "topics/fsd-roundabout-eu.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "payoff",
+        "t": "25-28s",
+        "text": "The Commission still has to publish the approval.",
+        "overlay": "The Commission must publish it",
+        "visual": "The Model Y in front of the Commission, then the Amsterdam canal the Dutch authority already knows.",
+        "img": [
+          "lib/eu-brussels-tesla.jpg",
+          "topics/fsd-4.jpg"
+        ],
+        "stock": false
+      }
+    ],
+    "en": "The EU approved Tesla Assisted Driving. It was allowed in only twelve countries. The Dutch RDW approved it in April 2026. Tesla limited speed and tightened driver monitoring. The car steers, accelerates and brakes. The driver need not hold the wheel. Constant supervision stays with the driver. France welcomed the vote after earlier objections. Tesla says the software is ready to go. The Commission still has to publish the approval.",
+    "nl": "De EU heeft Tesla Assisted Driving goedgekeurd. Het mocht tot nu toe in maar twaalf landen. De Nederlandse RDW keurde het in april 2026 als eerste goed. Tesla beperkte de snelheid en verscherpte het toezicht op de bestuurder. De auto stuurt, geeft gas en remt. De bestuurder hoeft het stuur niet vast te houden. Het toezicht blijft bij de bestuurder. Frankrijk verwelkomde de stemming na eerdere bezwaren. Tesla zegt dat de software klaarstaat. De Commissie moet de goedkeuring nog publiceren."
+  }
+}

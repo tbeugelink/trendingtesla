@@ -78,7 +78,20 @@ def diff_entries(before, head):
     return entries
 
 
+def approved_render(slug):
+    """True when video/short.py copies a reviewed MP4 for this slug and does not render."""
+    text = (ROOT / "video" / "short.py").read_text(encoding="utf-8")
+    start = text.find("APPROVED_RENDERS = {")
+    end = text.find("\ndef use_approved_render", start)
+    if start < 0 or end < 0:
+        return False
+    return bool(re.search(rf'^    "{re.escape(slug)}": \{{', text[start:end], re.M))
+
+
 def has_story(slug):
+    # An approved file is copied by short.py. The story renderer must not replace it.
+    if approved_render(slug):
+        return False
     for path in (ROOT / "content/articles").glob(f"*-{slug}.json"):
         try:
             article = json.loads(path.read_text(encoding="utf-8"))

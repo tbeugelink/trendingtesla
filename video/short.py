@@ -902,6 +902,13 @@ APPROVED_RENDERS = {
         "credit": "Footage and map: official @robotaxi posts (Miami teaser of 2 Dec 2026, Miami service-area map of 7 Dec 2026, Austin fleet and Giga Texas films).",
         "tags": ["Tesla", "TrendingTesla", "Cybercab", "Robotaxi", "Miami"],
     },
+    "eu-approves-tesla-assisted-driving-for-all-members": {
+        "file": "eu-assisted-driving/render-out/eu-approves-tesla-assisted-driving-for-all-members-short.mp4",
+        "title": "The EU Approved Tesla Assisted Driving",
+        "seconds": 29.5,
+        "credit": "Photos: TrendingTesla library images of a Model Y by the European Commission in Brussels, of an Amsterdam canal street, and of the driving screen. Not photographs of the 15 December vote.",
+        "tags": ["Tesla", "TrendingTesla", "FSD", "Assisted Driving", "Europe"],
+    },
 }
 
 

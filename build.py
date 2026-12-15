@@ -80,6 +80,7 @@ import json
 import os
 import re
 import shutil
+import sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import quote, urlencode
@@ -3296,15 +3297,46 @@ def load_filing():
 FILING = load_filing()
 
 
+def article_skip_reason(article):
+    """Why this article cannot be published, or None when it can.
+
+    An unknown category or a missing required field is skipped by load_articles.
+    A duplicate slug is checked there too, once an earlier file has been accepted.
+    """
+    if not isinstance(article, dict):
+        return "article JSON must be an object"
+    missing = [key for key in ("slug", "date", "category", "en", "nl") if key not in article]
+    if missing:
+        return "missing " + ", ".join(f"'{key}'" for key in missing)
+    if article["category"] not in CATEGORIES:
+        return f"unknown category '{article['category']}'"
+    for lang in ("en", "nl"):
+        block = article[lang]
+        if not isinstance(block, dict):
+            return f"'{lang}' must be an object with title, description and body"
+        lang_missing = [key for key in ("title", "description", "body") if key not in block]
+        if lang_missing:
+            return "missing " + ", ".join(f"'{lang}.{key}'" for key in lang_missing)
+    return None
+
+
 def load_articles():
     arts = []
+    loaded_from = {}
     for f in sorted(CONTENT.glob("*.json")):
         a = json.loads(f.read_text(encoding="utf-8"))
-        for key in ("slug", "date", "category", "en", "nl"):
-            if key not in a:
-                raise SystemExit(f"{f.name}: missing '{key}'")
-        if a["category"] not in CATEGORIES:
-            raise SystemExit(f"{f.name}: unknown category '{a['category']}'")
+        reason = article_skip_reason(a)
+        if reason:
+            print(f"WARNING: {f.name}: {reason}; skipping", file=sys.stderr)
+            continue
+        slug = a["slug"]
+        if slug in loaded_from:
+            print(
+                f"WARNING: {f.name}: duplicate slug '{slug}' "
+                f"(already loaded from {loaded_from[slug]}); skipping",
+                file=sys.stderr,
+            )
+            continue
         if a.get("type") == "live":
             updates = a.get("updates")
             if not isinstance(updates, list) or not updates:
@@ -3334,6 +3366,7 @@ def load_articles():
         for m in a.get("models", []):
             if m not in MODELS:
                 raise SystemExit(f"{f.name}: unknown model '{m}' (use a key from MODELS)")
+        loaded_from[slug] = f.name
         arts.append(a)
     vf = ROOT / "content" / "videos.json"
     VIDEOS.clear()
@@ -3343,9 +3376,6 @@ def load_articles():
     # `updated` is taken only from the article JSON. Attaching a YouTube video, or rebuilding
     # the site, must not change dateModified or the article's sitemap lastmod.
     arts.sort(key=published, reverse=True)
-    slugs = [a["slug"] for a in arts]
-    if len(slugs) != len(set(slugs)):
-        raise SystemExit("duplicate slugs found")
     return arts
 
 

@@ -1,0 +1,91 @@
+{
+  "slug": "holiday-update-adds-cabin-controls-on-screen",
+  "date": "2026-12-15",
+  "time": "22:04",
+  "category": "software",
+  "models": [
+    "model-s",
+    "model-3",
+    "model-x",
+    "model-y",
+    "cybertruck"
+  ],
+  "layer": "tesla",
+  "topic": "cars",
+  "card": {
+    "en": "Holiday Update adds cabin controls on screen",
+    "nl": "Holiday Update zet cabinebediening op het scherm"
+  },
+  "image": "lib/screen-modely.jpg",
+  "image_lock": true,
+  "images": [
+    "lib/screen-modely.jpg",
+    "lib/software-update-screen.jpg",
+    "topics/interior-1.jpg",
+    "topics/interior-2.jpg",
+    "lib/fsd-screen-highway.jpg",
+    "topics/software-update.jpg"
+  ],
+  "credits": [
+    {
+      "credit": "TrendingTesla library photos of a Tesla centre screen, a software update and the front cabin. Not a photograph of the new seat tabs and not a capture of the 2026.44.25 release notes.",
+      "page": "https://trendingtesla.com/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Not a Tesla App — Tesla release notes for software 2026.44.25",
+      "url": "https://www.notateslaapp.com/software-updates/version/2026.44.25/release-notes"
+    },
+    {
+      "title": "Teslascope — 2026.44.25 release notes and install record",
+      "url": "https://teslascope.com/software/2026.44.25"
+    }
+  ],
+  "label": {
+    "style": "n",
+    "en": {
+      "sub": "HOLIDAY UPDATE",
+      "text": "ON SCREEN"
+    },
+    "nl": {
+      "sub": "HOLIDAY UPDATE",
+      "text": "OP HET SCHERM"
+    }
+  },
+  "gen_image": {
+    "prompt": "Editorial illustration inside the same Tesla cabin as the references, left-hand drive, the steering wheel and the centre touchscreen large and sharp in the horizontal centre, the screen glowing with an abstract unreadable shape and no icons, daylight through the windscreen onto an empty road on the right side of the street, calm dark dashboard in the lower-left third, no people, no faces, no hands, no readable text, no logos other than the wheel mark. An illustration of the cabin, not a screenshot of the software and not a photograph of a product launch.",
+    "subject": "a current Tesla driver's cabin, left-hand drive, centre touchscreen and steering wheel, as in the references",
+    "refs": [
+      {
+        "src": "lib/screen-modely.jpg"
+      },
+      {
+        "src": "lib/fsd-screen-highway.jpg"
+      }
+    ],
+    "profile": "editorial",
+    "category": "B",
+    "describe": "Illustration of a Tesla cabin and centre screen. Not a screenshot of the new seat, steering and mirror tabs.",
+    "extra": [
+      {
+        "prompt": "Closer view of the same cabin's centre screen and the left-hand-drive steering wheel, the screen an abstract glow with no icons and no readable marks, no hands, no faces, no readable text, calm dash in the lower left",
+        "describe": "The same cabin, closer on the screen and the steering wheel"
+      },
+      {
+        "prompt": "The same left-hand-drive Tesla cabin from the passenger side, front seats and the centre screen visible, the screen unreadable, empty road through the windscreen on the right side of the street, no people, no faces, no readable text",
+        "describe": "The same cabin from the passenger side, front seats and screen"
+      }
+    ]
+  },
+  "en": {
+    "title": "Tesla's Holiday Update adds cabin controls on screen",
+    "description": "Tesla software 2026.44.25, the 2026 Holiday Update released on 12 December 2026, adds touchscreen tabs for the front seats, the steering column and the side mirrors. The holiday package reaches a wider set of cars than those tabs.",
+    "body": "<p>Tesla software 2026.44.25 puts adjustments for the front seats, the steering column and the side mirrors on the centre touchscreen. Not a Tesla App's copy of the release notes and Teslascope's copy of the same notes both carry the feature under the name Seat, Steering, and Mirror Controls. Both date the software to 12 December 2026, and both call the package the 2026 Holiday Update. The holiday package shows up on a wider set of cars than the cars named for these three tabs.</p>\n<h2>What do the new tabs adjust?</h2>\n<p><strong>The front seats, the steering column and the side mirrors, from new tabs on the touchscreen.</strong> The sentence in both copies of the notes is the same: adjust your front seats, steering column and side mirrors from the touchscreen in the new Seats, Steering, and Mirrors tabs. That is one screen with three named tabs, and the parts it moves are the ones that set where the driver sits, how far the wheel is, and where the side mirrors point. Not a Tesla App marks that feature available worldwide. Teslascope has recorded the same sentence in more than one country. The notes name the tabs. They do not, in either copy, describe a change to the motors or the switches in the cabin. Which cars receive the tabs is a shorter list than the holiday package itself.</p>\n<h2>Which cars do both sources show?</h2>\n<p><strong>The current Model 3 and Model Y, and the refreshed Model S and Model X.</strong> Not a Tesla App's model line for the feature reads New S, New 3, New X, New Y and Cybertruck. Teslascope has recorded that same sentence on 2026.44.25 for the Model 3 and Model Y with AI4, and for the refreshed Model S and Model X with AI3 and with AI4, in multiple countries. The overlap is those current cars. Teslascope's record of the sentence does not include a Cybertruck, and it does not include a legacy Model S or Model X. An owner of a refreshed Model S can find the sentence on both sites. An owner of a Cybertruck can find the truck's name on only one of them.</p>\n<h2>So is the Cybertruck on the list?</h2>\n<p><strong>Not a Tesla App's copy of the notes names it, and Teslascope's published record of that sentence does not.</strong> The release-notes page lists CT on the model line for Seat, Steering, and Mirror Controls, next to the new Model S, Model 3, Model X and Model Y. Teslascope's list of vehicles that have reported the sentence stops at the Model 3, Model Y and the refreshed Model S and Model X. Absence from one install record is not a statement that the truck is excluded. It is a statement that this second copy of the notes, as published, has not yet shown the sentence on a Cybertruck. The holiday banner around the feature is wider than either of those lines.</p>\n<h2>So why do more cars get the update than these tabs?</h2>\n<p><strong>The Holiday Update note and the seat-control note are different lines, with different model lists.</strong> On Not a Tesla App, the Holiday Update line, the one that says to swipe up to see the new features, is marked for Model S, Model 3, Model X, Model Y and Cybertruck. The seat-control line on the same page is marked for the new Model S, the new Model 3, the new Model X, the new Model Y and Cybertruck. Teslascope has recorded the swipe-up Holiday Update sentence on a still wider group: Model 3 and Model Y with AI3 and with AI4, refreshed Model S and Model X, a Model 3 with Hardware 2.5, and legacy Model S and Model X. The seat-control sentence on Teslascope stays on the narrower group. A legacy Model S can be on the holiday note at Teslascope and still be off the seat-control note at both sites. A car that receives 2026.44.25 has not, on these two copies of the notes, automatically received the three tabs.</p>\n<h2>What do the notes leave for the owner to check?</h2>\n<p><strong>The software version in the car, and whether the Seats, Steering, and Mirrors tabs are actually there.</strong> Both sites date 2026.44.25 to 12 December 2026. Both identify it as the 2026 Holiday Update. Both carry the same sentence for the three tabs, and both show that sentence on a shorter model list than the holiday note. An owner of a current Model 3, Model Y, Model S or Model X has the feature named in two independent copies of the notes. An owner of a Cybertruck has it named in the Not a Tesla App transcription and not yet in Teslascope's record. An owner of an older Model S, Model X or Hardware 2.5 Model 3 can be inside the holiday package on Teslascope's list and still be outside the tab feature on both lists. The notes describe on-screen tabs. They do not describe a parts change, and they do not say that every car on the holiday list will show the tabs. The car's own software screen is the check that these two published copies cannot finish.</p>"
+  },
+  "nl": {
+    "title": "De Holiday Update zet cabinebediening op het scherm",
+    "description": "Tesla-software 2026.44.25, de Holiday Update van 2026 die op 12 december 2026 verscheen, voegt tabbladen op het scherm toe voor de voorstoelen, de stuurkolom en de buitenspiegels. Het vakantiepakket bereikt meer auto's dan die tabbladen.",
+    "body": "<p>Tesla-software 2026.44.25 zet de verstelling van de voorstoelen, de stuurkolom en de buitenspiegels op het middelste touchscreen. De kopie van de release notes bij Not a Tesla App en de kopie bij Teslascope voeren de functie allebei onder de naam Seat, Steering, and Mirror Controls. Beide dateren de software op 12 december 2026, en beide noemen het pakket de Holiday Update van 2026. Het vakantiepakket duikt op bij een bredere groep auto's dan de auto's die bij deze drie tabbladen worden genoemd.</p>\n<h2>Wat verstellen de nieuwe tabbladen?</h2>\n<p><strong>De voorstoelen, de stuurkolom en de buitenspiegels, vanuit nieuwe tabbladen op het touchscreen.</strong> De zin in beide kopieën van de notes is dezelfde: verstel je voorstoelen, stuurkolom en buitenspiegels vanaf het touchscreen, in de nieuwe tabbladen Seats, Steering en Mirrors. Dat is één scherm met drie genoemde tabbladen, en de onderdelen die het beweegt zijn de plek waar de bestuurder zit, hoe ver het stuur staat, en waar de buitenspiegels naartoe wijzen. Not a Tesla App markeert de functie als wereldwijd beschikbaar. Teslascope heeft dezelfde zin in meer dan één land vastgelegd. De notes noemen de tabbladen. Ze beschrijven in geen van beide kopieën een wijziging aan de motoren of de schakelaars in de cabine. Welke auto's de tabbladen krijgen, is een kortere lijst dan het vakantiepakket zelf.</p>\n<h2>Welke auto's laten beide bronnen zien?</h2>\n<p><strong>De huidige Model 3 en Model Y, en de vernieuwde Model S en Model X.</strong> De modellijn van Not a Tesla App voor de functie luidt: nieuwe Model S, nieuwe Model 3, nieuwe Model X, nieuwe Model Y en Cybertruck. Teslascope heeft diezelfde zin bij 2026.44.25 vastgelegd voor de Model 3 en Model Y met AI4, en voor de vernieuwde Model S en Model X met AI3 en met AI4, in meerdere landen. De overlap zijn die huidige auto's. In het bestand van Teslascope bij die zin staat geen Cybertruck, en ook geen oudere Model S of Model X. Een eigenaar van een vernieuwde Model S vindt de zin op beide sites. Een eigenaar van een Cybertruck vindt de naam van de truck op slechts één van de twee.</p>\n<h2>Dus staat de Cybertruck op de lijst?</h2>\n<p><strong>De kopie van de notes bij Not a Tesla App noemt hem, en het gepubliceerde bestand van Teslascope bij die zin niet.</strong> De release-notes-pagina zet CT op de modellijn van Seat, Steering, and Mirror Controls, naast de nieuwe Model S, Model 3, Model X en Model Y. De lijst van Teslascope met auto's die de zin hebben gemeld, stopt bij de Model 3, de Model Y en de vernieuwde Model S en Model X. Afwezigheid in één installatiebestand is geen uitspraak dat de truck is uitgesloten. Het is een uitspraak dat deze tweede kopie van de notes, zoals gepubliceerd, de zin nog niet op een Cybertruck heeft getoond. De vakantiebanner rond de functie is breder dan elk van die twee regels.</p>\n<h2>Dus waarom krijgen meer auto's de update dan deze tabbladen?</h2>\n<p><strong>De Holiday Update-regel en de regel over de stoelbediening zijn verschillende regels, met verschillende modellijsten.</strong> Bij Not a Tesla App staat de Holiday Update-regel, de regel die zegt dat je omhoog veegt om de nieuwe functies te zien, bij Model S, Model 3, Model X, Model Y en Cybertruck. De stoelregel op dezelfde pagina staat bij de nieuwe Model S, de nieuwe Model 3, de nieuwe Model X, de nieuwe Model Y en Cybertruck. Teslascope heeft de veegzin van de Holiday Update vastgelegd bij een nog bredere groep: Model 3 en Model Y met AI3 en met AI4, vernieuwde Model S en Model X, een Model 3 met Hardware 2.5, en oudere Model S en Model X. De zin over de stoelbediening blijft bij Teslascope bij de smallere groep. Een oudere Model S kan bij Teslascope op de vakantieregel staan en toch bij beide sites buiten de stoelregel vallen. Een auto die 2026.44.25 krijgt, heeft volgens deze twee kopieën van de notes niet vanzelf de drie tabbladen gekregen.</p>\n<h2>Wat laten de notes aan de eigenaar om te controleren?</h2>\n<p><strong>De softwareversie in de auto, en of de tabbladen Seats, Steering en Mirrors er echt staan.</strong> Beide sites dateren 2026.44.25 op 12 december 2026. Beide noemen het de Holiday Update van 2026. Beide voeren dezelfde zin voor de drie tabbladen, en beide tonen die zin op een kortere modellijst dan de vakantieregel. Een eigenaar van een huidige Model 3, Model Y, Model S of Model X ziet de functie in twee onafhankelijke kopieën van de notes. Een eigenaar van een Cybertruck ziet hem genoemd in de transcriptie van Not a Tesla App en nog niet in het bestand van Teslascope. Een eigenaar van een oudere Model S, Model X of een Model 3 met Hardware 2.5 kan bij Teslascope binnen het vakantiepakket vallen en toch bij beide lijsten buiten de tabbladen vallen. De notes beschrijven tabbladen op het scherm. Ze beschrijven geen wijziging aan onderdelen, en ze zeggen niet dat elke auto op de vakantielijst de tabbladen zal tonen. Het softwarescherm van de eigen auto is de controle die deze twee gepubliceerde kopieën niet kunnen afmaken.</p>"
+  }
+}

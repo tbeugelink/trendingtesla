@@ -193,10 +193,9 @@
         "t": "14-17s",
         "text": "The driver need not hold the wheel at all.",
         "overlay": "Need not hold the wheel at all",
-        "visual": "The driving screen in a European old town, the system steering while the driver stays in the seat.",
+        "visual": "The driving screen in a European old town, the blue path showing the car steering.",
         "img": [
-          "lib/eu-oldtown-fsd.jpg",
-          "topics/fsd-roundabout-eu.jpg"
+          "lib/eu-oldtown-fsd.jpg"
         ],
         "stock": false
       },

@@ -109,6 +109,7 @@ class WorkflowTests(unittest.TestCase):
         self.assertIn("ops/publish-once/**", text)
         self.assertIn("ops/videos-paused", text)
         self.assertIn("tools/once_video.py", text)
+        self.assertIn("once_video.approved_render", text)
         self.assertIn("steps.find.outputs.once == ''", text)
         pause = (ROOT / "ops/videos-paused").read_text(encoding="utf-8")
         self.assertIn("preview-once", pause)

@@ -951,6 +951,9 @@ def use_approved_render(slug, lang):
     (OUT / f"{slug}-{lang}-short-report.txt").write_text(
         f"Approved render copied unchanged ({duration:.2f}s, 1080x1920). No re-render and no stock.\n"
         f"title: {spec['title']}\n", encoding="utf-8")
+    # The publish step may already have marked this as a story Short. That marker would
+    # upload a re-render and skip Buffer. This file is the approved copy.
+    (OUT / f"{slug}-{lang}-short.story").unlink(missing_ok=True)
     print(f"::notice::Using the approved render for {slug}. Nothing was re-rendered.")
     print(dest, f"{duration:.1f}s", "approved")
     return True

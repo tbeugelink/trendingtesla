@@ -69,7 +69,12 @@ class ApprovedEuAssistedDrivingRenderTests(unittest.TestCase):
 
     def tearDown(self):
         out = ROOT / "video/out"
-        for name in (f"{self.SLUG}-en-short.mp4", f"{self.SLUG}-en-short.txt", f"{self.SLUG}-en-short-report.txt"):
+        for name in (
+            f"{self.SLUG}-en-short.mp4",
+            f"{self.SLUG}-en-short.txt",
+            f"{self.SLUG}-en-short-report.txt",
+            f"{self.SLUG}-en-short.story",
+        ):
             (out / name).unlink(missing_ok=True)
 
     def test_the_approved_eu_file_is_copied_unchanged(self):
@@ -90,6 +95,27 @@ class ApprovedEuAssistedDrivingRenderTests(unittest.TestCase):
         self.assertFalse((ROOT / "video/out" / f"{self.SLUG}-en-short.story").exists())
         report = (ROOT / "video/out" / f"{self.SLUG}-en-short-report.txt").read_text(encoding="utf-8")
         self.assertIn("No re-render", report)
+
+    def test_story_py_copies_the_approved_file(self):
+        sys.path.insert(0, str(ROOT / "video"))
+        import story
+        out = ROOT / "video/out"
+        out.mkdir(exist_ok=True)
+        marker = out / f"{self.SLUG}-en-short.story"
+        marker.write_text("story\n", encoding="utf-8")
+        old = sys.argv
+        sys.argv = ["story.py", self.SLUG, "en"]
+        try:
+            story.main()
+        finally:
+            sys.argv = old
+        dest = out / f"{self.SLUG}-en-short.mp4"
+        self.assertEqual(hashlib.sha256(dest.read_bytes()).hexdigest(), self.SHA)
+        self.assertFalse(marker.exists())
+        text = dest.with_suffix(".txt").read_text(encoding="utf-8")
+        self.assertIn("TITLE:\nThe EU Approved Tesla Assisted Driving #Shorts\n", text)
+        self.assertNotIn("SpaceX", text)
+        self.assertNotIn("robotaxi", text.lower())
 
 
 if __name__ == "__main__":

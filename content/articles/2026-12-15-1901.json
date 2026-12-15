@@ -1,0 +1,50 @@
+{
+  "slug": "tesla-adds-on-screen-seat-steering-mirror-controls",
+  "date": "2026-12-11",
+  "time": "09:00",
+  "category": "cars",
+  "layer": "tesla",
+  "topic": "controls",
+  "card": {
+    "en": "Tesla adds on-screen seat, steering and mirror controls",
+    "nl": "Tesla voegt bediening voor stoel, stuur en spiegels toe"
+  },
+  "image": "topics/fsd-3.jpg",
+  "image_lock": true,
+  "images": [
+    "topics/fsd-3.jpg"
+  ],
+  "sources": [
+    {
+      "title": "Not a Tesla App",
+      "url": "https://www.notateslaapp.com/news/5201/first-look-teslas-new-on-screen-seat-steering-mirror-controls-video"
+    }
+  ],
+  "label": {
+    "style": "n",
+    "en": {
+      "sub": "HOLIDAY UPDATE",
+      "text": "NEW CONTROLS"
+    },
+    "nl": {
+      "sub": "HOLIDAY UPDATE",
+      "text": "NIEUWE BEDIENING"
+    }
+  },
+  "en": {
+    "title": "Tesla adds on-screen controls for seats, steering and mirrors",
+    "description": "Tesla’s Holiday Update introduces touchscreen adjustments for seats, steering and mirrors, including drag-to-adjust seat controls. The available models and rollout details remain important questions.",
+    "body": "<p>Tesla’s Holiday Update adds a new way to adjust several parts of the driving position from the vehicle’s touchscreen. A first look reported by <strong>Not a Tesla App</strong> shows on-screen controls for the seats, steering and mirrors, with a drag-to-adjust interface for seat positioning.</p><p>The change brings familiar vehicle adjustments into a visual interface. Instead of relying only on the existing controls, drivers can use the display to make adjustments and see the seat position represented on screen. The report describes the seat controls as draggable, allowing the driver to move the on-screen control to change the seat setting.</p><h2>A visual approach to everyday adjustments</h2><p>Seat, steering and mirror settings are among the adjustments drivers may make when getting into a car or changing who is driving. Bringing them together on the touchscreen could make those settings easier to find, particularly for people learning the layout of a Tesla. The visual presentation may also help communicate which part of the driving position is being changed.</p><p>The reported feature covers three areas: seat position, steering adjustment and mirror adjustment. The seat interface is specifically described as supporting drag-to-adjust interaction. The available information does not provide a complete breakdown of every adjustment, the precise on-screen layout or whether the steering and mirror controls use the same interaction method.</p><p>That distinction matters because a touchscreen can present controls in different ways. A graphic may provide a direct manipulation area, while other settings may use buttons or sliders. Until drivers have access to the update and can explore the controls in their own vehicles, the exact sequence for each adjustment is not fully clear from the initial report.</p><h2>Who will receive the controls?</h2><p>Compatibility is another practical question. Tesla’s vehicles do not all share the same cabin hardware or software capabilities, and updates can be limited to particular models, configurations or regions. The report raises the question of who gets the new controls, but the summary available here does not specify a definitive list of eligible vehicles or a complete rollout schedule.</p><p>Owners should therefore check the release notes shown in their vehicle and the Tesla app rather than assume that every car will receive the feature at the same time. A Holiday Update may arrive in stages, and the presence of a feature in an announcement does not necessarily mean it will appear immediately on every vehicle. Tesla’s software release notes are the clearest place to confirm availability for a particular car.</p><p>The new interface should also be understood as another way to access adjustments, not as evidence that Tesla has removed existing physical controls. The information provided does not say that the touchscreen replaces any current adjustment method. Drivers should continue to use the controls available in their car and make changes only when it is safe to do so.</p><h2>What the first look establishes</h2><p>The central point is straightforward: Tesla is adding visual, touchscreen-based controls for seat, steering and mirror adjustments as part of its Holiday Update, and the seat controls include a drag-to-adjust interaction. The feature is aimed at a routine part of using a car rather than a change to driving assistance or vehicle performance.</p><p>Further details will determine how useful the update is in practice. Those include the list of supported vehicles, whether settings can be saved to driver profiles, how quickly adjustments respond and whether the interface is easy to use while the car is parked. The initial report does not establish those specifics, so they should not be treated as confirmed.</p><p>For now, the update signals a more visual approach to adjusting the driving position in Tesla vehicles that receive it. Owners can look for the feature in their car’s software after the Holiday Update becomes available to their vehicle, then review the on-screen instructions and release notes for model-specific information.</p>"
+  },
+  "nl": {
+    "title": "Tesla toont stoel-, stuur- en spiegelbediening op het scherm",
+    "description": "Tesla’s Holiday Update voegt bediening via het touchscreen toe voor stoel, stuur en spiegels. De stoelpositie kan volgens een eerste blik worden aangepast door een bedieningselement te verslepen.",
+    "body": "<p>Tesla’s Holiday Update voegt nieuwe bediening via het autoscherm toe voor de stoel, het stuur en de spiegels. Dat meldt <strong>Not a Tesla App</strong> na een eerste blik op de functie. De stoelpositie kan worden aangepast door de bediening op het scherm te verslepen.</p><p>De interface brengt meerdere instellingen voor de rijpositie samen op het touchscreen. Daarmee kunnen bestuurders de stoel en andere onderdelen van hun zitpositie visueel aanpassen. Hoe de bediening voor het stuur en de spiegels precies werkt, is in de beschikbare beschrijving niet volledig uitgelegd.</p><h2>Welke auto’s krijgen de functie?</h2><p>De compatibiliteit is nog een belangrijke vraag. Tesla’s modellen verschillen onder meer in hardware en software, en updates verschijnen niet altijd tegelijk voor alle auto’s. De aangeleverde informatie noemt geen definitieve lijst met geschikte modellen of een volledig uitrolschema. Eigenaren kunnen de release notes in hun auto en de Tesla-app raadplegen om te controleren of de functie beschikbaar is.</p><p>De informatie wijst niet op het verwijderen van bestaande bedieningselementen. Het gaat om een extra manier om instellingen te wijzigen. Bestuurders moeten aanpassingen alleen uitvoeren wanneer dat veilig kan en de instructies in hun eigen auto volgen.</p><h2>Wat al duidelijk is</h2><p>De Holiday Update voegt dus bediening op het scherm toe voor stoel, stuur en spiegels. Voor de stoel wordt specifiek een versleepbare bediening genoemd. Verdere details, zoals welke modellen de functie krijgen en hoe alle instellingen precies werken, zijn nog niet bevestigd in de beschikbare informatie.</p><p>De functie is gericht op dagelijkse aanpassingen aan de rijpositie, niet op een wijziging aan rijassistentie of voertuigprestaties. Zodra de update voor een auto beschikbaar is, kunnen eigenaren in de release notes en op het scherm bekijken welke bediening hun model ondersteunt.</p>"
+  },
+  "short": {
+    "yt_title_en": "Tesla Adds New In-Car Adjustment Controls",
+    "yt_title_nl": "Tesla voegt nieuwe bediening op scherm toe",
+    "en": "Tesla is bringing seat, steering and mirror adjustments to the touchscreen in its Holiday Update. A first look shows that drivers can drag an on-screen control to adjust the seat. The feature could make everyday settings easier to navigate, but the exact list of eligible vehicles and the full rollout schedule have not been specified in the information available so far. Owners should check their car’s release notes for confirmation.",
+    "nl": "Tesla brengt bediening voor de stoel, het stuur en de spiegels naar het touchscreen in de Holiday Update. Op een eerste blik is te zien dat bestuurders de stoel kunnen verstellen door een bedieningselement op het scherm te verslepen. De functie kan dagelijkse instellingen overzichtelijker maken, maar welke auto’s de bediening krijgen en wanneer de update verschijnt, is nog niet volledig duidelijk. Eigenaren kunnen de release notes van hun auto controleren."
+  }
+}

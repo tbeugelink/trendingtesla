@@ -1,0 +1,99 @@
+{
+  "slug": "syria-grants-spacex-a-starlink-licence",
+  "date": "2026-12-15",
+  "time": "22:07",
+  "category": "starlink",
+  "layer": "starlink",
+  "topic": "starlink",
+  "card": {
+    "en": "Syria grants SpaceX a Starlink licence",
+    "nl": "Syrië geeft SpaceX een Starlink-vergunning"
+  },
+  "image": "lib/starlink-dish-car.jpg",
+  "image_lock": true,
+  "images": [
+    "lib/starlink-dish-car.jpg",
+    "lib/starlink-satellites.jpg",
+    "topics/starlink-2.jpg",
+    "topics/starlink-car-1.jpg",
+    "topics/starlink-1.jpg",
+    "topics/starlink-car-3.jpg"
+  ],
+  "real_photos": [
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Starlink_Dish_20250111_101122.jpg",
+      "describe": "A Starlink user terminal on a stand outdoors"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Starlink_Satellites_Overhead.jpg",
+      "describe": "A train of Starlink satellites crossing the night sky"
+    }
+  ],
+  "credits": [
+    {
+      "credit": "TrendingTesla library photos of a Starlink dish and of Starlink satellites. Wikimedia Commons photos under CC BY 4.0. Not photographs of the signing in Damascus.",
+      "page": "https://trendingtesla.com/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Reuters via Investing.com — Syria grants SpaceX a licence to provide Starlink, state media reports",
+      "url": "https://www.investing.com/news/economy-news/syria-grants-musks-spacex-licence-to-provide-starlink-internet-services-state-media-reports-5087288"
+    },
+    {
+      "title": "Anadolu Agency — Syria grants SpaceX license to provide Starlink satellite internet",
+      "url": "https://www.aa.com.tr/en/middle-east/syria-grants-spacex-license-to-provide-starlink-satellite-internet/4160196"
+    },
+    {
+      "title": "Forbes Middle East — Syria grants SpaceX a license to provide Starlink internet nationwide",
+      "url": "https://db.forbesmiddleeast.com/industry/telecommunications/syria-grants-spacex-license-to-provide-starlink-internet-nationwide"
+    },
+    {
+      "title": "The National — Starlink coming to Syria as SpaceX is granted a licence",
+      "url": "https://www.thenationalnews.com/news/mena/2026/12/15/starlink-coming-to-syria-as-spacex-is-granted-licence/"
+    }
+  ],
+  "label": {
+    "style": "a",
+    "en": {
+      "sub": "SYRIA",
+      "text": "LICENSED"
+    },
+    "nl": {
+      "sub": "SYRIË",
+      "text": "VERGUNNING"
+    }
+  },
+  "gen_image": {
+    "prompt": "Editorial illustration of a train of flat Starlink satellites in low Earth orbit, the same kind of satellite string as the reference, one satellite large and sharp in the horizontal centre with its single solar array catching sunlight, the night-side curve of Earth low in the frame, calm dark sky in the lower-left third, no people, no aircraft, no flags, no buildings, no readable text, no logos. An illustration of the satellites, not a photograph of a signing, a ministry or any person.",
+    "subject": "a train of flat Starlink satellites, each with one long solar array, as in the reference",
+    "refs": [
+      {
+        "src": "lib/starlink-satellites.jpg"
+      }
+    ],
+    "profile": "editorial",
+    "category": "A",
+    "describe": "Illustration of Starlink satellites above the night side of Earth. Not a photograph of the licence signing in Damascus.",
+    "extra": [
+      {
+        "prompt": "The same train of flat Starlink satellites closer to the day-night line, one satellite still large at the centre with its solar array, calm dark sky in the lower left, no people, no text, no flags, no aircraft",
+        "describe": "The same Starlink satellites above Earth's day-night line"
+      },
+      {
+        "prompt": "The same flat Starlink satellites as a longer, thinner line of bright points above the night side of Earth, one satellite still readable as a flat craft with a solar array near the centre, empty dark sky in the lower left, no people, no text, no flags",
+        "describe": "A longer line of the same Starlink satellites above Earth"
+      }
+    ]
+  },
+  "en": {
+    "title": "Syria has granted SpaceX a Starlink licence",
+    "description": "On 15 December 2026 Syria's telecommunications regulator granted SpaceX a licence to provide Starlink on land, at sea and in Syrian airspace. The regulator has not announced a commercial launch date.",
+    "body": "<p>Syria's telecommunications regulator has granted SpaceX a licence to provide Starlink satellite internet in the country. Reuters reported that on 15 December 2026, from state media. Anadolu Agency, Forbes Middle East and The National reported the same grant the same day. Starlink is SpaceX's broadband service, delivered by satellites in low Earth orbit, including in remote areas. Reuters and The National both describe it that way. The regulator has not announced a date for the commercial launch.</p>\n<h2>What does the licence cover?</h2>\n<p><strong>Starlink broadband on Syria's land, in its territorial waters and in its airspace.</strong> Anadolu Agency, citing a statement from the Telecommunications and Postal Regulatory Authority, says the licence allows broadband via low-Earth-orbit satellites in those three places. Forbes Middle East, citing the state news agency SANA, reports the same geographic reach: land, territorial waters and airspace. Reuters reported the licence for Starlink in the country and did not spell out the three zones. The National says the licence allows access to broadband and expands Syria's telecoms options. A licence with that reach still comes with a list of duties.</p>\n<h2>So what must SpaceX do under the licence?</h2>\n<p><strong>Follow Syrian law, check who is using the service, publish prices and terms in Arabic, and keep the network available to emergency agencies.</strong> Anadolu Agency and Forbes Middle East both report the conditions from the regulator. SpaceX has to comply with Syrian laws and regulations. It has to verify users' identities, for public safety and for the privacy of subscriber data. It has to make the network available to relief and emergency agencies when needed. It has to meet service-quality standards that the regulator monitors. It has to publish prices and terms of service clearly in Arabic, and it has to make its complaint procedures public. Equipment has to be approved by the regulator and sold through authorized distributors. The company also has to contribute to training and scientific research in telecommunications and information technology. People who already have a dish sit in a separate line of that list.</p>\n<h2>What about Starlink accounts already in Syria?</h2>\n<p><strong>They have to register through a Know Your Customer process.</strong> Anadolu Agency says existing users must bring their accounts into compliance by registering their details through that system. Forbes Middle East says existing Starlink users in Syria will have to register through Know Your Customer to regularize their subscriptions. The two accounts describe one requirement: an account that is already on the network has to be tied to an identified subscriber. That rule is about accounts already in use. The start of ordinary sales is a different date.</p>\n<h2>So when does the service go on sale?</h2>\n<p><strong>The regulator has not set a commercial launch date.</strong> Anadolu Agency says the authority will announce that date once the necessary procedures are complete. Forbes Middle East reports the same: no commercial launch date until the remaining procedures are finished. A household that wants a new dish cannot read a start day, a Syrian price or a shop address out of these reports. The licence itself was signed before that announcement.</p>\n<h2>Where was the licence signed?</h2>\n<p><strong>In Damascus, on 15 December 2026, with Syria's communications minister present.</strong> The National, citing Syrian media, says the agreement was signed that Tuesday in Damascus in the presence of the communications minister. Forbes Middle East, citing SANA, says the same: signed in Damascus that day, with the communications and information technology minister present. Anadolu Agency and Forbes Middle East both report the director general of the Telecommunications and Postal Regulatory Authority saying that the licence sets clear obligations on service quality and subscriber protection, and that the authority will monitor them from the first day. The two English versions of that sentence differ in wording, so the shared point is the one to keep: obligations on quality and on subscribers, watched from day one. A signed licence with those duties still has no published day for the commercial service to begin.</p>"
+  },
+  "nl": {
+    "title": "Syrië heeft SpaceX een Starlink-vergunning gegeven",
+    "description": "Op 15 december 2026 gaf de Syrische telecomtoezichthouder SpaceX een vergunning om Starlink aan te bieden op land, op zee en in het Syrische luchtruim. Een datum voor de commerciële start is nog niet genoemd.",
+    "body": "<p>De Syrische telecomtoezichthouder heeft SpaceX een vergunning gegeven om in het land satellietinternet van Starlink aan te bieden. Reuters meldde dat op 15 december 2026, op basis van staatsmedia. Anadolu Agency, Forbes Middle East en The National berichtten diezelfde dag over dezelfde vergunning. Starlink is de breedbanddienst van SpaceX, via satellieten in een lage baan om de aarde, ook in afgelegen gebieden. Reuters en The National beschrijven het allebei zo. De toezichthouder heeft nog geen datum voor de commerciële start genoemd.</p>\n<h2>Wat dekt de vergunning?</h2>\n<p><strong>Starlink-breedband op Syrisch land, in de territoriale wateren en in het luchtruim.</strong> Anadolu Agency schrijft, op basis van een verklaring van de Telecommunications and Postal Regulatory Authority, dat de vergunning breedband toestaat via satellieten in een lage baan, op die drie plekken. Forbes Middle East meldt, op basis van het staatspersbureau SANA, hetzelfde bereik: land, territoriale wateren en luchtruim. Reuters meldde de vergunning voor Starlink in het land en noemde de drie zones niet. The National schrijft dat de vergunning toegang tot breedband geeft en de telecomkeuze in Syrië verruimt. Een vergunning met die reikwijdte komt toch met een lijst plichten.</p>\n<h2>Dus wat moet SpaceX onder de vergunning doen?</h2>\n<p><strong>De Syrische wet volgen, controleren wie de dienst gebruikt, prijzen en voorwaarden in het Arabisch publiceren, en het netwerk beschikbaar houden voor hulpdiensten.</strong> Anadolu Agency en Forbes Middle East melden de voorwaarden allebei vanuit de toezichthouder. SpaceX moet zich aan de Syrische wet- en regelgeving houden. Het moet de identiteit van gebruikers controleren, voor de openbare veiligheid en voor de privacy van abonneegegevens. Het moet het netwerk beschikbaar maken voor hulp- en nooddiensten wanneer dat nodig is. Het moet voldoen aan kwaliteitsnormen waarop de toezichthouder let. Het moet prijzen en voorwaarden duidelijk in het Arabisch publiceren, en de klachtenprocedure openbaar maken. Apparatuur moet door de toezichthouder zijn goedgekeurd en via erkende verkopers worden geleverd. Het bedrijf moet ook bijdragen aan opleiding en wetenschappelijk onderzoek in telecommunicatie en informatietechnologie. Mensen die al een schotel hebben, staan op een aparte regel van die lijst.</p>\n<h2>Hoe zit het met Starlink-accounts die al in Syrië zijn?</h2>\n<p><strong>Die moeten zich registreren via een Know Your Customer-procedure.</strong> Anadolu Agency schrijft dat bestaande gebruikers hun account in orde moeten brengen door hun gegevens in dat systeem te registreren. Forbes Middle East schrijft dat bestaande Starlink-gebruikers in Syrië zich via Know Your Customer moeten registreren om hun abonnement te regulariseren. De twee verslagen beschrijven één eis: een account dat al op het netwerk zit, moet aan een geïdentificeerde abonnee worden gekoppeld. Die regel gaat over accounts die al in gebruik zijn. De start van de gewone verkoop is een andere datum.</p>\n<h2>Dus wanneer gaat de dienst in de verkoop?</h2>\n<p><strong>De toezichthouder heeft geen datum voor de commerciële start vastgesteld.</strong> Anadolu Agency schrijft dat de autoriteit die datum bekendmaakt zodra de benodigde procedures zijn afgerond. Forbes Middle East meldt hetzelfde: geen commerciële startdatum tot de resterende procedures klaar zijn. Een huishouden dat een nieuwe schotel wil, kan uit deze berichten geen startdag, geen Syrische prijs en geen winkeladres halen. De vergunning zelf was al getekend vóór die aankondiging.</p>\n<h2>Waar is de vergunning getekend?</h2>\n<p><strong>In Damascus, op 15 december 2026, in aanwezigheid van de Syrische minister van communicatie.</strong> The National schrijft, op basis van Syrische media, dat de overeenkomst die dinsdag in Damascus is getekend in aanwezigheid van de minister van communicatie. Forbes Middle East schrijft, op basis van SANA, hetzelfde: die dag getekend in Damascus, met de minister van communicatie en informatietechnologie erbij. Anadolu Agency en Forbes Middle East melden allebei dat de directeur-generaal van de Telecommunications and Postal Regulatory Authority zei dat de vergunning duidelijke verplichtingen stelt aan de kwaliteit van de dienst en aan de bescherming van abonnees, en dat de autoriteit daar vanaf de eerste dag op toeziet. De twee Engelse versies van die zin verschillen in formulering, dus het gedeelde punt telt: plichten over kwaliteit en over abonnees, bewaakt vanaf dag één. Een getekende vergunning met die plichten heeft nog geen gepubliceerde dag waarop de commerciële dienst begint.</p>"
+  }
+}

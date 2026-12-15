@@ -1,0 +1,94 @@
+{
+  "slug": "tesla-faces-proposed-canadian-fsd-lawsuit",
+  "date": "2026-12-15",
+  "time": "22:06",
+  "category": "fsd",
+  "models": [
+    "model-s",
+    "model-3",
+    "model-x",
+    "model-y"
+  ],
+  "layer": "tesla",
+  "topic": "fsd",
+  "card": {
+    "en": "A proposed Canadian class action targets FSD",
+    "nl": "Een voorgestelde Canadese zaak raakt FSD"
+  },
+  "image": "lib/fsd-screen-highway.jpg",
+  "image_lock": true,
+  "images": [
+    "lib/fsd-screen-highway.jpg",
+    "lib/screen-modely.jpg",
+    "lib/modely-front.jpg",
+    "models/m3c-1.jpg",
+    "lib/fsd-screen-city.jpg",
+    "topics/fsd-4.jpg"
+  ],
+  "credits": [
+    {
+      "credit": "TrendingTesla library photos of a Model Y, a Model 3 and the driving screen. Not photographs of a court filing or of any person.",
+      "page": "https://trendingtesla.com/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Lex Group — Tesla Full Self-Driving Canadian class action, Hardware 2, 2.5 or 3",
+      "url": "https://www.lexgroup.ca/classaction/tesla-full-self-driving-fsd-canadian-class-action-concerning-tesla-vehicles-equipped-with-hardware-2-2-5-or-3/"
+    },
+    {
+      "title": "Electrek — Tesla hit with Canada-wide class action over HW3 self-driving promise",
+      "url": "https://electrek.co/2026/12/15/tesla-hw3-canada-class-action-fsd-quebec/"
+    },
+    {
+      "title": "Drive Tesla — Tesla faces proposed Canadian class action lawsuit over Full Self-Driving hardware",
+      "url": "https://driveteslacanada.ca/news/tesla-canada-fsd-class-action-authorization-quebec/"
+    }
+  ],
+  "label": {
+    "style": "n",
+    "en": {
+      "sub": "PROPOSED",
+      "text": "CLASS ACTION"
+    },
+    "nl": {
+      "sub": "VOORGESTELD",
+      "text": "GROEPSZAAK"
+    }
+  },
+  "gen_image": {
+    "prompt": "Editorial illustration of the same white Tesla Model Y as the references, left-hand drive, parked on the right side of a wet Canadian city street in daylight, the car large and sharp in the horizontal centre, calm wet pavement in the lower-left third, no people, no faces, no readable signs, no logos other than the car's own mark, no text, no licence plate. An illustration of the car, not a photograph of a courtroom, a filing or any person.",
+    "subject": "a white Tesla Model Y, left-hand drive, the same car as the references",
+    "refs": [
+      {
+        "src": "lib/modely-front.jpg"
+      },
+      {
+        "src": "lib/modely-drive-away.jpg"
+      }
+    ],
+    "profile": "editorial",
+    "category": "A",
+    "describe": "Illustration of a white Model Y on a wet city street. Not a photograph of the Quebec filing or of any person.",
+    "extra": [
+      {
+        "prompt": "The same white Model Y, left-hand drive, seen from inside over the front seats toward the centre screen, the screen showing a simple blue path and the cars ahead, no readable text, no faces, no logos other than the wheel mark, calm cabin in the lower left",
+        "describe": "The same Model Y, looking toward the centre screen"
+      },
+      {
+        "prompt": "The same white Model Y driving away on the right side of a city street at dusk, left-hand drive, large in the horizontal centre, no people visible, no readable text, no licence plate, calm dark road in the lower left",
+        "describe": "The same Model Y driving away on a city street at dusk"
+      }
+    ]
+  },
+  "en": {
+    "title": "Tesla faces a proposed Canadian lawsuit over FSD",
+    "description": "On 13 December 2026 Lex Group asked the Superior Court of Quebec to authorize a Canada-wide class action over Full Self-Driving hardware in Model S, Model X, Model 3 and Model Y cars with Hardware 2, 2.5 or 3. A judge has not authorized the case.",
+    "body": "<p>Montreal law firm Lex Group has asked the Superior Court of Quebec to authorize a Canada-wide class action against Tesla Motors Canada ULC and Tesla, Inc. over Full Self-Driving hardware. The firm dates the initial application to 13 December 2026. Electrek and Drive Tesla both report that filing. The proposed class reaches across Canada, and it includes owners who never paid for the software. A judge has not authorized the case, and none of the allegations has been proved in court.</p>\n<h2>Who would be in the proposed class?</h2>\n<p><strong>People in Canada who bought or leased a Model S, Model X, Model 3 or Model Y with Hardware 2, Hardware 2.5 or Hardware 3, new or used.</strong> Lex Group, Electrek and Drive Tesla all describe that group. It splits in two. One subgroup paid a separate amount for Full Self-Driving, also called FSD, Full Self-Driving Capability or Full Self-Driving (Supervised), whether outright, as a later upgrade, or by subscription. The other subgroup paid no separate amount for that package, and it includes people who paid only for Enhanced Autopilot. Electrek says Hardware 1 and Hardware 4 sit outside the proposed class. The class definition on the firm's page and in Drive Tesla's account is Hardware 2, 2.5 and 3, so those other computers are not in it. Electrek and Drive Tesla both report an estimate in the tens of thousands of people across Canada. The application also puts a dollar figure on what some of those owners paid.</p>\n<h2>What does the application say owners were promised?</h2>\n<p><strong>That since October 2016 Tesla represented the cars as having the hardware for full self-driving, to be switched on later by software updates, and that FSD in Canada cost up to $16,000 plus tax.</strong> Lex Group states that allegation on its case page. Electrek and Drive Tesla report the same October 2016 start and the same claim about hardware plus future updates. Lex Group and Drive Tesla both give the price as up to $16,000 plus taxes. The firm's page says buyers and lessees relied on those representations. The application then sets the promise next to a later statement from Tesla.</p>\n<h2>So what was said on 22 April 2026?</h2>\n<p><strong>Musk said Hardware 3 does not have the capability to achieve unsupervised FSD, and that the cameras would need replacing as well as the computer.</strong> Lex Group's page gives the date as 22 April 2026 and quotes the line, \"Hardware 3 simply does not have the capability to achieve unsupervised FSD.\" Electrek and Drive Tesla both report that the application cites the April 2026 earnings call and that same sentence. Lex Group and Electrek both report the further point from that call: fixing the cars would mean replacing the cameras, not only the computer. The remedies in the application go past a software update.</p>\n<h2>What is the application asking the court to do?</h2>\n<p><strong>To cancel the sale or lease and reimburse what people paid, or to compensate them another way, and to refund FSD or fit the missing hardware for free, plus damages.</strong> Lex Group asks for annulment of the sale or lease and reimbursement, or alternatively a reduction of what owners owe, reimbursement of the FSD package or free installation of the necessary hardware, and compensatory and punitive damages. Drive Tesla reports cancellation and reimbursement, or compensation for lost vehicle value, refunds of FSD or free installation of the hardware, and compensatory and punitive damages. Electrek reports the same shape: cancellation and a refund of the car, or damages for lost value, a refund of FSD, or a free hardware retrofit, plus compensatory and punitive damages. The firm says that, to date, Tesla has offered class members no refund, no hardware retrofit and no compensation. The application also deals with a more recent offer.</p>\n<h2>How does the application treat the offer to move FSD?</h2>\n<p><strong>As something that does not deliver the capability customers were sold.</strong> Drive Tesla reports that the filing refers to recent comments about bringing FSD transfers back and offering discounts to Hardware 3 owners, and that the application argues the proposal does not deliver the capability customers originally paid for. Electrek reports that the application describes an offer of a discount on another Tesla for Hardware 3 owners who bought FSD, and that the filing treats the offer as helping only people who buy another car. Related reading on this site: <a href=\"/musk-says-hw3-owners-can-move-fsd/\">Musk says HW3 owners can move FSD</a>. A transfer that depends on another purchase is, in the application's account, a different thing from the hardware promise. The court has not adopted that account.</p>\n<h2>So where does the file stand?</h2>\n<p><strong>It is an application for authorization, and the court has not granted it.</strong> Electrek reports that a judge has not ruled and that no hearing date is set. Drive Tesla reports that the proposed class action has not been authorized and that the allegations have not been proved. Lex Group tells potential members that any compensation depends on the court authorizing the case and then deciding it, or on a settlement the court approves. The group definition can still change. Until a judge authorizes the case, the filing is a set of allegations about Hardware 2, 2.5 and 3, with a request for money and hardware that the court has not granted.</p>"
+  },
+  "nl": {
+    "title": "Tesla staat voor een voorgestelde Canadese FSD-zaak",
+    "description": "Op 13 december 2026 vroeg Lex Group de Superior Court van Quebec om een landelijke Canadese groepszaak toe te laten over Full Self-Driving-hardware in Model S, Model X, Model 3 en Model Y met Hardware 2, 2.5 of 3. Een rechter heeft de zaak nog niet toegelaten.",
+    "body": "<p>Het advocatenkantoor Lex Group in Montreal heeft de Superior Court van Quebec gevraagd een landelijke Canadese groepszaak toe te laten tegen Tesla Motors Canada ULC en Tesla, Inc., over de hardware voor Full Self-Driving. Het kantoor dateert de oorspronkelijke aanvraag op 13 december 2026. Electrek en Drive Tesla berichten allebei over die indiening. De voorgestelde groep bestrijkt heel Canada, en er zitten ook eigenaren in die nooit voor de software hebben betaald. Een rechter heeft de zaak nog niet toegelaten, en geen van de stellingen is in de rechtbank bewezen.</p>\n<h2>Wie zou in de voorgestelde groep zitten?</h2>\n<p><strong>Mensen in Canada die een Model S, Model X, Model 3 of Model Y met Hardware 2, Hardware 2.5 of Hardware 3 hebben gekocht of geleased, nieuw of gebruikt.</strong> Lex Group, Electrek en Drive Tesla beschrijven die groep alle drie. Hij valt in tweeën uiteen. De ene subgroep betaalde een apart bedrag voor Full Self-Driving, ook FSD, Full Self-Driving Capability of Full Self-Driving (Supervised) genoemd, in één keer, als latere upgrade of via een abonnement. De andere subgroep betaalde geen apart bedrag voor dat pakket, en daarin zitten ook mensen die alleen Enhanced Autopilot hebben betaald. Electrek schrijft dat Hardware 1 en Hardware 4 buiten de voorgestelde groep vallen. De groepsomschrijving op de pagina van het kantoor en in het verslag van Drive Tesla is Hardware 2, 2.5 en 3, dus die andere computers zitten er niet in. Electrek en Drive Tesla melden allebei een schatting van tienduizenden mensen in heel Canada. De aanvraag koppelt ook een bedrag aan wat een deel van die eigenaren betaalde.</p>\n<h2>Wat zegt de aanvraag dat eigenaren was beloofd?</h2>\n<p><strong>Dat Tesla sinds oktober 2016 de auto's voorstelde als voorzien van de hardware voor volledig zelfrijden, later aan te zetten met software-updates, en dat FSD in Canada tot 16.000 dollar plus belasting kostte.</strong> Lex Group zet die stelling op zijn zaakpagina. Electrek en Drive Tesla melden hetzelfde begin in oktober 2016 en dezelfde claim over hardware plus latere updates. Lex Group en Drive Tesla noemen de prijs allebei als hoogstens 16.000 dollar plus belasting. De aanvraag zet die belofte vervolgens naast een latere uitspraak van Tesla.</p>\n<h2>Dus wat werd er op 22 april 2026 gezegd?</h2>\n<p><strong>Musk zei dat Hardware 3 niet in staat is tot FSD zonder toezicht, en dat naast de computer ook de camera's vervangen zouden moeten worden.</strong> De pagina van Lex Group noemt de datum 22 april 2026 en citeert de zin „Hardware 3 simply does not have the capability to achieve unsupervised FSD.” Electrek en Drive Tesla melden allebei dat de aanvraag de kwartaalcall van april 2026 en diezelfde zin aanhaalt. Lex Group en Electrek melden ook het vervolg van die call: de auto's herstellen zou betekenen dat de camera's worden vervangen, niet alleen de computer. De vorderingen in de aanvraag gaan verder dan een software-update.</p>\n<h2>Wat vraagt de aanvraag aan de rechter?</h2>\n<p><strong>Om de koop of de lease te ontbinden en het betaalde terug te geven, of eigenaren op een andere manier te vergoeden, en om FSD terug te betalen of de ontbrekende hardware gratis in te bouwen, plus schadevergoeding.</strong> Lex Group vraagt nietigverklaring van de koop of lease en terugbetaling, of anders een vermindering van wat eigenaren verschuldigd zijn, terugbetaling van het FSD-pakket of gratis installatie van de benodigde hardware, en compensatoire en punitieve schadevergoeding. Drive Tesla meldt ontbinding en terugbetaling, of vergoeding voor verloren autowaarde, terugbetaling van FSD of gratis inbouw van de hardware, en compensatoire en punitieve schadevergoeding. Electrek schetst dezelfde vorm: ontbinding en terugbetaling van de auto, of schade voor verloren waarde, terugbetaling van FSD, of een gratis hardware-inbouw, plus compensatoire en punitieve schadevergoeding. Het kantoor zegt dat Tesla de groepsleden tot nu toe geen terugbetaling, geen hardware-inbouw en geen vergoeding heeft aangeboden. De aanvraag gaat ook over een recenter aanbod.</p>\n<h2>Hoe behandelt de aanvraag het aanbod om FSD mee te nemen?</h2>\n<p><strong>Als iets dat de capaciteit niet levert waar klanten voor hebben betaald.</strong> Drive Tesla schrijft dat de indiening verwijst naar recente opmerkingen over het terughalen van FSD-overdrachten en kortingen voor eigenaren met Hardware 3, en dat de aanvraag stelt dat het voorstel de capaciteit niet levert waar klanten oorspronkelijk voor betaalden. Electrek schrijft dat de aanvraag een korting op een andere Tesla beschrijft voor Hardware 3-eigenaren die FSD kochten, en dat de indiening het aanbod ziet als iets dat alleen mensen helpt die een andere auto kopen. Verder lezen op deze site: <a href=\"/nl/musk-says-hw3-owners-can-move-fsd/\">Musk zegt dat HW3-eigenaren FSD kunnen meenemen</a>. Een overdracht die aan een andere aankoop hangt, is in het verhaal van de aanvraag iets anders dan de hardwarebelofte. De rechter heeft dat verhaal niet overgenomen.</p>\n<h2>Dus waar staat het dossier?</h2>\n<p><strong>Het is een verzoek om toelating, en de rechter heeft die niet gegeven.</strong> Electrek meldt dat een rechter nog niet heeft beslist en dat er geen zittingsdatum is. Drive Tesla meldt dat de voorgestelde groepszaak nog niet is toegelaten en dat de stellingen niet zijn bewezen. Lex Group zegt tegen mogelijke groepsleden dat een vergoeding afhangt van toelating door de rechter en daarna een uitspraak, of van een schikking die de rechter goedkeurt. De omschrijving van de groep kan nog veranderen. Tot een rechter de zaak toelaat, is de indiening een reeks stellingen over Hardware 2, 2.5 en 3, met een verzoek om geld en hardware dat de rechter niet heeft toegewezen.</p>"
+  }
+}

@@ -176,5 +176,64 @@ class ApprovedStarshipDoubleCatchRenderTests(unittest.TestCase):
         self.assertNotIn("robotaxi", text.lower())
 
 
+class ApprovedGrokArkansasRenderTests(unittest.TestCase):
+    SLUG = "grok-image-lawsuits-move-to-one-arkansas-judge"
+    SHA = "88be9f017a4ae477f5b0cf40451121f39c9f3005547bebbc475f5164ec63ca11"
+
+    def tearDown(self):
+        out = ROOT / "video/out"
+        for name in (
+            f"{self.SLUG}-en-short.mp4",
+            f"{self.SLUG}-en-short.txt",
+            f"{self.SLUG}-en-short-report.txt",
+            f"{self.SLUG}-en-short.story",
+        ):
+            (out / name).unlink(missing_ok=True)
+
+    def test_the_approved_grok_file_is_copied_unchanged(self):
+        src = ROOT / "video/grok-arkansas/render-out/grok-image-lawsuits-move-to-one-arkansas-judge-short.mp4"
+        self.assertTrue(src.is_file())
+        self.assertEqual(hashlib.sha256(src.read_bytes()).hexdigest(), self.SHA)
+        self.assertFalse(short.use_approved_render(self.SLUG, "nl"))
+        self.assertTrue(short.use_approved_render(self.SLUG, "en"))
+        dest = ROOT / "video/out" / f"{self.SLUG}-en-short.mp4"
+        self.assertEqual(hashlib.sha256(dest.read_bytes()).hexdigest(), self.SHA)
+        text = dest.with_suffix(".txt").read_text(encoding="utf-8")
+        self.assertIn("TITLE:\nA Panel Sent Grok Cases to One Judge #Shorts\n", text)
+        self.assertIn("Fort Smith, Arkansas", text)
+        self.assertIn("not a photograph of this proceeding", text)
+        self.assertIn("Chat pictures are illustrations", text)
+        self.assertIn("Kokoro", text)
+        self.assertIn("xAI", text)
+        self.assertIn("Grok", text)
+        self.assertNotIn("5 and 7 Dec 2026", text)
+        self.assertNotIn("robotaxi", text.lower())
+        self.assertFalse((ROOT / "video/out" / f"{self.SLUG}-en-short.story").exists())
+        report = (ROOT / "video/out" / f"{self.SLUG}-en-short-report.txt").read_text(encoding="utf-8")
+        self.assertIn("No re-render", report)
+
+    def test_story_py_copies_the_approved_file(self):
+        sys.path.insert(0, str(ROOT / "video"))
+        import story
+        out = ROOT / "video/out"
+        out.mkdir(exist_ok=True)
+        marker = out / f"{self.SLUG}-en-short.story"
+        marker.write_text("story\n", encoding="utf-8")
+        old = sys.argv
+        sys.argv = ["story.py", self.SLUG, "en"]
+        try:
+            story.main()
+        finally:
+            sys.argv = old
+        dest = out / f"{self.SLUG}-en-short.mp4"
+        self.assertEqual(hashlib.sha256(dest.read_bytes()).hexdigest(), self.SHA)
+        self.assertFalse(marker.exists())
+        text = dest.with_suffix(".txt").read_text(encoding="utf-8")
+        self.assertIn("TITLE:\nA Panel Sent Grok Cases to One Judge #Shorts\n", text)
+        self.assertIn("Fort Smith, Arkansas", text)
+        self.assertNotIn("5 and 7 Dec 2026", text)
+        self.assertNotIn("robotaxi", text.lower())
+
+
 if __name__ == "__main__":
     unittest.main()

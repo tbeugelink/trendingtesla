@@ -36,6 +36,8 @@ PRONOUNCE = {
     "borssele": "Borsayla",
     "tennet": "Tennet",
     "mufasa": "Mufasa",
+    # One token "SpaceX" comes out closer to "Base X". Two words stay "Space X".
+    "spacex": "Space X",
 }
 
 

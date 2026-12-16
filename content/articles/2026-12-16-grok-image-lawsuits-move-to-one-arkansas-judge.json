@@ -1,0 +1,280 @@
+{
+  "slug": "grok-image-lawsuits-move-to-one-arkansas-judge",
+  "date": "2026-12-16",
+  "time": "14:07",
+  "category": "xai",
+  "also": [
+    "spacex"
+  ],
+  "layer": "spacexsi",
+  "topic": "ai",
+  "card": {
+    "en": "Grok image lawsuits move to one Arkansas judge",
+    "nl": "Grok-beeldzaken gaan naar één rechter in Arkansas"
+  },
+  "image": "news/grok-image-lawsuits-move-to-one-arkansas-judge-2.jpg",
+  "image_lock": true,
+  "images": [
+    "news/grok-image-lawsuits-move-to-one-arkansas-judge-2.jpg",
+    "news/grok-image-lawsuits-move-to-one-arkansas-judge-1.jpg",
+    "topics/grok-phone-cafe.jpg",
+    "topics/grok-1.jpg",
+    "news/two-states-sue-spacex-over-grok-images-1.jpg",
+    "topics/courtroom.jpg"
+  ],
+  "credits": [
+    {
+      "file": "news/grok-image-lawsuits-move-to-one-arkansas-judge-2.jpg",
+      "credit": "Carol M. Highsmith, public domain, Library of Congress, via Wikimedia Commons. An empty courtroom in the Isaac C. Parker Federal Building and U.S. Courthouse, Fort Smith, Arkansas, with historical portraits on the wall. A federal courtroom in Arkansas. Not a photograph of this proceeding, of Judge Timothy L. Brooks, or of any hearing",
+      "page": "https://commons.wikimedia.org/wiki/File:Courtroom_in_the_Isaac_C._Parker_Federal_Building_%26_U.S._Courthouse,_Fort_Smith,_Arkansas_LCCN2016645827.tif"
+    },
+    {
+      "file": "news/grok-image-lawsuits-move-to-one-arkansas-judge-1.jpg",
+      "credit": "Carol M. Highsmith, public domain, Library of Congress, via Wikimedia Commons. The front of the Isaac C. Parker Federal Building and U.S. Courthouse in Fort Smith, Arkansas, with the US flag. A federal courthouse in Arkansas. Not a photograph of the 14 December 2026 order",
+      "page": "https://commons.wikimedia.org/wiki/File:Front_facade_of_the_Isaac_C._Parker_Federal_Building_%26_U.S._Courthouse,_Fort_Smith,_Arkansas_LCCN2016645817.tif"
+    },
+    {
+      "file": "news/two-states-sue-spacex-over-grok-images-1.jpg",
+      "credit": "SpaceX, CC0, via Wikimedia Commons. The SpaceX headquarters building in Hawthorne, California, with the company name on the wall. Not a photograph of any image described in the lawsuits",
+      "page": "https://commons.wikimedia.org/wiki/File:SpaceX_Headquarters,_Hawthorne,_CA.jpg"
+    }
+  ],
+  "real_photos": [
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Courtroom_in_the_Isaac_C._Parker_Federal_Building_%26_U.S._Courthouse,_Fort_Smith,_Arkansas_LCCN2016645827.tif",
+      "describe": "An empty federal courtroom in the Isaac C. Parker Federal Building and U.S. Courthouse, Fort Smith, Arkansas, bench at the far end and historical portraits on the wall. Not a photograph of this proceeding or of any hearing",
+      "file": "news/grok-image-lawsuits-move-to-one-arkansas-judge-2.jpg",
+      "credit": "Carol M. Highsmith, public domain, Library of Congress, via Wikimedia Commons"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Front_facade_of_the_Isaac_C._Parker_Federal_Building_%26_U.S._Courthouse,_Fort_Smith,_Arkansas_LCCN2016645817.tif",
+      "describe": "The front of the Isaac C. Parker Federal Building and U.S. Courthouse in Fort Smith, Arkansas, a federal courthouse with the US flag. Not a photograph of the 14 December 2026 order",
+      "file": "news/grok-image-lawsuits-move-to-one-arkansas-judge-1.jpg",
+      "credit": "Carol M. Highsmith, public domain, Library of Congress, via Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "title": "PR Newswire — Federal panel of judges centralizes Grok AI sexual-image lawsuits in Arkansas",
+      "url": "https://www.prnewswire.com/news-releases/federal-panel-of-judges-centralizes-nationwide-grok-ai-sexual-exploitation-lawsuits-in-arkansas-following-potts-law-firms-motion-302966900.html"
+    },
+    {
+      "title": "Crypto Briefing — Federal panel consolidates Grok image lawsuits against SpaceX in Arkansas",
+      "url": "https://cryptobriefing.com/grok-lawsuits-consolidated-spacex-arkansas/"
+    },
+    {
+      "title": "AI.info — The Daily, 16 December 2026",
+      "url": "https://ai.info/daily/2026-12-16"
+    },
+    {
+      "title": "CourtListener — xAI filing before the Judicial Panel on Multidistrict Litigation",
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.jpml.1766118/gov.uscourts.jpml.1766118.36.0_1.pdf"
+    }
+  ],
+  "label": {
+    "style": "a",
+    "en": {
+      "sub": "ONE JUDGE",
+      "text": "ARKANSAS"
+    },
+    "nl": {
+      "sub": "ÉÉN RECHTER",
+      "text": "ARKANSAS"
+    }
+  },
+  "gen_image": {
+    "prompt": "Editorial illustration of a Tesla centre screen at night in a left-hand-drive car on the right side of the road, one glowing blue abstract voice-assistant orb and a small microphone icon, no readable text, no faces, no people, no photographs on the screen, no children, dark cabin, city lights only as soft bokeh through the windscreen, the screen large and sharp in the horizontal centre, calm dark dashboard in the lower-left third. An illustration of the assistant screen, not a photograph of a courtroom, a filing, a phone gallery or any person.",
+    "subject": "a Grok-style assistant on a Tesla centre screen: one glowing blue orb, the same kind of screen as the reference, with no picture of a person",
+    "refs": [
+      {
+        "src": "lib/grok-screen-closeup.jpg"
+      }
+    ],
+    "profile": "editorial",
+    "category": "A",
+    "describe": "A blue assistant orb on a car screen at night, the same kind of screen as the reference. Left-hand drive, right-hand traffic. No faces, no people, no text, no children, and no courtroom.",
+    "extra": [
+      {
+        "prompt": "A closer view of the same glowing blue assistant orb on a dark Tesla centre screen at night, no readable text, no faces, no people, no photographs, no children, left-hand drive, calm darkness in the lower left",
+        "describe": "The same blue assistant orb, closer, on a dark screen"
+      },
+      {
+        "prompt": "The same blue assistant orb on a Tesla centre screen at dusk, left-hand-drive cabin, a quiet street on the right-hand side of the road seen through the windscreen, no readable text, no faces and no pictures of people on the screen",
+        "describe": "The same assistant orb on the centre screen at dusk"
+      }
+    ]
+  },
+  "en": {
+    "title": "Grok image lawsuits move to one Arkansas judge",
+    "description": "On 14 December 2026 the US Judicial Panel on Multidistrict Litigation centralized federal lawsuits over Grok's alleged generation of sexual images for coordinated pretrial proceedings before one judge in Arkansas. The order is not a ruling on the claims.",
+    "body": "<p>On 14 December 2026 the United States Judicial Panel on Multidistrict Litigation ordered federal lawsuits over Grok's alleged generation of sexual images to be centralized for coordinated pretrial proceedings. The proceeding is MDL No. 3205 in the United States District Court for the Western District of Arkansas, assigned to United States District Judge Timothy L. Brooks. The legal risk for xAI over Grok image generation now runs through that one federal courtroom. Grok is the AI tool built into X. The photographs show a federal courthouse and an empty federal courtroom in Arkansas, plus a chat app and a SpaceX building. They are not photographs of the order, of a hearing, or of any image described in the lawsuits. One further picture is an illustration of an empty US courtroom with a gavel, and it is not that Arkansas room. The order gathers the pretrial work, and the motion that asked for it was narrower than the order.</p>\n<h2>What did the panel order?</h2>\n<p><strong>It ordered the federal lawsuits centralized in the Western District of Arkansas for coordinated pretrial proceedings, as MDL No. 3205, before Judge Timothy L. Brooks.</strong> <a href=\"https://www.prnewswire.com/news-releases/federal-panel-of-judges-centralizes-nationwide-grok-ai-sexual-exploitation-lawsuits-in-arkansas-following-potts-law-firms-motion-302966900.html\" rel=\"nofollow noopener\">PR Newswire</a>, <a href=\"https://cryptobriefing.com/grok-lawsuits-consolidated-spacex-arkansas/\" rel=\"nofollow noopener\">Crypto Briefing</a> and <a href=\"https://ai.info/daily/2026-12-16\" rel=\"nofollow noopener\">AI.info</a> all report that order of 14 December 2026. Crypto Briefing cites Reuters. <a href=\"https://storage.courtlistener.com/recap/gov.uscourts.jpml.1766118/gov.uscourts.jpml.1766118.36.0_1.pdf\" rel=\"nofollow noopener\">xAI's filing</a> before the panel is the document on the court docket. Coordinated pretrial proceedings means the cases share the preparatory work in one court, in front of one judge. The order is about that shared preparation. It is not a judgment, and it is not a verdict. The motion that started the request was drawn more narrowly than the order the panel entered.</p>\n<h2>So who is inside that order?</h2>\n<p><strong>Claims involving both adults and minors, not only the minors the original motion asked to include.</strong> PR Newswire, AI.info and Crypto Briefing all report that wider scope. A claim about an adult and a claim about a minor now travel together for the pretrial work, in the same proceeding, before the same judge. The order decides the path of those claims. It does not find that any claim is proved. Scope is not the same thing as what the plaintiffs say happened.</p>\n<h2>What do the plaintiffs allege?</h2>\n<p><strong>That Grok was used to turn ordinary photos of real, identifiable people into sexually explicit images without their consent.</strong> PR Newswire, Crypto Briefing and AI.info report that allegation. The people in it are described as real and identifiable. The starting photos are described as ordinary. The alleged result is sexually explicit images, made without consent. The tool named there is Grok, the AI tool built into X. The chat pictures beside this story are illustrations of an assistant on a phone and on a screen. The screens in them show no photograph of a person, and they are not images from the lawsuits. The allegation is the plaintiffs' account. The defendant side does not accept it.</p>\n<h2>So what does the defendant side say?</h2>\n<p><strong>xAI, now SpaceX entities including SpaceX Super Intelligence, disputes the allegations, says the users who misused Grok are legally responsible, and had itself supported centralizing the cases in the Western District of Arkansas.</strong> That position is in xAI's filing before the panel, and Crypto Briefing reports it, citing Reuters. The company and the panel ended in the same district. Asking for that district is a position about where the cases should sit. It is not an agreement that the allegations are true. The company's account of responsibility points to users who misused the tool. That account is not a ruling. It still leaves the people who use Grok on the side of the line the company draws.</p>\n<h2>What does one courtroom mean for Grok users?</h2>\n<p><strong>Grok is the AI tool built into X, and the company says the users who misused it are legally responsible.</strong> A person who opens Grok inside X is using the tool these lawsuits name. The company's filing draws a line between the company and misuse by a user. The panel's order does not adopt that line, and it does not reject it. What the order does is place the federal claims, about adults and about minors, in front of Judge Brooks for the coordinated pretrial work. Earlier reports here covered other Grok cases, separate from this order: <a href=\"/two-states-sue-spacex-over-grok-images/\">two states suing SpaceX over Grok images</a>, <a href=\"/new-mexico-sues-xai-over-grok-images/\">New Mexico suing xAI over Grok images</a>, and <a href=\"/new-york-times-sues-spacex-over-grok/\">the New York Times suing SpaceX over Grok</a>. This order does not decide those filings, and it does not tell a user that a court has ruled on misuse.</p>\n<h2>Where does the legal risk sit now?</h2>\n<p><strong>With one federal judge in Arkansas, for the coordinated pretrial work on these image claims.</strong> Judge Timothy L. Brooks has MDL No. 3205 in the Western District of Arkansas. The defendant side is xAI, now SpaceX entities, including SpaceX Super Intelligence. The company disputes the allegations, says the users who misused Grok are legally responsible, and supported this district as the place for the cases. The plaintiffs allege that ordinary photos of real, identifiable people were turned into sexually explicit images without consent. The order covers claims about adults and claims about minors. None of that is a finding. One courtroom is where the pretrial record of these federal cases will be built.</p>"
+  },
+  "nl": {
+    "title": "Grok-beeldzaken gaan naar één rechter in Arkansas",
+    "description": "Op 14 december 2026 heeft het Amerikaanse Judicial Panel on Multidistrict Litigation federale zaken over vermeende seksuele beelden van Grok gebundeld voor een gecoördineerd vooronderzoek bij één rechter in Arkansas. Het bevel is geen uitspraak over de claims.",
+    "body": "<p>Op 14 december 2026 heeft het Judicial Panel on Multidistrict Litigation van de Verenigde Staten bevolen dat federale rechtszaken over de vermeende generatie van seksuele beelden door Grok worden gecentraliseerd voor een gecoördineerd vooronderzoek. De procedure is MDL No. 3205 bij de United States District Court for the Western District of Arkansas, de federale rechtbank voor het westelijke district van Arkansas, en zij is toegewezen aan districtsrechter Timothy L. Brooks. Het juridische risico van xAI over beelden van Grok loopt nu door die ene federale rechtszaal. Grok is het AI-hulpmiddel dat in X is ingebouwd. De foto's tonen een federale rechtbank en een lege federale rechtszaal in Arkansas, plus een chat-app en een gebouw van SpaceX. Het zijn geen foto's van het bevel, van een zitting, of van een beeld dat in de zaken wordt beschreven. Eén extra plaatje is een illustratie van een lege Amerikaanse rechtszaal met een hamer, en dat is niet die zaal in Arkansas. Het bevel brengt het vooronderzoek bij elkaar, en de motie die erom vroeg was smaller dan het bevel.</p>\n<h2>Wat heeft het panel bevolen?</h2>\n<p><strong>Het heeft de federale zaken gecentraliseerd in het Western District of Arkansas voor een gecoördineerd vooronderzoek, als MDL No. 3205, bij rechter Timothy L. Brooks.</strong> <a href=\"https://www.prnewswire.com/news-releases/federal-panel-of-judges-centralizes-nationwide-grok-ai-sexual-exploitation-lawsuits-in-arkansas-following-potts-law-firms-motion-302966900.html\" rel=\"nofollow noopener\">PR Newswire</a>, <a href=\"https://cryptobriefing.com/grok-lawsuits-consolidated-spacex-arkansas/\" rel=\"nofollow noopener\">Crypto Briefing</a> en <a href=\"https://ai.info/daily/2026-12-16\" rel=\"nofollow noopener\">AI.info</a> melden dat bevel van 14 december 2026 alle drie. Crypto Briefing citeert Reuters. <a href=\"https://storage.courtlistener.com/recap/gov.uscourts.jpml.1766118/gov.uscourts.jpml.1766118.36.0_1.pdf\" rel=\"nofollow noopener\">De indiening van xAI</a> bij het panel is het stuk op de rol. Een gecoördineerd vooronderzoek betekent dat de zaken het voorbereidende werk delen, in één rechtbank, bij één rechter. Het bevel gaat over die gedeelde voorbereiding. Het is geen vonnis, en het is geen uitspraak over de schuldvraag. De motie waarmee het verzoek begon, was smaller getrokken dan het bevel dat het panel heeft genomen.</p>\n<h2>Dus wie valt onder dat bevel?</h2>\n<p><strong>Claims over zowel volwassenen als minderjarigen, niet alleen de minderjarigen om wie de oorspronkelijke motie vroeg.</strong> PR Newswire, AI.info en Crypto Briefing melden die ruimere reikwijdte alle drie. Een claim over een volwassene en een claim over een minderjarige gaan nu samen het vooronderzoek in, in dezelfde procedure, bij dezelfde rechter. Het bevel bepaalt de route van die claims. Het stelt niet vast dat een claim bewezen is. Reikwijdte is iets anders dan wat de eisers zeggen dat er is gebeurd.</p>\n<h2>Wat stellen de eisers?</h2>\n<p><strong>Dat Grok is gebruikt om gewone foto's van echte, identificeerbare mensen zonder hun toestemming om te zetten in seksueel expliciete beelden.</strong> PR Newswire, Crypto Briefing en AI.info melden die beschuldiging. De mensen in die beschuldiging worden beschreven als echt en identificeerbaar. De beginfoto's worden beschreven als gewone foto's. Het vermeende resultaat zijn seksueel expliciete beelden, gemaakt zonder toestemming. Het hulpmiddel dat daar wordt genoemd is Grok, het AI-hulpmiddel dat in X is ingebouwd. De chatplaatjes bij dit stuk zijn illustraties van een assistent op een telefoon en op een scherm. Op die schermen staat geen foto van een persoon, en het zijn geen beelden uit de zaken. De beschuldiging is het verhaal van de eisers. De gedaagde kant neemt dat verhaal niet over.</p>\n<h2>Dus wat zegt de gedaagde kant?</h2>\n<p><strong>xAI, nu entiteiten van SpaceX waaronder SpaceX Super Intelligence, betwist de beschuldigingen, zegt dat de gebruikers die Grok hebben misbruikt juridisch verantwoordelijk zijn, en had zelf gesteund dat de zaken werden gecentraliseerd in het Western District of Arkansas.</strong> Dat standpunt staat in de indiening van xAI bij het panel, en Crypto Briefing meldt het, met een citaat van Reuters. Het bedrijf en het panel kwamen in hetzelfde district uit. Vragen om dat district is een standpunt over waar de zaken moeten liggen. Het is geen instemming dat de beschuldigingen kloppen. Het verhaal van het bedrijf over verantwoordelijkheid wijst naar gebruikers die het hulpmiddel hebben misbruikt. Dat verhaal is geen uitspraak. Het laat de mensen die Grok gebruiken aan de kant van de lijn die het bedrijf trekt.</p>\n<h2>Wat betekent één rechtszaal voor gebruikers van Grok?</h2>\n<p><strong>Grok is het AI-hulpmiddel dat in X is ingebouwd, en het bedrijf zegt dat de gebruikers die het hebben misbruikt juridisch verantwoordelijk zijn.</strong> Wie Grok opent in X, gebruikt het hulpmiddel dat deze zaken noemen. De indiening van het bedrijf trekt een lijn tussen het bedrijf en misbruik door een gebruiker. Het bevel van het panel neemt die lijn niet over, en het verwerpt haar ook niet. Wat het bevel doet, is de federale claims, over volwassenen en over minderjarigen, voor het gecoördineerde vooronderzoek bij rechter Brooks leggen. Eerdere stukken hier gingen over andere Grok-zaken, los van dit bevel: <a href=\"/nl/two-states-sue-spacex-over-grok-images/\">twee staten die SpaceX aanklagen over Grok-beelden</a>, <a href=\"/nl/new-mexico-sues-xai-over-grok-images/\">New Mexico dat xAI aanklaagt over Grok-beelden</a>, en <a href=\"/nl/new-york-times-sues-spacex-over-grok/\">de New York Times die SpaceX aanklaagt over Grok</a>. Dit bevel beslist die indieningen niet, en het zegt een gebruiker niet dat een rechter over misbruik heeft geoordeeld.</p>\n<h2>Waar zit het juridische risico nu?</h2>\n<p><strong>Bij één federale rechter in Arkansas, voor het gecoördineerde vooronderzoek naar deze beeldclaims.</strong> Rechter Timothy L. Brooks heeft MDL No. 3205 in het Western District of Arkansas. De gedaagde kant is xAI, nu entiteiten van SpaceX, waaronder SpaceX Super Intelligence. Het bedrijf betwist de beschuldigingen, zegt dat de gebruikers die Grok hebben misbruikt juridisch verantwoordelijk zijn, en steunde dit district als de plek voor de zaken. De eisers stellen dat gewone foto's van echte, identificeerbare mensen zonder toestemming zijn omgezet in seksueel expliciete beelden. Het bevel dekt claims over volwassenen en claims over minderjarigen. Niets daarvan is een vaststelling. Eén rechtszaal is de plek waar het vooronderzoek van deze federale zaken wordt opgebouwd.</p>"
+  },
+  "short": {
+    "hook_clip": false,
+    "yt_title_en": "A Panel Sent Grok Cases to One Judge",
+    "yt_title_nl": "Een panel stuurde Grok-zaken naar één rechter",
+    "hooks": [
+      {
+        "text": "Grok image cases now have one judge.",
+        "type": "claim"
+      },
+      {
+        "text": "The panel sent the cases to Arkansas.",
+        "type": "place"
+      },
+      {
+        "text": "None of the claims has been decided.",
+        "type": "contrast"
+      }
+    ],
+    "hook_pick": {
+      "index": 0,
+      "why": "One judge is the claim, and the first frame is an empty federal courtroom in Arkansas."
+    },
+    "loop": {
+      "last": "None of the claims has been decided.",
+      "how": "Claims that are not decided run on into the one judge who now has the Grok image cases when the Short restarts."
+    },
+    "proof": {
+      "source": "PR Newswire, Crypto Briefing and xAI's panel filing, 14 December 2026",
+      "why": "They report centralization before Judge Brooks in the Western District of Arkansas."
+    },
+    "learning": {
+      "test": "The Arkansas courtroom is on screen when the judge is named, and the chat app is on screen when Grok is named."
+    },
+    "signals": {
+      "hook": "claim",
+      "note": "One judge for the image cases, paid off by claims that are not decided."
+    },
+    "story": [
+      {
+        "part": "hook",
+        "t": "0-3s",
+        "text": "Grok image cases now have one judge.",
+        "overlay": "Grok image cases now have one judge",
+        "visual": "Empty federal courtroom in Fort Smith, Arkansas, bench at the far end, no hearing and no one in the seats.",
+        "img": [
+          "news/grok-image-lawsuits-move-to-one-arkansas-judge-2.jpg"
+        ],
+        "sfx": "a quiet empty courtroom and one soft tap of wood",
+        "stock": false,
+        "lock": true
+      },
+      {
+        "part": "tension",
+        "t": "3-6s",
+        "text": "The panel sent the cases to Arkansas.",
+        "overlay": "The panel sent the cases to Arkansas",
+        "visual": "A federal courthouse in Fort Smith, Arkansas, US flag in front of the brick building.",
+        "img": [
+          "news/grok-image-lawsuits-move-to-one-arkansas-judge-1.jpg"
+        ],
+        "stock": false,
+        "lock": true
+      },
+      {
+        "part": "tension",
+        "t": "6-9s",
+        "text": "Judge Brooks has the pretrial work.",
+        "overlay": "Judge Brooks has the pretrial work",
+        "visual": "The empty bench in that same federal courtroom in Arkansas.",
+        "img": [
+          "news/grok-image-lawsuits-move-to-one-arkansas-judge-2.jpg"
+        ],
+        "stock": false,
+        "lock": true
+      },
+      {
+        "part": "tension",
+        "t": "9-12s",
+        "text": "The order covers adults and minors.",
+        "overlay": "The order covers adults and minors",
+        "visual": "The same empty courtroom. No person and no child is in the frame.",
+        "img": [
+          "news/grok-image-lawsuits-move-to-one-arkansas-judge-2.jpg"
+        ],
+        "stock": false,
+        "lock": true
+      },
+      {
+        "part": "tension",
+        "t": "12-15s",
+        "text": "It is wider than the original motion.",
+        "overlay": "It is wider than the original motion",
+        "visual": "The federal courthouse exterior in Arkansas, flag and entrance.",
+        "img": [
+          "news/grok-image-lawsuits-move-to-one-arkansas-judge-1.jpg"
+        ],
+        "stock": false,
+        "lock": true
+      },
+      {
+        "part": "tension",
+        "t": "15-18s",
+        "text": "They allege real photos were changed.",
+        "overlay": "They allege real photos were changed",
+        "visual": "A phone with an abstract chat app. No photograph of a person on the screen.",
+        "img": [
+          "topics/grok-phone-cafe.jpg"
+        ],
+        "stock": false,
+        "lock": true
+      },
+      {
+        "part": "tension",
+        "t": "18-21s",
+        "text": "Grok was used to make them explicit.",
+        "overlay": "Grok was used to make them explicit",
+        "visual": "A screen with abstract chat bubbles only. No pictures of people.",
+        "img": [
+          "topics/grok-1.jpg"
+        ],
+        "stock": false,
+        "lock": true
+      },
+      {
+        "part": "tension",
+        "t": "21-24s",
+        "text": "xAI says the users are responsible.",
+        "overlay": "xAI says the users are responsible",
+        "visual": "The SpaceX headquarters building, the defendant side, not any image from the lawsuits.",
+        "img": [
+          "news/two-states-sue-spacex-over-grok-images-1.jpg"
+        ],
+        "stock": false,
+        "lock": true
+      },
+      {
+        "part": "tension",
+        "t": "24-27s",
+        "text": "xAI had asked for this same court.",
+        "overlay": "xAI had asked for this same court",
+        "visual": "The federal courthouse in Arkansas. The company supported this district.",
+        "img": [
+          "news/grok-image-lawsuits-move-to-one-arkansas-judge-1.jpg"
+        ],
+        "stock": false,
+        "lock": true
+      },
+      {
+        "part": "payoff",
+        "t": "27-30s",
+        "text": "None of the claims has been decided.",
+        "overlay": "None of the claims has been decided",
+        "visual": "The empty federal courtroom in Arkansas. The claims are not decided.",
+        "img": [
+          "news/grok-image-lawsuits-move-to-one-arkansas-judge-2.jpg"
+        ],
+        "stock": false,
+        "lock": true
+      }
+    ],
+    "en": "Grok image cases now have one judge. The panel sent the cases to Arkansas. Judge Brooks has the pretrial work. The order covers adults and minors. It is wider than the original motion. They allege real photos were changed. Grok was used to make them explicit. xAI says the users are responsible. xAI had asked for this same court. None of the claims has been decided.",
+    "nl": "Grok-beeldzaken hebben nu één rechter. Het panel stuurde de zaken naar Arkansas. Rechter Brooks doet het vooronderzoek. Het bevel dekt volwassenen en minderjarigen. Het is breder dan de oorspronkelijke motie. Zij stellen dat echte foto's zijn veranderd. Grok is gebruikt om ze expliciet te maken. xAI zegt dat de gebruikers verantwoordelijk zijn. xAI had zelf om deze rechtbank gevraagd. Geen van de claims is beslist."
+  }
+}

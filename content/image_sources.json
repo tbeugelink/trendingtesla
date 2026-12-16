@@ -1,4 +1,22 @@
 {
+  "news/grok-image-lawsuits-move-to-one-arkansas-judge-1.jpg": {
+    "article": "grok-image-lawsuits-move-to-one-arkansas-judge",
+    "real": true,
+    "page": "https://commons.wikimedia.org/wiki/File:Front_facade_of_the_Isaac_C._Parker_Federal_Building_%26_U.S._Courthouse,_Fort_Smith,_Arkansas_LCCN2016645817.tif",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Front%20facade%20of%20the%20Isaac%20C.%20Parker%20Federal%20Building%20%26%20U.S.%20Courthouse,%20Fort%20Smith,%20Arkansas%20LCCN2016645817.tif?width=1920",
+    "license": "Public domain",
+    "credit": "Carol M. Highsmith, public domain, Library of Congress, via Wikimedia Commons",
+    "added": "2026-12-16"
+  },
+  "news/grok-image-lawsuits-move-to-one-arkansas-judge-2.jpg": {
+    "article": "grok-image-lawsuits-move-to-one-arkansas-judge",
+    "real": true,
+    "page": "https://commons.wikimedia.org/wiki/File:Courtroom_in_the_Isaac_C._Parker_Federal_Building_%26_U.S._Courthouse,_Fort_Smith,_Arkansas_LCCN2016645827.tif",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Courtroom%20in%20the%20Isaac%20C.%20Parker%20Federal%20Building%20%26%20U.S.%20Courthouse,%20Fort%20Smith,%20Arkansas%20LCCN2016645827.tif?width=1920",
+    "license": "Public domain",
+    "credit": "Carol M. Highsmith, public domain, Library of Congress, via Wikimedia Commons",
+    "added": "2026-12-16"
+  },
   "gen/tesla-supercharger-voting-winners-october-2026-36-sites-new-round-10291545.jpg": {
     "article": "tesla-supercharger-voting-winners-october-2026-36-sites-new-round",
     "model": "gemini-3.1-flash-image",

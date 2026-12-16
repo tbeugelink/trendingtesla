@@ -142,7 +142,7 @@
         "type": "claim"
       },
       {
-        "text": "The ship returns twenty two hours later.",
+        "text": "Ship returns twenty two hours later.",
         "type": "number"
       },
       {
@@ -155,7 +155,7 @@
       "why": "The double catch is the claim, and the first frame is the booster at the tower."
     },
     "loop": {
-      "last": "A full recovery is still ahead.",
+      "last": "A full recovery is still ahead of us.",
       "how": "The recovery that is still ahead runs on into the attempt to catch both stages when the Short restarts."
     },
     "proof": {
@@ -198,8 +198,8 @@
       {
         "part": "tension",
         "t": "0-3s",
-        "text": "The ship returns twenty two hours later",
-        "overlay": "The ship returns twenty two hours later",
+        "text": "Ship returns twenty two hours later",
+        "overlay": "Ship returns twenty two hours later",
         "visual": "Starship upper stage beside the tower arms during the Flight 15 catch.",
         "img": [
           "hubs/starship-15.jpg"
@@ -222,8 +222,8 @@
       {
         "part": "tension",
         "t": "0-3s",
-        "text": "The boostback ended early on low fuel",
-        "overlay": "The boostback ended early on low fuel",
+        "text": "The boostback burn ended early on low fuel",
+        "overlay": "The boostback burn ended early on low fuel",
         "visual": "Starship climbing on its engines during ascent.",
         "img": [
           "hubs/starship-5.jpg"
@@ -235,8 +235,8 @@
       {
         "part": "tension",
         "t": "0-3s",
-        "text": "Propellant is held back in reserve",
-        "overlay": "Propellant is held back in reserve",
+        "text": "More propellant is held back in reserve",
+        "overlay": "More propellant is held back in reserve",
         "visual": "Starship stack climbing away from the tower, flame under the booster.",
         "img": [
           "hubs/starship-5.jpg"
@@ -248,8 +248,8 @@
       {
         "part": "tension",
         "t": "0-3s",
-        "text": "Cutoff moves one second earlier",
-        "overlay": "Cutoff moves one second earlier",
+        "text": "The engine cutoff moves one second earlier",
+        "overlay": "The engine cutoff moves one second earlier",
         "visual": "Starship just after liftoff, engines burning, tower beside it.",
         "img": [
           "topics/spacex-7.jpg"
@@ -274,8 +274,8 @@
       {
         "part": "tension",
         "t": "0-3s",
-        "text": "Twenty four Starlink satellites inside",
-        "overlay": "Twenty four Starlink satellites inside",
+        "text": "Starlink satellites ride inside",
+        "overlay": "Starlink satellites ride inside",
         "visual": "A Starlink satellite, the flat spacecraft the ship carries.",
         "img": [
           "news/starlink-v15-satellite.jpg"
@@ -285,8 +285,8 @@
       {
         "part": "payoff",
         "t": "0-3s",
-        "text": "A full recovery is still ahead",
-        "overlay": "A full recovery is still ahead",
+        "text": "A full recovery is still ahead of us",
+        "overlay": "A full recovery is still ahead of us",
         "visual": "Super Heavy at the tower during the catch, the recovery this flight attempts.",
         "img": [
           "hubs/starship-5-catch.jpg"
@@ -296,7 +296,7 @@
         "clip_start": 100
       }
     ],
-    "en": "SpaceX will try both catches. Booster returns in six and a half minutes. The ship returns twenty two hours later. The booster missed the tower last time. The boostback ended early on low fuel. Propellant is held back in reserve. Cutoff moves one second earlier. Thirty three engines burn twenty five tons. Twenty four Starlink satellites inside. A full recovery is still ahead.",
-    "nl": "SpaceX probeert beide vangsten. De booster is terug in zes en een halve minuut. Het schip komt tweeëntwintig uur later terug. De booster miste de toren de vorige keer. De boostback stopte te vroeg door te weinig stuwstof. Er blijft stuwstof in reserve. De motoren gaan een seconde eerder uit. Drieëndertig motoren verbranden vijfentwintig ton. Er gaan vierentwintig Starlink-satellieten mee. Een volledige berging ligt nog voor ons."
+    "en": "SpaceX will try both catches. Booster returns in six and a half minutes. Ship returns twenty two hours later. The booster missed the tower last time. The boostback burn ended early on low fuel. More propellant is held back in reserve. The engine cutoff moves one second earlier. Thirty three engines burn twenty five tons. Starlink satellites ride inside. A full recovery is still ahead of us.",
+    "nl": "SpaceX probeert beide vangsten. De booster is terug in zes en een halve minuut. Het schip komt tweeëntwintig uur later terug. De booster miste de toren de vorige keer. De boostback-burn stopte te vroeg door te weinig stuwstof. Er blijft meer stuwstof in reserve. De hoofdmotoren gaan een seconde eerder uit. Drieëndertig motoren verbranden vijfentwintig ton. De Starlink-satellieten gaan mee. Een volledige berging ligt nog voor ons."
   }
 }

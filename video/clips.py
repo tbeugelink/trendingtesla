@@ -552,15 +552,15 @@ def bind_shots(shots, beats, article, w, h, fps, shot_max=2.0):
             except Exception as e:
                 print(f"::warning::real clip {clip['id']} skipped: {e}")
                 continue
-            span = min(sh["dur"], shot_max, max(0.4, dur - 0.2))
+            window = min(sh["dur"], shot_max, max(0.4, dur - 0.2))
             k = beat_uses.get(sh["beat"], 0)
             beat_uses[sh["beat"]] = k + 1
-            start = float(beat.get("clip_start") or 0) + k * span
-            if start + span > dur:
-                start = max(0.0, dur - span)
+            start = float(beat.get("clip_start") or 0) + k * window
+            if start + window > dur:
+                start = max(0.0, dur - window)
             sh["footage"] = {"id": clip["id"], "path": str(path), "start": start, "credit": clip["attribution"],
                              "page": clip["page"], "licence": clip["licence"], "w": w, "h": h, "fps": fps}
-            real += span
+            real += sh["dur"]
             chosen.append(sh["footage"])
             continue
         # A beat that names its own pictures and sets stock false stays on those pictures.

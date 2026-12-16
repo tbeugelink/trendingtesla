@@ -1,0 +1,194 @@
+{
+  "slug": "tesla-applied-to-test-driverless-cars-in-california",
+  "date": "2026-12-16",
+  "time": "20:11",
+  "category": "robotaxi",
+  "models": ["cybercab", "model-y"],
+  "layer": "tesla",
+  "topic": "robotaxi",
+  "card": {
+    "en": "Tesla applied to test driverless cars in California",
+    "nl": "Tesla vroeg Californië om zonder bestuurder te testen"
+  },
+  "image": "topics/robotaxi-my-2.jpg",
+  "image_lock": true,
+  "images": [
+    "topics/robotaxi-my-2.jpg",
+    "lib/cybercab.jpg",
+    "topics/robotaxi-my-1.jpg",
+    "lib/robotaxi-rear-passenger.jpg",
+    "lib/cybercab-street-day.jpg",
+    "lib/robotaxi-app-wait.jpg"
+  ],
+  "sources": [
+    {
+      "title": "Investing.com via Yahoo Finance — Tesla applies for a driverless testing permit",
+      "url": "https://finance.yahoo.com/technology/ai/articles/tesla-applies-driverless-testing-permit-161736925.html"
+    },
+    {
+      "title": "Electrek — Tesla applies for a California driverless testing permit",
+      "url": "https://electrek.co/2026/12/16/tesla-california-driverless-testing-permit/"
+    },
+    {
+      "title": "Reuters — Tesla seeks a driverless vehicle testing permit in California, Bloomberg News reports",
+      "url": "https://www.reuters.com/business/autos-transportation/tesla-seeks-driverless-vehicle-testing-permit-california-bloomberg-news-reports-2026-12-16/"
+    },
+    {
+      "title": "Bloomberg — Tesla seeks California's blessing to test driverless vehicles",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/tesla-seeks-california-s-blessing-to-test-driverless-vehicles"
+    }
+  ],
+  "label": {
+    "style": "a",
+    "en": {"sub": "CALIFORNIA", "text": "NO DRIVER"},
+    "nl": {"sub": "CALIFORNIË", "text": "GEEN BESTUURDER"}
+  },
+  "gen_image": {
+    "prompt": "Editorial illustration of the same black Tesla Model Y as the reference, the new light bar across the front, left-hand drive, empty front seats, driving on the right side of a wide palm-lined California boulevard in late daylight, the car large and sharp in the horizontal centre, calm asphalt in the lower-left third, no people, no faces, no Texas capitol, no Dallas tower, no readable signs, no logos other than the car's own mark, no text, no licence plate. An illustration of the car on a street, not a photograph of a permit filing, a government office or any person.",
+    "subject": "black Model Y with the full-width light bar, left-hand drive, empty front seats, on a palm-lined street",
+    "refs": [
+      {"src": "lib/robotaxi-app-pickup.jpg"},
+      {"src": "lib/robotaxi-night-curb.jpg"}
+    ],
+    "profile": "editorial",
+    "category": "A",
+    "describe": "Illustration of a black Model Y on a palm-lined California street. Not a photograph of the California DMV filing.",
+    "extra": [
+      {
+        "prompt": "Closer front three-quarter of the same black Model Y, left-hand drive, empty front seats visible through the glass, on the right side of a palm-lined California street, late daylight, the car large in the horizontal centre, calm road in the lower-left third, no people, no faces, no readable signs, no text, no licence plate",
+        "describe": "Closer view of the same black Model Y with empty front seats on a palm-lined street"
+      },
+      {
+        "prompt": "The same black Model Y stopped at a kerb on the right side of a palm-lined California boulevard, left-hand drive, empty front seats, late daylight, the car large in the horizontal centre, calm pavement in the lower-left third, no people, no faces, no readable signs, no phone screen, no text, no licence plate",
+        "describe": "The same black Model Y stopped at a palm-lined kerb"
+      }
+    ]
+  },
+  "en": {
+    "title": "Tesla applied to test driverless cars in California",
+    "description": "Tesla has applied to California's DMV for a permit to test driverless vehicles with no safety driver. The application is under review, and a ride-hailing service would still need a later deployment permit.",
+    "body": "<p>Tesla has applied to the California Department of Motor Vehicles for a permit to test driverless vehicles in California, with no safety driver in the car. Investing.com, Electrek, Reuters and Bloomberg all reported the filing on 16 December 2026. The DMV confirmed to Bloomberg that the application is under review, and Reuters reported that confirmation. A form sitting in review is not a permit the company can use. Tesla already holds a California testing permit, and that permit still requires a human safety driver.</p>\n<h2>What did Tesla ask California to allow?</h2>\n<p><strong>Tests of driverless vehicles, with no safety driver.</strong> Investing.com and Electrek both describe the application that way. Reuters and Bloomberg both report that the DMV has it under review. The department's confirmation to Bloomberg is about the status of the paperwork. It is not a yes. The reports do not give a start date, a city inside California, or a fare. What they do fix is the kind of test: the car would run without the safety driver the current permit demands. That current permit is the fact that makes this filing a change, rather than a first request.</p>\n<h2>So which California permit does Tesla already hold?</h2>\n<p><strong>The entry-level autonomous testing permit, and it requires a human safety driver.</strong> Investing.com and Electrek both say Tesla already holds that permit. Under it, Tesla can run autonomous tests in California, and a person has to be in the car as the safety driver. The new application is the request to test without that person. The entry-level permit does not cover those driverless tests. Until a driverless permit is granted, California testing under the permit Tesla holds still includes the safety driver. The driverless permit is a separate document, and other companies already have it.</p>\n<h2>Who holds the driverless testing permit now?</h2>\n<p><strong>About six companies, including Waymo and Zoox.</strong> Investing.com and Electrek both put the current number at about six, and both name Waymo and Zoox among the holders. About six is the figure in those reports. It is not a full public list of every company, and the same reports do not place Tesla in the six. Tesla's place in California is the entry-level permit, the one with the safety driver. The application now in review is how a company asks to join the driverless group. Joining it is not only a signature. The state sets a mileage bar first, and the miles are driven with the safety driver still on board.</p>\n<h2>So how many miles does the driverless permit require?</h2>\n<p><strong>At least 50,000 autonomous test miles with a safety driver, in the intended operating area.</strong> Investing.com and Electrek both state that minimum. The miles are autonomous test miles. A safety driver is in the car for them. They have to be in the area where the company intends to operate. For this application, that area is California. The reports state the bar. They do not state a California mile total for Tesla. What the same reports do locate is the map of Tesla's driverless rides today, and that map leaves California out.</p>\n<h2>Where do Tesla's driverless rides run today?</h2>\n<p><strong>In Texas and Florida, as Cybercab rides in limited areas of Austin, Dallas and Miami.</strong> Investing.com and Electrek both place those rides in the two states, and both name the three cities as limited areas. The rides are real, and the areas are limited. California is not one of the states, and it is not one of the cities. Earlier reports on this site followed the rides in <a href=\"/tesla-robotaxi-area-in-austin-grows-56-percent/\">Austin</a>, <a href=\"/tesla-nearly-doubles-its-dallas-robotaxi-area/\">Dallas</a> and <a href=\"/cybercab-rides-start-in-miami-today/\">Miami</a>. Those pages are about the places where the rides already run. A California ride-hailing service would be a further step, in the most populous US state, and this testing application is the start of that step rather than the service itself.</p>\n<h2>What still stands between this filing and a California ride service?</h2>\n<p><strong>A deployment permit, which Electrek says is still needed later.</strong> Investing.com describes the application as a step toward an autonomous ride-hailing service in California, the most populous US state. Electrek describes that same direction and adds the later document. A deployment permit would still be required. Review of the testing application does not grant it. A testing permit, if the review ended in a yes, would allow testing with no safety driver. On Electrek's account it would not be the permit that opens the ride-hailing service. Europe's approval of Tesla Assisted Driving is a different permission, covered in <a href=\"/eu-approves-tesla-assisted-driving-for-all-members/\">EU approves Tesla Assisted Driving for all members</a>. The California filing is about testing with no safety driver, and the ride service still waits on a deployment permit.</p>"
+  },
+  "nl": {
+    "title": "Tesla vroeg Californië om zonder bestuurder te testen",
+    "description": "Tesla heeft bij de Californische DMV een vergunning aangevraagd om voertuigen zonder veiligheidsbestuurder te testen. De aanvraag ligt ter beoordeling, en voor een ritdienst is later nog een aparte vergunning nodig.",
+    "body": "<p>Tesla heeft bij het Department of Motor Vehicles van Californië een vergunning aangevraagd om daar bestuurderloze voertuigen te testen, zonder veiligheidsbestuurder in de auto. Investing.com, Electrek, Reuters en Bloomberg schreven er op 16 december 2026 alle vier over. De DMV bevestigde tegenover Bloomberg dat de aanvraag in behandeling is. Reuters nam die bevestiging over. Een formulier dat ter beoordeling ligt, is nog geen vergunning waarmee het bedrijf de weg op mag. Tesla heeft in Californië al een testvergunning, en bij die vergunning hoort nog steeds een menselijke veiligheidsbestuurder.</p>\n<h2>Wat heeft Tesla Californië gevraagd?</h2>\n<p><strong>Tests met bestuurderloze voertuigen, zonder veiligheidsbestuurder.</strong> Investing.com en Electrek beschrijven de aanvraag allebei zo. Reuters en Bloomberg melden allebei dat de DMV ernaar kijkt. De bevestiging van de dienst aan Bloomberg gaat over de status van het papierwerk. Het is geen ja. De berichten noemen geen startdatum, geen stad in Californië en geen tarief. Wat ze wel vastzetten, is het soort test: de auto zou rijden zonder de veiligheidsbestuurder die de huidige vergunning eist. Die huidige vergunning maakt van deze aanvraag een verandering, en niet een eerste verzoek.</p>\n<h2>Dus welke vergunning heeft Tesla in Californië al?</h2>\n<p><strong>De basisvergunning voor autonoom testen, en die verplicht een menselijke veiligheidsbestuurder.</strong> Investing.com en Electrek schrijven allebei dat Tesla die vergunning al heeft. Daarmee mag Tesla in Californië autonoom testen, met een persoon in de auto als veiligheidsbestuurder. De nieuwe aanvraag is het verzoek om te testen zonder die persoon. De basisvergunning dekt die bestuurderloze tests niet. Zolang een bestuurderloze vergunning niet is verleend, hoort bij het testen onder de vergunning die Tesla heeft nog steeds die veiligheidsbestuurder. De bestuurderloze vergunning is een ander document, en andere bedrijven hebben dat al.</p>\n<h2>Wie heeft de bestuurderloze testvergunning nu?</h2>\n<p><strong>Ongeveer zes bedrijven, onder wie Waymo en Zoox.</strong> Investing.com en Electrek zetten het huidige aantal allebei op ongeveer zes, en noemen allebei Waymo en Zoox als houders. Ongeveer zes is het getal in die berichten. Het is geen openbare lijst van elk bedrijf, en dezelfde berichten zetten Tesla niet bij die zes. Tesla's plek in Californië is de basisvergunning, die met de veiligheidsbestuurder. De aanvraag die nu in behandeling is, is de weg om bij de bestuurderloze groep te komen. Daarvoor is meer nodig dan een handtekening. De staat legt eerst een mijlengrens, en die mijlen worden gereden met de veiligheidsbestuurder nog aan boord.</p>\n<h2>Dus hoeveel mijl eist die bestuurderloze vergunning?</h2>\n<p><strong>Minstens 50.000 autonome testmijl met een veiligheidsbestuurder, in het gebied waar het bedrijf wil rijden.</strong> Investing.com en Electrek noemen die ondergrens allebei. Het gaat om autonome testmijl. Een veiligheidsbestuurder zit daarbij in de auto. De mijlen moeten vallen in het gebied waar het bedrijf wil opereren. Voor deze aanvraag is dat Californië. De berichten noemen de lat. Ze noemen geen Californisch mijltotaal van Tesla. Wat diezelfde berichten wel aanwijzen, is waar Tesla's bestuurderloze ritten vandaag rijden, en op die kaart staat Californië niet.</p>\n<h2>Waar rijden Tesla's bestuurderloze ritten nu?</h2>\n<p><strong>In Texas en Florida, als Cybercab-ritten in beperkte gebieden van Austin, Dallas en Miami.</strong> Investing.com en Electrek plaatsen die ritten allebei in die twee staten, en noemen allebei de drie steden als beperkte gebieden. De ritten bestaan, en de gebieden zijn beperkt. Californië is geen van die staten, en geen van die steden. Eerdere stukken op deze site volgden de ritten in <a href=\"/nl/tesla-robotaxi-area-in-austin-grows-56-percent/\">Austin</a>, <a href=\"/nl/tesla-nearly-doubles-its-dallas-robotaxi-area/\">Dallas</a> en <a href=\"/nl/cybercab-rides-start-in-miami-today/\">Miami</a>. Die pagina's gaan over de plekken waar de ritten al rijden. Een ritdienst in Californië zou een volgende stap zijn, in de Amerikaanse staat met de meeste inwoners, en deze testaanvraag is het begin van die stap en niet de dienst zelf.</p>\n<h2>Wat zit er nog tussen deze aanvraag en een ritdienst in Californië?</h2>\n<p><strong>Een latere vergunning voor de dienst, die volgens Electrek nog nodig is.</strong> Investing.com beschrijft de aanvraag als een stap naar een autonome ritdienst in Californië, de Amerikaanse staat met de meeste inwoners. Electrek schetst dezelfde richting en voegt het latere document toe. Een vergunning om de dienst aan te bieden zou nog steeds nodig zijn. De beoordeling van de testaanvraag verleent die niet. Een testvergunning, als de beoordeling op een ja uitloopt, zou testen zonder veiligheidsbestuurder toestaan. Volgens Electrek is dat niet de vergunning die de ritdienst opent. De Europese goedkeuring van Tesla Assisted Driving is een andere toelating, beschreven in <a href=\"/nl/eu-approves-tesla-assisted-driving-for-all-members/\">Alle EU-lidstaten keuren Tesla Assisted Driving goed</a>. De Californische aanvraag gaat over testen zonder veiligheidsbestuurder, en de ritdienst wacht nog op die latere vergunning.</p>"
+  },
+  "short": {
+    "hook": "claim",
+    "hook_clip": false,
+    "hook_motion": "The black Model Y keeps moving through the downtown intersection. The wheels turn. The camera holds steady. No new objects.",
+    "yt_title_en": "Tesla Applied for Driverless Testing in California",
+    "yt_title_nl": "Tesla vroeg Californië om bestuurderloos testen",
+    "hooks": [
+      {"text": "Tesla applied to test with no driver.", "type": "claim"},
+      {"text": "About six companies already hold that permit.", "type": "number"},
+      {"text": "Fifty thousand miles come before the permit.", "type": "number"}
+    ],
+    "hook_pick": {
+      "index": 0,
+      "why": "The filing is the claim, and the first frame is a Model Y robotaxi with empty front seats."
+    },
+    "loop": {
+      "last": "A California ride service still needs another permit.",
+      "how": "The missing deployment permit runs straight into the testing application when the Short restarts."
+    },
+    "proof": {
+      "source": "Investing.com and Electrek, 16 December 2026",
+      "why": "Both report that Tesla applied to test in California with no safety driver, and that the DMV application is under review."
+    },
+    "learning": {
+      "test": "Open on the driverless filing, then pay it off with the deployment permit that is still missing."
+    },
+    "signals": {
+      "hook": "claim",
+      "note": "A permit claim, paid off by the later deployment permit the ride service still needs."
+    },
+    "story": [
+      {
+        "part": "hook",
+        "t": "0-2s",
+        "text": "Tesla applied to test with no driver.",
+        "overlay": "Tesla applied to test with no driver",
+        "visual": "A black Model Y robotaxi driving through a downtown intersection, empty front seats, no state capitol in the frame.",
+        "img": ["topics/robotaxi-my-2.jpg"],
+        "sfx": "tyres on a city street",
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "2-5s",
+        "text": "The filing asks to test with no safety driver.",
+        "overlay": "Asks to test with no safety driver",
+        "visual": "A gold Cybercab with both doors up and an empty cabin, then the same car at a kerb with a passenger about to step in.",
+        "img": ["lib/cybercab.jpg", "lib/cybercab-doors-open.jpg"],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "5-8s",
+        "text": "California's DMV says the application is under review.",
+        "overlay": "The DMV says it is under review",
+        "visual": "The black Model Y robotaxi on a city street, then the same car head-on with empty front seats. No capitol and no Dallas tower.",
+        "img": ["topics/robotaxi-my-1.jpg", "topics/robotaxi-my-2.jpg"],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "8-11s",
+        "text": "It already tests with a safety driver there.",
+        "overlay": "Already tests with a safety driver",
+        "visual": "The Model Y cabin from the back seat, steering wheel in front and no one in the driver seat, then the Model Y on a city street.",
+        "img": ["lib/robotaxi-rear-passenger.jpg", "topics/robotaxi-my-1.jpg"],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "11-14s",
+        "text": "About six companies already hold the driverless permit.",
+        "overlay": "About 6 hold the driverless permit",
+        "visual": "The gold Cybercab with the doors open, then the black Model Y robotaxi. Neither frame is a Waymo or a Zoox vehicle.",
+        "img": ["lib/cybercab.jpg", "topics/robotaxi-my-2.jpg"],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "14-18s",
+        "text": "First a company must drive fifty thousand miles with a driver.",
+        "overlay": "50,000 miles with a driver first",
+        "visual": "The black Model Y driving on a city street, then the cabin with the steering wheel. The miles with a safety driver, not a Texas landmark.",
+        "img": ["topics/robotaxi-my-1.jpg", "lib/robotaxi-rear-passenger.jpg"],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "18-21s",
+        "text": "Driverless rides already run in Austin and Dallas.",
+        "overlay": "Already run in Austin and Dallas",
+        "visual": "A gold Cybercab on an Austin street with the Texas Capitol, then a white Model Y robotaxi at a Dallas kerb with Reunion Tower behind it.",
+        "img": ["lib/cybercab-street-day.jpg", "lib/robotaxi-app-wait.jpg"],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "21-24s",
+        "text": "Cybercab rides in Miami stay in a limited area.",
+        "overlay": "Miami rides stay in a limited area",
+        "visual": "A gold Cybercab with the doors open and an empty cabin. Not the Austin capitol and not the Dallas skyline.",
+        "img": ["lib/cybercab.jpg", "topics/cybercab-street.jpg"],
+        "stock": false
+      },
+      {
+        "part": "payoff",
+        "t": "24-28s",
+        "text": "A California ride service still needs another permit.",
+        "overlay": "A ride service still needs a permit",
+        "visual": "A ride map on a phone beside a black Model Y at a city kerb, then that Model Y driving through downtown. No Texas capitol and no Dallas tower.",
+        "img": ["lib/robotaxi-app-pickup.jpg", "topics/robotaxi-my-2.jpg"],
+        "stock": false
+      }
+    ],
+    "en": "Tesla applied to test with no driver. The filing asks to test with no safety driver. California's DMV says the application is under review. It already tests with a safety driver there. About six companies already hold the driverless permit. First a company must drive fifty thousand miles with a driver. Driverless rides already run in Austin and Dallas. Cybercab rides in Miami stay in a limited area. A California ride service still needs another permit.",
+    "nl": "Tesla vroeg om te testen zonder bestuurder. De aanvraag is om te testen zonder veiligheidsbestuurder. De DMV van Californië zegt dat de aanvraag in behandeling is. Tesla test daar al met een veiligheidsbestuurder. Ongeveer zes bedrijven hebben de bestuurderloze vergunning al. Een bedrijf moet eerst vijftigduizend mijl rijden met een bestuurder. Bestuurderloze ritten rijden al in Austin en Dallas. Cybercab-ritten in Miami blijven in een beperkt gebied. Een ritdienst in Californië heeft nog een andere vergunning nodig."
+  }
+}

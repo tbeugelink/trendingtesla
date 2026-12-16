@@ -38,10 +38,10 @@ The moving hook clip (`tools/video_clip.py`) is separate: about $0.41 per clip, 
 
 | Piece | Role |
 |---|---|
-| `.github/workflows/shorts.yml` | Manual only (`workflow_dispatch`). A push, pull request, or the 15-minute site sync does not start it. Photos, the Short, the upload, and a long video only when the article has `video.en`. |
+| `.github/workflows/shorts.yml` | One Short. `ops/preview-once/<slug>` renders a preview and does not upload. `ops/publish-once/<slug>` is the one publish route. An article push does not start it. Long videos stay paused while `ops/videos-paused` exists. |
 | `video/story.py` | The Short. Constants for the cut are at the top of the file: `XFADE`, `SHOT_MAX`, `USE_DEFAULT_SFX`. The voice comes from `video/short.py`. |
 | `video/full.py` | The long video. `SCENE_MAX` and `SCENE_XFADE` set the shot length and the crossfade. The voice comes from `video/short.py`. It exits if the article has no `video` script for that language. |
-| `video/upload.py` | Uploads to YouTube. Refuses a Short whose slug or title is already in `content/shorts.json`, `ops/story-pending.json` or `ops/short-uploads.json`, and records every new Short in `ops/short-uploads.json`. |
+| `video/upload.py` | Uploads to YouTube. Refuses a Short whose slug or title is already in `content/shorts.json`, `ops/story-pending.json` or `ops/short-uploads.json`, or whose publish is already claimed or finished in `ops/publish-state/`. It records every new Short in `ops/short-uploads.json`. |
 | `tools/video_watchdog.py` | Not run by the 15-minute job. It used to write `video/queue.txt` and start an upload. Nothing calls it now. |
 | `video/short.py` | Shared layout, voice helper and metadata. The story Short and the long video both use it. The legacy portrait renderer is not the daily path. |
 
@@ -51,7 +51,24 @@ Only English videos are built (`langs=en`).
 
 An article push, a pull request, or the 15-minute site sync does not start this workflow. A manual run uses the `slug` input.
 
-A file `ops/preview-once/<slug>` on main renders that one Short and keeps the video as an artifact. A file `ops/publish-once/<slug>` uploads that one Short, then the workflow deletes the file. `ops/videos-paused` stays, so every other slug is still paused. A slug that is already on the upload ledger is not uploaded again.
+A file `ops/preview-once/<slug>` on main renders that one Short and keeps the video as an artifact. It does not upload or post.
+
+Publishing a reviewed Short is one file, `ops/publish-once/<slug>`, in the same commit as the reviewed mp4. The file is the lock:
+
+```
+sha256: <64 hex characters of that exact mp4>
+seconds: 24.7
+title: <YouTube claim, no #Shorts and no link>
+file: video/<folder>/render-out/<slug>-short.mp4
+credit: Photos: ...
+tags: Tesla, TrendingTesla
+```
+
+Pushing that file to main is the only publish step. The workflow claims the slug, copies those bytes (it does not render again), uploads them to YouTube public with the thumbnail at the first frame, sends Buffer to Facebook, Instagram and TikTok, and posts the video on X. The main X post is the title with no link. The reply is the YouTube URL and `https://trendingtesla.com/<slug>/`. The trigger is then removed. The byte lock stays in `ops/approved-renders/<slug>.json`.
+
+Do not add `APPROVED_RENDERS` in a separate pull request, and do not push `ops/x-video/<slug>`. That old X trigger is refused and does not post. A second publish for a slug that is already published, or already in progress, is refused before any upload or post. A re-run of the same GitHub run may upload to YouTube only when that upload is not recorded yet. Buffer and X are claimed before they are sent, so a re-run does not send them again.
+
+`ops/videos-paused` stays, so every other slug is still paused. This route does not make or upload a long video. The voice on a new render is Kokoro `am_fenrir` at speed 1.1. A locked file is not spoken again.
 
 The file still contains the old article-push path: it diffs `github.event.before`..`HEAD` (`fetch-depth: 0`) and keeps added files under `content/articles/` (`--diff-filter=A`). That path does not run, because an article push is not a trigger.
 
@@ -61,7 +78,7 @@ The file still contains the old article-push path: it diffs `github.event.before
 
 `video/queue.txt` (first non-comment line: `slug [langs] [--full] [--upload]`) is read only by a manual run with `slug=queue`. Nothing on a schedule writes that file. `--full` asks for a long video.
 
-Shorts are uploaded public only from a manual run. `tools/story_approve.py` does not change YouTube privacy. It posts a story Short that is already public to TikTok, Instagram and Facebook, and when it takes the slug off `ops/story-pending.json` it also writes the slug into `content/shorts.json`. Making a waiting Short public is the manual "Publish story Short" workflow.
+A reviewed Short is uploaded public by the one `ops/publish-once/<slug>` route above, with the thumbnail at the first frame. `tools/story_approve.py` does not change YouTube privacy. It posts a story Short that is already public to TikTok, Instagram and Facebook, and when it takes the slug off `ops/story-pending.json` it also writes the slug into `content/shorts.json`. Making a waiting Short public is the manual "Publish story Short" workflow.
 
 ### Voice and picture constants
 

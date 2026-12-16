@@ -1,7 +1,7 @@
 # Starship's Booster Is Days Away From Florida (preview Short, 10 Dec 2026)
 
 Preview only. Nothing here uploads or publishes; no workflow watches this folder.
-The owner approves the render before any upload.
+The render is reviewed before any upload. A Short is not held for the owner's approval. The publish route is `docs/production.md`.
 
 - `render-out/starship-booster-days-from-florida-short.mp4`: 1080x1920, 30 fps, 29.3 s, voice only (-14.9 LUFS).
 - `render-out/starship-booster-days-from-florida-thumb.jpg`: frame 0 of the Short (the thumbnail is baked in).

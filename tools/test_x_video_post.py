@@ -23,6 +23,20 @@ def token(scope):
 
 
 class VideoPostTests(unittest.TestCase):
+    def test_a_refused_slug_does_not_refresh_or_post(self):
+        import once_video
+        with mock.patch.object(once_video, "x_refused", return_value=True), \
+                mock.patch.object(x_post, "refresh_access_token", side_effect=AssertionError("refreshed")), \
+                redirect_stdout(io.StringIO()) as buf:
+            code = x_video_post.main([
+                "--video", "video/out/sample-en-short.mp4",
+                "--text", "372 Megapacks in One Dutch Port",
+                "--reply", "https://youtu.be/abc\nhttps://trendingtesla.com/sample/",
+            ])
+        out = buf.getvalue()
+        self.assertEqual(code, 1, out)
+        self.assertIn("Refusing a second X post", out)
+        self.assertIn("Nothing was posted", out)
     def test_dry_run_sends_nothing_and_keeps_the_link_in_the_reply(self):
         buf = io.StringIO()
         with redirect_stdout(buf):

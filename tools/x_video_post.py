@@ -22,6 +22,7 @@ upload or processing step fails, this exits 1 and does not post a link-only twee
 """
 import argparse
 import json
+import os
 import re
 import sys
 import time
@@ -207,6 +208,11 @@ def main(argv=None):
     if not reply or not LINK.search(reply):
         raise SystemExit("::error::The X reply must carry the YouTube or article link. No post was sent.")
     video = Path(args.video)
+    import once_video  # noqa: E402
+    slug = once_video.short_slug(video)
+    if slug and once_video.x_refused(slug, os.environ.get("GITHUB_RUN_ID", "")):
+        print(f"::error::Refusing a second X post for {slug}. Nothing was posted.")
+        return 1
     if args.dry_run:
         print(f"video: {video}")
         print(f"x_length: {x_post.x_length(text)}/{x_post.LIMIT}")

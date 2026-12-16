@@ -234,6 +234,11 @@ def main():
     title, desc, tags = read_meta(mp4.with_suffix(".txt"))
     slug = re.sub(r"-(en|nl)-(full|short)\.mp4$", "", mp4.name)
     if mp4.name.endswith("-short.mp4"):
+        sys.path.insert(0, str(ROOT / "tools"))
+        import once_video  # noqa: E402
+        if once_video.upload_refused(slug, os.environ.get("PUBLISH_RUN_ID", "")):
+            print(f"::notice::Skip upload of {mp4.name}: publish already claimed or finished. Not uploading a second copy.")
+            return
         hit = local_duplicate(slug, title)
         if hit:
             print(f"::notice::Skip upload of {mp4.name}: a Short already exists ({hit}). Not uploading a second copy.")

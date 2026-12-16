@@ -765,7 +765,7 @@ class WorkflowTests(unittest.TestCase):
         self.assertIn("type: boolean", text)
         self.assertIn("fetch-depth: 0", text)
         self.assertIn("tools/buffer_article_post.py", text)
-        self.assertIn("BUFFER_POST_WAIT=240", text)
+        self.assertIn("BUFFER_POST_WAIT=420", text)
         self.assertIn('if [ "$GITHUB_EVENT_NAME" = "push" ]', text)
         self.assertIn("https://api.buffer.com", text)
         self.assertLess(text.index("\nconcurrency:\n"), text.index("\njobs:\n"))

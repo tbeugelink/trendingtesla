@@ -66,7 +66,13 @@ class DiscoverImageTests(unittest.TestCase):
             self.assertEqual(_meta(html, "og:image:width"), "1536", path)
             self.assertEqual(_meta(html, "og:image:height"), "1024", path)
             self.assertEqual(_meta(html, "twitter:image"), card, path)
-            self.assertIn(f'class="hero-img" src="{PHOTO}"', html)
+            # A Short at the top uses the wide photo as its poster. The still with
+            # class="hero-img" is only there when the page has no Short.
+            if 'class="avid short"' in html:
+                self.assertRegex(html, rf'<figure class="avid short">.*?src="{re.escape(PHOTO)}"')
+                self.assertNotIn('class="hero-img"', html)
+            else:
+                self.assertIn(f'class="hero-img" src="{PHOTO}"', html)
             image = _news_image(html)
             images = image if isinstance(image, list) else [image]
             self.assertGreaterEqual(len(images), 1, path)

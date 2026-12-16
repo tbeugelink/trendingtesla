@@ -16,6 +16,7 @@ jobs:
       - name: Refresh prices, the dollar rate, and the site
         run: |
           python3 tools/refresh-product-prices.py
+          pip install --quiet pillow  # build.py imports covers.py, which needs Pillow
           python3 build.py
       - name: Commit the fresh prices
         run: |

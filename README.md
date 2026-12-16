@@ -10,14 +10,14 @@ Authorship is the organization: the TrendingTesla editorial team (`Redactie Tren
 
 One article and one Short every day, published around **21:00 Europe/Amsterdam**. On Saturday the article is the weekly evergreen guide and it also gets one long video. No other day gets a long video. A second article on the same day is not part of this cadence.
 
-Everything publishes automatically. There is no approval step after the draft is written.
+Everything publishes automatically. There is no approval step after the draft is written. A Short may go online without the owner's approval after our own review (owner, 16 Dec 2026). A long video stays paused while `ops/videos-paused` exists and still needs his approval.
 
 ## What gets written
 
 The writing task is `ops/tasks/article.md`. It does not choose the topic. It writes from a fact sheet it is given.
 
 - **Weekdays and Sunday:** an article (about 600–900 words) and a Short. No `video` key.
-- **Saturday:** the evergreen guide (about 1,200–1,800 words), a Short, and a `video` script for one long video of about 8–10 minutes.
+- **Saturday:** the evergreen guide (about 1,200–1,800 words) and a Short. While `ops/videos-paused` exists the guide has no `video` key. Long videos stay paused and still need the owner's approval. When he turns them back on, Saturday also gets a `video` script for one long video of about 8–10 minutes.
 
 Topics are surprising company-history stories and practical news for owners (what it costs, what can go wrong, a feature worth knowing). Prefer a story with a visual moment or a twist. An approval, a vote or a policy item is not the default daily pick; when one is published, its YouTube title is still a single claim (the shape of `FSD Just Reached Its 10th EU Country`), not the news lede. Do not copy a viral topic that larger channels already cover with real footage, unless the fact sheet has an angle nobody else has. One in three topics may be an experiment. Do not repeat a topic from the last ~40 articles.
 
@@ -85,12 +85,11 @@ python3 build.py
 
 ## Publishing
 
-One commit, then push to `main`. The article file is part of that push. The video workflow diffs the whole push (`github.event.before` .. `HEAD`), not only the last commit, and builds:
+One commit, then push to `main`. The article file is part of that push. An article push includes the Short. It does not make a long video.
 
-- a Short for every newly added article that has `short` and does not already have one;
-- a long video only when the new article has `video.en`, and only if that long video is not already uploaded.
+Shorts may go online without the owner's approval, after our own review (owner, 16 Dec 2026). They are not held for his sign-off. A second Short for an article that already has one is not uploaded.
 
-Story Shorts go public on upload. They are not held for review. A second Short for an article that already has one is not uploaded.
+Long videos stay paused while `ops/videos-paused` exists and still need his approval. Remove that file only when he turns long videos back on.
 
 Commit as the repository account, not under a person's name:
 

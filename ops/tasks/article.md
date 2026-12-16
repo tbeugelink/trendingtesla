@@ -5,7 +5,7 @@ Work unattended. Publish directly. Do not ask for approval. The spec is `README.
 | when | article | Short | long video |
 |---|---|---|---|
 | every day, publish around 21:00 Europe/Amsterdam | one article from the fact sheet you were given | yes | no |
-| Saturday | the weekly evergreen guide, `"evergreen": true`, about 1,200–1,800 words | yes | yes: a `video` script |
+| Saturday | the weekly evergreen guide, `"evergreen": true`, about 1,200–1,800 words | yes | no while `ops/videos-paused` exists: long videos stay paused and still need the owner's approval |
 
 There is no midday slot and no evening slot. Do not write a second article the same day.
 
@@ -51,7 +51,9 @@ English leads. Dutch is natural and fluent, not word for word, with Dutch number
 
 ## 5. Write the Short (`short`)
 
-While `ops/videos-paused` exists, skip this section and section 6: write the article without a `short` or `video` key. `check_article.py` then reports a warning, not an error, and nothing is rendered or uploaded.
+Write the Short in the article. Shorts may go online without the owner's approval after our own review (owner, 16 Dec 2026). Do not leave the Short out, and do not wait for him. An article push includes the Short.
+
+While `ops/videos-paused` exists, skip section 6. Long videos stay paused and still need his approval, so the article has no `video` key.
 
 - About 25–35 seconds, roughly 65–90 spoken words.
 - `story`: 6–10 beats. Every beat has `part` (only `hook`, `tension` or `payoff`; the last beat is `payoff`), `t` (`0-2s`, `2-5s`, …), `text` (the voice), `overlay` (the same words, at most ~36 characters, numbers as digits), at least one picture (`lib`, `img` or `photo`), and `visual` (one line on what is seen).
@@ -67,7 +69,9 @@ While `ops/videos-paused` exists, skip this section and section 6: write the art
 
 ## 6. Saturday only: the long video (`video`)
 
-On Saturday, and only then, add:
+While `ops/videos-paused` exists, skip this section. Long videos stay paused and still need the owner's approval. Do not add a `video` key.
+
+On Saturday, and only then, once he has turned long videos back on, add:
 
 `{"en": [...], "nl": [...], "yt_title_en", "yt_title_nl"}`
 

@@ -1,4 +1,4 @@
-# Short signals (updated 2026-12-14 20:46 UTC)
+# Short signals (updated 2026-12-16 00:19 UTC)
 
 Goals (8 Nov 2026): stayed > 70% (viewed vs swiped), watched >= 90% with loops (over 100%),
 likes and shares up. 'stayed' = engaged views / views. Length in seconds is estimated from the stats.
@@ -7,9 +7,10 @@ Average of Shorts with 300+ views: stayed 52%, watched 75%, length 43 s.
 
 | published | views | stayed | watched | likes/1000 | length | hook type | hook (first line) |
 |---|---|---|---|---|---|---|---|
-| 2026-12-10 [fVoW5GuI69k](https://youtu.be/fVoW5GuI69k) | 389 | 21% | 68.0% | 10.3 | 29 s | - |  |
-| 2026-12-10 [8ohxkqZWKRA](https://youtu.be/8ohxkqZWKRA) | 1281 | 48% | 76.7% | 12.5 | 30 s | - |  |
-| 2026-12-10 [BL5Ob6mRPVQ](https://youtu.be/BL5Ob6mRPVQ) | 239 | 31% | 49.6% | 16.7 | 32 s | number | 372 Megapacks are going up in one Dutch port. |
+| 2026-12-15 [-8AFj_wp0Oo](https://youtu.be/-8AFj_wp0Oo) | 12 | - | - | 0.0 | - | claim | The EU approved Tesla Assisted Driving. |
+| 2026-12-10 [fVoW5GuI69k](https://youtu.be/fVoW5GuI69k) | 394 | 22% | 71.4% | 10.2 | 29 s | - |  |
+| 2026-12-10 [8ohxkqZWKRA](https://youtu.be/8ohxkqZWKRA) | 1281 | 48% | 77.0% | 12.5 | 30 s | - |  |
+| 2026-12-10 [BL5Ob6mRPVQ](https://youtu.be/BL5Ob6mRPVQ) | 244 | 33% | 52.0% | 16.4 | 33 s | number | 372 Megapacks are going up in one Dutch port. |
 | 2026-11-26 [qJEXQ25NvVU](https://youtu.be/qJEXQ25NvVU) | 325 | 15% | 42.8% | 0.0 | 26 s | - |  |
 | 2026-11-23 [gmasTYrO4gM](https://youtu.be/gmasTYrO4gM) | 578 | 56% | 74.8% | 8.7 | 47 s | - |  |
 | 2026-11-23 [Z26d8TpsgwM](https://youtu.be/Z26d8TpsgwM) | 1694 | 55% | 67.9% | 10.0 | 25 s | - |  |
@@ -26,4 +27,3 @@ Average of Shorts with 300+ views: stayed 52%, watched 75%, length 43 s.
 | 2026-11-12 [0fsWkMUD0uA](https://youtu.be/0fsWkMUD0uA) | 1031 | 46% | 58.5% | 14.5 | 26 s | consequence | Tesla's Roadster did a flip over a Semi. |
 | 2026-11-11 [ghOeIQMu52g](https://youtu.be/ghOeIQMu52g) | 1170 | 49% | 115.1% | 7.7 | 34 s | consequence | Musk fired almost his entire Supercharger team. |
 | 2026-11-11 [xPEE5cuhXUU](https://youtu.be/xPEE5cuhXUU) | 966 | 44% | 78.2% | 5.2 | 28 s | contrast | The first Tesla ran on laptop batteries. |
-| 2026-11-10 [XGHbcr_AZ5U](https://youtu.be/XGHbcr_AZ5U) | 1474 | 51% | 105.3% | 14.9 | 43 s | number | Starship's very first flight lasted just four minutes. |

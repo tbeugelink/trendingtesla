@@ -1,40 +1,40 @@
 # What works at other Tesla / SpaceX / xAI channels
 
-Updated 2026-12-14 20:45 UTC by tools/scout.py (videos from the last 7 days, 29 judged, 467 API units). Do not edit by hand.
+Updated 2026-12-16 00:19 UTC by tools/scout.py (videos from the last 7 days, 28 judged, 463 API units). Do not edit by hand.
 
 Outlier = views divided by what that channel normally gets for the same kind of video. A 5x video shows a topic or angle that pulls viewers, regardless of channel size.
 
 ## Outliers
 
-- **476.2x** (149K views vs 313 usual, short, Port of Brownsville, TX, 790 subs) - [Port Abilities: SpaceX Super Heavy Booster 24 departs the Port of Brownsville](https://youtu.be/NqHoYSmjels)
-- **94.2x** (474K views vs 5K usual, short, Multiplanetary, 1K subs) - [Elon: "Only A Fool Would Use Newtons" | Why Rockets Are Measured In Tons #shorts](https://youtu.be/5jy-2hUwBjI)
-- **71.9x** (894K views vs 12K usual, short, HU3RAUM, 291K subs) - [Who Expected a SpaceX Rocket to Take Off Indoors?!](https://youtu.be/k5TUD0RpWI8)
-- **64.7x** (154K views vs 2K usual, short, Tesla Core, 4K subs) - [Why NASA and SpaceX is built Different?](https://youtu.be/Uzgkt95EUPg)
-- **29.2x** (147K views vs 5K usual, short, Multiplanetary, 1K subs) - [Elon: "Your Requirements Are Definitely Dumb" | Why SpaceX Deletes Parts #shorts](https://youtu.be/1eg2bEJbfUI)
-- **26.5x** (258K views vs 10K usual, long, Tesla Insider Economics, 4K subs) - [Tesla's New Optimus Robot FOOTAGE Is Shocking the Entire World!](https://youtu.be/ou5igUTr81Y)
-- **19.2x** (303K views vs 16K usual, short, NBC 6 South Florida, 635K subs) - [Tesla launches Cybercab service in Miami with $5 rides](https://youtu.be/IJu9_T5_VmY)
-- **12.3x** (261K views vs 21K usual, long, Williamson, 32K subs) - [Elon Musk Just Unveiled Tesla's NEW Electric Semi — Diesel's Biggest Nightmare Is Here!](https://youtu.be/Ew8j9jFFYxk)
-- **9.0x** (158K views vs 18K usual, short, Prof G Markets, 158K subs) - [Proof the market is broken?](https://youtu.be/HJIhycjSRd4)
-- **8.8x** (303K views vs 34K usual, short, Nimesh Patel, 624K subs) - [👀 SpaceX? #spacex  #tesla](https://youtu.be/NzMBiDhM-eI)
-- **6.9x** (358K views vs 52K usual, short, UnderLoad, 2K subs) - [spacex throws satellites off like a bale of hay](https://youtu.be/kvkgUOmEc_8)
-- **4.9x** (171K views vs 35K usual, long, Farzad, 488K subs) - [Ending Tesla-SpaceX Talks Was Pure Genius](https://youtu.be/YRmP13tqPII)
+- **516.6x** (956K views vs 2K usual, short, ClipRushRP, 583 subs) - [What Happens If You Steal a Tesla in GTA 6?  #gta6](https://youtu.be/KnG6NOBVHxc)
+- **388.2x** (632K views vs 2K usual, short, ukki, 590 subs) - [Tesla Added a GTA Camera to Real Cars 🎮](https://youtu.be/yOGMB2ZxtfM)
+- **122.9x** (566K views vs 5K usual, short, Multiplanetary, 1K subs) - [Elon: "Only A Fool Would Use Newtons" | Why Rockets Are Measured In Tons #shorts](https://youtu.be/5jy-2hUwBjI)
+- **69.9x** (169K views vs 2K usual, short, Tesla Core, 4K subs) - [Why NASA and SpaceX is built Different?](https://youtu.be/Uzgkt95EUPg)
+- **36.2x** (167K views vs 5K usual, short, Multiplanetary, 1K subs) - [Elon: "Your Requirements Are Definitely Dumb" | Why SpaceX Deletes Parts #shorts](https://youtu.be/1eg2bEJbfUI)
+- **19.5x** (110K views vs 6K usual, long, Tesla Tech Brief, 3K subs) - [Tesla Cybercab Jigs SCRAPPED at Giga Texas… Signaling a MAJOR Production Ramp!](https://youtu.be/75xpaK5tHeY)
+- **14.2x** (263K views vs 19K usual, long, Williamson, 33K subs) - [Elon Musk Just Unveiled Tesla's NEW Electric Semi — Diesel's Biggest Nightmare Is Here!](https://youtu.be/Ew8j9jFFYxk)
+- **13.9x** (265K views vs 19K usual, long, Tesla Insider Economics, 4K subs) - [Tesla's New Optimus Robot FOOTAGE Is Shocking the Entire World!](https://youtu.be/ou5igUTr81Y)
+- **12.4x** (163K views vs 13K usual, short, LyandSCCR, 5K subs) - [Elon Musk: The Genius Behind Tesla and SpaceX #elonmusk #shorts #evolution #transformation](https://youtu.be/PduN-F2npiY)
+- **10.7x** (188K views vs 18K usual, short, Prof G Markets, 159K subs) - [Proof the market is broken?](https://youtu.be/HJIhycjSRd4)
+- **9.9x** (158K views vs 16K usual, short, VideoFromSpace, 2.2M subs) - [SpaceX Fires Up Super Heavy’s 33 Engines Ahead of Starship Flight 16](https://youtu.be/mfPKDtqnAJI)
+- **4.8x** (174K views vs 36K usual, long, Space X Unpacked, 9K subs) - [SpaceX Is Building a Factory That Grows Metal Crystals](https://youtu.be/W18sIkS6ocE)
 
 ## Questions viewers asked that the creator did not answer
 
 Each is a possible article or video with proven interest (check first that it is still open and that the answer is factual and current).
 
-- "What’s the torque on those bolts? 0.00005761 meter tons" (84 likes, under [Elon: "Only A Fool Would Use Newtons" | Why Rockets Are Measured In Tons #shorts](https://youtu.be/5jy-2hUwBjI))
-- "Just kidding, this is fantastic! How far will this genius go?" (4 likes, under [Who Expected a SpaceX Rocket to Take Off Indoors?!](https://youtu.be/k5TUD0RpWI8))
+- "What’s the torque on those bolts? 0.00005761 meter tons" (171 likes, under [Elon: "Only A Fool Would Use Newtons" | Why Rockets Are Measured In Tons #shorts](https://youtu.be/5jy-2hUwBjI))
+- "Is the gravitational force on one tonne the same at 1km and 40km from eath?" (3 likes, under [Elon: "Only A Fool Would Use Newtons" | Why Rockets Are Measured In Tons #shorts](https://youtu.be/5jy-2hUwBjI))
+- "Did he just say you have to divide by 10.000 to get tons from kilograms?? Disappointing!" (3 likes, under [Elon: "Only A Fool Would Use Newtons" | Why Rockets Are Measured In Tons #shorts](https://youtu.be/5jy-2hUwBjI))
+- "Who would even want to steal a tesla in gta 6?" (2 likes, under [What Happens If You Steal a Tesla in GTA 6?  #gta6](https://youtu.be/KnG6NOBVHxc))
 - "Isn't SpaceX getting a bunch of money from NASA? That'd still be public money with extra steps." (2 likes, under [Why NASA and SpaceX is built Different?](https://youtu.be/Uzgkt95EUPg))
-- "How far can you travel with solid fuel Rockets vs Nuclear? All Theatre. Build a new Technology and then I’m impressed. A rich child playing with rickets , chainsaws and Flame throwers" (1 likes, under [Elon: "Only A Fool Would Use Newtons" | Why Rockets Are Measured In Tons #shorts](https://youtu.be/5jy-2hUwBjI))
+- "and um you all still want Teslas?😂😂😂😂" (1 likes, under [What Happens If You Steal a Tesla in GTA 6?  #gta6](https://youtu.be/KnG6NOBVHxc))
+- "I think this is the only place where Tesla works?" (1 likes, under [What Happens If You Steal a Tesla in GTA 6?  #gta6](https://youtu.be/KnG6NOBVHxc))
 - "Didn't Elon just get 850 billion from trump for space x ? Yeah that's our money. To a guy that personally has access to a trillion. Go figure." (1 likes, under [Why NASA and SpaceX is built Different?](https://youtu.be/Uzgkt95EUPg))
-- "Bro just said dividing by 10 is annoying... as opposed to dividing by what??" (0 likes, under [Elon: "Only A Fool Would Use Newtons" | Why Rockets Are Measured In Tons #shorts](https://youtu.be/5jy-2hUwBjI))
-- "Let me dumb this down for you simpletons... You have a tuna fish sandwich. And you want to go to Mars. But what about the mayonnaise? Or the lettuce? Or cheese? What kind of bread do you like? Hmmm? 🤔" (0 likes, under [Elon: "Only A Fool Would Use Newtons" | Why Rockets Are Measured In Tons #shorts](https://youtu.be/5jy-2hUwBjI))
-- "Can you tell me who made NASA's rockets? It would be Russia!!" (0 likes, under [Why NASA and SpaceX is built Different?](https://youtu.be/Uzgkt95EUPg))
-- "NASA gets $24Billion each year....... when was the last time THEY launched a Rocket ? sure they do a lot other stuff like aviation...still no Rocket for idk how long" (0 likes, under [Why NASA and SpaceX is built Different?](https://youtu.be/Uzgkt95EUPg))
-- "Great content. Can u make or suggest a more detailed video on this?" (0 likes, under [Why NASA and SpaceX is built Different?](https://youtu.be/Uzgkt95EUPg))
-- "why can't NASA land the SLS? t's not like it's impossible 😁 It's like having disposable Ferrari's" (0 likes, under [Why NASA and SpaceX is built Different?](https://youtu.be/Uzgkt95EUPg))
-- "He creams in jars and sends them to women. Imagine him sending these jars to women using these rockets?" (0 likes, under [Elon: "Your Requirements Are Definitely Dumb" | Why SpaceX Deletes Parts #shorts](https://youtu.be/1eg2bEJbfUI))
+- "Great content. Can u make or suggest a more detailed video on this?" (1 likes, under [Why NASA and SpaceX is built Different?](https://youtu.be/Uzgkt95EUPg))
+- "Dear all. Are you still all sure how you love autonomous cars?" (0 likes, under [What Happens If You Steal a Tesla in GTA 6?  #gta6](https://youtu.be/KnG6NOBVHxc))
+- "Who would even want to steal a Tesla?" (0 likes, under [What Happens If You Steal a Tesla in GTA 6?  #gta6](https://youtu.be/KnG6NOBVHxc))
+- "Thanks Mom. The most anti GTA dick move in history. Why cant he do anything right?" (0 likes, under [What Happens If You Steal a Tesla in GTA 6?  #gta6](https://youtu.be/KnG6NOBVHxc))
 
 ## How to use this
 

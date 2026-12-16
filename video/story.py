@@ -635,6 +635,24 @@ def make_shots(beats, pool, rnd):
     k, shots, last = 0, [], None
     for bi, b in enumerate(beats):
         own = b.get("_imgs") or []
+        # lock: this beat named its pictures. Extra time reframes that photo.
+        # The pool and a second file must not appear mid-sentence. Other Shorts leave lock unset.
+        if b.get("lock") and own:
+            img0 = own[0]
+            n = max(1, math.ceil(b["_dur"] / SHOT_MAX - 0.15))
+            for j in range(n):
+                fi = 0 if j == 0 else 1 + ((j - 1) % (len(FRAMINGS) - 1))
+                if bi == 0 and j == 0:
+                    mv = "punch"
+                elif bi == len(beats) - 1 and j == n - 1:
+                    mv = "zoom"
+                else:
+                    mv = MOVES[(len(shots) + j) % len(MOVES)]
+                shots.append({"img": img0, "f": fi, "move": mv, "shake": bool(b.get("shake")),
+                              "fx": FOCUS.get(img0, 0.5), "t0": b["_t0"] + j * b["_dur"] / n,
+                              "dur": b["_dur"] / n, "beat": bi})
+            last = img0
+            continue
         anc = [anchor_of(im, b) for im in own]
         if len(own) > 1 and any(x is not None for x in anc[1:]):  # sync: cut to each named photo when it is said
             cuts = [b["_t0"]] + [max(b["_t0"] + 0.6, x - 0.2) if x is not None else None for x in anc[1:]]

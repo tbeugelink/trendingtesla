@@ -175,23 +175,24 @@
         "t": "0-3s",
         "text": "SpaceX will try both catches",
         "overlay": "SpaceX will try both catches",
-        "visual": "Super Heavy booster held beside the launch tower during the catch, engines lit.",
+        "visual": "Super Heavy booster beside the launch tower, engines lit.",
         "img": [
           "hubs/starship-5-catch.jpg"
         ],
         "stock": false,
-        "sfx": "rocket engines roaring"
+        "lock": true
       },
       {
         "part": "tension",
         "t": "0-3s",
         "text": "Booster returns in six and a half minutes",
         "overlay": "Booster returns in six and a half minutes",
-        "visual": "Flight 5 Super Heavy beside the tower during the catch, seen from above.",
+        "visual": "Super Heavy booster at the tower on the way back.",
         "img": [
           "hubs/starship-5-catch.jpg"
         ],
         "stock": false,
+        "lock": true,
         "clip": "starship-ift5-aerostat",
         "clip_start": 96
       },
@@ -200,48 +201,48 @@
         "t": "0-3s",
         "text": "Ship returns twenty two hours later",
         "overlay": "Ship returns twenty two hours later",
-        "visual": "Starship upper stage beside the tower arms during the Flight 15 catch.",
+        "visual": "The Starship upper stage beside the tower arms.",
         "img": [
           "hubs/starship-15.jpg"
         ],
-        "stock": false
+        "stock": false,
+        "lock": true
       },
       {
         "part": "tension",
         "t": "0-3s",
         "text": "The booster missed the tower last time",
         "overlay": "The booster missed the tower last time",
-        "visual": "The same Flight 5 booster settling at the tower it is caught by.",
+        "visual": "The Starship stack climbing, away from a tower catch.",
         "img": [
-          "hubs/starship-5-catch.jpg"
+          "hubs/starship-5.jpg"
         ],
         "stock": false,
-        "clip": "starship-ift5-aerostat",
-        "clip_start": 108
+        "lock": true
       },
       {
         "part": "tension",
         "t": "0-3s",
         "text": "The boostback burn ended early on low fuel",
         "overlay": "The boostback burn ended early on low fuel",
-        "visual": "Starship climbing on its engines during ascent.",
+        "visual": "The Starship stack climbing on its engines, not a catch.",
         "img": [
           "hubs/starship-5.jpg"
         ],
         "stock": false,
-        "clip": "starship-ift2-nasa",
-        "clip_start": 75
+        "lock": true
       },
       {
         "part": "tension",
         "t": "0-3s",
         "text": "More propellant is held back in reserve",
         "overlay": "More propellant is held back in reserve",
-        "visual": "Starship stack climbing away from the tower, flame under the booster.",
+        "visual": "The Starship stack climbing, flame under the booster.",
         "img": [
           "hubs/starship-5.jpg"
         ],
         "stock": false,
+        "lock": true,
         "clip": "starship-ift5-aerostat",
         "clip_start": 36
       },
@@ -255,6 +256,7 @@
           "topics/spacex-7.jpg"
         ],
         "stock": false,
+        "lock": true,
         "clip": "starship-ift2-nasa",
         "clip_start": 8
       },
@@ -263,11 +265,12 @@
         "t": "0-3s",
         "text": "Thirty three engines burn twenty five tons",
         "overlay": "Thirty three engines burn twenty five tons",
-        "visual": "The engine plume under Starship during ascent.",
+        "visual": "The engine plume under the climbing Starship.",
         "img": [
           "hubs/starship-5.jpg"
         ],
         "stock": false,
+        "lock": true,
         "clip": "starship-ift2-nasa",
         "clip_start": 78
       },
@@ -280,20 +283,20 @@
         "img": [
           "news/starlink-v15-satellite.jpg"
         ],
-        "stock": false
+        "stock": false,
+        "lock": true
       },
       {
         "part": "payoff",
         "t": "0-3s",
         "text": "A full recovery is still ahead of us",
         "overlay": "A full recovery is still ahead of us",
-        "visual": "Super Heavy at the tower during the catch, the recovery this flight attempts.",
+        "visual": "The Starship stack standing at the tower, the recovery still ahead.",
         "img": [
-          "hubs/starship-5-catch.jpg"
+          "topics/spacex-7.jpg"
         ],
         "stock": false,
-        "clip": "starship-ift5-aerostat",
-        "clip_start": 100
+        "lock": true
       }
     ],
     "en": "SpaceX will try both catches. Booster returns in six and a half minutes. Ship returns twenty two hours later. The booster missed the tower last time. The boostback burn ended early on low fuel. More propellant is held back in reserve. The engine cutoff moves one second earlier. Thirty three engines burn twenty five tons. Starlink satellites ride inside. A full recovery is still ahead of us.",

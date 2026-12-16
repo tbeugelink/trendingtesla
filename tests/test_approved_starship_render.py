@@ -118,5 +118,63 @@ class ApprovedEuAssistedDrivingRenderTests(unittest.TestCase):
         self.assertNotIn("robotaxi", text.lower())
 
 
+class ApprovedStarshipDoubleCatchRenderTests(unittest.TestCase):
+    SLUG = "spacex-will-try-to-catch-both-starship-stages"
+    SHA = "89e306414f53919f4d160de1aa8d7bc3b7e2f54a62c083157011d6aaef21cbad"
+
+    def tearDown(self):
+        out = ROOT / "video/out"
+        for name in (
+            f"{self.SLUG}-en-short.mp4",
+            f"{self.SLUG}-en-short.txt",
+            f"{self.SLUG}-en-short-report.txt",
+            f"{self.SLUG}-en-short.story",
+        ):
+            (out / name).unlink(missing_ok=True)
+
+    def test_the_approved_double_catch_file_is_copied_unchanged(self):
+        src = ROOT / "video/starship-double-catch/render-out/spacex-will-try-to-catch-both-starship-stages-short.mp4"
+        self.assertTrue(src.is_file())
+        self.assertEqual(hashlib.sha256(src.read_bytes()).hexdigest(), self.SHA)
+        self.assertFalse(short.use_approved_render(self.SLUG, "nl"))
+        self.assertTrue(short.use_approved_render(self.SLUG, "en"))
+        dest = ROOT / "video/out" / f"{self.SLUG}-en-short.mp4"
+        self.assertEqual(hashlib.sha256(dest.read_bytes()).hexdigest(), self.SHA)
+        text = dest.with_suffix(".txt").read_text(encoding="utf-8")
+        self.assertIn("TITLE:\nSpaceX Will Try a Double Catch #Shorts\n", text)
+        self.assertIn("not Flight 16", text)
+        self.assertIn("Wikimedia Commons", text)
+        self.assertIn("Kokoro", text)
+        self.assertIn("SpaceX", text)
+        self.assertIn("Starship", text)
+        self.assertNotIn("5 and 7 Dec 2026", text)
+        self.assertNotIn("robotaxi", text.lower())
+        self.assertFalse((ROOT / "video/out" / f"{self.SLUG}-en-short.story").exists())
+        report = (ROOT / "video/out" / f"{self.SLUG}-en-short-report.txt").read_text(encoding="utf-8")
+        self.assertIn("No re-render", report)
+
+    def test_story_py_copies_the_approved_file(self):
+        sys.path.insert(0, str(ROOT / "video"))
+        import story
+        out = ROOT / "video/out"
+        out.mkdir(exist_ok=True)
+        marker = out / f"{self.SLUG}-en-short.story"
+        marker.write_text("story\n", encoding="utf-8")
+        old = sys.argv
+        sys.argv = ["story.py", self.SLUG, "en"]
+        try:
+            story.main()
+        finally:
+            sys.argv = old
+        dest = out / f"{self.SLUG}-en-short.mp4"
+        self.assertEqual(hashlib.sha256(dest.read_bytes()).hexdigest(), self.SHA)
+        self.assertFalse(marker.exists())
+        text = dest.with_suffix(".txt").read_text(encoding="utf-8")
+        self.assertIn("TITLE:\nSpaceX Will Try a Double Catch #Shorts\n", text)
+        self.assertIn("not Flight 16", text)
+        self.assertNotIn("5 and 7 Dec 2026", text)
+        self.assertNotIn("robotaxi", text.lower())
+
+
 if __name__ == "__main__":
     unittest.main()

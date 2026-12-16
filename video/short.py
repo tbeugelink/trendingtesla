@@ -909,6 +909,20 @@ APPROVED_RENDERS = {
         "credit": "Photos: TrendingTesla library images of a Model Y by the European Commission in Brussels, of an Amsterdam canal street, and of the driving screen. Not photographs of the 15 December vote.",
         "tags": ["Tesla", "TrendingTesla", "FSD", "Assisted Driving", "Europe"],
     },
+    "spacex-will-try-to-catch-both-starship-stages": {
+        "file": "starship-double-catch/render-out/spacex-will-try-to-catch-both-starship-stages-short.mp4",
+        "title": "SpaceX Will Try a Double Catch",
+        "seconds": 24.7,
+        "credit": (
+            "Photos: Wikimedia Commons stills of earlier flights, not Flight 16. "
+            "Super Heavy of flight 5 beside the tower during the catch, 13 October 2024 "
+            "(Bech, Prospectprospekt and Steve Jurvetson, CC BY 2.0), an earlier booster catch. "
+            "Ship 42 of flight 15 beside the tower during the catch, 14 November 2026 "
+            "(SpaceX, CC BY 4.0), the ship, not the booster. "
+            "The full Starship stack climbing on flight 5, 13 October 2024 (Steve Jurvetson, CC BY 2.0)."
+        ),
+        "tags": ["Tesla", "TrendingTesla", "SpaceX", "Starship"],
+    },
 }
 
 

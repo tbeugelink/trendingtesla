@@ -1,0 +1,292 @@
+{
+  "slug": "spacex-will-try-to-catch-both-starship-stages",
+  "date": "2026-12-16",
+  "time": "08:55",
+  "category": "spacex",
+  "also": [
+    "starlink"
+  ],
+  "layer": "spacex",
+  "topic": "starship",
+  "card": {
+    "en": "SpaceX will try to catch both Starship stages",
+    "nl": "SpaceX probeert beide Starship-trappen te vangen"
+  },
+  "image": "hubs/starship-5-catch.jpg",
+  "image_lock": true,
+  "images": [
+    "hubs/starship-5-catch.jpg",
+    "hubs/starship-15.jpg",
+    "hubs/starship-5.jpg",
+    "lib/starship-launch.jpg",
+    "topics/spacex-7.jpg",
+    "lib/starship-pad.jpg"
+  ],
+  "credits": [
+    {
+      "file": "hubs/starship-5-catch.jpg",
+      "credit": "Bech, Prospectprospekt and Steve Jurvetson, CC BY 2.0, via Wikimedia Commons. The Super Heavy booster of flight 5 beside the tower during the catch, 13 October 2024. This is an earlier booster catch, not Flight 16",
+      "page": "https://commons.wikimedia.org/wiki/File:Starship_5_Booster_Landing_on_Mechzilla.jpg"
+    },
+    {
+      "file": "hubs/starship-15.jpg",
+      "credit": "SpaceX, CC BY 4.0, via Wikimedia Commons. Ship 42 of flight 15 beside the tower during the catch, 14 November 2026. This is the ship, not the booster",
+      "page": "https://commons.wikimedia.org/wiki/File:Starship_Flight_15.jpg"
+    },
+    {
+      "file": "hubs/starship-5.jpg",
+      "credit": "Steve Jurvetson, CC BY 2.0, via Wikimedia Commons. The full Starship stack climbing on flight 5, 13 October 2024. Not Flight 16",
+      "page": "https://commons.wikimedia.org/wiki/File:SpaceX_Starship_during_IFT-5.jpg"
+    }
+  ],
+  "real_photos": [
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Starship_5_Booster_Landing_on_Mechzilla.jpg",
+      "describe": "The Super Heavy booster of flight 5 hovering beside the launch tower during the catch, engines lit under the stage"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Starship_Flight_15.jpg",
+      "describe": "The Starship upper stage of flight 15 beside the tower arms during the catch, flame under the ship"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:SpaceX_Starship_during_IFT-5.jpg",
+      "describe": "The full Starship stack climbing, engines firing in a bright plume under the booster"
+    }
+  ],
+  "sources": [
+    {
+      "title": "SpaceX — Starship Flight 16",
+      "url": "https://www.spacex.com/launches/starship-flight-16"
+    },
+    {
+      "title": "Ars Technica — SpaceX sets next Starship flight for Sunday with tweaks to catch the booster",
+      "url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/"
+    },
+    {
+      "title": "Investor's Business Daily — SpaceX Starship Flight 16 plans a tower catch",
+      "url": "https://www.investors.com/news/spacex-starship-flight-16-plans-tower-catch-elon-musk-starlink-spcx-stock/"
+    },
+    {
+      "title": "Space Tracker — Starship double catch, booster and ship 22 hours apart",
+      "url": "https://spacetracker.live/latest-astronomy-news/starship-double-catch-booster-ship-22-hours-apart/"
+    },
+    {
+      "title": "The Space Road — How many times has Starship been caught",
+      "url": "https://thespaceroad.com/articles/how-many-times-has-starship-been-caught/"
+    },
+    {
+      "title": "Wikipedia — Starship flight 16",
+      "url": "https://en.wikipedia.org/wiki/Starship_flight_16"
+    },
+    {
+      "title": "Space Clover — Starship",
+      "url": "https://www.spaceclover.co.uk/starship"
+    }
+  ],
+  "label": {
+    "style": "a",
+    "en": {
+      "sub": "FLIGHT 16",
+      "text": "BOTH CATCHES"
+    },
+    "nl": {
+      "sub": "VLUCHT 16",
+      "text": "BEIDE VANGSTEN"
+    }
+  },
+  "gen_image": {
+    "prompt": "Editorial illustration of a stainless Starship stack standing beside its launch tower at the coast in late daylight, the same booster and ship as the reference, the stack large and sharp in the horizontal centre, calm ground in the lower-left third, no catch in progress, no people, no faces, no text, no logos. An illustration of the vehicle at the tower, not a photograph of a launch or a catch.",
+    "subject": "a Starship stack standing beside its launch tower",
+    "refs": [
+      {
+        "src": "lib/starship-pad.jpg"
+      }
+    ],
+    "profile": "editorial",
+    "category": "A",
+    "describe": "Illustration of a Starship stack beside its launch tower. Not a photograph of Flight 16.",
+    "extra": [
+      {
+        "prompt": "Closer editorial illustration of the same Starship stack and launch tower, the steel ship and booster filling the horizontal centre, tower arms above the ship, calm ground in the lower-left third, no people, no faces, no text, no logos",
+        "describe": "The same Starship stack and tower, closer on the steel stages"
+      },
+      {
+        "prompt": "The same Starship stack and launch tower seen from farther along the pad in late daylight, the stack still large in the horizontal centre, calm foreground in the lower left, no people, no faces, no text, no logos",
+        "describe": "The same Starship stack and tower from farther along the pad"
+      }
+    ]
+  },
+  "en": {
+    "title": "SpaceX will try to catch both Starship stages",
+    "description": "Flight 16 targets a launch as soon as Sunday 20 December 2026, with a plan to catch the Super Heavy booster about 6.5 minutes after liftoff and the Starship upper stage about 22 hours later. If both catches work, it would be the first full recovery of an orbital launch system.",
+    "body": "<p>SpaceX will try to catch both the Starship upper stage and the Super Heavy booster at the launch tower on Flight 16. The attempt targets liftoff as soon as Sunday 20 December 2026, pending regulatory approval. A 75-minute window opens at 3:00 p.m. Central Time, which is 4:00 p.m. Eastern, 21:00 UTC and 22:00 in the Netherlands. Catching both stages would be the first full recovery of an orbital launch system. Regulators still have to clear that window.</p>\n<h2>When does the window open?</h2>\n<p><strong>As soon as Sunday 20 December 2026, if the approval is in, with backup attempts on 21 and 22 December.</strong> SpaceX and Ars Technica both put the opening of the 75-minute window at 3:00 p.m. Central Time. If Sunday does not fly, the next attempts are 21 and 22 December. If those slip as well, attempts resume on 4 January. Wikipedia and Space Clover name the hardware as Booster 23 and Ship 43. A line on a schedule is still only a plan until the stack leaves the mount, and the two stages come home on different clocks.</p>\n<h2>So when does each stage come back?</h2>\n<p><strong>The booster about 6.5 minutes after liftoff, and the ship about 22 hours later, the next day.</strong> On the SpaceX timeline the landing burn shuts down and the booster is caught at T+00:06:29. The ship is caught at T+22:32:09. Space Tracker reports that same gap of about 22 hours between the booster and the ship. The tower has to be ready twice, once in the first minutes and once a day later. On the last flight the booster never kept the first of those times.</p>\n<h2>What happened to the booster on Flight 15?</h2>\n<p><strong>The ship was caught, and the booster went to the Gulf of Mexico.</strong> Flight 15, on 13 November 2026, was the first catch of a Starship upper stage. The Super Heavy booster's boostback burn ended early because the fuel mass was low. That set off an automated abort, and the booster was diverted to an offshore landing in the Gulf instead of a catch at the tower. SpaceX and Ars Technica both describe that sequence. <a href=\"/spacex-catches-starship-ship-42-first-ever-catch-from-orbit-flight-15/\">The first catch of the ship</a> and <a href=\"/spacex-caught-starship-after-22-hours/\">the 22 hours before the arms closed</a> are earlier reports from that flight. The fuel that ran short is the number this flight changes.</p>\n<h2>So what changes in the propellant?</h2>\n<p><strong>More propellant is held in reserve for the boostback and the landing burn, and main engine cutoff moves about one second earlier, to T+2:18.</strong> The SpaceX timeline marks that cutoff at T+00:02:18. Musk said after Flight 15 that cutting off MECO1 about one second earlier would leave enough propellant. Ars Technica reports that statement, and it reports the one-second move. At full thrust the 33 Raptor engines burn about 25 metric tons of propellant a second, Ars Technica reports, so one second is a large share of what the landing burn has to keep. The reserve is there for the booster's return. The ship that flies this plan is not flying empty.</p>\n<h2>What is the ship carrying?</h2>\n<p><strong>24 Starlink V3 satellites, two fewer than the 26 on each of the previous two Starship Starlink flights.</strong> Each V3 satellite adds 1 terabit of capacity. Three of the 24 carry cameras to scan Starship's heat shield. SpaceX and Ars Technica both give that payload. <a href=\"/starship-flight-14-reaches-orbit-26-starlink-v3-satellites-tesla/\">Flight 14 carried 26 of the same satellites</a>. Three of the cameras on this flight will look at a heat shield that has been changed.</p>\n<h2>So what is new on the heat shield?</h2>\n<p><strong>More mechanisms to hold the tiles, and curved tiles.</strong> Three V1 boosters were caught on earlier flight tests, and two of those boosters were flown again. The Space Road places those catches on Flights 5, 7 and 8. The live webcast starts about 30 minutes before liftoff, on spacex.com and on X at @SpaceX. <a href=\"/spacex-ships-the-first-starship-booster-to-florida/\">The first Starship booster shipped toward Florida</a> is a separate report. The tower has caught boosters before. It has not caught both stages of one flight.</p>"
+  },
+  "nl": {
+    "title": "SpaceX probeert beide Starship-trappen te vangen",
+    "description": "Vlucht 16 mikt op een lancering op zijn vroegst zondag 20 december 2026, met een plan om de Super Heavy-booster ongeveer 6,5 minuut na de start te vangen en de bovenste trap van Starship ongeveer 22 uur later. Lukken beide vangsten, dan is het de eerste volledige berging van een orbitaal lanceersysteem.",
+    "body": "<p>SpaceX probeert op vlucht 16 zowel de bovenste trap van Starship als de Super Heavy-booster bij de lanceertoren te vangen. De poging mikt op een start op zijn vroegst zondag 20 december 2026, zodra de vergunning rond is. Een venster van 75 minuten gaat open om 15.00 uur Central Time, oftewel 16.00 uur ET, 21.00 UTC en 22.00 uur Nederlandse tijd. Lukken beide vangsten, dan is het de eerste volledige berging van een orbitaal lanceersysteem. De toezichthouder moet dat venster nog vrijgeven.</p>\n<h2>Wanneer gaat het venster open?</h2>\n<p><strong>Op zijn vroegst zondag 20 december 2026, als de goedkeuring er is, met reservepogingen op 21 en 22 december.</strong> SpaceX en Ars Technica leggen de opening van dat venster van 75 minuten allebei op 15.00 uur Central Time. Vliegt het zondag niet, dan volgen pogingen op 21 en 22 december. Schuiven die ook door, dan gaat het verder op 4 januari. Wikipedia en Space Clover noemen de hardware Booster 23 en Ship 43. Een regel op een schema is pas een lancering als de stapel het platform verlaat, en de twee trappen komen op verschillende klokken thuis.</p>\n<h2>Dus wanneer komt elke trap terug?</h2>\n<p><strong>De booster ongeveer 6,5 minuut na de start, en het schip ongeveer 22 uur later, de volgende dag.</strong> Op de tijdlijn van SpaceX valt het uitzetten van de landingsbrand en de vangst van de booster op T+00:06:29. Het schip wordt gevangen op T+22:32:09. Space Tracker meldt dezelfde kloof van ongeveer 22 uur tussen booster en schip. De toren moet twee keer klaarstaan, een keer in de eerste minuten en een keer een dag later. Bij de vorige vlucht haalde de booster die eerste afspraak niet.</p>\n<h2>Wat gebeurde er met de booster op vlucht 15?</h2>\n<p><strong>Het schip werd gevangen, en de booster ging naar de Golf van Mexico.</strong> Vlucht 15, op 13 november 2026, was de eerste vangst van een bovenste trap van Starship. De boostback-burn van de Super Heavy-booster stopte te vroeg, door een te lage massa aan stuwstof. Dat zette een automatische afbreking in gang, en de booster werd afgeleid naar een landing op zee in de Golf, in plaats van een vangst bij de toren. SpaceX en Ars Technica beschrijven die reeks allebei. <a href=\"/nl/spacex-catches-starship-ship-42-first-ever-catch-from-orbit-flight-15/\">De eerste vangst van het schip</a> en <a href=\"/nl/spacex-caught-starship-after-22-hours/\">de 22 uur voordat de armen sloten</a> zijn eerdere verslagen van die vlucht. De stuwstof die tekortschoot, is het getal dat deze vlucht verandert.</p>\n<h2>Dus wat verandert er aan de stuwstof?</h2>\n<p><strong>Er blijft meer stuwstof achter voor de boostback en de landingsbrand, en de hoofdmotoren gaan ongeveer een seconde eerder uit, op T+2:18.</strong> De tijdlijn van SpaceX zet dat moment op T+00:02:18. Musk zei na vlucht 15 dat MECO1 ongeveer een seconde eerder afzetten genoeg stuwstof zou overlaten. Ars Technica brengt die uitspraak, en ook die verschuiving van een seconde. Op vol vermogen verbranden de 33 Raptor-motoren ongeveer 25 ton stuwstof per seconde, schrijft Ars Technica, dus een seconde is een flink deel van wat de landingsbrand moet bewaren. De reserve is er voor de terugkeer van de booster. Het schip dat dit plan vliegt, gaat niet leeg omhoog.</p>\n<h2>Wat neemt het schip mee?</h2>\n<p><strong>24 Starlink V3-satellieten, twee minder dan de 26 op elk van de vorige twee Starlink-vluchten met Starship.</strong> Elke V3-satelliet voegt 1 terabit capaciteit toe. Drie van de 24 dragen camera's die het hitteschild van Starship aftasten. SpaceX en Ars Technica geven die lading allebei. <a href=\"/nl/starship-flight-14-reaches-orbit-26-starlink-v3-satellites-tesla/\">Vlucht 14 nam 26 van dezelfde satellieten mee</a>. Drie camera's op deze vlucht kijken naar een hitteschild dat is aangepast.</p>\n<h2>Dus wat is er nieuw aan het hitteschild?</h2>\n<p><strong>Meer mechanismen om de tegels vast te houden, en gebogen tegels.</strong> Drie V1-boosters zijn op eerdere testvluchten gevangen, en twee daarvan hebben opnieuw gevlogen. The Space Road plaatst die vangsten op vlucht 5, 7 en 8. De live-uitzending begint ongeveer 30 minuten voor de start, op spacex.com en op X bij @SpaceX. <a href=\"/nl/spacex-ships-the-first-starship-booster-to-florida/\">De eerste Starship-booster die naar Florida is verscheept</a> is een apart verslag. De toren heeft eerder boosters gevangen. Beide trappen van één vlucht heeft hij nog niet gevangen.</p>"
+  },
+  "short": {
+    "hook_clip": false,
+    "hook_motion": "The booster's engines keep burning beside the tower arms. The frame holds on the steel and the flame. Nothing new enters.",
+    "yt_title_en": "SpaceX Will Try a Double Catch",
+    "yt_title_nl": "SpaceX probeert een dubbele vangst",
+    "hooks": [
+      {
+        "text": "SpaceX will try both catches.",
+        "type": "claim"
+      },
+      {
+        "text": "The ship comes back 22 hours later.",
+        "type": "number"
+      },
+      {
+        "text": "The booster missed the tower last time.",
+        "type": "contrast"
+      }
+    ],
+    "hook_pick": {
+      "index": 0,
+      "why": "The double catch is the claim, and the first pictures are the booster at the tower and the ship at the tower."
+    },
+    "loop": {
+      "last": "A full recovery is still ahead.",
+      "how": "The recovery that is still ahead runs on into the attempt to catch both stages when the Short restarts."
+    },
+    "proof": {
+      "source": "SpaceX and Ars Technica, 14 December 2026",
+      "why": "Both report the Sunday target and the plan to catch the booster and the ship."
+    },
+    "learning": {
+      "test": "Open on the double catch, then pay it off with the 22-hour gap and the fuel that is held back."
+    },
+    "signals": {
+      "hook": "claim",
+      "note": "A catch attempt, paid off by a full recovery that has not happened yet."
+    },
+    "story": [
+      {
+        "part": "hook",
+        "t": "0-2s",
+        "text": "SpaceX will try both catches.",
+        "overlay": "SpaceX will try both catches",
+        "visual": "A Super Heavy booster hovering on its engines beside the tower arms, then the Starship upper stage beside the same tower.",
+        "img": [
+          "hubs/starship-5-catch.jpg",
+          "hubs/starship-15.jpg"
+        ],
+        "sfx": "rocket engines roaring",
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "2-6s",
+        "text": "The booster is back in six and a half minutes.",
+        "overlay": "Booster back in 6.5 minutes",
+        "visual": "The booster beside the tower on its engines, then the full stack climbing with the plume under it.",
+        "img": [
+          "hubs/starship-5-catch.jpg",
+          "hubs/starship-5.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "6-9s",
+        "text": "The ship comes back 22 hours later.",
+        "overlay": "The ship comes back 22 hours later",
+        "visual": "The Starship upper stage beside the tower arms, flame under the ship.",
+        "img": [
+          "hubs/starship-15.jpg",
+          "hubs/starship-5-catch.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "9-12s",
+        "text": "The booster missed the tower last time.",
+        "overlay": "Booster missed the tower last time",
+        "visual": "The tower and the booster during an earlier catch, the appointment the last booster missed.",
+        "img": [
+          "hubs/starship-5-catch.jpg",
+          "hubs/starship-15.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "12-15s",
+        "text": "The boostback ended early on low fuel.",
+        "overlay": "Boostback ended early on low fuel",
+        "visual": "The stack under thrust, the burn that ended early on the previous flight.",
+        "img": [
+          "hubs/starship-5.jpg",
+          "hubs/starship-5-catch.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "15-18s",
+        "text": "Propellant is held back in reserve.",
+        "overlay": "Propellant is held back in reserve",
+        "visual": "The climbing stack, propellant still aboard for the booster's return to the tower.",
+        "img": [
+          "hubs/starship-5.jpg",
+          "hubs/starship-5-catch.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "18-21s",
+        "text": "Cutoff moves one second earlier.",
+        "overlay": "Cutoff moves one second earlier",
+        "visual": "The engine plume under the climbing stack, the cutoff that moves earlier.",
+        "img": [
+          "hubs/starship-5.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "21-24s",
+        "text": "The 33 engines burn 25 tons a second.",
+        "overlay": "33 engines burn 25 tons a second",
+        "visual": "The engine cluster under the climbing stack, then the booster engines beside the tower.",
+        "img": [
+          "hubs/starship-5.jpg",
+          "hubs/starship-5-catch.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "24-27s",
+        "text": "24 Starlink satellites ride inside.",
+        "overlay": "24 Starlink satellites ride inside",
+        "visual": "The ship that carries the satellites, then the stack that lifts them.",
+        "img": [
+          "hubs/starship-15.jpg",
+          "hubs/starship-5.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "payoff",
+        "t": "27-30s",
+        "text": "A full recovery is still ahead.",
+        "overlay": "A full recovery is still ahead",
+        "visual": "The ship at the tower, then the booster at the tower. Both catches are still ahead.",
+        "img": [
+          "hubs/starship-15.jpg",
+          "hubs/starship-5-catch.jpg"
+        ],
+        "stock": false
+      }
+    ],
+    "en": "SpaceX will try both catches. The booster is back in six and a half minutes. The ship comes back 22 hours later. The booster missed the tower last time. The boostback ended early on low fuel. Propellant is held back in reserve. Cutoff moves one second earlier. The 33 engines burn 25 tons a second. 24 Starlink satellites ride inside. A full recovery is still ahead.",
+    "nl": "SpaceX probeert beide vangsten. De booster is in zes en een halve minuut terug. Het schip komt 22 uur later terug. De booster miste de toren de vorige keer. De boostback stopte te vroeg door te weinig stuwstof. Er blijft stuwstof achter in reserve. De motoren gaan een seconde eerder uit. De 33 motoren verbranden 25 ton per seconde. Er gaan 24 Starlink-satellieten mee. Een volledige berging ligt nog voor ons."
+  }
+}

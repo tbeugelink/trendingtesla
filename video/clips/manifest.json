@@ -277,6 +277,32 @@
         "starship"
       ],
       "bytes": 3427328
+    },
+    {
+      "id": "starship-ift5-aerostat",
+      "file": "starship-ift5-aerostat.webm",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/56/IFT5_Aerostat.webm",
+      "page": "https://commons.wikimedia.org/wiki/File:IFT5_Aerostat.webm",
+      "licence": "public-domain",
+      "licence_name": "Public domain",
+      "attribution": "U.S. Customs and Border Protection, public domain",
+      "tags": ["starship", "launch", "liftoff", "booster", "catch", "landing", "ascent"],
+      "models": [],
+      "topics": ["spacex", "starship"],
+      "bytes": 39254288
+    },
+    {
+      "id": "starship-ift2-nasa",
+      "file": "starship-ift2-nasa.webm",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Starship_IFT2_NASA_Video_2_Part_1.webm",
+      "page": "https://commons.wikimedia.org/wiki/File:Starship_IFT2_NASA_Video_2_Part_1.webm",
+      "licence": "public-domain",
+      "licence_name": "Public domain",
+      "attribution": "NASA, public domain",
+      "tags": ["starship", "launch", "liftoff", "ascent", "engines", "rocket"],
+      "models": [],
+      "topics": ["spacex", "starship"],
+      "bytes": 9842467
     }
   ]
 }

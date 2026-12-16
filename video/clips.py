@@ -529,10 +529,40 @@ def bind_shots(shots, beats, article, w, h, fps, shot_max=2.0):
     real = 0.0
     total = 0.0
     chosen = []
+    library = None
+    beat_uses = {}
     for sh in shots:
         beat = beats[sh["beat"]] if sh.get("beat") is not None and sh["beat"] < len(beats) else {}
         text = " ".join(str(beat.get(k) or "") for k in ("text", "visual", "overlay"))
         total += sh["dur"]
+        # A beat may name one library clip and the second it should start at, so a long
+        # file can show the catch rather than its opening, and a Falcon clip cannot win a tie.
+        pinned = str(beat.get("clip") or "").strip()
+        if pinned:
+            if library is None:
+                library = {c["id"]: c for c in load()}
+            clip = library.get(pinned)
+            sh["footage"] = None
+            if not clip:
+                print(f"::warning::pinned clip {pinned} is not in the library")
+                continue
+            try:
+                path = ensure(clip)
+                dur = duration(path)
+            except Exception as e:
+                print(f"::warning::real clip {clip['id']} skipped: {e}")
+                continue
+            span = min(sh["dur"], shot_max, max(0.4, dur - 0.2))
+            k = beat_uses.get(sh["beat"], 0)
+            beat_uses[sh["beat"]] = k + 1
+            start = float(beat.get("clip_start") or 0) + k * span
+            if start + span > dur:
+                start = max(0.0, dur - span)
+            sh["footage"] = {"id": clip["id"], "path": str(path), "start": start, "credit": clip["attribution"],
+                             "page": clip["page"], "licence": clip["licence"], "w": w, "h": h, "fps": fps}
+            real += span
+            chosen.append(sh["footage"])
+            continue
         # A beat that names its own pictures and sets stock false stays on those pictures.
         if beat.get("stock") is False:
             sh["footage"] = None

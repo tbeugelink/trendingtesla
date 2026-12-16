@@ -51,7 +51,7 @@ English leads. Dutch is natural and fluent, not word for word, with Dutch number
 
 ## 5. Write the Short (`short`)
 
-Write the Short in the article. Shorts may go online without the owner's approval after our own review (owner, 16 Dec 2026). Do not leave the Short out, and do not wait for him. An article push includes the Short.
+Write the Short in the article. Shorts may go online without the owner's approval after our own review (owner, 16 Dec 2026). Do not leave the Short out, and do not wait for him. An article push includes the Short script. It does not upload the video. After the preview is reviewed, one file `ops/publish-once/<slug>` publishes that Short once. The lock, YouTube, Buffer and X steps are in `docs/production.md`. Do not open a second publish for the same slug, and do not add `ops/x-video/<slug>`.
 
 While `ops/videos-paused` exists, skip section 6. Long videos stay paused and still need his approval, so the article has no `video` key.
 

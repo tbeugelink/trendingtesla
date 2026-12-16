@@ -1,5 +1,8 @@
 name: Post a Short video on X
 
+# Not the Short publish route. A reviewed Short is published by ops/publish-once/<slug>,
+# which posts this video on X in the same run. See docs/production.md.
+# This workflow refuses a slug that is already published or already in progress.
 # Manual, or a file ops/x-video/<slug> on main.
 # The file is:
 #   run_id: <Make YouTube videos run id>
@@ -76,8 +79,12 @@ jobs:
             echo "title=${{ github.event.inputs.title }}" >> "$GITHUB_OUTPUT"
             echo "youtube_url=${{ github.event.inputs.youtube_url }}" >> "$GITHUB_OUTPUT"
           fi
-      - name: Download the Short
+      - name: Refuse a second X post
+        id: guard
         if: steps.req.outputs.skip != '1'
+        run: python3 tools/once_video.py --legacy-x "${{ steps.req.outputs.slug }}" >> "$GITHUB_OUTPUT"
+      - name: Download the Short
+        if: steps.req.outputs.skip != '1' && steps.guard.outputs.skip != '1'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -87,7 +94,7 @@ jobs:
           gh run download "${{ steps.req.outputs.run_id }}" -n "$name" -D video/out
           ls -l video/out
       - name: Post the video on X
-        if: steps.req.outputs.skip != '1'
+        if: steps.req.outputs.skip != '1' && steps.guard.outputs.skip != '1'
         env:
           X_CLIENT_ID: ${{ secrets.X_CLIENT_ID }}
           X_CLIENT_SECRET: ${{ secrets.X_CLIENT_SECRET }}

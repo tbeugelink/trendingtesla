@@ -8,6 +8,7 @@ While this file exists:
 - articles are written with a "short" key and without a "video" key.
 
 A long video does not go to YouTube, not even unlisted, unless the owner asks for it explicitly.
-A file ops/preview-once/<slug> renders that one Short and does not upload. A file ops/publish-once/<slug> uploads that one Short, thumbnail at the first frame, then the workflow deletes the file.
+A file ops/preview-once/<slug> renders that one Short and does not upload.
+A file ops/publish-once/<slug> is the one publish route for a reviewed Short. It locks the reviewed bytes, uploads that file to YouTube with the thumbnail at the first frame, sends Buffer to Facebook, Instagram and TikTok, and posts the video on X with the reply. The workflow then deletes the trigger. A second publish for a slug that is already published, or already in progress, is refused. Nothing is uploaded or posted again.
 A manual run whose paused_override input equals that one slug still works the same way.
 Remove this file only when the owner turns long videos back on.

@@ -1010,7 +1010,7 @@ def end_card(lang, bg=None):
 def main():
     slug = sys.argv[1]
     lang = sys.argv[2] if len(sys.argv) > 2 and sys.argv[2] in ("en", "nl") else "en"
-    # An owner-approved file is copied. The story list on the article must not render a second video.
+    # A reviewed file is copied. The story list on the article must not render a second video.
     if S.use_approved_render(slug, lang):
         return
     S.LANG[0] = lang

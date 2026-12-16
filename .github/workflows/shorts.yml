@@ -4,8 +4,13 @@ name: Make YouTube videos
 # An article push, a pull request, or the 15-minute site sync must not upload to YouTube.
 # This workflow has no schedule.
 # ops/preview-once/<slug> renders that one Short and uploads the artifact only.
-# ops/publish-once/<slug> uploads that one Short, then deletes the file.
-# ops/videos-paused stays. Every other slug stays paused.
+# ops/publish-once/<slug> is the one publish route for a reviewed Short. The file locks
+# the reviewed bytes (sha256, seconds, title, file, credit). That push uploads those
+# exact bytes to YouTube with the first frame as the thumbnail, sends Buffer to
+# Facebook, Instagram and TikTok, and posts the video on X with the usual reply.
+# A slug that is already published, or already claimed by another run, is refused
+# before any upload or post. The trigger is removed afterwards. The byte lock stays.
+# ops/videos-paused stays. This route does not make or upload a long video.
 on:
   workflow_dispatch:
     inputs:
@@ -93,6 +98,13 @@ jobs:
     if: github.event.inputs.voice_check != 'yes'
     runs-on: ubuntu-latest
     timeout-minutes: 110
+    outputs:
+      once: ${{ steps.find.outputs.once }}
+      slug: ${{ steps.find.outputs.slugs }}
+      drop: ${{ steps.find.outputs.drop }}
+      claimed: ${{ steps.claim.outputs.claimed }}
+      youtube: ${{ steps.yt.outputs.youtube }}
+      x: ${{ steps.find.outputs.x }}
     steps:
       - uses: actions/checkout@v5
         with:
@@ -165,7 +177,7 @@ jobs:
             python3 tools/queue_story.py "$line" >> "$GITHUB_OUTPUT"
           elif [ "${{ github.event_name }}" = "push" ]; then
             # One file under ops/preview-once or ops/publish-once. A deletion does nothing.
-            python3 tools/once_video.py "${{ github.event.before }}" "${{ github.sha }}" > "$RUNNER_TEMP/once.out"
+            python3 tools/once_video.py "${{ github.event.before }}" "${{ github.sha }}" "$GITHUB_RUN_ID" > "$RUNNER_TEMP/once.out"
             cat "$RUNNER_TEMP/once.out" >> "$GITHUB_OUTPUT"
             once_slug=$(sed -n 's/^slugs=//p' "$RUNNER_TEMP/once.out")
             once_kind=$(sed -n 's/^once=//p' "$RUNNER_TEMP/once.out")
@@ -207,6 +219,10 @@ jobs:
               echo "::notice::Videos are paused (ops/videos-paused): nothing is rendered, uploaded or posted"
             fi
           fi
+      - name: Claim this publish
+        id: claim
+        if: steps.find.outputs.once == 'publish' && steps.find.outputs.slugs != '' && steps.find.outputs.paused != '1'
+        run: python3 tools/once_video.py --claim "${{ steps.find.outputs.slugs }}" "$GITHUB_RUN_ID" >> "$GITHUB_OUTPUT"
       - name: Generate article photos (Nano Banana) and publish them first
         if: steps.find.outputs.slugs != '' && steps.find.outputs.queue != '1' && steps.find.outputs.once == '' && github.event_name != 'workflow_dispatch'
         continue-on-error: true
@@ -237,7 +253,7 @@ jobs:
           git commit -qm "Photo: real news photo for ${{ steps.find.outputs.slugs }}"
           for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && exit 0; sleep 10; done
       - name: Make videos
-        if: steps.find.outputs.slugs != '' && steps.find.outputs.paused != '1'
+        if: steps.find.outputs.slugs != '' && steps.find.outputs.paused != '1' && steps.claim.outputs.refused != 'published' && steps.claim.outputs.refused != 'busy'
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           ELEVENLABS_VOICE_ID: ${{ vars.ELEVENLABS_VOICE_ID }}
@@ -258,11 +274,16 @@ jobs:
           # A preview renders the same one hook clip as a real Short (about $0.40). Upload stays off.
           fail=0
           for s in ${{ steps.find.outputs.slugs }}; do
+            if [ "${{ steps.find.outputs.once }}" = "publish" ]; then
+              python3 tools/once_video.py --require-lock "$s" || { fail=1; continue; }
+            fi
             for l in ${{ steps.find.outputs.langs }}; do
-              if [ "${{ steps.find.outputs.full }}" = "1" ]; then script=video/full.py; fmt=""; else script=video/short.py; fmt="--portrait"; fi
-              if [ "$l" = "en" ] && [ "${{ steps.find.outputs.full }}" != "1" ] && echo " ${{ steps.find.outputs.story }} " | grep -q " $s "; then
+              if [ "${{ steps.find.outputs.once }}" = "publish" ]; then
+                script=video/short.py; fmt="--portrait"
+              elif [ "${{ steps.find.outputs.full }}" = "1" ]; then script=video/full.py; fmt=""; else script=video/short.py; fmt="--portrait"; fi
+              if [ "${{ steps.find.outputs.once }}" != "publish" ] && [ "$l" = "en" ] && [ "${{ steps.find.outputs.full }}" != "1" ] && echo " ${{ steps.find.outputs.story }} " | grep -q " $s "; then
                 # An approved render is copied by short.py. story.py must not replace that file.
-                if SLUG="$s" python3 -c "import os,sys; sys.path.insert(0,'tools'); import once_video; raise SystemExit(0 if once_video.approved_render(os.environ['SLUG']) else 1)"; then
+                if SLUG="$s" python3 -c "import os,sys; sys.path.insert(0,'tools'); import once_video; raise SystemExit(0 if once_video.reviewed(os.environ['SLUG']) else 1)"; then
                   echo "::notice::$s has an approved render. short.py copies that file."
                 else
                   script=video/story.py; fmt=""; touch "video/out/$s-en-short.story" 2>/dev/null || { mkdir -p video/out; touch "video/out/$s-en-short.story"; }
@@ -284,13 +305,14 @@ jobs:
           } >> "$GITHUB_STEP_SUMMARY"
       - name: Upload Shorts to YouTube
         id: upload
-        if: steps.find.outputs.slugs != '' && steps.find.outputs.preview != '1' && steps.find.outputs.full != '1' && (steps.find.outputs.queue != '1' || steps.find.outputs.qstory == '1') && (github.event_name != 'workflow_dispatch' || github.event.inputs.upload == 'yes' || steps.find.outputs.qstory == '1') && steps.find.outputs.paused != '1'
+        if: steps.find.outputs.slugs != '' && steps.find.outputs.preview != '1' && steps.find.outputs.full != '1' && (steps.find.outputs.queue != '1' || steps.find.outputs.qstory == '1') && (github.event_name != 'workflow_dispatch' || github.event.inputs.upload == 'yes' || steps.find.outputs.qstory == '1') && steps.find.outputs.paused != '1' && steps.claim.outputs.refused != 'published' && steps.claim.outputs.refused != 'busy'
         continue-on-error: true
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
           YT_PRIVACY: ${{ vars.YT_PRIVACY }}
+          PUBLISH_RUN_ID: ${{ github.run_id }}
         run: |
           if [ -z "$YT_REFRESH_TOKEN" ]; then echo "::warning::YouTube secrets missing, skipping upload"; exit 0; fi
           thumb="${{ steps.find.outputs.thumb }}"
@@ -305,8 +327,17 @@ jobs:
               [ -n "$id" ] && echo "$id $s" >> "$RUNNER_TEMP/story-review"
             else
               if [ "${{ steps.find.outputs.once }}" = "publish" ]; then
-                # publish-once: public, first frame as the thumbnail. Buffer still runs below.
-                YT_PRIVACY=public THUMB_AT="$thumb" python3 video/upload.py "$f" en | tee up.txt
+                # One route: public, first frame as the thumbnail. Buffer and X follow.
+                s=$(basename "$f" -en-short.mp4)
+                decision=$(python3 tools/once_video.py --allow-upload "$s" "$GITHUB_RUN_ID")
+                if [ "$decision" = "skip" ]; then
+                  echo "::notice::$s is already on YouTube for this publish. Not uploading again."
+                elif [ "$decision" != "ok" ]; then
+                  echo "::error::Refusing a second YouTube upload of $s. Nothing new is uploaded."
+                  exit 1
+                else
+                  YT_PRIVACY=public THUMB_AT="$thumb" python3 video/upload.py "$f" en | tee up.txt
+                fi
               else
                 python3 video/upload.py "$f" en
               fi
@@ -336,6 +367,22 @@ jobs:
             sleep 5
           done
           echo "### Story Short(s) published: $(cat $RUNNER_TEMP/sr)." >> "$GITHUB_STEP_SUMMARY"
+      - name: Record the YouTube id
+        id: yt
+        if: steps.find.outputs.once == 'publish' && steps.claim.outputs.claimed == '1' && steps.upload.outcome == 'success'
+        run: |
+          set -euo pipefail
+          slug="${{ steps.find.outputs.slugs }}"
+          id=$(grep -o 'youtu.be/[A-Za-z0-9_-]*' up.txt 2>/dev/null | head -1 | cut -d/ -f2 || true)
+          if [ -z "$id" ]; then
+            id=$(python3 tools/once_video.py --youtube-id "$slug")
+          fi
+          if [ -z "$id" ]; then
+            echo "::error::No YouTube id for $slug. Buffer and X are not sent."
+            exit 1
+          fi
+          python3 tools/once_video.py --note "$slug" "$GITHUB_RUN_ID" youtube "$id" >/dev/null
+          echo "youtube=https://youtu.be/$id" >> "$GITHUB_OUTPUT"
       - name: Keep story Shorts for the post after review
         if: steps.find.outputs.story != '' && steps.find.outputs.preview != '1' && steps.find.outputs.paused != '1'
         uses: actions/upload-artifact@v4
@@ -344,13 +391,30 @@ jobs:
           path: video/out/*-en-short.mp4
           retention-days: 14
       - name: Post Shorts to TikTok, Instagram and Facebook (via Buffer)
-        if: steps.find.outputs.slugs != '' && steps.find.outputs.preview != '1' && steps.find.outputs.full != '1' && steps.find.outputs.queue != '1' && github.event_name != 'workflow_dispatch' && steps.find.outputs.paused != '1'
+        if: steps.find.outputs.slugs != '' && steps.find.outputs.preview != '1' && steps.find.outputs.full != '1' && steps.find.outputs.queue != '1' && github.event_name != 'workflow_dispatch' && steps.find.outputs.paused != '1' && (steps.find.outputs.once != 'publish' || steps.yt.outputs.youtube != '')
         continue-on-error: true
         env:
           GH_TOKEN: ${{ github.token }}
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
         run: |  # story Shorts are posted after the review instead (tools/story_approve.py)
-          for f in video/out/*-en-short.mp4; do [ -f "$f" ] && [ ! -f "${f%.mp4}.story" ] && tools/tiktok_publish.sh "$f"; done; exit 0
+          if [ "${{ steps.find.outputs.once }}" = "publish" ]; then
+            slug="${{ steps.find.outputs.slugs }}"
+            decision=$(python3 tools/once_video.py --allow-buffer "$slug" "$GITHUB_RUN_ID")
+            if [ "$decision" != "ok" ]; then
+              echo "::notice::Buffer is not sent again for $slug ($decision)."
+              exit 0
+            fi
+            noted=$(python3 tools/once_video.py --note "$slug" "$GITHUB_RUN_ID" buffer pending | tail -1)
+            if [ "$noted" != "noted=1" ]; then
+              echo "::notice::Buffer was already claimed for $slug. Not posting again."
+              exit 0
+            fi
+          fi
+          for f in video/out/*-en-short.mp4; do [ -f "$f" ] && [ ! -f "${f%.mp4}.story" ] && tools/tiktok_publish.sh "$f"; done
+          if [ "${{ steps.find.outputs.once }}" = "publish" ]; then
+            python3 tools/once_video.py --note "$slug" "$GITHUB_RUN_ID" buffer done >/dev/null
+          fi
+          exit 0
       - name: Make and upload long videos
         if: steps.find.outputs.longs != '' && steps.find.outputs.queue != '1' && github.event_name != 'workflow_dispatch' && steps.find.outputs.paused != '1'
         continue-on-error: true
@@ -406,9 +470,16 @@ jobs:
             sleep $((10 + RANDOM % 20))
           done
           exit 1
-      - name: Remove the publish-once trigger
-        if: steps.find.outputs.once == 'publish' && (steps.find.outputs.already == '1' || steps.upload.outcome == 'success')
+      - name: Remove a refused publish trigger
+        if: steps.find.outputs.once == 'publish' && (steps.find.outputs.already == '1' || steps.find.outputs.refused == 'published' || steps.find.outputs.refused == 'busy' || steps.claim.outputs.refused == 'published' || steps.claim.outputs.refused == 'busy')
         run: python3 tools/once_video.py --drop "${{ steps.find.outputs.drop }}"
+      - name: Keep the published file for X
+        if: steps.yt.outputs.youtube != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: publish-${{ github.run_id }}
+          path: video/out/*-en-short.mp4
+          retention-days: 14
       - name: Upload preview Short
         if: always() && steps.find.outputs.preview == '1'
         uses: actions/upload-artifact@v5
@@ -428,3 +499,64 @@ jobs:
             video/out/*.mp4
             video/out/*.txt
           retention-days: 30
+  post_x:
+    needs: shorts
+    if: needs.shorts.outputs.once == 'publish' && needs.shorts.outputs.claimed == '1' && needs.shorts.outputs.youtube != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    concurrency:
+      group: x-post-oauth2
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+      - name: Download the reviewed Short
+        uses: actions/download-artifact@v4
+        with:
+          name: publish-${{ github.run_id }}
+          path: video/out
+      - name: Post the video on X
+        env:
+          X_CLIENT_ID: ${{ secrets.X_CLIENT_ID }}
+          X_CLIENT_SECRET: ${{ secrets.X_CLIENT_SECRET }}
+          X_REFRESH_TOKEN: ${{ secrets.X_REFRESH_TOKEN }}
+          GH_SECRETS_TOKEN: ${{ secrets.GH_SECRETS_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          slug="${{ needs.shorts.outputs.slug }}"
+          url="${{ needs.shorts.outputs.youtube }}"
+          git fetch -q origin main
+          mkdir -p ops/publish-state ops/approved-renders
+          git checkout origin/main -- "ops/publish-state/${slug}.json"
+          git checkout origin/main -- "ops/approved-renders/${slug}.json" || true
+          decision=$(python3 tools/once_video.py --allow-x "$slug" "$GITHUB_RUN_ID")
+          if [ "$decision" = "skip" ]; then
+            echo "::notice::X was already posted or claimed for $slug. Not posting again."
+            exit 0
+          fi
+          if [ "$decision" != "ok" ]; then
+            echo "::error::Refusing a second X post for $slug. Nothing is posted."
+            exit 1
+          fi
+          noted=$(python3 tools/once_video.py --note "$slug" "$GITHUB_RUN_ID" x pending | tail -1)
+          if [ "$noted" != "noted=1" ]; then
+            echo "::notice::X was already claimed for $slug. Not posting again."
+            exit 0
+          fi
+          video=$(ls video/out/*-short.mp4 | head -1)
+          title=$(python3 tools/once_video.py --x-caption "$slug")
+          reply=$(python3 tools/once_video.py --x-reply "$slug" "$url")
+          set +e
+          python3 tools/x_video_post.py --video "$video" --text "$title" --reply "$reply" | tee "$RUNNER_TEMP/xpost.txt"
+          code=${PIPESTATUS[0]}
+          set -e
+          xid=$(grep -o 'status/[0-9][0-9]*' "$RUNNER_TEMP/xpost.txt" | head -1 | cut -d/ -f2 || true)
+          if [ -n "$xid" ]; then
+            python3 tools/once_video.py --note "$slug" "$GITHUB_RUN_ID" x "$xid" >/dev/null
+          fi
+          exit "$code"
+      - name: Remove the publish-once trigger
+        if: success()
+        run: python3 tools/once_video.py --drop "${{ needs.shorts.outputs.drop }}"

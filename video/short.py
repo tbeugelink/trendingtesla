@@ -888,7 +888,8 @@ def meta(a, lang, out):
     out.with_suffix(".txt").write_text(txt, encoding="utf-8")
 
 
-# Owner-approved renders. short.py copies the file and does not pick stock or speak a new take.
+# Reviewed renders. short.py copies the file and does not pick stock or speak a new take.
+# A lock in ops/publish-once/<slug> or ops/approved-renders/<slug>.json is copied the same way.
 APPROVED_RENDERS = {
     "spacex-ships-the-first-starship-booster-to-florida": {
         "file": "starship-florida/render-out/starship-booster-days-from-florida-short.mp4",
@@ -939,14 +940,37 @@ APPROVED_RENDERS = {
 }
 
 
+def reviewed_source(slug):
+    """(spec, source path, expected sha256 or None) for a reviewed file.
+
+    (None, None, None) when this slug still renders. SystemExit when a lock is
+    present but the bytes are not the reviewed file: a publish must not render.
+    """
+    if slug in APPROVED_RENDERS:
+        spec = APPROVED_RENDERS[slug]
+        return spec, Path(__file__).resolve().parent / spec["file"], spec.get("sha256")
+    sys.path.insert(0, str(ROOT / "tools"))
+    import once_video  # noqa: E402
+    if not once_video.lock_files_present(slug):
+        return None, None, None
+    spec = once_video.matching_lock(slug)
+    if not spec:
+        problem = once_video.lock_problem(slug) or "reviewed render is not locked"
+        raise SystemExit(f"::error::{slug}: {problem}. Nothing is rendered, uploaded or posted.")
+    return spec, ROOT / spec["file"], spec["sha256"]
+
+
 def use_approved_render(slug, lang):
     """Copy one reviewed MP4 into the upload path. Any other slug renders as usual."""
-    spec = APPROVED_RENDERS.get(slug) if lang == "en" else None
-    if not spec:
+    if lang != "en":
         return False
-    src = Path(__file__).resolve().parent / spec["file"]
+    spec, src, expect = reviewed_source(slug)
+    if spec is None:
+        return False
     if not src.is_file():
         raise SystemExit(f"::error::approved render missing for {slug}")
+    if expect and hashlib.sha256(src.read_bytes()).hexdigest() != expect:
+        raise SystemExit(f"::error::approved render for {slug} does not match the locked bytes")
     probe = subprocess.check_output(
         ["ffprobe", "-v", "error", "-select_streams", "v:0",
          "-show_entries", "stream=width,height", "-show_entries", "format=duration",
@@ -961,7 +985,8 @@ def use_approved_render(slug, lang):
     OUT.mkdir(parents=True, exist_ok=True)
     dest = OUT / f"{slug}-{lang}-short.mp4"
     shutil.copyfile(src, dest)
-    if hashlib.sha256(dest.read_bytes()).digest() != hashlib.sha256(src.read_bytes()).digest():
+    digest = hashlib.sha256(dest.read_bytes()).hexdigest()
+    if digest != hashlib.sha256(src.read_bytes()).hexdigest() or (expect and digest != expect):
         dest.unlink(missing_ok=True)
         raise SystemExit(f"::error::approved render copy for {slug} does not match the source file")
     import tools.check_article as titles

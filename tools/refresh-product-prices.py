@@ -1,13 +1,21 @@
 #!/usr/bin/env python3
 """Refresh Amazon and AliExpress prices, the ECB dollar rate, and Amazon galleries.
 
-Prices that cannot be read are left out, so the site hides them instead of
-keeping a stale figure. Amazon photos stay hotlinked from m.media-amazon.com.
+Amazon is read from the mobile product page. The desktop page answers 503 from
+a datacenter address, which is what the GitHub runner is. The mobile page uses
+mobile_buybox_group_1; the desktop page uses desktop_buybox_group_1. A reader
+proxy is the fallback, and it needs an explicit timeout or it returns the 503.
+
+A price that cannot be read is left out, so the site hides it instead of
+keeping a stale figure. When a run reads fewer than half of the Amazon prices
+already stored, the stored rows are kept. A blocked run must not replace them
+with nothing. Amazon photos stay hotlinked from m.media-amazon.com.
 A gallery that cannot be read keeps the previous list.
 
 Run from the repo root: python3 tools/refresh-product-prices.py
 """
 
+import http.client
 import json
 import re
 import sys
@@ -23,47 +31,94 @@ ROOT = Path(__file__).resolve().parents[1]
 TZ = ZoneInfo("Europe/Amsterdam")
 GIFT = "41qAawoik5L"
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+MOBILE_UA = (
+    "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) "
+    "AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1"
+)
 US40 = re.compile(r"m\.media-amazon\.com/images/I/([A-Za-z0-9+\-]{6,})\._AC_US40_\.jpg")
 MAIN = re.compile(r"m\.media-amazon\.com/images/I/([A-Za-z0-9+\-]{6,})\._AC_SX(?:679|425)_\.jpg")
 BUY = re.compile(
-    r'"desktop_buybox_group_1":\[\{"displayPrice":"[^"]*","priceAmount":([0-9]+(?:\.[0-9]+)?)'
+    r'"(?:desktop|mobile)_buybox_group_1":\[\{"displayPrice":"[^"]*","priceAmount":\s*([0-9]+(?:\.[0-9]+)?)'
 )
+TRANSIENT_HTTP = {429, 500, 502, 503, 504}
 
 
 def now_stamp():
     return datetime.now(TZ).isoformat(timespec="seconds")
 
 
-def fetch(url, timeout=40, cookie=""):
-    headers = {"User-Agent": UA, "Accept-Language": "nl-NL,nl;q=0.9,en;q=0.5"}
+def fetch(url, timeout=40, cookie="", ua="", extra_headers=None):
+    headers = {
+        "User-Agent": ua or UA,
+        "Accept-Language": "nl-NL,nl;q=0.9,en;q=0.5",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+    }
     if cookie:
         headers["Cookie"] = cookie
+    if extra_headers:
+        headers.update(extra_headers)
     req = urllib.request.Request(url, headers=headers)
     with urllib.request.urlopen(req, timeout=timeout) as res:
         return res.status, res.read()
 
 
-def fetch_text(url, timeout=40, cookie=""):
-    try:
-        status, body = fetch(url, timeout=timeout, cookie=cookie)
-    except (urllib.error.URLError, TimeoutError, OSError):
-        return 0, ""
-    if status != 200:
-        return status, ""
-    return status, body.decode("utf-8", "replace")
+def fetch_text(url, timeout=40, cookie="", ua="", extra_headers=None, tries=3):
+    """Page body. A cut-off read, a timeout, or a 503 is tried again.
+
+    http.client.IncompleteRead is not an OSError or a URLError. One failed
+    read used to abort the whole refresh.
+    """
+    tries = max(1, tries)
+    for attempt in range(tries):
+        try:
+            status, body = fetch(url, timeout=timeout, cookie=cookie, ua=ua, extra_headers=extra_headers)
+        except urllib.error.HTTPError as exc:
+            exc.close()
+            if exc.code in TRANSIENT_HTTP and attempt < tries - 1:
+                time.sleep(0.6 * (attempt + 1))
+                continue
+            return exc.code, ""
+        except (urllib.error.URLError, TimeoutError, OSError, http.client.HTTPException):
+            if attempt < tries - 1:
+                time.sleep(0.6 * (attempt + 1))
+                continue
+            return 0, ""
+        if status != 200:
+            return status, ""
+        return status, body.decode("utf-8", "replace")
+    return 0, ""
+
+
+def _page_has_gallery(text):
+    return bool(text) and "media-amazon.com/images/I/" in text and "Er is iets misgegaan" not in text
 
 
 def amazon_page(asin):
-    direct = f"https://www.amazon.nl/dp/{asin}"
-    status, text = fetch_text(direct, timeout=25)
-    if status == 200 and len(text) > 20000 and "priceAmount" in text:
+    """Product HTML. Mobile first, because the desktop page is a 503 from a datacenter address."""
+    mobile = f"https://www.amazon.nl/gp/aw/d/{asin}"
+    desktop = f"https://www.amazon.nl/dp/{asin}"
+    _status, text = fetch_text(mobile, timeout=25, ua=MOBILE_UA)
+    if euro_price(text) is not None:
         return text
-    for attempt in range(3):
-        status, text = fetch_text(f"https://r.jina.ai/{direct}", timeout=50)
-        if status == 200 and ("priceAmount" in text or "media-amazon.com/images/I/" in text):
+    gallery = text if _page_has_gallery(text) else ""
+    # Without X-Timeout the reader returns Amazon's 503 page and no price.
+    for attempt in range(2):
+        _status, text = fetch_text(
+            f"https://r.jina.ai/{desktop}",
+            timeout=45,
+            tries=1,
+            extra_headers={"X-Timeout": "20", "X-No-Cache": "true"},
+        )
+        if euro_price(text) is not None:
             return text
-        time.sleep(1.5 * (attempt + 1))
-    return ""
+        if not gallery and _page_has_gallery(text):
+            gallery = text
+        if attempt == 0:
+            time.sleep(1.5)
+    _status, text = fetch_text(desktop, timeout=25)
+    if euro_price(text) is not None:
+        return text
+    return gallery
 
 
 def gallery_urls(text, fallback):
@@ -103,6 +158,33 @@ def euro_price(text):
     return None
 
 
+def amazon_asin(key):
+    return bool(re.fullmatch(r"[A-Z0-9]{10}", str(key or "")))
+
+
+def keep_amazon_prices(found, previous):
+    """Keep stored Amazon prices when this run read fewer than half of them.
+
+    One missed product drops that price. A blocked run must not replace the
+    stored prices with an almost empty map. A price read on this run wins.
+    Returns (prices, kept_count).
+    """
+    prices = dict(found or {})
+    stored = {
+        key: row for key, row in (previous or {}).items()
+        if amazon_asin(key) and isinstance(row, dict) and row.get("eur") not in (None, "")
+    }
+    read = sum(1 for key in prices if amazon_asin(key))
+    if not stored or read * 2 >= len(stored):
+        return prices, 0
+    kept = 0
+    for key, row in stored.items():
+        if key not in prices:
+            prices[key] = row
+            kept += 1
+    return prices, kept
+
+
 def image_ok(url):
     req = urllib.request.Request(url, method="HEAD", headers={"User-Agent": UA})
     try:
@@ -110,7 +192,7 @@ def image_ok(url):
             kind = res.headers.get("content-type", "")
             length = int(res.headers.get("content-length") or 0)
             return res.status == 200 and kind.startswith("image/") and length > 2000
-    except (urllib.error.URLError, TimeoutError, OSError, ValueError):
+    except (urllib.error.URLError, TimeoutError, OSError, http.client.HTTPException, ValueError):
         return False
 
 
@@ -131,18 +213,12 @@ def ali_page(item):
         return text
     for attempt in range(3):
         headers_url = f"https://r.jina.ai/{direct}"
-        try:
-            req = urllib.request.Request(headers_url, headers={
-                "User-Agent": UA,
-                "Accept-Language": "nl-NL,nl;q=0.9,en;q=0.8",
-                "X-Return-Format": "html",
-                "X-No-Cache": "true",
-                "Cookie": ALI_COOKIE,
-            })
-            with urllib.request.urlopen(req, timeout=70) as res:
-                text = res.read().decode("utf-8", "replace")
-        except (urllib.error.URLError, TimeoutError, OSError):
-            text = ""
+        _status, text = fetch_text(
+            headers_url,
+            timeout=70,
+            cookie=ALI_COOKIE,
+            extra_headers={"X-Return-Format": "html", "X-No-Cache": "true", "X-Timeout": "20"},
+        )
         if "imagePathList" in text or "ae-pic-a1.aliexpress-media.com/kf/" in text:
             if "Captcha" not in text[:400] and "slide to verify" not in text.lower():
                 return text
@@ -322,6 +398,15 @@ def main():
                 ratings[asin] = previous_ratings[asin]
             print(f"{asin} price={price} photos={len(galleries.get(asin) or [])} rating={rating}", flush=True)
 
+    read_amazon = sum(1 for key in prices if amazon_asin(key))
+    prices, kept_amazon = keep_amazon_prices(prices, previous_prices)
+    if kept_amazon:
+        print(
+            f"kept {kept_amazon} stored Amazon prices; this run read {read_amazon} of "
+            f"{read_amazon + kept_amazon}",
+            flush=True,
+        )
+
     ali_galleries = {}
     for item in ali_items:
         text = ali_page(item)
@@ -359,7 +444,12 @@ def main():
     payload = {"fetched": stamp, "rate": rate or previous.get("rate") or {}, "prices": prices, "ratings": ratings}
     prices_path.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
     multi = sum(1 for urls in galleries.values() if len(urls) > 1)
-    print(f"prices {len(prices)} galleries {len(galleries)} with more than one photo {multi} rate {rate}", flush=True)
+    amazon_n = sum(1 for key in prices if amazon_asin(key))
+    print(
+        f"prices {len(prices)} amazon {amazon_n} read {read_amazon} kept {kept_amazon} "
+        f"galleries {len(galleries)} with more than one photo {multi} rate {rate}",
+        flush=True,
+    )
 
 
 def refresh_ratings():

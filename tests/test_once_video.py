@@ -56,45 +56,78 @@ class PickTests(unittest.TestCase):
 
 
 class OutputTests(unittest.TestCase):
+    def _as_unrecorded(self, kind, slug):
+        """The copy-or-upload branch. These slugs are already on the ledger."""
+        real = once_video.recorded
+        once_video.recorded = lambda _slug: False
+        try:
+            return once_video.outputs(kind, slug)
+        finally:
+            once_video.recorded = real
+
+    def _already_on_the_ledger(self, slug):
+        self.assertTrue(once_video.recorded(slug))
+        lines = once_video.outputs("publish", slug)
+        self.assertIn("already=1", lines)
+        self.assertIn("slugs=", lines)
+        self.assertIn(f"drop={slug}", lines)
+        self.assertIn("thumb=0", lines)
+        self.assertNotIn(f"story={slug}", lines)
+        self.assertNotIn("qstory=1", lines)
+        self.assertNotIn("preview=1", lines)
+        return lines
+
     def test_the_grid_battery_preview_does_not_ask_for_an_upload(self):
+        # The Short is already online. A preview still must not ask for an upload.
+        self.assertTrue(once_video.recorded(SLUG))
         lines = once_video.outputs("preview", SLUG)
         self.assertIn("preview=1", lines)
         self.assertIn(f"slugs={SLUG}", lines)
         self.assertIn(f"story={SLUG}", lines)
         self.assertIn("thumb=0", lines)
         self.assertNotIn("qstory=1", lines)
-        self.assertFalse(once_video.recorded(SLUG))
+        self.assertNotIn("already=1", lines)
 
     def test_the_grid_battery_publish_asks_for_the_story_upload(self):
-        lines = once_video.outputs("publish", SLUG)
-        self.assertIn("qstory=1", lines)
-        self.assertIn(f"drop={SLUG}", lines)
-        self.assertNotIn("preview=1", lines)
-        self.assertIn("thumb=0", lines)
+        self.assertTrue(once_video.has_story(SLUG))
+        self._already_on_the_ledger(SLUG)
+        # A story that is not on the ledger still asks for the story upload.
+        fresh = self._as_unrecorded("publish", SLUG)
+        self.assertIn("qstory=1", fresh)
+        self.assertIn(f"story={SLUG}", fresh)
+        self.assertIn(f"slugs={SLUG}", fresh)
+        self.assertIn(f"drop={SLUG}", fresh)
+        self.assertIn("thumb=0", fresh)
+        self.assertNotIn("already=1", fresh)
+        self.assertNotIn("preview=1", fresh)
 
     def test_an_approved_render_is_copied_not_told_as_a_story(self):
         slug = "eu-approves-tesla-assisted-driving-for-all-members"
         self.assertTrue(once_video.approved_render(slug))
         self.assertFalse(once_video.has_story(slug))
-        lines = once_video.outputs("publish", slug)
-        self.assertIn(f"slugs={slug}", lines)
-        self.assertIn(f"drop={slug}", lines)
-        self.assertIn("thumb=0", lines)
-        self.assertNotIn(f"story={slug}", lines)
-        self.assertNotIn("qstory=1", lines)
-        self.assertNotIn("preview=1", lines)
+        self._already_on_the_ledger(slug)
+        fresh = self._as_unrecorded("publish", slug)
+        self.assertIn(f"slugs={slug}", fresh)
+        self.assertIn(f"drop={slug}", fresh)
+        self.assertIn("thumb=0", fresh)
+        self.assertNotIn(f"story={slug}", fresh)
+        self.assertNotIn("qstory=1", fresh)
+        self.assertNotIn("preview=1", fresh)
+        self.assertNotIn("already=1", fresh)
 
     def test_the_double_catch_approved_render_is_copied_not_told_as_a_story(self):
         slug = "spacex-will-try-to-catch-both-starship-stages"
         self.assertTrue(once_video.approved_render(slug))
         self.assertFalse(once_video.has_story(slug))
-        lines = once_video.outputs("publish", slug)
-        self.assertIn(f"slugs={slug}", lines)
-        self.assertIn(f"drop={slug}", lines)
-        self.assertIn("thumb=0", lines)
-        self.assertNotIn(f"story={slug}", lines)
-        self.assertNotIn("qstory=1", lines)
-        self.assertNotIn("preview=1", lines)
+        self._already_on_the_ledger(slug)
+        fresh = self._as_unrecorded("publish", slug)
+        self.assertIn(f"slugs={slug}", fresh)
+        self.assertIn(f"drop={slug}", fresh)
+        self.assertIn("thumb=0", fresh)
+        self.assertNotIn(f"story={slug}", fresh)
+        self.assertNotIn("qstory=1", fresh)
+        self.assertNotIn("preview=1", fresh)
+        self.assertNotIn("already=1", fresh)
 
 
 class PinnedStillTests(unittest.TestCase):

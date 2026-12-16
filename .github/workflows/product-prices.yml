@@ -3,6 +3,12 @@ on:
   schedule:
     - cron: "30 16 * * *"
   workflow_dispatch:
+  # Editing the price script or this workflow refreshes prices on main.
+  push:
+    branches: [main]
+    paths:
+      - tools/refresh-product-prices.py
+      - .github/workflows/product-prices.yml
 permissions:
   contents: write
 jobs:

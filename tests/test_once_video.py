@@ -84,6 +84,18 @@ class OutputTests(unittest.TestCase):
         self.assertNotIn("qstory=1", lines)
         self.assertNotIn("preview=1", lines)
 
+    def test_the_double_catch_approved_render_is_copied_not_told_as_a_story(self):
+        slug = "spacex-will-try-to-catch-both-starship-stages"
+        self.assertTrue(once_video.approved_render(slug))
+        self.assertFalse(once_video.has_story(slug))
+        lines = once_video.outputs("publish", slug)
+        self.assertIn(f"slugs={slug}", lines)
+        self.assertIn(f"drop={slug}", lines)
+        self.assertIn("thumb=0", lines)
+        self.assertNotIn(f"story={slug}", lines)
+        self.assertNotIn("qstory=1", lines)
+        self.assertNotIn("preview=1", lines)
+
 
 class PinnedStillTests(unittest.TestCase):
     def test_stock_false_does_not_fetch_a_clip(self):

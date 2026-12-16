@@ -923,6 +923,19 @@ APPROVED_RENDERS = {
         ),
         "tags": ["Tesla", "TrendingTesla", "SpaceX", "Starship"],
     },
+    "grok-image-lawsuits-move-to-one-arkansas-judge": {
+        "file": "grok-arkansas/render-out/grok-image-lawsuits-move-to-one-arkansas-judge-short.mp4",
+        "title": "A Panel Sent Grok Cases to One Judge",
+        "seconds": 23.61,
+        "credit": (
+            "Photos: Carol M. Highsmith, public domain, Library of Congress, via Wikimedia Commons. "
+            "An empty courtroom and the front of the Isaac C. Parker Federal Building and U.S. Courthouse "
+            "in Fort Smith, Arkansas. A federal courthouse in Arkansas, not a photograph of this proceeding "
+            "or of any hearing. SpaceX headquarters in Hawthorne (SpaceX, CC0), not a photograph of any "
+            "image described in the lawsuits. Chat pictures are illustrations."
+        ),
+        "tags": ["Tesla", "TrendingTesla", "xAI", "Grok"],
+    },
 }
 
 

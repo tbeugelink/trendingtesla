@@ -129,6 +129,20 @@ class OutputTests(unittest.TestCase):
         self.assertNotIn("preview=1", fresh)
         self.assertNotIn("already=1", fresh)
 
+    def test_the_grok_arkansas_approved_render_is_copied_not_told_as_a_story(self):
+        slug = "grok-image-lawsuits-move-to-one-arkansas-judge"
+        self.assertTrue(once_video.approved_render(slug))
+        self.assertFalse(once_video.has_story(slug))
+        self.assertFalse(once_video.recorded(slug))
+        fresh = self._as_unrecorded("publish", slug)
+        self.assertIn(f"slugs={slug}", fresh)
+        self.assertIn(f"drop={slug}", fresh)
+        self.assertIn("thumb=0", fresh)
+        self.assertNotIn(f"story={slug}", fresh)
+        self.assertNotIn("qstory=1", fresh)
+        self.assertNotIn("preview=1", fresh)
+        self.assertNotIn("already=1", fresh)
+
 
 class PinnedStillTests(unittest.TestCase):
     def test_stock_false_does_not_fetch_a_clip(self):

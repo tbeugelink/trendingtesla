@@ -209,8 +209,8 @@
       {
         "part": "tension",
         "t": "0-3s",
-        "text": "One class ay share per claimed child.",
-        "overlay": "One Class A share per claimed child",
+        "text": "Each claimed child gets one share.",
+        "overlay": "Each claimed child gets one share",
         "visual": "The Treasury Department building in Washington, the name carved on the pediment.",
         "img": [
           "news/musk-lock-up-waiver-spacex-shares-trump-accounts-1.jpg"
@@ -283,8 +283,8 @@
       {
         "part": "tension",
         "t": "0-3s",
-        "text": "A parent must claim it to manage.",
-        "overlay": "A parent must claim it to manage",
+        "text": "A parent has to claim the account.",
+        "overlay": "A parent has to claim the account",
         "visual": "The Treasury Department entrance and columns.",
         "img": [
           "news/musk-lock-up-waiver-spacex-shares-trump-accounts-1.jpg"
@@ -305,7 +305,7 @@
         "lock": true
       }
     ],
-    "en": "Musk can give his own shares now. Goldman just waived one lock-up rule. One class ay share per claimed child. It takes effect on 18 December 2026. His other lock-up runs to June 2027. SpaceX pledged one share in November. Shotwell reached about 2 million accounts. 70 million accounts were created. A parent must claim it to manage. The children's shares come out early.",
+    "en": "Musk can give his own shares now. Goldman just waived one lock-up rule. Each claimed child gets one share. It takes effect on 18 December 2026. His other lock-up runs to June 2027. SpaceX pledged one share in November. Shotwell reached about 2 million accounts. 70 million accounts were created. A parent has to claim the account. The children's shares come out early.",
     "nl": "Musk kan zijn eigen aandelen nu geven. Goldman Sachs heeft één lock-upregel opgeheven. Eén Class A-aandeel per geclaimd kind. Het gaat in op 18 december 2026. Zijn andere lock-up loopt tot juni 2027. SpaceX beloofde in november één aandeel. Shotwell bereikte ongeveer 2 miljoen rekeningen. Er zijn 70 miljoen rekeningen aangemaakt. Een ouder moet de rekening claimen om haar te beheren. De aandelen voor de kinderen komen eerder vrij."
   }
 }

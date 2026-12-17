@@ -317,6 +317,30 @@ class RouteTests(unittest.TestCase):
             trigger.unlink(missing_ok=True)
             state.unlink(missing_ok=True)
 
+    def test_a_pending_publish_can_be_retried_without_another_upload(self):
+        slug = "tesla-pauses-robotaxi-in-round-rock-after-crash"
+        state = {
+            "state": "publishing", "run": "50064133341", "youtube": "C7hQCctq-Qo",
+            "buffer": True, "x": "pending",
+        }
+        self.assertEqual(once_video.retry_word(state), "ok")
+        self.assertEqual(once_video.retry_lines(state, slug), [
+            "skip=0",
+            f"slug={slug}",
+            "publish_run=50064133341",
+            "youtube_url=https://youtu.be/C7hQCctq-Qo",
+        ])
+        done = dict(state, state="published", x="1234567890")
+        self.assertEqual(once_video.retry_word(done), "skip")
+        self.assertEqual(once_video.retry_lines(done, slug)[0], "skip=1")
+        self.assertEqual(once_video.retry_word({"state": "publishing", "run": "1", "youtube": "", "x": "pending"}), "refuse")
+        short_x = (ROOT / ".github/workflows/short-x.yml").read_text(encoding="utf-8")
+        self.assertIn("ops/retry-x/**", short_x)
+        self.assertIn("--retry-push", short_x)
+        self.assertIn("--drop-retry", short_x)
+        self.assertNotIn("video/upload.py", short_x)
+        self.assertNotIn("tiktok", short_x.lower())
+
     def test_a_pending_x_post_is_retried_by_the_holding_run(self):
         pending = {
             "state": "publishing", "run": "50064133341", "youtube": "C7hQCctq-Qo",

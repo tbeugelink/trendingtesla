@@ -97,7 +97,7 @@
   },
   "short": {
     "hook_clip": false,
-    "hook_motion": "The steel booster stays where it stands. Nothing lights at the base. The camera holds on the cylinder.",
+    "hook_motion": "The booster stays in the chopstick arms. The camera eases closer. Nothing new enters the frame.",
     "yt_title_en": "Booster 24 Arrived With No Engines",
     "yt_title_nl": "Booster 24 kwam aan zonder motoren",
     "hooks": [
@@ -120,7 +120,7 @@
     },
     "loop": {
       "last": "Those engines are still not on it.",
-      "how": "The engines that are still missing run straight into Booster 24 arriving with no engines when the Short restarts."
+      "how": "The engines that are still missing run straight back into Booster 24 arriving with no engines when the Short restarts."
     },
     "proof": {
       "source": "CBS News and Teslarati, 17 December 2026",
@@ -139,9 +139,9 @@
         "t": "0-2s",
         "text": "Booster 24 arrived with no engines.",
         "overlay": "Booster 24 arrived with no engines",
-        "visual": "A stainless Super Heavy booster, the steel cylinder and the base, no engine bells. Not a Falcon 9 and not footage of the rollout.",
+        "visual": "A full Super Heavy booster held by the tower's chopstick arms, the whole stage in frame. An earlier booster at Starbase, not pad 39A and not a Falcon 9.",
         "img": [
-          "news/starship-booster-reaches-its-florida-launch-pad-1.jpg"
+          "news/starship-booster-reaches-its-florida-launch-pad-7.jpg"
         ],
         "stock": false,
         "lock": true
@@ -151,9 +151,9 @@
         "t": "2-5s",
         "text": "Here's why the tower arms still took it.",
         "overlay": "Here's why the arms still took it",
-        "visual": "The chopstick arms holding a Super Heavy booster beside the launch tower. An earlier booster at a Starship tower, not a Falcon 9.",
+        "visual": "A different view of a Super Heavy booster caught by the chopstick arms, engines lit on an earlier flight. The arms, not pad 39A.",
         "img": [
-          "news/starship-booster-reaches-its-florida-launch-pad-2.jpg"
+          "hubs/starship-5-catch.jpg"
         ],
         "stock": false,
         "lock": true
@@ -161,11 +161,11 @@
       {
         "part": "tension",
         "t": "5-9s",
-        "text": "Overnight they set that booster on the mount at pad 39A.",
-        "overlay": "On the mount at pad 39A",
-        "visual": "The same chopstick arms and Super Heavy booster at the tower. The arms and the stage on the tower, not a Falcon 9 and not a Saturn V.",
+        "text": "The first job is to load propellant.",
+        "overlay": "The first job is propellant",
+        "visual": "A full stainless Starship stage standing at Starbase. The vehicle that gets the tanking test, not pad 39A.",
         "img": [
-          "news/starship-booster-reaches-its-florida-launch-pad-2.jpg"
+          "news/starship-booster-reaches-its-florida-launch-pad-5.jpg"
         ],
         "stock": false,
         "lock": true
@@ -173,21 +173,21 @@
       {
         "part": "tension",
         "t": "9-13s",
-        "text": "This is the first Starship tanking test outside Texas.",
+        "text": "Kennedy gets the first tanking test outside Texas.",
         "overlay": "First tanking test outside Texas",
-        "visual": "The bare Super Heavy booster, then the same kind of booster held at the tower. The stage in the tanking test, not an engine firing and not a Falcon 9.",
+        "visual": "The Vehicle Assembly Building at Kennedy Space Center, the American flag on the wall. Kennedy, not a Starship on the mount.",
         "img": [
-          "news/starship-booster-reaches-its-florida-launch-pad-1.jpg",
-          "news/starship-booster-reaches-its-florida-launch-pad-2.jpg"
+          "news/starship-booster-reaches-its-florida-launch-pad-4.jpg"
         ],
-        "stock": false
+        "stock": false,
+        "lock": true
       },
       {
         "part": "tension",
         "t": "13-16s",
-        "text": "That pad launched Saturn V.",
-        "overlay": "That pad launched Saturn V",
-        "visual": "Apollo 15's Saturn V standing on Launch Complex 39A. The historic pad the line names, not a Starship and not a Falcon 9.",
+        "text": "Saturn V launched from pad 39A.",
+        "overlay": "Saturn V launched from pad 39A",
+        "visual": "Apollo 15's Saturn V standing on Launch Complex 39A. The historic pad, not today's booster.",
         "img": [
           "news/starship-booster-reaches-its-florida-launch-pad-3.jpg"
         ],
@@ -196,22 +196,34 @@
       },
       {
         "part": "tension",
-        "t": "16-22s",
-        "text": "The stage is more than 200 feet tall, and the 33 engines go on after the test.",
+        "t": "16-20s",
+        "text": "The stage stands more than 200 feet tall.",
         "overlay": "More than 200 feet tall",
-        "visual": "The tall stainless Super Heavy booster, then the booster beside the tower arms. The height of the stage, no Falcon 9.",
+        "visual": "The full Starship stack climbing, booster and ship together. The height of the vehicle, not pad 39A.",
         "img": [
-          "news/starship-booster-reaches-its-florida-launch-pad-1.jpg",
-          "news/starship-booster-reaches-its-florida-launch-pad-2.jpg"
+          "hubs/starship-5.jpg"
         ],
-        "stock": false
+        "stock": false,
+        "lock": true
       },
       {
         "part": "tension",
-        "t": "22-25s",
+        "t": "20-24s",
+        "text": "After the test, the 33 engines go on.",
+        "overlay": "Then the 33 engines go on",
+        "visual": "The engine section of a Super Heavy booster inside a bay. Where the engines go on after the test, not a launch.",
+        "img": [
+          "news/starship-booster-reaches-its-florida-launch-pad-6.jpg"
+        ],
+        "stock": false,
+        "lock": true
+      },
+      {
+        "part": "tension",
+        "t": "24-27s",
         "text": "The ship follows in January.",
         "overlay": "The ship follows in January",
-        "visual": "A Starship upper stage standing inside a bay, heat-shield tiles on the nose. The ship that is still to come, not a booster and not a Falcon 9.",
+        "visual": "A Starship upper stage inside a bay, heat-shield tiles on the nose. The ship still to come, not the Florida pad.",
         "img": [
           "news/musk-lock-up-waiver-spacex-shares-trump-accounts-3.jpg"
         ],
@@ -220,31 +232,31 @@
       },
       {
         "part": "tension",
-        "t": "25-30s",
+        "t": "27-31s",
         "text": "Sunday's flight from Texas tries to catch both stages.",
         "overlay": "Sunday tries to catch both stages",
-        "visual": "A Starship upper stage beside the tower arms, then a Super Heavy booster held by the chopstick arms. An earlier catch of each stage, not a Falcon 9.",
+        "visual": "A Starship upper stage beside the tower arms during an earlier catch. The ship at the arms, not pad 39A.",
         "img": [
-          "hubs/starship-15.jpg",
-          "hubs/starship-5-catch.jpg"
+          "hubs/starship-15.jpg"
         ],
-        "stock": false
+        "stock": false,
+        "lock": true
       },
       {
         "part": "payoff",
-        "t": "28-32s",
+        "t": "31-34s",
         "text": "Those engines are still not on it.",
         "overlay": "Those engines are still not on it",
-        "visual": "The stainless Super Heavy booster with no engine bells in the frame. The Florida stage still waiting for its engines. Not a Falcon 9.",
+        "visual": "The same full Super Heavy booster in the chopstick arms as the opening frame.",
         "img": [
-          "news/starship-booster-reaches-its-florida-launch-pad-1.jpg"
+          "news/starship-booster-reaches-its-florida-launch-pad-7.jpg"
         ],
         "stock": false,
         "lock": true
       }
     ],
-    "en": "Booster 24 arrived with no engines. Here's why the tower arms still took it. Overnight they set that booster on the mount at pad 39A. This is the first Starship tanking test outside Texas. That pad launched Saturn V. The stage is more than 200 feet tall, and the 33 engines go on after the test. The ship follows in January. Sunday's flight from Texas tries to catch both stages. Those engines are still not on it.",
-    "nl": "Booster 24 kwam aan zonder motoren. Daarom namen de torenarmen hem toch mee. In de nacht zetten ze die booster op het platform van pad 39A. Dit is de eerste tanktest van Starship buiten Texas. Dat platform lanceerde de Saturn V. De trap is meer dan 200 voet hoog, en de 33 motoren komen er pas na de test op. Het schip volgt in januari. De vlucht vanuit Texas probeert zondag beide trappen te vangen. Die motoren zitten er nog niet op."
+    "en": "Booster 24 arrived with no engines. Here's why the tower arms still took it. The first job is to load propellant. Kennedy gets the first tanking test outside Texas. Saturn V launched from pad 39A. The stage stands more than 200 feet tall. After the test, the 33 engines go on. The ship follows in January. Sunday's flight from Texas tries to catch both stages. Those engines are still not on it.",
+    "nl": "Booster 24 kwam aan zonder motoren. Daarom namen de torenarmen hem toch mee. De eerste klus is stuwstof laden. Kennedy krijgt de eerste tanktest buiten Texas. De Saturn V vertrok van pad 39A. De trap is meer dan 200 voet hoog. Na de test komen de 33 motoren erop. Het schip volgt in januari. De vlucht vanuit Texas probeert zondag beide trappen te vangen. Die motoren zitten er nog niet op."
   },
   "credits": [
     {
@@ -271,6 +283,36 @@
       "file": "hubs/starship-15.jpg",
       "credit": "SpaceX, CC BY 4.0, via Wikimedia Commons. A Starship upper stage beside the tower arms during an earlier catch. Not Flight 16 and not the Florida booster.",
       "page": "https://commons.wikimedia.org/wiki/File:Starship_Flight_15.jpg"
+    },
+    {
+      "file": "news/starship-booster-reaches-its-florida-launch-pad-7.jpg",
+      "credit": "Steve Jurvetson, CC BY 2.0, Wikimedia Commons. A full Super Heavy booster held by the chopstick arms after an earlier catch at Starbase. Not Booster 24 and not pad 39A.",
+      "page": "https://commons.wikimedia.org/wiki/File:SpaceX_Starship_Booster_Back_at_its_Perch_IFT-5.jpg"
+    },
+    {
+      "file": "news/starship-booster-reaches-its-florida-launch-pad-5.jpg",
+      "credit": "Steve Jurvetson, CC BY 2.0, Wikimedia Commons. Starship stages standing at Starbase. Not the Florida pad.",
+      "page": "https://commons.wikimedia.org/wiki/File:Sunset_in_the_Rocket_Garden_at_SpaceX_Starbase.jpg"
+    },
+    {
+      "file": "news/starship-booster-reaches-its-florida-launch-pad-4.jpg",
+      "credit": "Clemens Vasters, CC BY 3.0, Wikimedia Commons. The Vehicle Assembly Building at Kennedy Space Center. Not a Starship on the launch mount.",
+      "page": "https://commons.wikimedia.org/wiki/File:Kennedy_Space_Center_Vehicle_Assembly_Building.jpg"
+    },
+    {
+      "file": "news/starship-booster-reaches-its-florida-launch-pad-6.jpg",
+      "credit": "NASA, public domain, Wikimedia Commons. The engine section of a Super Heavy booster inside a bay. Not the 17 December move.",
+      "page": "https://commons.wikimedia.org/wiki/File:NASA_Marshall_visit_to_Super_Heavy_booster.jpg"
+    },
+    {
+      "file": "hubs/starship-5-catch.jpg",
+      "credit": "Bech, Prospectprospekt and Steve Jurvetson, CC BY 2.0, via Wikimedia Commons. Super Heavy of an earlier flight beside the tower during the catch. Not Booster 24 and not pad 39A.",
+      "page": "https://commons.wikimedia.org/wiki/File:Starship_5_Booster_Landing_on_Mechzilla.jpg"
+    },
+    {
+      "file": "hubs/starship-5.jpg",
+      "credit": "Steve Jurvetson, CC BY 2.0, via Wikimedia Commons. The full Starship stack climbing on an earlier flight. Not the Florida pad.",
+      "page": "https://commons.wikimedia.org/wiki/File:SpaceX_Starship_during_IFT-5.jpg"
     }
   ]
 }

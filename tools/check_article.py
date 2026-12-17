@@ -126,10 +126,14 @@ def check(path):
             warn.append(f"beat {i}: overlay has {len(ov)} characters (aim for 36 or fewer): {ov}")
         n = words(t)
         total += n
-        if n > 13:
-            err.append(f"beat {i}: {n} spoken words, about {n / 2.6:.1f} s (rule 2.5-4 s, 7-11 words): split it")
+        # The hook stays a 1–2s claim (checked below). Later lines are connected sentences,
+        # not 6–8 word bullets, so a beat is not rejected for passing 13 words.
+        if n > 36:
+            err.append(f"beat {i}: {n} spoken words is longer than one spoken sentence: shorten the line")
+        elif n > 22 and i != 1:
+            warn.append(f"beat {i}: {n} spoken words (keep one connected sentence; the picture holds for the whole line)")
         elif n < 5 and i not in (1, len(story)):
-            warn.append(f"beat {i}: only {n} spoken words, about {n / 2.6:.1f} s (rule 2.5-4 s)")
+            warn.append(f"beat {i}: only {n} spoken words, about {n / 2.6:.1f} s (the line is too short to read)")
         if BANNED.search(t) or BANNED.search(ov):
             err.append(f"beat {i}: call to action or site name in the script (only allowed in the description)")
         pics = ([b["lib"]] if isinstance(b.get("lib"), str) else b.get("lib") or [])

@@ -1164,5 +1164,32 @@
     "license": "Public domain",
     "credit": "Mahlum, Public domain, Wikimedia Commons",
     "added": "2026-11-28"
+  },
+  "news/musk-lock-up-waiver-spacex-shares-trump-accounts-1.jpg": {
+    "article": "musk-lock-up-waiver-spacex-shares-trump-accounts",
+    "real": true,
+    "page": "https://commons.wikimedia.org/wiki/File:US_Treasury_Building.jpg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/06/US_Treasury_Building.jpg",
+    "license": "Public domain",
+    "credit": "Loren, public domain, via Wikimedia Commons",
+    "added": "2026-12-17"
+  },
+  "news/musk-lock-up-waiver-spacex-shares-trump-accounts-2.jpg": {
+    "article": "musk-lock-up-waiver-spacex-shares-trump-accounts",
+    "real": true,
+    "page": "https://commons.wikimedia.org/wiki/File:SpaceX_Starbase_Launch_Site_Early_2026.jpg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/01/SpaceX_Starbase_Launch_Site_Early_2026.jpg",
+    "license": "Public domain",
+    "credit": "NOAA / NODD, public domain, via Wikimedia Commons",
+    "added": "2026-12-17"
+  },
+  "news/musk-lock-up-waiver-spacex-shares-trump-accounts-3.jpg": {
+    "article": "musk-lock-up-waiver-spacex-shares-trump-accounts",
+    "real": true,
+    "page": "https://commons.wikimedia.org/wiki/File:Ship_39_in_Megabay_2,_Starbase,_Texas_(cropped).jpg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/01/Ship_39_in_Megabay_2%2C_Starbase%2C_Texas_%28cropped%29.jpg",
+    "license": "Public domain",
+    "credit": "Petty Officer 1st Class Alexander Kubitza, public domain, via Wikimedia Commons",
+    "added": "2026-12-17"
   }
 }

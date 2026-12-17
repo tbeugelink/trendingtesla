@@ -173,9 +173,20 @@ class WorkflowTests(unittest.TestCase):
         self.assertIn("tools/once_video.py --claim", text)
         self.assertIn("tools/once_video.py --allow-upload", text)
         self.assertIn("tools/once_video.py --allow-buffer", text)
-        self.assertIn("tools/once_video.py --allow-x", text)
-        self.assertIn("tools/x_video_post.py", text)
-        self.assertIn("group: x-post-oauth2", text)
+        self.assertNotIn("secrets.X_REFRESH_TOKEN", text)
+        self.assertIn("x_token_guard.py --dispatch-short", text)
+        self.assertLess(text.index("name: publish-${{ github.run_id }}"), text.index("--dispatch-short"))
+        refused = text.split("Remove a refused publish trigger", 1)[1].split("Keep the published file", 1)[0]
+        self.assertNotIn("busy", refused)
+        short_x = (ROOT / ".github/workflows/short-x.yml").read_text(encoding="utf-8")
+        self.assertIn("tools/once_video.py --allow-x", short_x)
+        self.assertIn("tools/x_video_post.py", short_x)
+        self.assertIn("group: x-post-oauth2", short_x)
+        self.assertIn("PUBLISH_RUN_ID", short_x)
+        self.assertIn("tools/once_video.py --drop", short_x)
+        self.assertIn("steps.fresh.outputs.stale != '1'", short_x)
+        self.assertNotIn('noted != "noted=1"', short_x)
+        self.assertLess(short_x.index("\nconcurrency:\n"), short_x.index("\njobs:\n"))
         self.assertIn("PUBLISH_RUN_ID", text)
         self.assertIn("THUMB_AT", text)
         self.assertIn("TTS_ENGINE: kokoro", text)
@@ -240,11 +251,18 @@ class RouteTests(unittest.TestCase):
         self.assertEqual(once_video.allow_x_word(noted, "9"), "ok")
         pending, changed = once_video.note_state(noted, "9", "x", "pending")
         self.assertTrue(changed)
-        self.assertEqual(once_video.allow_x_word(pending, "9"), "skip")
+        self.assertEqual(pending["x"], "pending")
+        self.assertEqual(once_video.allow_x_word(pending, "9"), "ok")
         self.assertEqual(once_video.allow_x_word(pending, "8"), "refuse")
+        self.assertFalse(once_video.x_is_published(pending))
+        again, changed = once_video.note_state(pending, "9", "x", "pending")
+        self.assertFalse(changed)
+        self.assertEqual(again["x"], "pending")
+        self.assertEqual(once_video.allow_x_word(again, "9"), "ok")
         done, changed = once_video.note_state(pending, "9", "x", "12345")
         self.assertTrue(changed)
         self.assertEqual(done["state"], "published")
+        self.assertTrue(once_video.x_is_published(done))
         self.assertEqual(once_video.allow_x_word(done, "9"), "skip")
         self.assertEqual(once_video.allow_x_word(done, "8"), "refuse")
         with self.assertRaises(ValueError):
@@ -298,6 +316,33 @@ class RouteTests(unittest.TestCase):
         finally:
             trigger.unlink(missing_ok=True)
             state.unlink(missing_ok=True)
+
+    def test_a_pending_x_post_is_retried_by_the_holding_run(self):
+        pending = {
+            "state": "publishing", "run": "50064133341", "youtube": "C7hQCctq-Qo",
+            "buffer": True, "x": "pending",
+        }
+        self.assertEqual(once_video.allow_x_word(pending, "50064133341"), "ok")
+        self.assertEqual(once_video.allow_x_word(pending, "50063135317"), "refuse")
+        self.assertFalse(once_video.x_is_published(pending))
+        real = once_video.load_state
+        once_video.load_state = lambda _slug: pending
+        try:
+            self.assertFalse(once_video.x_refused("example-slug", "50064133341"))
+            self.assertTrue(once_video.x_refused("example-slug", "1"))
+        finally:
+            once_video.load_state = real
+        published = dict(pending, state="published", x="1234567890")
+        self.assertTrue(once_video.x_is_published(published))
+        self.assertEqual(once_video.allow_x_word(published, "50064133341"), "skip")
+
+    def test_require_file_accepts_only_the_locked_bytes(self):
+        slug = "tesla-pauses-robotaxi-in-round-rock-after-crash"
+        path = ROOT / "video/round-rock-robotaxi/render-out" / f"{slug}-short.mp4"
+        self.assertEqual(once_video.require_file(slug, path), 0)
+        with self.assertRaises(SystemExit) as caught:
+            once_video.require_file(slug, ROOT / "ops/videos-paused")
+        self.assertIn(once_video.load_state(slug)["sha256"], str(caught.exception))
 
     def test_a_published_slug_is_refused_for_the_old_x_trigger(self):
         slug = "grok-image-lawsuits-move-to-one-arkansas-judge"

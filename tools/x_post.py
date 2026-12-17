@@ -1054,6 +1054,9 @@ def deliver(articles):
     access, extra, code, scope = refresh_access_token(creds, "Skipping X")
     if not access:
         return code
+    # The page wait is after the refresh. A run created during the wait then
+    # reads the rotated X_REFRESH_TOKEN instead of the token this run discards.
+    wait_for_deploy()
     allow_media = scope is None or has_media_write(scope)
     state = {"media": allow_media, "told": False}
     if scope is not None and not allow_media:
@@ -1144,7 +1147,9 @@ def main(argv=None):
             print(f"::error::No article with slug {slug}")
             return 1
         articles = [article]
-    elif event_name == "push":
+    elif event_name == "push" or os.environ.get("BEFORE", "").strip():
+        # A stale snapshot re-dispatches the push as workflow_dispatch and passes
+        # the original before/after SHAs. That run still posts the added articles.
         articles = push_articles(ROOT)
     else:
         print("::notice::No article slug and this is not a push; nothing to post")
@@ -1159,9 +1164,6 @@ def main(argv=None):
         for article in articles:
             show_post(article)
         return 0
-    if missing_for_refresh():
-        return deliver(articles)
-    wait_for_deploy()
     return deliver(articles)
 
 

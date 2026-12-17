@@ -196,6 +196,15 @@ def deliver(video, text, reply):
     return 0
 
 
+def claim_run_id():
+    """The run that holds the publish claim. A fresh X workflow sets PUBLISH_RUN_ID."""
+    for name in ("PUBLISH_RUN_ID", "GITHUB_RUN_ID"):
+        value = os.environ.get(name, "").strip()
+        if value:
+            return value
+    return ""
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description="Post a Short to X as a native video")
     parser.add_argument("--video", required=True)
@@ -210,7 +219,7 @@ def main(argv=None):
     video = Path(args.video)
     import once_video  # noqa: E402
     slug = once_video.short_slug(video)
-    if slug and once_video.x_refused(slug, os.environ.get("GITHUB_RUN_ID", "")):
+    if slug and once_video.x_refused(slug, claim_run_id()):
         print(f"::error::Refusing a second X post for {slug}. Nothing was posted.")
         return 1
     if args.dry_run:

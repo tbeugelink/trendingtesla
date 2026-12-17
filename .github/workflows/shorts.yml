@@ -6,10 +6,15 @@ name: Make YouTube videos
 # ops/preview-once/<slug> renders that one Short and uploads the artifact only.
 # ops/publish-once/<slug> is the one publish route for a reviewed Short. The file locks
 # the reviewed bytes (sha256, seconds, title, file, credit). That push uploads those
-# exact bytes to YouTube with the first frame as the thumbnail, sends Buffer to
-# Facebook, Instagram and TikTok, and posts the video on X with the usual reply.
+# exact bytes to YouTube with the first frame as the thumbnail, and sends Buffer to
+# Facebook, Instagram and TikTok. It then starts "Post a published Short on X"
+# (.github/workflows/short-x.yml) as a new run. GitHub fixes secrets when a run
+# is created, so the X post is not a later job of this workflow: this run is
+# several minutes old by the time YouTube and Buffer finish. The fresh run reads
+# the current X_REFRESH_TOKEN.
 # A slug that is already published, or already claimed by another run, is refused
-# before any upload or post. The trigger is removed afterwards. The byte lock stays.
+# before any upload or post. The X workflow removes the trigger after X succeeds.
+# The byte lock stays.
 # ops/videos-paused stays. This route does not make or upload a long video.
 on:
   workflow_dispatch:
@@ -49,6 +54,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: make-youtube-videos
@@ -471,7 +477,7 @@ jobs:
           done
           exit 1
       - name: Remove a refused publish trigger
-        if: steps.find.outputs.once == 'publish' && (steps.find.outputs.already == '1' || steps.find.outputs.refused == 'published' || steps.find.outputs.refused == 'busy' || steps.claim.outputs.refused == 'published' || steps.claim.outputs.refused == 'busy')
+        if: steps.find.outputs.once == 'publish' && (steps.find.outputs.already == '1' || steps.find.outputs.refused == 'published' || steps.claim.outputs.refused == 'published')
         run: python3 tools/once_video.py --drop "${{ steps.find.outputs.drop }}"
       - name: Keep the published file for X
         if: steps.yt.outputs.youtube != ''
@@ -480,6 +486,16 @@ jobs:
           name: publish-${{ github.run_id }}
           path: video/out/*-en-short.mp4
           retention-days: 14
+      - name: Start the X video post in a fresh run
+        if: steps.find.outputs.once == 'publish' && steps.claim.outputs.claimed == '1' && steps.yt.outputs.youtube != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: |
+          python3 tools/x_token_guard.py --dispatch-short \
+            --slug "${{ steps.find.outputs.slugs }}" \
+            --publish-run "$GITHUB_RUN_ID" \
+            --youtube-url "${{ steps.yt.outputs.youtube }}"
       - name: Upload preview Short
         if: always() && steps.find.outputs.preview == '1'
         uses: actions/upload-artifact@v5
@@ -499,64 +515,3 @@ jobs:
             video/out/*.mp4
             video/out/*.txt
           retention-days: 30
-  post_x:
-    needs: shorts
-    if: needs.shorts.outputs.once == 'publish' && needs.shorts.outputs.claimed == '1' && needs.shorts.outputs.youtube != ''
-    runs-on: ubuntu-latest
-    timeout-minutes: 20
-    concurrency:
-      group: x-post-oauth2
-      cancel-in-progress: false
-    steps:
-      - uses: actions/checkout@v5
-        with:
-          fetch-depth: 0
-      - name: Download the reviewed Short
-        uses: actions/download-artifact@v4
-        with:
-          name: publish-${{ github.run_id }}
-          path: video/out
-      - name: Post the video on X
-        env:
-          X_CLIENT_ID: ${{ secrets.X_CLIENT_ID }}
-          X_CLIENT_SECRET: ${{ secrets.X_CLIENT_SECRET }}
-          X_REFRESH_TOKEN: ${{ secrets.X_REFRESH_TOKEN }}
-          GH_SECRETS_TOKEN: ${{ secrets.GH_SECRETS_TOKEN }}
-          GITHUB_REPOSITORY: ${{ github.repository }}
-        run: |
-          set -euo pipefail
-          slug="${{ needs.shorts.outputs.slug }}"
-          url="${{ needs.shorts.outputs.youtube }}"
-          git fetch -q origin main
-          mkdir -p ops/publish-state ops/approved-renders
-          git checkout origin/main -- "ops/publish-state/${slug}.json"
-          git checkout origin/main -- "ops/approved-renders/${slug}.json" || true
-          decision=$(python3 tools/once_video.py --allow-x "$slug" "$GITHUB_RUN_ID")
-          if [ "$decision" = "skip" ]; then
-            echo "::notice::X was already posted or claimed for $slug. Not posting again."
-            exit 0
-          fi
-          if [ "$decision" != "ok" ]; then
-            echo "::error::Refusing a second X post for $slug. Nothing is posted."
-            exit 1
-          fi
-          noted=$(python3 tools/once_video.py --note "$slug" "$GITHUB_RUN_ID" x pending | tail -1)
-          if [ "$noted" != "noted=1" ]; then
-            echo "::notice::X was already claimed for $slug. Not posting again."
-            exit 0
-          fi
-          video=$(ls video/out/*-short.mp4 | head -1)
-          title=$(python3 tools/once_video.py --x-caption "$slug")
-          reply=$(python3 tools/once_video.py --x-reply "$slug" "$url")
-          set +e
-          python3 tools/x_video_post.py --video "$video" --text "$title" --reply "$reply" | tee "$RUNNER_TEMP/xpost.txt"
-          code=${PIPESTATUS[0]}
-          set -e
-          xid=$(grep -o 'status/[0-9][0-9]*' "$RUNNER_TEMP/xpost.txt" | head -1 | cut -d/ -f2 || true)
-          if [ -n "$xid" ]; then
-            python3 tools/once_video.py --note "$slug" "$GITHUB_RUN_ID" x "$xid" >/dev/null
-          fi
-          exit "$code"
-      - name: Remove the publish-once trigger
-        if: success()
-        run: python3 tools/once_video.py --drop "${{ needs.shorts.outputs.drop }}"

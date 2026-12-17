@@ -2,6 +2,7 @@
 """A Short video post never falls back to a link-only tweet. Run: python3 tools/test_x_video_post.py"""
 import io
 import json
+import os
 import sys
 import unittest
 import urllib.error
@@ -37,6 +38,28 @@ class VideoPostTests(unittest.TestCase):
         self.assertEqual(code, 1, out)
         self.assertIn("Refusing a second X post", out)
         self.assertIn("Nothing was posted", out)
+
+    def test_publish_run_id_is_the_claim_not_the_x_workflow(self):
+        import once_video
+        seen = {}
+
+        def refused(slug, run_id):
+            seen["slug"] = slug
+            seen["run"] = run_id
+            return True
+
+        with mock.patch.object(once_video, "x_refused", refused), \
+                mock.patch.dict(os.environ, {"PUBLISH_RUN_ID": "50064133341", "GITHUB_RUN_ID": "999"}), \
+                redirect_stdout(io.StringIO()):
+            code = x_video_post.main([
+                "--video", "video/out/sample-en-short.mp4",
+                "--text", "372 Megapacks in One Dutch Port",
+                "--reply", "https://youtu.be/abc\nhttps://trendingtesla.com/sample/",
+            ])
+        self.assertEqual(code, 1)
+        self.assertEqual(seen["run"], "50064133341")
+        self.assertEqual(seen["slug"], "sample")
+
     def test_dry_run_sends_nothing_and_keeps_the_link_in_the_reply(self):
         buf = io.StringIO()
         with redirect_stdout(buf):

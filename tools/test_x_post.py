@@ -644,8 +644,8 @@ class OAuth2Tests(unittest.TestCase):
             push_articles=articles,
         )
         self.assertEqual(code, 0, out + err)
-        self.assertEqual([event[0] for event in events], ["sleep", "http", "gh", "http", "http"])
-        self.assertEqual(events[0], ("sleep", 240))
+        self.assertEqual([event[0] for event in events], ["http", "gh", "sleep", "http", "http"])
+        self.assertEqual(events[2], ("sleep", 240))
         self.assertEqual(len(gh_calls), 1)
         assert_gh_saves_rotated(self, gh_calls)
         self.assertEqual(http_urls(events), [x_post.TOKEN_URL, x_post.TWEETS_URL, x_post.TWEETS_URL])
@@ -656,8 +656,8 @@ class OAuth2Tests(unittest.TestCase):
         self.assertEqual(json.loads(calls[1].data.decode())["text"].split("\n", 1)[0], "First title is here")
         self.assertEqual(json.loads(calls[2].data.decode())["text"].split("\n", 1)[0], "Second title is here")
         self.assertIn("::notice::Waiting 240s", out)
-        self.assertLess(out.index("Waiting 240s"), out.index("Saved rotated X_REFRESH_TOKEN"))
-        self.assertLess(out.index("Saved rotated X_REFRESH_TOKEN"), out.index("status/1"))
+        self.assertLess(out.index("Saved rotated X_REFRESH_TOKEN"), out.index("Waiting 240s"))
+        self.assertLess(out.index("Waiting 240s"), out.index("status/1"))
         self.assertLess(out.index("status/1"), out.index("status/2"))
         assert_hidden(self, out + err, [ACCESS, ROTATED])
 
@@ -1070,6 +1070,20 @@ class PostingTests(unittest.TestCase):
         self.assertEqual(events, [])
         self.assertIn("nothing to post", out)
 
+    def test_a_redispatched_push_posts_the_original_articles(self):
+        articles = [article("First title is here", "The first lead is a full sentence.", "one-slug")]
+        code, out, err, calls, gh_calls, events = run_main(
+            [],
+            sample_env(GITHUB_EVENT_NAME="workflow_dispatch", BEFORE="abc111", AFTER="def222", X_POST_WAIT="240"),
+            [(200, token_json()), created("1")],
+            push_articles=articles,
+        )
+        self.assertEqual(code, 0, out + err)
+        self.assertEqual([event[0] for event in events], ["http", "gh", "sleep", "http"])
+        self.assertLess(out.index("Saved rotated X_REFRESH_TOKEN"), out.index("Waiting 240s"))
+        self.assertIn("status/1", out)
+        self.assertEqual(len(gh_calls), 1)
+
     def test_workflow_boolean_strings(self):
         self.assertTrue(x_post.truthy("true"))
         self.assertTrue(x_post.truthy("True"))
@@ -1267,6 +1281,10 @@ class WorkflowTests(unittest.TestCase):
         self.assertIn("tools/x_post.py", text)
         self.assertIn("X_POST_WAIT=240", text)
         self.assertIn('if [ "$GITHUB_EVENT_NAME" = "push" ]', text)
+        self.assertIn("tools/x_token_guard.py --workflow x-post.yml", text)
+        self.assertLess(text.index("x_token_guard.py"), text.index("X_POST_WAIT=240"))
+        self.assertLess(text.index("X_POST_WAIT=240"), text.index("python tools/x_post.py"))
+        self.assertIn("actions: write", text)
         self.assertIn("https://api.x.com/2/tweets", text)
         self.assertIn("https://api.x.com/2/media/upload", text)
         self.assertIn("media.write", text)
@@ -1284,6 +1302,10 @@ class WorkflowTests(unittest.TestCase):
             "# ops/videos-paused stops YouTube and Shorts only. This workflow does not read that file,\n", "")
         self.assertNotIn("ops/videos-paused", body)
         script = (ROOT / "tools" / "x_post.py").read_text(encoding="utf-8")
+        script_deliver = script.split("def deliver(", 1)[1].split("\ndef run_check_auth", 1)[0]
+        self.assertLess(script_deliver.index("refresh_access_token"), script_deliver.index("wait_for_deploy"))
+        script_main = script.split("def main(", 1)[1]
+        self.assertNotIn("wait_for_deploy", script_main)
         code = script.split('"""', 2)[-1]
         self.assertIn('"--diff-filter=A"', code)
         self.assertNotIn("videos-paused", code)

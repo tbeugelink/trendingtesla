@@ -1,0 +1,265 @@
+{
+  "slug": "starship-booster-reaches-its-florida-launch-pad",
+  "date": "2026-12-17",
+  "time": "20:07",
+  "category": "spacex",
+  "layer": "spacex",
+  "topic": "starship",
+  "card": {
+    "en": "Starship booster reaches its Florida launch pad",
+    "nl": "Starship-booster staat op lanceerplatform in Florida"
+  },
+  "image": "news/starship-booster-reaches-its-florida-launch-pad-1.jpg",
+  "image_lock": true,
+  "images": [
+    "news/starship-booster-reaches-its-florida-launch-pad-1.jpg",
+    "news/starship-booster-reaches-its-florida-launch-pad-2.jpg",
+    "news/starship-booster-reaches-its-florida-launch-pad-3.jpg",
+    "news/musk-lock-up-waiver-spacex-shares-trump-accounts-3.jpg",
+    "hubs/starship-15.jpg"
+  ],
+  "real_photos": [
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:SpaceX_Super_Heavy_at_sunset.jpg",
+      "describe": "A stainless Super Heavy booster standing on its base at sunset, the steel cylinder filling the frame, no engine bells in view. Not a photograph of the move onto the Florida pad on 17 December 2026",
+      "file": "news/starship-booster-reaches-its-florida-launch-pad-1.jpg",
+      "credit": "Steve Jurvetson from Los Altos, USA, CC BY 2.0, Wikimedia Commons"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:SpaceX_Starship_Booster_Back_at_its_Perch_IFT-5.jpg",
+      "describe": "A Super Heavy booster held by the launch tower's chopstick arms beside the tower, after an earlier catch at Starbase. Not Booster 24 and not the Florida pad",
+      "file": "news/starship-booster-reaches-its-florida-launch-pad-2.jpg",
+      "credit": "Steve Jurvetson, CC BY 2.0, Wikimedia Commons"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:An_aerial_view_of_Pad_A_showing_the_Apollo_15_space_vehicle.jpg",
+      "describe": "Apollo 15's Saturn V standing on Launch Complex 39A, the historic pad. Not a Starship booster and not the move on 17 December 2026",
+      "file": "news/starship-booster-reaches-its-florida-launch-pad-3.jpg",
+      "credit": "NASA, Public domain, Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "title": "CBS News — SpaceX gears up for first Florida launch of giant Starship-Super Heavy rocket",
+      "url": "https://www.cbsnews.com/news/spacex-gears-up-for-first-florida-launch-of-giant-starship-super-heavy-rocket/"
+    },
+    {
+      "title": "Teslarati — SpaceX moves its first Florida Starship booster onto pad 39A for a historic test",
+      "url": "https://www.teslarati.com/spacex-starship-booster-24-florida-39a/"
+    },
+    {
+      "title": "Spaceflight Now — SpaceX's Starship Super Heavy booster arrives in Florida for pre-launch testing",
+      "url": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/"
+    }
+  ],
+  "label": {
+    "style": "a",
+    "en": {
+      "sub": "PAD 39A",
+      "text": "NO ENGINES"
+    },
+    "nl": {
+      "sub": "PAD 39A",
+      "text": "ZONDER MOTOREN"
+    }
+  },
+  "gen_image": {
+    "prompt": "Editorial illustration of a stainless Super Heavy booster standing on its launch mount beside the tower's chopstick arms at a coastal pad in late daylight, the same booster and arms as the reference, the booster large and sharp in the horizontal centre, calm ground in the lower-left third, no ship on top, no engine flames, no people, no faces, no text, no logos. An illustration of the booster and the arms, not a photograph of a rollout and not a photograph of any person.",
+    "subject": "a Super Heavy booster on its launch mount beside the tower arms",
+    "refs": [
+      {
+        "src": "lib/starship-booster-catch.jpg"
+      }
+    ],
+    "profile": "editorial",
+    "category": "A",
+    "describe": "Illustration of a Super Heavy booster on its mount beside the tower arms. Not a photograph of the Florida move and not a photograph of any person.",
+    "extra": [
+      {
+        "prompt": "Closer editorial illustration of the same Super Heavy booster and chopstick arms, the steel cylinder filling the horizontal centre, the arms against the booster, no ship, no engine flames, calm ground in the lower-left third, no people, no faces, no text, no logos",
+        "describe": "The same Super Heavy booster and tower arms, closer on the steel"
+      },
+      {
+        "prompt": "The same Super Heavy booster and tower seen from farther along the pad in late daylight, the booster still large in the horizontal centre, chopstick arms beside it, no ship, no engine flames, calm foreground in the lower left, no people, no faces, no text, no logos",
+        "describe": "The same Super Heavy booster and tower from farther along the pad"
+      }
+    ]
+  },
+  "en": {
+    "title": "Starship booster reaches its Florida launch pad",
+    "description": "Overnight on 17 December 2026 the chopstick arms placed Super Heavy Booster 24 on the new Starship pad at Launch Complex 39A for the first tanking test outside Texas. The booster arrived without its 33 Raptor engines.",
+    "body": "<p>SpaceX has set Super Heavy Booster 24 on the new Starship launch pad at Launch Complex 39A. Overnight from Wednesday 16 December into Thursday 17 December 2026, the booster left the Gigabay hangar at NASA's Kennedy Space Center. The tower's mechanical chopstick arms took hold of it and placed it on the launch mount. CBS News and Teslarati both report that move. The stage on the mount arrived without the engines that would fly it.</p>\n<h2>Why is Booster 24 on the pad?</h2>\n<p><strong>The move is for the first propellant loading test of this booster, and of the new Florida pad.</strong> CBS News and Teslarati both call it a tanking test of the booster and of the pad's plumbing and propellant systems. It is the first Starship tanking test outside Texas. Loading propellant checks whether the stage and the new pad can take the fuel. It is a test on the ground. The booster that will hold that propellant is still missing the engines that push it.</p>\n<h2>So why are the engines missing?</h2>\n<p><strong>Booster 24 arrived without its 33 Raptor engines.</strong> CBS News, Teslarati and Spaceflight Now all report the missing engines. The tanking test comes first. After that test, the booster goes back to the Gigabay, and the engines are installed there. CBS News and Teslarati both give that order.</p>\n<ul>\n<li>The booster is on the mount at Launch Complex 39A for the tanking test.</li>\n<li>The test covers the booster and the pad's plumbing and propellant systems.</li>\n<li>The 33 Raptor engines are installed back in the Gigabay after the test.</li>\n</ul>\n<p>A check of the tanks does not put the stage in the air. The flight still needs those engines, and the booster had to reach Florida before any of that work.</p>\n<h2>How did the booster reach Kennedy?</h2>\n<p><strong>It came from Starbase in Texas on SpaceX's barge You'll Thank Me Later, arrived at Kennedy on 12 December, and went to the Gigabay that weekend.</strong> CBS News, Teslarati and Spaceflight Now all report the barge, that arrival and the move into the hangar. <a href=\"/spacex-ships-the-first-starship-booster-to-florida/\">The shipment of the first Starship booster toward Florida</a> is the earlier report of that barge leaving Texas. The booster is more than 200 feet tall. Spaceflight Now describes it as more than 200 feet tall, and CBS News puts the same booster at 236 feet. A stage in the hangar still has to reach the mount.</p>\n<h2>So what did the tower do overnight?</h2>\n<p><strong>The chopstick arms took hold of Booster 24 and placed it on the launch mount at Launch Complex 39A.</strong> The trip ran from the Gigabay at Kennedy to the new Starship pad, overnight from 16 December into 17 December 2026. CBS News and Teslarati both describe the arms taking the booster and setting it on the mount. Launch Complex 39A is the historic pad that launched Apollo Saturn V rockets and space shuttles, and SpaceX leased it in 2014. CBS News notes the shuttle at 39A. Spaceflight Now reports the Apollo launches, the shuttle launches and that 2014 lease. The upper stage for this booster is not on the mount with it.</p>\n<h2>When does the upper stage follow?</h2>\n<p><strong>The Starship upper stage for this mission is expected to ship to Florida in January, and the first Starship launch from Florida is expected in early 2027.</strong> Teslarati and Spaceflight Now both expect the ship in January. CBS News and Spaceflight Now both put the first Florida launch in early 2027. Early 2027 is a window, not a day already set. The ship is still expected, not stacked, and another Starship flight is already aimed at Texas.</p>\n<h2>What flies from Texas before that?</h2>\n<p><strong>SpaceX targets Starship Flight 16 from Starbase on Sunday 20 December 2026, and it will try to catch both the booster and the ship with the tower arms.</strong> CBS News and Teslarati both report that target and that attempt. <a href=\"/spacex-will-try-to-catch-both-starship-stages/\">The plan to catch both Starship stages</a> is the report from Starbase. Flight 16 is a Texas flight. Booster 24 is the Florida stage. Its 33 Raptor engines go on only after the tanking test, back in the Gigabay.</p>"
+  },
+  "nl": {
+    "title": "Starship-booster staat op lanceerplatform in Florida",
+    "description": "In de nacht van 17 december 2026 zetten de chopstick-armen Super Heavy-booster 24 op het nieuwe Starship-platform van lanceercomplex 39A, voor de eerste tanktest buiten Texas. De booster kwam aan zonder zijn 33 Raptor-motoren.",
+    "body": "<p>SpaceX heeft Super Heavy-booster 24 op het nieuwe lanceerplatform voor Starship gezet, op lanceercomplex 39A. In de nacht van woensdag 16 december op donderdag 17 december 2026 verliet de booster de Gigabay-hal op het Kennedy Space Center van NASA. De mechanische chopstick-armen van de toren pakten hem vast en zetten hem op de lanceerstoel. CBS News en Teslarati melden die verplaatsing allebei. De trap die daar nu staat, kwam aan zonder de motoren waarmee hij moet vliegen.</p>\n<h2>Waarom staat booster 24 op het platform?</h2>\n<p><strong>De verplaatsing is voor de eerste test waarbij deze booster wordt gevuld met stuwstof, en voor een test van het nieuwe platform in Florida.</strong> CBS News en Teslarati noemen het allebei een tanktest van de booster en van de leidingen en de stuwstofsystemen van het platform. Het is de eerste tanktest van Starship buiten Texas. Het laden van stuwstof laat zien of de trap en het nieuwe platform de brandstof aankunnen. Het blijft een test op de grond. De booster die die stuwstof moet vasthouden, mist nog de motoren die hem voortstuwen.</p>\n<h2>Dus waarom ontbreken de motoren?</h2>\n<p><strong>Booster 24 kwam aan zonder zijn 33 Raptor-motoren.</strong> CBS News, Teslarati en Spaceflight Now melden de ontbrekende motoren alle drie. Eerst komt de tanktest. Daarna gaat de booster terug naar de Gigabay, en daar komen de motoren erop. CBS News en Teslarati geven die volgorde allebei.</p>\n<ul>\n<li>De booster staat op de lanceerstoel van lanceercomplex 39A voor de tanktest.</li>\n<li>De test gaat over de booster en over de leidingen en de stuwstofsystemen van het platform.</li>\n<li>De 33 Raptor-motoren komen na de test terug in de Gigabay op de booster.</li>\n</ul>\n<p>Een controle van de tanks brengt de trap niet de lucht in. Voor een vlucht zijn die motoren nog nodig, en de booster moest eerst Florida bereiken.</p>\n<h2>Hoe kwam de booster op Kennedy aan?</h2>\n<p><strong>Hij kwam van Starbase in Texas op de schuit You'll Thank Me Later van SpaceX, kwam op 12 december aan op Kennedy en ging dat weekend naar de Gigabay.</strong> CBS News, Teslarati en Spaceflight Now melden alle drie de schuit, die aankomst en de rit naar de hal. <a href=\"/nl/spacex-ships-the-first-starship-booster-to-florida/\">Het verschepen van de eerste Starship-booster naar Florida</a> is het eerdere verslag van die schuit die Texas verliet. De booster is meer dan 200 voet hoog. Spaceflight Now noemt meer dan 200 voet, en CBS News zet dezelfde booster op 236 voet. Een trap in de hal staat nog niet op de lanceerstoel.</p>\n<h2>Dus wat deed de toren in de nacht?</h2>\n<p><strong>De chopstick-armen pakten booster 24 vast en zetten hem op de lanceerstoel van lanceercomplex 39A.</strong> De rit liep van de Gigabay op Kennedy naar het nieuwe Starship-platform, in de nacht van 16 op 17 december 2026. CBS News en Teslarati beschrijven allebei hoe de armen de booster pakten en op de stoel zetten. Lanceercomplex 39A is het historische platform waarvan de Apollo-Saturn V-raketten en de spaceshuttles vertrokken, en SpaceX huurt het sinds 2014. CBS News noemt de shuttle op 39A. Spaceflight Now meldt de Apollo-lanceringen, de shuttle-lanceringen en die huur uit 2014. De bovenste trap voor deze booster staat niet met hem op de stoel.</p>\n<h2>Wanneer volgt de bovenste trap?</h2>\n<p><strong>De bovenste trap van Starship voor deze missie wordt in januari in Florida verwacht, en de eerste Starship-lancering vanuit Florida wordt begin 2027 verwacht.</strong> Teslarati en Spaceflight Now verwachten het schip allebei in januari. CBS News en Spaceflight Now leggen de eerste lancering vanuit Florida allebei begin 2027. Begin 2027 is een venster, geen dag die al vaststaat. Het schip wordt nog verwacht, het staat er niet op, en er staat al een andere Starship-vlucht op Texas.</p>\n<h2>Wat vliegt er eerst vanuit Texas?</h2>\n<p><strong>SpaceX mikt op Starship-vlucht 16 vanaf Starbase op zondag 20 december 2026, en probeert dan zowel de booster als het schip met de torenarmen te vangen.</strong> CBS News en Teslarati melden dat doel en die poging allebei. <a href=\"/nl/spacex-will-try-to-catch-both-starship-stages/\">Het plan om beide Starship-trappen te vangen</a> is het verslag vanaf Starbase. Vlucht 16 is een vlucht vanuit Texas. Booster 24 is de trap voor Florida. Zijn 33 Raptor-motoren komen er pas na de tanktest op, terug in de Gigabay.</p>"
+  },
+  "short": {
+    "hook_clip": false,
+    "hook_motion": "The steel booster stays where it stands. Nothing lights at the base. The camera holds on the cylinder.",
+    "yt_title_en": "Booster 24 Arrived With No Engines",
+    "yt_title_nl": "Booster 24 kwam aan zonder motoren",
+    "hooks": [
+      {
+        "text": "Booster 24 arrived with no engines.",
+        "type": "claim"
+      },
+      {
+        "text": "The tower arms set it on the mount.",
+        "type": "claim"
+      },
+      {
+        "text": "First tanking test outside Texas.",
+        "type": "claim"
+      }
+    ],
+    "hook_pick": {
+      "index": 0,
+      "why": "The missing engines are the twist, and the first frame is the bare Super Heavy booster."
+    },
+    "loop": {
+      "last": "Those engines are still not on it.",
+      "how": "The engines that are still missing run straight into Booster 24 arriving with no engines when the Short restarts."
+    },
+    "proof": {
+      "source": "CBS News and Teslarati, 17 December 2026",
+      "why": "Both report that the chopstick arms placed Booster 24 on the pad and that it arrived without its 33 Raptor engines."
+    },
+    "learning": {
+      "test": "Open on the booster with no engines, then pay it off with the tanking test and the engines that are still waiting."
+    },
+    "signals": {
+      "hook": "claim",
+      "note": "A booster on the pad, paid off by a tanking test and engines that are not on it yet."
+    },
+    "story": [
+      {
+        "part": "hook",
+        "t": "0-2s",
+        "text": "Booster 24 arrived with no engines.",
+        "overlay": "Booster 24 arrived with no engines",
+        "visual": "A stainless Super Heavy booster, the steel cylinder and the base, no engine bells. Not a Falcon 9 and not footage of the rollout.",
+        "img": [
+          "news/starship-booster-reaches-its-florida-launch-pad-1.jpg"
+        ],
+        "stock": false,
+        "lock": true
+      },
+      {
+        "part": "tension",
+        "t": "2-5s",
+        "text": "Here's why the tower arms still took it.",
+        "overlay": "Here's why the arms still took it",
+        "visual": "The chopstick arms holding a Super Heavy booster beside the launch tower, then the bare booster. An earlier booster at a Starship tower, not a Falcon 9.",
+        "img": [
+          "news/starship-booster-reaches-its-florida-launch-pad-2.jpg",
+          "news/starship-booster-reaches-its-florida-launch-pad-1.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "5-9s",
+        "text": "Overnight they set that booster on the mount at pad 39A.",
+        "overlay": "On the mount at pad 39A",
+        "visual": "The chopstick arms and the Super Heavy booster at the tower, then the bare booster. The arms and the stage, not a Falcon 9.",
+        "img": [
+          "news/starship-booster-reaches-its-florida-launch-pad-2.jpg",
+          "news/starship-booster-reaches-its-florida-launch-pad-1.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "9-13s",
+        "text": "This is the first Starship tanking test outside Texas.",
+        "overlay": "First tanking test outside Texas",
+        "visual": "The bare Super Heavy booster, then the same kind of booster held at the tower. The stage in the tanking test, not an engine firing and not a Falcon 9.",
+        "img": [
+          "news/starship-booster-reaches-its-florida-launch-pad-1.jpg",
+          "news/starship-booster-reaches-its-florida-launch-pad-2.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "13-16s",
+        "text": "That pad launched Saturn V.",
+        "overlay": "That pad launched Saturn V",
+        "visual": "Apollo 15's Saturn V standing on Launch Complex 39A. The historic pad the line names, not a Starship and not a Falcon 9.",
+        "img": [
+          "news/starship-booster-reaches-its-florida-launch-pad-3.jpg"
+        ],
+        "stock": false,
+        "lock": true
+      },
+      {
+        "part": "tension",
+        "t": "16-22s",
+        "text": "The stage is more than 200 feet tall, and the 33 engines go on after the test.",
+        "overlay": "More than 200 feet tall",
+        "visual": "The tall stainless Super Heavy booster, then the booster beside the tower arms. The height of the stage, no Falcon 9.",
+        "img": [
+          "news/starship-booster-reaches-its-florida-launch-pad-1.jpg",
+          "news/starship-booster-reaches-its-florida-launch-pad-2.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "22-28s",
+        "text": "The ship follows in January, while Sunday's flight from Texas tries to catch both stages.",
+        "overlay": "Sunday tries to catch both stages",
+        "visual": "A Starship upper stage inside a bay, then the ship beside the tower arms, then a Super Heavy booster held by the chopstick arms. The ship that is still to come, and an earlier catch of both kinds of stage. Not a Falcon 9.",
+        "img": [
+          "news/musk-lock-up-waiver-spacex-shares-trump-accounts-3.jpg",
+          "hubs/starship-15.jpg",
+          "news/starship-booster-reaches-its-florida-launch-pad-2.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "payoff",
+        "t": "28-32s",
+        "text": "Those engines are still not on it.",
+        "overlay": "Those engines are still not on it",
+        "visual": "The stainless Super Heavy booster with no engine bells in the frame. The Florida stage still waiting for its engines. Not a Falcon 9.",
+        "img": [
+          "news/starship-booster-reaches-its-florida-launch-pad-1.jpg"
+        ],
+        "stock": false,
+        "lock": true
+      }
+    ],
+    "en": "Booster 24 arrived with no engines. Here's why the tower arms still took it. Overnight they set that booster on the mount at pad 39A. This is the first Starship tanking test outside Texas. That pad launched Saturn V. The stage is more than 200 feet tall, and the 33 engines go on after the test. The ship follows in January, while Sunday's flight from Texas tries to catch both stages. Those engines are still not on it.",
+    "nl": "Booster 24 kwam aan zonder motoren. Daarom namen de torenarmen hem toch mee. In de nacht zetten ze die booster op het platform van pad 39A. Dit is de eerste tanktest van Starship buiten Texas. Dat platform lanceerde de Saturn V. De trap is meer dan 200 voet hoog, en de 33 motoren komen er pas na de test op. Het schip volgt in januari, terwijl de vlucht vanuit Texas op zondag beide trappen probeert te vangen. Die motoren zitten er nog niet op."
+  },
+  "credits": [
+    {
+      "file": "news/starship-booster-reaches-its-florida-launch-pad-1.jpg",
+      "credit": "Steve Jurvetson from Los Altos, USA, CC BY 2.0, Wikimedia Commons. A stainless Super Heavy booster, the steel skin, no engine bells in the frame. Not a photograph of the move onto the Florida pad on 17 December 2026.",
+      "page": "https://commons.wikimedia.org/wiki/File:SpaceX_Super_Heavy_at_sunset.jpg"
+    },
+    {
+      "file": "news/starship-booster-reaches-its-florida-launch-pad-2.jpg",
+      "credit": "Steve Jurvetson, CC BY 2.0, Wikimedia Commons. A Super Heavy booster held by the launch tower's chopstick arms after an earlier catch. Not Booster 24 and not the Florida pad.",
+      "page": "https://commons.wikimedia.org/wiki/File:SpaceX_Starship_Booster_Back_at_its_Perch_IFT-5.jpg"
+    },
+    {
+      "file": "news/starship-booster-reaches-its-florida-launch-pad-3.jpg",
+      "credit": "NASA, Public domain, Wikimedia Commons. Apollo 15's Saturn V on Launch Complex 39A. The historic pad, not a Starship booster and not the move on 17 December 2026.",
+      "page": "https://commons.wikimedia.org/wiki/File:An_aerial_view_of_Pad_A_showing_the_Apollo_15_space_vehicle.jpg"
+    },
+    {
+      "file": "news/musk-lock-up-waiver-spacex-shares-trump-accounts-3.jpg",
+      "credit": "Petty Officer 1st Class Alexander Kubitza, public domain, via Wikimedia Commons. A Starship upper stage inside a bay at Starbase. Not the Florida ship and not Booster 24.",
+      "page": "https://commons.wikimedia.org/wiki/File:Ship_39_in_Megabay_2,_Starbase,_Texas_(cropped).jpg"
+    },
+    {
+      "file": "hubs/starship-15.jpg",
+      "credit": "SpaceX, CC BY 4.0, via Wikimedia Commons. A Starship upper stage beside the tower arms during an earlier catch. Not Flight 16 and not the Florida booster.",
+      "page": "https://commons.wikimedia.org/wiki/File:Starship_Flight_15.jpg"
+    }
+  ]
+}

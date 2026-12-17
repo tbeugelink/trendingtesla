@@ -1191,5 +1191,32 @@
     "license": "Public domain",
     "credit": "Petty Officer 1st Class Alexander Kubitza, public domain, via Wikimedia Commons",
     "added": "2026-12-17"
+  },
+  "news/starship-booster-reaches-its-florida-launch-pad-1.jpg": {
+    "article": "starship-booster-reaches-its-florida-launch-pad",
+    "real": true,
+    "page": "https://commons.wikimedia.org/wiki/File:SpaceX_Super_Heavy_at_sunset.jpg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/0f/SpaceX_Super_Heavy_at_sunset.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "license": "CC BY 2.0",
+    "credit": "Steve Jurvetson from Los Altos, USA, CC BY 2.0, Wikimedia Commons",
+    "added": "2026-12-17"
+  },
+  "news/starship-booster-reaches-its-florida-launch-pad-2.jpg": {
+    "article": "starship-booster-reaches-its-florida-launch-pad",
+    "real": true,
+    "page": "https://commons.wikimedia.org/wiki/File:SpaceX_Starship_Booster_Back_at_its_Perch_IFT-5.jpg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/97/SpaceX_Starship_Booster_Back_at_its_Perch_IFT-5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "license": "CC BY 2.0",
+    "credit": "Steve Jurvetson, CC BY 2.0, Wikimedia Commons",
+    "added": "2026-12-17"
+  },
+  "news/starship-booster-reaches-its-florida-launch-pad-3.jpg": {
+    "article": "starship-booster-reaches-its-florida-launch-pad",
+    "real": true,
+    "page": "https://commons.wikimedia.org/wiki/File:An_aerial_view_of_Pad_A_showing_the_Apollo_15_space_vehicle.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/An_aerial_view_of_Pad_A_showing_the_Apollo_15_space_vehicle.jpg/3840px-An_aerial_view_of_Pad_A_showing_the_Apollo_15_space_vehicle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "license": "Public domain",
+    "credit": "NASA, Public domain, Wikimedia Commons",
+    "added": "2026-12-17"
   }
 }

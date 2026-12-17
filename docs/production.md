@@ -82,11 +82,12 @@ A reviewed Short is uploaded public by the one `ops/publish-once/<slug>` route a
 
 ### Voice and picture constants
 
-Picture timing is an estimate, kept as named constants. Shorts use Kokoro `am_fenrir` at speed 1.1. Long videos still use Noah. `TTS_ENGINE=elevenlabs` keeps the old Tony Smyles Short voice; Noah's id does not override that fallback. The workflow sets `TTS_ENGINE=kokoro`, `FREE_TTS_SPEED=1.1` and `STORY_VOICE=1`.
+Picture timing for a Short comes from the recording. Kokoro `am_fenrir` at speed 1.1 speaks the whole narration in one pass (`video/story.py` joins the beats, `video/free_tts.py` synthesizes them once). Each later beat's picture and overlay start when that beat's first word starts, using the word timings of that one file. No silence is inserted between sentences. Kokoro's single pass holds 510 phonemes. A longer script is split on sentence boundaries and joined with no extra gap. A normal 25–40 second Short stays in one pass. Long videos still use Noah. `TTS_ENGINE=elevenlabs` keeps the old Tony Smyles Short voice and the per-beat gaps; Noah's id does not override that fallback. The workflow sets `TTS_ENGINE=kokoro`, `FREE_TTS_SPEED=1.1` and `STORY_VOICE=1`.
 
 | Constant | File | Value |
 |---|---|---|
-| Short voice | `video/free_tts.py` | Kokoro `am_fenrir`, speed 1.1 (owner approved 10 Dec 2026) |
+| Short voice | `video/free_tts.py` | Kokoro `am_fenrir`, speed 1.1 (owner approved 10 Dec 2026; one pass on 17 Dec 2026) |
+| Short narration | `video/story.py` | one Kokoro pass for the whole script; beats follow its word timings |
 | Short fallback | `video/short.py` `TONY_VOICE_ID` | `q1OMOTZNtqpS50TIQtu4` (Tony Smyles), only when `TTS_ENGINE=elevenlabs` |
 | Short model | `video/short.py` `short_narration_body` | `eleven_multilingual_v2` (ElevenLabs fallback only) |
 | Short stability / similarity / style / speed | `video/short.py` | 0.45 / 0.8 / 0.3 / 1.07, speaker boost on, no delivery tag (ElevenLabs fallback only) |

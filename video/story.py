@@ -10,7 +10,9 @@ Rules of the first story Shorts (Falcon 1, Cybercab): no still image anywhere, s
 a hard opening (punch-in + shake + impact), launches move top-to-bottom so the rocket seems to rise ("rise"),
 closing shots zoom in with a light tremble, emphasis via capitals and commas, no artificial cartoon effects.
 Shorts speak with Kokoro (am_fenrir, speed 1.1, video/free_tts.py) unless TTS_ENGINE=elevenlabs.
-That fallback uses Tony Smyles (video/short.py short_voice). A stored Noah id does not override it. Long videos stay on Noah.
+Kokoro speaks the whole narration in one pass. Each beat's picture and overlay start when that
+beat's words start in the recording. The ElevenLabs fallback (Tony Smyles, video/short.py short_voice)
+still voices beats separately. A stored Noah id does not override it. Long videos stay on Noah.
 """
 import base64
 import hashlib
@@ -40,7 +42,11 @@ if VOICE == S.NOAH_VOICE_ID:
 CAPTIONS = os.environ.get("STORY_CAPTIONS", "0") == "1"  # running subtitles off: only key words pop in
 # Picture pace. The spoken pace is FREE_TTS_SPEED (1.1, Kokoro am_fenrir), not these numbers.
 SPEED = {"hook": 1.05, "tension": 1.05, "payoff": 1.05}
+# Stitched silence between separately voiced beats. The ElevenLabs fallback still uses these.
+# Kokoro speaks the whole Short in one pass and does not insert them.
 GAP = {"hook": 0.35, "tension": 0.12, "payoff": 0.3}
+# The one-pass file starts this far in, so the 80 ms mix fade finishes before the first word.
+VOICE_LEAD = 0.10
 SFX_VOL, BED_VOL = 0.45, 0.14
 # Shorts are voice only. The music bed stays off unless SHORT_MUSIC=1.
 # A beat's own natural "sfx" can still play. USE_DEFAULT_SFX brings back the impact and the bass drop.
@@ -70,6 +76,136 @@ def post(url, body):
 def tts(text, speed, out):
     chars, starts, ends = S.tts_elevenlabs(text, out, speed=speed, voice=VOICE, preset="short")
     return S.words_timed(chars, starts, ends)
+
+
+def spoken_pieces(beats, lang):
+    """The words Kokoro will say, one string per beat, in order."""
+    pieces = []
+    for b in beats:
+        text = S.spoken(b["text"], lang).strip()
+        b["_spoken"] = text
+        pieces.append(text)
+    return pieces
+
+
+def slice_words(pieces, words, audio_dur):
+    """Word timings belonging to each beat. Times stay relative to the audio file."""
+    counts = [len(p.split()) for p in pieces]
+    if words and sum(counts) == len(words):
+        out, i = [], 0
+        for n in counts:
+            out.append(words[i:i + n])
+            i += n
+        return out
+    print(f"::warning::word timings ({len(words)}) do not match the script ({sum(counts)} words); "
+          "splitting the recording by word count")
+    total = sum(counts) or 1
+    out, cursor = [], 0.0
+    span_all = audio_dur if audio_dur > 0 else 0.0
+    for piece, n in zip(pieces, counts):
+        span = span_all * (n / total) if n else 0.0
+        step = span / n if n else 0.0
+        out.append([(w, cursor + k * step, cursor + (k + 1) * step) for k, w in enumerate(piece.split())])
+        cursor += span
+    return out
+
+
+def continuous_bounds(slices, audio_dur, lead=VOICE_LEAD, end_hold=END_HOLD):
+    """Picture (start, duration) for each beat of one continuous recording.
+
+    Beat 0 is on screen from the first frame. Every later beat starts when its first
+    word starts. Nothing is inserted between beats: they tile the timeline through
+    the end of the file, plus the closing hold.
+    """
+    speech = []
+    for sl in slices:
+        if sl:
+            speech.append(float(sl[0][1]))
+        elif speech:
+            speech.append(speech[-1])
+        else:
+            speech.append(0.0)
+    for i in range(1, len(speech)):
+        if speech[i] < speech[i - 1]:
+            speech[i] = speech[i - 1]
+    abs_t = [lead + t for t in speech]
+    for i in range(1, len(abs_t)):
+        if abs_t[i] < abs_t[i - 1] + 0.04:
+            abs_t[i] = abs_t[i - 1] + 0.04
+    picture = [0.0] + abs_t[1:]
+    end = lead + max(0.0, audio_dur) + end_hold
+    if abs_t:
+        end = max(end, abs_t[-1] + end_hold)
+    bounds = []
+    for i in range(len(slices)):
+        t0 = picture[i]
+        t1 = abs_t[i + 1] if i + 1 < len(slices) else end
+        if t1 < t0:
+            t1 = t0
+        bounds.append((t0, t1 - t0))
+    return bounds
+
+
+def voice_continuous(beats, lang, tmp, caps, pops):
+    """Speak every beat as one Kokoro recording and time the pictures from its words."""
+    pieces = spoken_pieces(beats, lang)
+    full = " ".join(p for p in pieces if p)
+    if not full:
+        raise SystemExit("::error::Short script has no spoken words")
+    path = tmp / "voice.mp3"
+    chars, starts, ends = S.tts_elevenlabs(full, path, speed=SPEED["hook"], voice=VOICE, preset="short")
+    words = S.words_timed(chars, starts, ends)
+    dur = S.duration(path)
+    if dur > 0 and words:
+        words = [(w, min(s, dur), min(max(e, min(s, dur)), dur)) for w, s, e in words]
+    slices = slice_words(pieces, words, dur)
+    bounds = continuous_bounds(slices, dur)
+    print(f"::notice::Short narration: one pass, {len(full.split())} words, beats follow the word timings")
+    for i, b in enumerate(beats):
+        t0, beat_dur = bounds[i]
+        sl = slices[i]
+        b["_t0"] = t0
+        b["_dur"] = beat_dur
+        b["_voice"] = None
+        b["_words"] = [(w, VOICE_LEAD + s0) for w, s0, _ in sl]
+        if CAPTIONS and sl:
+            caps += groups(sl, VOICE_LEAD)
+        if sl:
+            pops += [(p0, p1, txt, i) for p0, p1, txt in find_pops(b, sl, VOICE_LEAD)]
+        img = getattr(b.get("_img"), "name", "?")
+        print(f"beat {i} {b['part']:7s} {b['move']:5s} {beat_dur:5.2f}s {img}: {b['text'][:60]}")
+    body_end = bounds[-1][0] + bounds[-1][1] if bounds else 0.0
+    return body_end, path
+
+
+def voice_separate(beats, lang, tmp, caps, pops, preview):
+    """ElevenLabs fallback, and the silent preview: one clip per beat, with the stitched gaps."""
+    t = 0.25
+    for i, b in enumerate(beats):
+        if preview:
+            span = re.match(r"\s*(\d+(?:\.\d+)?)\s*-\s*(\d+(?:\.\d+)?)", str(b.get("t") or ""))
+            dur = max(0.8, float(span.group(2)) - float(span.group(1))) if span else max(1.6, len(b["text"].split()) * 0.42)
+            words = []
+            b["_voice"] = None
+        else:
+            f = tmp / f"v{i:02d}.mp3"
+            words = tts(S.spoken(b["text"], lang), float(b.get("speed") or SPEED[b["part"]]), f)
+            dur = S.duration(f)
+            b["_voice"] = f
+        b["_t0"] = t
+        if CAPTIONS and words:
+            caps += groups(words, t)
+        voice_shift = 0 if preview else (0.25 if i == 0 else 0)
+        if words:
+            pops += [(p0, p1, txt, i) for p0, p1, txt in find_pops(b, words, t + voice_shift)]
+        b["_words"] = [(w, t + voice_shift + s0) for w, s0, _ in words]
+        nxt = beats[i + 1]["part"] if i + 1 < len(beats) else None
+        gap = 0.0 if preview else (GAP["payoff"] if nxt == "payoff" and b["part"] != "payoff" else GAP[b["part"]])
+        b["_dur"] = dur + gap + voice_shift + (END_HOLD if i == len(beats) - 1 else 0)
+        t += b["_dur"]
+        img = getattr(b.get("_img"), "name", "?")
+        print(f"beat {i} {b['part']:7s} {b['move']:5s} {dur:5.2f}s {img}: {b['text'][:60]}")
+    return t
 
 
 def sfx(prompt, dur, tmp):
@@ -1041,33 +1177,15 @@ def main():
     plan_moves(beats)
     assign_images(a, beats)
 
-    # 1. voice per beat, timeline. STORY_PREVIEW=1 skips the paid voice and uses the script's own timings,
-    # so a picture cut can be checked without uploading anything.
+    # 1. voice, then the timeline. Kokoro speaks the whole Short once and the beats are cut from
+    # that recording's word timings. STORY_PREVIEW=1 skips the voice. TTS_ENGINE=elevenlabs still
+    # voices each beat on its own and stitches the old gaps.
     preview = os.environ.get("STORY_PREVIEW") == "1"
-    t, caps, pops = 0.25, [], []
-    for i, b in enumerate(beats):
-        if preview:
-            span = re.match(r"\s*(\d+(?:\.\d+)?)\s*-\s*(\d+(?:\.\d+)?)", str(b.get("t") or ""))
-            dur = max(0.8, float(span.group(2)) - float(span.group(1))) if span else max(1.6, len(b["text"].split()) * 0.42)
-            words = []
-            b["_voice"] = None
-        else:
-            f = tmp / f"v{i:02d}.mp3"
-            words = tts(S.spoken(b["text"], lang), float(b.get("speed") or SPEED[b["part"]]), f)
-            dur = S.duration(f)
-            b["_voice"] = f
-        b["_t0"] = t
-        if CAPTIONS and words:
-            caps += groups(words, t)
-        if words:
-            pops += [(p0, p1, txt, i) for p0, p1, txt in find_pops(b, words, t + (0.25 if i == 0 else 0))]
-        b["_words"] = [(w, t + (0.25 if i == 0 else 0) + s0) for w, s0, _ in words]
-        nxt = beats[i + 1]["part"] if i + 1 < len(beats) else None
-        gap = 0.0 if preview else (GAP["payoff"] if nxt == "payoff" and b["part"] != "payoff" else GAP[b["part"]])
-        b["_dur"] = dur + gap + (0 if preview else (0.25 if i == 0 else 0)) + (END_HOLD if i == len(beats) - 1 else 0)
-        t += b["_dur"]
-        print(f"beat {i} {b['part']:7s} {b['move']:5s} {dur:5.2f}s {b['_img'].name}: {b['text'][:60]}")
-    body_end = t
+    caps, pops, voice_file = [], [], None
+    if not preview and S.free_tts_selected("short"):
+        body_end, voice_file = voice_continuous(beats, lang, tmp, caps, pops)
+    else:
+        body_end = voice_separate(beats, lang, tmp, caps, pops, preview)
     slog = tmp / "slogan.mp3"
     if ENDCARD:
         tts(SLOGAN[lang], 1.05, slog)
@@ -1080,7 +1198,10 @@ def main():
 
     # 2. sound: voice on the timeline, plus a beat's own natural sfx when the script names one
     pay = next((b["_t0"] for b in beats if b["part"] == "payoff"), None)
-    layers = [(b["_voice"], b["_t0"] + (0.25 if i == 0 else 0), 1.0) for i, b in enumerate(beats) if b.get("_voice")]
+    if voice_file:
+        layers = [(voice_file, VOICE_LEAD, 1.0)]
+    else:
+        layers = [(b["_voice"], b["_t0"] + (0.25 if i == 0 else 0), 1.0) for i, b in enumerate(beats) if b.get("_voice")]
     if ENDCARD:
         layers.append((slog, body_end + 0.2, 1.0))
     try:
@@ -1209,8 +1330,10 @@ def main():
                     if not ov_fits(txt):
                         report.append(f"beat {i + 1}: overlay needs 3 lines even when split: shorten it")
                 d = t1 - t0
-                if not 2.4 <= d <= 4.1:
-                    report.append(f"beat {i + 1}: {d:.1f} s (rule 2.5-4 s)")
+                if d < 1.2:
+                    report.append(f"beat {i + 1}: {d:.1f} s (the line is too short to read)")
+                elif d > 8.0:
+                    report.append(f"beat {i + 1}: {d:.1f} s (a long line; the picture holds until the next sentence starts)")
         # v4 (9 Nov 2026): a smart loop - the last line must NOT repeat the hook, it must run on into it
         if S.spoken(beats[0]["text"], lang).strip().lower() == S.spoken(beats[-1]["text"], lang).strip().lower() or \
                 (beats[0].get("overlay") or "").strip().lower() == (beats[-1].get("overlay") or "").strip().lower():

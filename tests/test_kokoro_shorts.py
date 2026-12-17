@@ -1,7 +1,11 @@
 #!/usr/bin/env python3
-"""Kokoro is the Short voice. Long videos stay on ElevenLabs. The pause file stays."""
+"""Kokoro is the Short voice. Long videos stay on ElevenLabs. The pause file stays.
+
+A Short is spoken in one Kokoro pass. The ElevenLabs fallback still stitches beats.
+"""
 import os
 import sys
+import tempfile
 import unittest
 from pathlib import Path
 
@@ -9,6 +13,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "video"))
 import free_tts  # noqa: E402
 import short  # noqa: E402
+import story  # noqa: E402
 
 
 class PronunciationTests(unittest.TestCase):
@@ -109,8 +114,136 @@ class WorkflowTests(unittest.TestCase):
             text = (ROOT / rel).read_text(encoding="utf-8")
             self.assertIn("am_fenrir", text, rel)
             self.assertIn("Kokoro", text, rel)
+            self.assertIn("one pass", text, rel)
             self.assertNotIn("The voice is Tony Smyles", text, rel)
             self.assertNotIn("The Short voice is Tony Smyles", text, rel)
+
+
+class OnePassTests(unittest.TestCase):
+    def test_a_normal_short_is_not_split(self):
+        text = (
+            "Musk can give his own shares now. Here's why: Goldman waived one lock-up rule. "
+            "That means each claimed child gets one share. Starting Friday, the shares come out early."
+        )
+        parts = free_tts.split_for_one_pass(text, len, free_tts.PHONEME_LIMIT)
+        self.assertEqual(parts, [text])
+
+    def test_only_an_over_limit_script_is_split(self):
+        text = "Alpha sentence here. Beta sentence here. Gamma sentence here."
+        parts = free_tts.split_for_one_pass(text, len, 30)
+        self.assertEqual(parts, [
+            "Alpha sentence here.",
+            "Beta sentence here.",
+            "Gamma sentence here.",
+        ])
+        self.assertEqual(" ".join(parts), text)
+        for part in parts:
+            self.assertLessEqual(len(part), 30)
+
+    def test_create_does_not_ask_for_stitched_pauses(self):
+        seen = {}
+
+        class Kokoro:
+            def create(self, text, voice, speed=1.0, lang="en-us", is_phonemes=False, trim=True,
+                       sentence_pause=0.25, clause_pause=0.1, continuous=False):
+                seen.update(sentence_pause=sentence_pause, clause_pause=clause_pause,
+                            continuous=continuous, text=text)
+                return "audio", 24000
+
+        audio, sr = free_tts._create_audio(Kokoro(), "Hi there.", "am_fenrir", 1.1, "en-us")
+        self.assertEqual(audio, "audio")
+        self.assertEqual(sr, 24000)
+        self.assertEqual(seen["sentence_pause"], 0.0)
+        self.assertEqual(seen["clause_pause"], 0.0)
+        self.assertFalse(seen["continuous"])
+        self.assertEqual(seen["text"], "Hi there.")
+
+    def test_continuous_bounds_tile_the_timeline(self):
+        slices = [
+            [("Musk", 0.05, 0.30), ("now.", 0.40, 0.70)],
+            [("Here's", 0.85, 1.05), ("why:", 1.05, 1.30)],
+            [("Early.", 1.45, 1.80)],
+        ]
+        bounds = story.continuous_bounds(slices, audio_dur=2.0, lead=0.10, end_hold=0.5)
+        self.assertEqual(bounds[0][0], 0.0)
+        self.assertAlmostEqual(bounds[0][0] + bounds[0][1], bounds[1][0])
+        self.assertAlmostEqual(bounds[1][0] + bounds[1][1], bounds[2][0])
+        self.assertAlmostEqual(bounds[2][0] + bounds[2][1], 0.10 + 2.0 + 0.5)
+        self.assertAlmostEqual(bounds[1][0], 0.10 + 0.85)
+        self.assertAlmostEqual(bounds[2][0], 0.10 + 1.45)
+
+    def test_story_speaks_a_short_in_one_call(self):
+        beats = [
+            {"text": "Musk can give his own shares now.", "part": "hook", "move": "punch", "_img": Path("a.jpg")},
+            {"text": "Here's why: Goldman waived one rule.", "part": "tension", "move": "push", "_img": Path("b.jpg")},
+            {"text": "That means the shares come out early.", "part": "payoff", "move": "zoom", "_img": Path("c.jpg")},
+        ]
+        calls = []
+
+        def fake(text, out, speed=None, voice=None, preset=None):
+            calls.append((text, preset))
+            chars, starts, ends = [], [], []
+            t = 0.04
+            for i, word in enumerate(text.split()):
+                for _c in word:
+                    chars.append("x")
+                    starts.append(t)
+                    ends.append(t + 0.02)
+                    t += 0.02
+                if i < len(text.split()) - 1:
+                    chars.append(" ")
+                    starts.append(t)
+                    ends.append(t)
+                t += 0.06
+            return chars, starts, ends
+
+        old_tts, old_dur = story.S.tts_elevenlabs, story.S.duration
+        story.S.tts_elevenlabs = fake
+        story.S.duration = lambda _path: 4.0
+        try:
+            with tempfile.TemporaryDirectory() as tmp:
+                caps, pops = [], []
+                _body, path = story.voice_continuous(beats, "en", Path(tmp), caps, pops)
+        finally:
+            story.S.tts_elevenlabs = old_tts
+            story.S.duration = old_dur
+        self.assertEqual(len(calls), 1)
+        self.assertEqual(calls[0][1], "short")
+        spoken = calls[0][0]
+        self.assertIn("Musk can give his own shares now.", spoken)
+        self.assertIn("Here's why: Goldman waived one rule.", spoken)
+        self.assertTrue(spoken.index("Musk") < spoken.index("Here's why") < spoken.index("That means"))
+        self.assertEqual(beats[0]["_t0"], 0.0)
+        self.assertAlmostEqual(beats[0]["_t0"] + beats[0]["_dur"], beats[1]["_t0"])
+        self.assertAlmostEqual(beats[1]["_t0"] + beats[1]["_dur"], beats[2]["_t0"])
+        self.assertAlmostEqual(beats[1]["_t0"], beats[1]["_words"][0][1])
+        self.assertAlmostEqual(beats[2]["_t0"], beats[2]["_words"][0][1])
+        self.assertEqual(path.name, "voice.mp3")
+        # The stitched hook gap (0.35s) is not added on top of the word timings.
+        gap = beats[1]["_words"][0][1] - beats[0]["_words"][-1][1]
+        self.assertLess(gap, story.GAP["hook"])
+
+    def test_elevenlabs_fallback_still_inserts_the_gaps(self):
+        beats = [
+            {"text": "Hook line here now.", "part": "hook", "move": "punch", "_img": Path("a.jpg")},
+            {"text": "Next line of the story.", "part": "tension", "move": "push", "_img": Path("b.jpg")},
+        ]
+
+        def fake(text, out, speed=None, voice=None, preset=None):
+            return list("Hi"), [0.0, 0.5], [0.5, 1.0]
+
+        old_tts, old_dur = story.S.tts_elevenlabs, story.S.duration
+        story.S.tts_elevenlabs = fake
+        story.S.duration = lambda _path: 1.0
+        try:
+            with tempfile.TemporaryDirectory() as tmp:
+                body = story.voice_separate(beats, "en", Path(tmp), [], [], False)
+        finally:
+            story.S.tts_elevenlabs = old_tts
+            story.S.duration = old_dur
+        self.assertAlmostEqual(beats[0]["_dur"], 1.0 + story.GAP["hook"] + 0.25)
+        self.assertAlmostEqual(beats[1]["_t0"], beats[0]["_t0"] + beats[0]["_dur"])
+        self.assertGreater(body, 2.0)
 
 
 if __name__ == "__main__":

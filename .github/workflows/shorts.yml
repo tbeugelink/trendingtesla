@@ -262,7 +262,7 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           STORY_VOICE: "1"
-          TTS_ENGINE: kokoro  # free local voice, no ElevenLabs credits (video/free_tts.py). Long videos ignore this.
+          TTS_ENGINE: kokoro  # free local voice, one pass for the whole Short (video/free_tts.py). Long videos ignore this.
           FREE_TTS_SPEED: "1.1"
           FREE_TTS_VOICE: am_fenrir
           PYTHONUNBUFFERED: "1"

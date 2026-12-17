@@ -41,7 +41,7 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           STORY_VOICE: "1"
-          TTS_ENGINE: kokoro
+          TTS_ENGINE: kokoro  # one pass for the whole Short (video/free_tts.py)
           FREE_TTS_SPEED: "1.1"
           FREE_TTS_VOICE: am_fenrir
         run: |

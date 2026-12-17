@@ -5,6 +5,12 @@ Same return value as short.tts_elevenlabs: (chars, starts, ends) with one timest
 so short.words_timed() and the caption logic of story.py work unchanged.
 Word timing comes from a local Whisper pass (faster-whisper) over the generated audio, matched to the script words.
 
+A Short is one continuous pass. story.py joins the beats and calls tts_free once, so intonation
+runs across the sentences. Kokoro's graph holds 510 phonemes (kokoro_onnx.config.MAX_PHONEME_LENGTH).
+A normal 25–40s Short fits. A longer script is split on sentence boundaries and the pieces are
+joined with no extra silence. sentence_pause and clause_pause are 0: the model's own pauses stay,
+and the library's 0.25s / 0.1s toppings are not added.
+
 Kokoro is the Short voice only. Long videos never call this: short.free_tts_selected() is true
 only when preset == "short".
 
@@ -15,6 +21,7 @@ Environment (all optional):
   FREE_TTS_MODEL / FREE_TTS_VOICES   paths of kokoro-v1.0.onnx / voices-v1.0.bin
                    (downloaded to ~/.cache/trendingtesla-tts)
 """
+import inspect
 import os
 import re
 import subprocess
@@ -25,6 +32,13 @@ CACHE = Path(os.environ.get("FREE_TTS_CACHE") or Path.home() / ".cache/trendingt
 BASE = "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/"
 VOICE = os.environ.get("FREE_TTS_VOICE", "am_fenrir")
 SPEED = float(os.environ.get("FREE_TTS_SPEED", "1.1"))
+# kokoro_onnx.config.MAX_PHONEME_LENGTH. phoneme_limit() reads the installed package when it can.
+PHONEME_LIMIT = 510
+_SPLITS = (
+    re.compile(r"(?<=[.!?])\s+"),
+    re.compile(r"(?<=[,;:])\s+"),
+    re.compile(r"\s+"),
+)
 _K, _W = [], []
 
 # Spoken respellings only. Captions and overlays keep the spelling in the script.
@@ -80,6 +94,91 @@ def _norm(w):
     return re.sub(r"[^a-z0-9]", "", w.lower())
 
 
+def phoneme_limit():
+    """Kokoro's single-pass phoneme limit. 510 when the package cannot be imported."""
+    try:
+        from kokoro_onnx.config import MAX_PHONEME_LENGTH
+        return int(MAX_PHONEME_LENGTH)
+    except Exception:
+        return PHONEME_LIMIT
+
+
+def split_for_one_pass(text, length_of, limit):
+    """Pieces of `text` that each fit in one Kokoro pass.
+
+    A script already under `limit` comes back as one piece. Longer text is cut on
+    sentence boundaries, then clauses, then words. The pieces join back with single
+    spaces and no word is dropped.
+    """
+    text = " ".join((text or "").split())
+    if not text:
+        return []
+    if length_of(text) <= limit:
+        return [text]
+    return _pack(text, length_of, limit, 0)
+
+
+def _pack(text, length_of, limit, level):
+    if length_of(text) <= limit or level >= len(_SPLITS):
+        return [text]
+    parts = [p for p in _SPLITS[level].split(text) if p]
+    if len(parts) <= 1:
+        return _pack(text, length_of, limit, level + 1)
+    groups, cur = [], ""
+    for part in parts:
+        trial = f"{cur} {part}".strip()
+        if cur and length_of(trial) > limit:
+            groups.extend(_pack(cur, length_of, limit, level + 1))
+            cur = part
+        else:
+            cur = trial
+    if cur:
+        groups.extend(_pack(cur, length_of, limit, level + 1))
+    return groups
+
+
+def _phoneme_len(kokoro, text, lang):
+    phonemes = kokoro.tokenizer.phonemize(text, lang)
+    return len(" ".join(str(phonemes).split()))
+
+
+def _create_audio(kokoro, text, voice, speed, lang):
+    """One Kokoro create() call. No library-added sentence or clause silence, and no sliding window."""
+    params = inspect.signature(kokoro.create).parameters
+    kwargs = {"voice": voice, "speed": speed, "lang": lang, "trim": True}
+    # The library defaults (0.25s after a sentence, 0.1s after a clause) are stitched silence.
+    # Leave the pause the model already speaks.
+    if "sentence_pause" in params:
+        kwargs["sentence_pause"] = 0.0
+    if "clause_pause" in params:
+        kwargs["clause_pause"] = 0.0
+    return kokoro.create(text, **kwargs)
+
+
+def _synthesize(said, voice, speed, lang="en-us"):
+    """Audio for the whole narration. One create() unless the phoneme limit is exceeded."""
+    import numpy as np
+    kokoro = _kokoro()
+    limit = phoneme_limit()
+
+    def length_of(piece):
+        return _phoneme_len(kokoro, piece, lang)
+
+    pieces = split_for_one_pass(said, length_of, limit)
+    n = length_of(said) if said else 0
+    if len(pieces) <= 1:
+        print(f"::notice::Kokoro one pass: {n} phonemes (limit {limit})")
+    else:
+        print(f"::notice::Kokoro {len(pieces)} passes: {n} phonemes exceeds the {limit} limit")
+    chunks, sr = [], 24000
+    for piece in pieces:
+        audio, sr = _create_audio(kokoro, piece, voice, speed, lang)
+        chunks.append(np.asarray(audio))
+    if not chunks:
+        raise SystemExit("Kokoro produced no audio")
+    return np.concatenate(chunks), sr
+
+
 def _word_times(audio, sr, script_words):
     """(start, end) per script word, from Whisper word timestamps matched to the script; gaps are interpolated."""
     import librosa
@@ -124,7 +223,7 @@ def tts_free(text, out_mp3, speed=None, voice=None, preset=None):
     out_mp3 = Path(out_mp3)
     said = " ".join(_say(w) for w in text.split())
     kokoro_voice = voice if (voice and voice.startswith(("am_", "af_", "bm_", "bf_"))) else VOICE
-    audio, sr = _kokoro().create(said, voice=kokoro_voice, speed=SPEED, lang="en-us")
+    audio, sr = _synthesize(said, kokoro_voice, SPEED)
     audio = np.concatenate([
         np.zeros(int(0.04 * sr), dtype=audio.dtype), audio, np.zeros(int(0.12 * sr), dtype=audio.dtype)])
     wav = out_mp3.with_suffix(".raw.wav")

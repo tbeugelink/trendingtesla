@@ -1,0 +1,204 @@
+{
+  "slug": "tesla-pauses-robotaxi-in-round-rock-after-crash",
+  "date": "2026-12-17",
+  "time": "14:20",
+  "category": "robotaxi",
+  "models": [
+    "cybercab"
+  ],
+  "layer": "tesla",
+  "topic": "robotaxi",
+  "card": {
+    "en": "Tesla pauses Robotaxi in Round Rock after crash",
+    "nl": "Tesla legt de Robotaxi in Round Rock stil"
+  },
+  "image": "lib/cybercab-street-day.jpg",
+  "image_lock": true,
+  "images": [
+    "lib/cybercab-street-day.jpg",
+    "topics/cybercab-fleet.jpg",
+    "lib/cybercab.jpg",
+    "topics/wireless-hub-1.jpg",
+    "topics/wireless-hub-4.jpg"
+  ],
+  "sources": [
+    {
+      "title": "Electrek — Tesla suspends Robotaxi in Round Rock, Texas, after a crash",
+      "url": "https://electrek.co/2026/12/16/tesla-suspends-robotaxi-in-round-rock-tx-after-crash-just-2-weeks-into-service/"
+    },
+    {
+      "title": "The Verge — Tesla Cybercabs suspended in Round Rock, Texas, following a highway crash",
+      "url": "https://www.theverge.com/transportation/1057968/tesla-cybercabs-suspended-in-round-rock-texas-following-highway-crash"
+    },
+    {
+      "title": "Cortex Times — Tesla Robotaxi in Round Rock paused after a Cybercab crash",
+      "url": "https://cortextimes.com/news/tesla-robotaxi-round-rock-paused-cybercab-crash-australia/"
+    },
+    {
+      "title": "Bloomberg — Tesla seeks California's blessing to test driverless vehicles",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/tesla-seeks-california-s-blessing-to-test-driverless-vehicles"
+    },
+    {
+      "title": "Reuters — Tesla seeks a driverless vehicle testing permit in California, Bloomberg News reports",
+      "url": "https://www.reuters.com/business/autos-transportation/tesla-seeks-driverless-vehicle-testing-permit-california-bloomberg-news-reports-2026-12-16/"
+    }
+  ],
+  "label": {
+    "style": "r",
+    "en": {
+      "text": "ROBOTAXI PAUSED"
+    },
+    "nl": {
+      "text": "ROBOTAXI STIL"
+    }
+  },
+  "en": {
+    "title": "Tesla pauses Robotaxi in Round Rock after crash",
+    "description": "Tesla has suspended its Robotaxi service in Round Rock, Texas, about two weeks after expanding there, after a Cybercab hit a highway guardrail end cap on 15 December 2026. The Tesla app shows Round Rock and Pflugerville as blocked, and no date for a restart has been reported.",
+    "body": "<p>Tesla has suspended its Robotaxi service in Round Rock, Texas, just north of Austin. Electrek reported the suspension on 16 December 2026, and The Verge reported it on 17 December 2026. The pause came about two weeks after Tesla expanded the service to that area. It followed a crash on Tuesday 15 December 2026, in which a Cybercab hit a highway guardrail end cap at a point where the road splits. Electrek, The Verge and Cortex Times all describe that crash. The service those reports describe had only just reached the area north of Austin.</p>\n<h2>What did Tesla suspend in Round Rock?</h2>\n<p><strong>Its Robotaxi service, in the city just north of Austin.</strong> Electrek and The Verge both report a suspension, and both name Round Rock. Both place that city just north of Austin. Cortex Times, on 17 December 2026, describes the same pause in the same city. The service in all three accounts is Robotaxi. The vehicle in the crash that came before the pause is a Cybercab, the name Electrek, The Verge and Cortex Times all use. What stopped is the service in Round Rock. The reports put that stop on the place the expansion had just added, and they put a Cybercab in the crash the stop followed. The expansion was still new when the service stopped.</p>\n<h2>So how new was the service there?</h2>\n<p><strong>About two weeks.</strong> Electrek and The Verge both say the pause came about two weeks after Tesla expanded the service to that area. About two weeks is the span both reports give, and it belongs to this expansion, the one into the area just north of Austin. Electrek describes Round Rock and Pflugerville as the newly added area. Cortex Times describes the same two places as the newly added suburbs. The service had reached those suburbs. The pause came while that reach was still about two weeks old. Electrek and The Verge both give that short run, and then the stop. The stop followed a crash.</p>\n<h2>What did the Cybercab hit?</h2>\n<p><strong>A highway guardrail end cap, at a point where the road splits.</strong> Electrek, The Verge and Cortex Times all report the crash in those terms. The vehicle is a Cybercab. The road is a highway. The object is a guardrail, and the part they name is the end cap. The place on the road is a point where the road splits. Those are the details the three reports share. The pause followed that crash. Electrek's account of the suspension is dated 16 December 2026, the day after the crash. The Verge and Cortex Times carry the same crash in reports dated 17 December 2026. The sequence they describe runs from a new service area, to this impact, to Robotaxi in Round Rock stopping. The impact sits on one day.</p>\n<h2>So when did the crash happen?</h2>\n<p><strong>On Tuesday 15 December 2026.</strong> Electrek places the accident on 15 December. Cortex Times places it on Tuesday. Tuesday 15 December 2026 is the day those two accounts give. The Verge reports the suspension that followed, on 17 December 2026. The day falls in the stretch of about two weeks since Tesla expanded the service to the area just north of Austin. The Cybercab hit the end cap on that Tuesday. The service pause is what Electrek, The Verge and Cortex Times report after it. After that Tuesday, the Tesla app shows the newly added suburbs as blocked.</p>\n<h2>What does the Tesla app show now?</h2>\n<p><strong>Round Rock and Pflugerville as blocked, the area just added north of Austin.</strong> Electrek says the app shows service blocked for Round Rock and Pflugerville. Cortex Times says the two newly added suburbs are shown as off limits. The two accounts name the same pair of places. That pair is the newly added area north of Austin. Blocked, in Electrek's words, and off limits, in the Cortex Times account, is the mark the app now carries for those suburbs. That mark is the pause, shown on the map as a closed area. No date for a restart has been reported. On 16 December 2026, the day Electrek reported the pause, Tesla also filed a separate application in California.</p>\n<h2>What did Tesla ask California for the day after the crash?</h2>\n<p><strong>A permit to test driverless vehicles.</strong> Bloomberg and Reuters both reported on 16 December 2026 that Tesla applied for a California permit to test driverless vehicles. The application is separate from the Round Rock pause. The filing is already set out in <a href=\"/tesla-applied-to-test-driverless-cars-in-california/\">Tesla applied to test driverless cars in California</a>. The crash was on 15 December. The California application was reported on 16 December. One story is a Cybercab hitting a guardrail end cap, and Robotaxi in Round Rock stopping. The other is a request to test driverless vehicles in California. The Round Rock service remains suspended. The app still shows Round Rock and Pflugerville as blocked, and no date for a restart has been reported.</p>"
+  },
+  "nl": {
+    "title": "Tesla legt de Robotaxi in Round Rock stil",
+    "description": "Tesla heeft de Robotaxi-dienst in Round Rock, Texas, stilgelegd, ongeveer twee weken na de uitbreiding daar, nadat een Cybercab op 15 december 2026 een eindkap van een vangrail raakte. De Tesla-app toont Round Rock en Pflugerville als geblokkeerd, en er is geen datum voor een herstart gemeld.",
+    "body": "<p>Tesla heeft de Robotaxi-dienst in Round Rock stilgelegd. Round Rock ligt in Texas, net ten noorden van Austin. Electrek schreef er op 16 december 2026 over, The Verge op 17 december 2026. De pauze kwam ongeveer twee weken nadat Tesla de dienst naar dat gebied had uitgebreid. Aan die pauze ging een crash vooraf, op dinsdag 15 december 2026: een Cybercab raakte een eindkap van een vangrail, op een punt waar de weg splitst. Electrek, The Verge en Cortex Times beschrijven die crash alle drie. De dienst waarover ze schrijven had het gebied ten noorden van Austin nog maar net bereikt.</p>\n<h2>Wat heeft Tesla in Round Rock stilgelegd?</h2>\n<p><strong>De Robotaxi-dienst, in de stad net ten noorden van Austin.</strong> Electrek en The Verge melden allebei een stop, en allebei noemen ze Round Rock. Allebei leggen ze die stad net ten noorden van Austin. Cortex Times schreef op 17 december 2026 over dezelfde pauze in dezelfde stad. De dienst in die drie verslagen is Robotaxi. De auto in de crash die aan de pauze voorafging is een Cybercab, de naam die Electrek, The Verge en Cortex Times alle drie gebruiken. Wat stopte, is de dienst in Round Rock. De verslagen zetten die stop op de plek die de uitbreiding net had toegevoegd, en ze zetten een Cybercab in de crash waarna de dienst stilviel. De uitbreiding was nog nieuw toen de dienst stopte.</p>\n<h2>Dus hoe nieuw was de dienst daar?</h2>\n<p><strong>Ongeveer twee weken.</strong> Electrek en The Verge schrijven allebei dat de pauze ongeveer twee weken kwam nadat Tesla de dienst naar dat gebied had uitgebreid. Ongeveer twee weken is de termijn in beide verslagen, en die hoort bij deze uitbreiding, die naar het gebied net ten noorden van Austin. Electrek noemt Round Rock en Pflugerville het net toegevoegde gebied. Cortex Times noemt diezelfde twee plaatsen de net toegevoegde voorsteden. De dienst had die voorsteden bereikt. De pauze viel terwijl die stap nog ongeveer twee weken oud was. Electrek en The Verge geven allebei dat korte begin, en daarna de stop. De stop volgde op een crash.</p>\n<h2>Wat raakte de Cybercab?</h2>\n<p><strong>Een eindkap van een vangrail langs de snelweg, waar de weg splitst.</strong> Electrek, The Verge en Cortex Times beschrijven de crash alle drie zo. Het voertuig is een Cybercab. De weg is een snelweg. Het object is een vangrail, en het deel dat ze noemen is de eindkap. De plek op de weg is een punt waar de weg splitst. Dat zijn de details die de drie verslagen delen. De pauze volgde op die crash. Het stuk van Electrek over de stillegging is van 16 december 2026, de dag na de crash. The Verge en Cortex Times nemen dezelfde crash mee in stukken van 17 december 2026. De volgorde die ze beschrijven loopt van een nieuw dienstgebied, naar deze klap, naar Robotaxi in Round Rock die stopt. Die klap valt op één dag.</p>\n<h2>Dus wanneer was die crash?</h2>\n<p><strong>Op dinsdag 15 december 2026.</strong> Electrek plaatst het ongeval op 15 december. Cortex Times plaatst het op dinsdag. Dinsdag 15 december 2026 is de dag die die twee verslagen geven. The Verge schrijft op 17 december 2026 over de stillegging die erop volgde. De dag valt in de periode van ongeveer twee weken sinds Tesla de dienst uitbreidde naar het gebied net ten noorden van Austin. De Cybercab raakte de eindkap op die dinsdag. De pauze van de dienst is wat Electrek, The Verge en Cortex Times daarna melden. Na die dinsdag toont de Tesla-app de net toegevoegde voorsteden als geblokkeerd.</p>\n<h2>Wat toont de Tesla-app nu?</h2>\n<p><strong>Round Rock en Pflugerville als geblokkeerd, het gebied dat net ten noorden van Austin is toegevoegd.</strong> Electrek schrijft dat de app de dienst als geblokkeerd toont voor Round Rock en Pflugerville. Cortex Times schrijft dat de twee net toegevoegde voorsteden als afgesloten worden getoond. De twee verslagen noemen hetzelfde paar plaatsen. Dat paar is het net toegevoegde gebied ten noorden van Austin. Geblokkeerd, bij Electrek, en afgesloten, bij Cortex Times, is het teken dat de app nu bij die voorsteden zet. Dat teken is de pauze, op de kaart zichtbaar als een gesloten gebied. Er is geen datum voor een herstart gemeld. Op 16 december 2026, de dag waarop Electrek over de pauze schreef, deed Tesla ook een aparte aanvraag in Californië.</p>\n<h2>Wat vroeg Tesla de dag na de crash in Californië?</h2>\n<p><strong>Een vergunning om bestuurderloze voertuigen te testen.</strong> Bloomberg en Reuters schreven op 16 december 2026 allebei dat Tesla in Californië een vergunning heeft aangevraagd om bestuurderloze voertuigen te testen. Die aanvraag staat los van de pauze in Round Rock. Ze staat al uitgeschreven in <a href=\"/nl/tesla-applied-to-test-driverless-cars-in-california/\">Tesla vroeg Californië om zonder bestuurder te testen</a>. De crash was op 15 december. De Californische aanvraag werd op 16 december gemeld. Het ene verhaal is een Cybercab die een eindkap van een vangrail raakt, waarna Robotaxi in Round Rock stopt. Het andere is een verzoek om in Californië bestuurderloze voertuigen te testen. De dienst in Round Rock blijft stilgelegd. De app toont Round Rock en Pflugerville nog als geblokkeerd, en er is geen datum voor een herstart gemeld.</p>"
+  },
+  "short": {
+    "hook": "claim",
+    "hook_clip": false,
+    "hook_motion": "The gold Cybercab keeps rolling along the Austin street. The wheels turn. The camera holds steady. Nothing new enters the frame.",
+    "yt_title_en": "Tesla Paused Robotaxi After a Guardrail Crash",
+    "yt_title_nl": "Tesla zette Robotaxi stil na vangrailbotsing",
+    "hooks": [
+      {
+        "text": "Tesla paused Robotaxi in Round Rock.",
+        "type": "claim"
+      },
+      {
+        "text": "A Cybercab hit a guardrail end cap.",
+        "type": "claim"
+      },
+      {
+        "text": "The pause came about two weeks in.",
+        "type": "number"
+      }
+    ],
+    "hook_pick": {
+      "index": 0,
+      "why": "The pause is the claim, and the first frame is a gold Cybercab on an Austin street, an illustration of the vehicle rather than footage of the crash."
+    },
+    "loop": {
+      "last": "No date for a restart has been reported.",
+      "how": "The missing restart date runs straight into the pause in Round Rock when the Short restarts."
+    },
+    "proof": {
+      "source": "Electrek, 16 December 2026, and The Verge, 17 December 2026",
+      "why": "Both report that Tesla suspended Robotaxi in Round Rock about two weeks after expanding there, after a Cybercab hit a highway guardrail."
+    },
+    "learning": {
+      "test": "Open on the pause in Round Rock, then pay it off with the blocked suburbs and no reported restart date."
+    },
+    "signals": {
+      "hook": "claim",
+      "note": "A service pause, paid off by Round Rock and Pflugerville blocked in the app and no reported restart date."
+    },
+    "story": [
+      {
+        "part": "hook",
+        "t": "0-2s",
+        "text": "Tesla paused Robotaxi in Round Rock.",
+        "overlay": "Tesla paused Robotaxi in Round Rock",
+        "visual": "A gold Cybercab driving on an Austin street in daylight, the Texas Capitol behind it. An illustration of the vehicle in Austin, not footage of the crash.",
+        "img": [
+          "lib/cybercab-street-day.jpg"
+        ],
+        "sfx": "tyres on a city street",
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "2-5s",
+        "text": "Here's why that stop came so fast.",
+        "overlay": "Here's why that stop came so fast",
+        "visual": "Rows of gold Cybercabs parked, not driving. The service that stopped. Not the crash.",
+        "img": [
+          "topics/cybercab-fleet.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "5-12s",
+        "text": "About two weeks after the service reached the area just north of Austin, a Cybercab hit a highway guardrail.",
+        "overlay": "A Cybercab hit a highway guardrail",
+        "visual": "The gold Cybercab with the doors up and an empty cabin, then rows of parked gold Cybercabs. The vehicle the reports name. Not a picture of the impact and not another kind of car.",
+        "img": [
+          "lib/cybercab.jpg",
+          "topics/cybercab-fleet.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "12-16s",
+        "text": "It struck the end cap at the point where the road splits.",
+        "overlay": "Struck the end cap where it splits",
+        "visual": "The same gold Cybercab, doors open, then the parked fleet. The vehicle in the report. Not footage of a guardrail strike.",
+        "img": [
+          "lib/cybercab.jpg",
+          "topics/cybercab-fleet.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "16-21s",
+        "text": "That was Tuesday, the fifteenth of December, still inside those two weeks.",
+        "overlay": "Tuesday 15 December, still two weeks",
+        "visual": "The gold Cybercab on an Austin street in daylight, then the parked gold fleet. The day of the crash, not a clip of it.",
+        "img": [
+          "lib/cybercab-street-day.jpg",
+          "topics/cybercab-fleet.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "21-25s",
+        "text": "Electrek and The Verge both reported that pause.",
+        "overlay": "Electrek and The Verge reported it",
+        "visual": "The gold Cybercab on the Austin street, then the parked gold fleet. The two reports of the pause. Not footage of the crash.",
+        "img": [
+          "lib/cybercab-street-day.jpg",
+          "topics/cybercab-fleet.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "25-30s",
+        "text": "The Tesla app now shows Round Rock and Pflugerville as blocked.",
+        "overlay": "Round Rock and Pflugerville blocked",
+        "visual": "Rows of parked gold Cybercabs, then the gold Cybercab with the doors up. Those suburbs blocked in the app. Not a screenshot of the Tesla app, and not the crash.",
+        "img": [
+          "topics/cybercab-fleet.jpg",
+          "lib/cybercab.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "payoff",
+        "t": "30-34s",
+        "text": "No date for a restart has been reported.",
+        "overlay": "No date for a restart reported",
+        "visual": "The parked gold Cybercabs, then the gold Cybercab with the doors up. The service still sitting still. Not footage of the crash.",
+        "img": [
+          "topics/cybercab-fleet.jpg",
+          "lib/cybercab.jpg"
+        ],
+        "stock": false
+      }
+    ],
+    "en": "Tesla paused Robotaxi in Round Rock. Here's why that stop came so fast. About two weeks after the service reached the area just north of Austin, a Cybercab hit a highway guardrail. It struck the end cap at the point where the road splits. That was Tuesday, the fifteenth of December, still inside those two weeks. Electrek and The Verge both reported that pause. The Tesla app now shows Round Rock and Pflugerville as blocked. No date for a restart has been reported.",
+    "nl": "Tesla heeft Robotaxi in Round Rock stilgelegd. Daarom kwam die stop zo snel. Ongeveer twee weken nadat de dienst het gebied net ten noorden van Austin bereikte, raakte een Cybercab een vangrail op de snelweg. De Cybercab raakte de eindkap op het punt waar de weg splitst. Dat was dinsdag 15 december, nog binnen die twee weken. Electrek en The Verge meldden die pauze allebei. De Tesla-app toont Round Rock en Pflugerville nu als geblokkeerd. Er is geen datum voor een herstart gemeld."
+  }
+}

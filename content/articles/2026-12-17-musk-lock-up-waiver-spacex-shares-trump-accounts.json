@@ -197,8 +197,8 @@
       {
         "part": "tension",
         "t": "0-3s",
-        "text": "Goldman waived one lock-up rule.",
-        "overlay": "Goldman waived one lock-up rule",
+        "text": "Goldman just waived one lock-up rule.",
+        "overlay": "Goldman just waived one lock-up rule",
         "visual": "A Starship stack beside its launch tower at Starbase. An illustration of the vehicle, not the waiver.",
         "img": [
           "lib/starship-pad.jpg"
@@ -209,7 +209,7 @@
       {
         "part": "tension",
         "t": "0-3s",
-        "text": "One Class A share per claimed child.",
+        "text": "One class ay share per claimed child.",
         "overlay": "One Class A share per claimed child",
         "visual": "The Treasury Department building in Washington, the name carved on the pediment.",
         "img": [
@@ -223,24 +223,26 @@
         "t": "0-3s",
         "text": "It takes effect on 18 December 2026.",
         "overlay": "It takes effect on 18 December 2026",
-        "visual": "The same Starship stack at the Starbase tower.",
+        "visual": "The Starship stack at the Starbase tower, then the same vehicle inside the bay.",
         "img": [
-          "lib/starship-pad.jpg"
+          "lib/starship-pad.jpg",
+          "news/musk-lock-up-waiver-spacex-shares-trump-accounts-3.jpg"
         ],
         "stock": false,
-        "lock": true
+        "lock": false
       },
       {
         "part": "tension",
         "t": "0-3s",
         "text": "His other lock-up runs to June 2027.",
         "overlay": "His other lock-up runs to June 2027",
-        "visual": "The Starship stack still standing at the Starbase tower.",
+        "visual": "The Starship inside the bay, then the stack at the Starbase tower.",
         "img": [
+          "news/musk-lock-up-waiver-spacex-shares-trump-accounts-3.jpg",
           "lib/starship-pad.jpg"
         ],
         "stock": false,
-        "lock": true
+        "lock": false
       },
       {
         "part": "tension",
@@ -257,8 +259,8 @@
       {
         "part": "tension",
         "t": "0-3s",
-        "text": "Shotwell reached 2 million accounts.",
-        "overlay": "Shotwell reached 2 million accounts",
+        "text": "Shotwell reached about 2 million accounts.",
+        "overlay": "Shotwell reached about 2 million accounts",
         "visual": "The Treasury Department building, columns and pediment.",
         "img": [
           "news/musk-lock-up-waiver-spacex-shares-trump-accounts-1.jpg"
@@ -303,7 +305,7 @@
         "lock": true
       }
     ],
-    "en": "Musk can give his own shares now. Goldman waived one lock-up rule. One Class A share per claimed child. It takes effect on 18 December 2026. His other lock-up runs to June 2027. SpaceX pledged one share in November. Shotwell reached 2 million accounts. 70 million accounts were created. A parent must claim it to manage. The children's shares come out early.",
-    "nl": "Musk kan zijn eigen aandelen nu geven. Goldman Sachs heeft één lock-upregel opgeheven. Eén Class A-aandeel per geclaimd kind. Het gaat in op 18 december 2026. Zijn andere lock-up loopt tot juni 2027. SpaceX beloofde in november één aandeel. Shotwell bereikte 2 miljoen rekeningen. Er zijn 70 miljoen rekeningen aangemaakt. Een ouder moet de rekening claimen om haar te beheren. De aandelen voor de kinderen komen eerder vrij."
+    "en": "Musk can give his own shares now. Goldman just waived one lock-up rule. One class ay share per claimed child. It takes effect on 18 December 2026. His other lock-up runs to June 2027. SpaceX pledged one share in November. Shotwell reached about 2 million accounts. 70 million accounts were created. A parent must claim it to manage. The children's shares come out early.",
+    "nl": "Musk kan zijn eigen aandelen nu geven. Goldman Sachs heeft één lock-upregel opgeheven. Eén Class A-aandeel per geclaimd kind. Het gaat in op 18 december 2026. Zijn andere lock-up loopt tot juni 2027. SpaceX beloofde in november één aandeel. Shotwell bereikte ongeveer 2 miljoen rekeningen. Er zijn 70 miljoen rekeningen aangemaakt. Een ouder moet de rekening claimen om haar te beheren. De aandelen voor de kinderen komen eerder vrij."
   }
 }

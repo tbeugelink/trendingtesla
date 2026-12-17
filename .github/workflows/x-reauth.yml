@@ -41,6 +41,10 @@ on:
         description: "check"
         required: false
         default: check
+      attempt:
+        description: "Re-dispatch count after a stale X_REFRESH_TOKEN snapshot"
+        required: false
+        default: "0"
 
 permissions:
   contents: write
@@ -277,8 +281,18 @@ jobs:
           else
             echo "run=false" >> "$GITHUB_OUTPUT"
           fi
-      - name: Refresh and confirm the account
+      - name: Refuse a stale X token snapshot
+        id: fresh
         if: steps.gate.outputs.run == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_SECRETS_TOKEN: ${{ secrets.GH_SECRETS_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          GUARD_ATTEMPT: ${{ github.event.inputs.attempt }}
+          GUARD_TASK: ${{ github.event.inputs.task }}
+        run: python3 tools/x_token_guard.py --workflow x-reauth.yml
+      - name: Refresh and confirm the account
+        if: steps.gate.outputs.run == 'true' && steps.fresh.outputs.stale != '1'
         env:
           X_CLIENT_ID: ${{ secrets.X_CLIENT_ID }}
           X_CLIENT_SECRET: ${{ secrets.X_CLIENT_SECRET }}
@@ -287,7 +301,7 @@ jobs:
           GITHUB_REPOSITORY: ${{ github.repository }}
         run: python3 tools/x_reauth.py check
       - name: Delete the check trigger
-        if: steps.gate.outputs.run == 'true' && github.event_name == 'push'
+        if: steps.gate.outputs.run == 'true' && steps.fresh.outputs.stale != '1' && github.event_name == 'push'
         run: |
           set -euo pipefail
           git config user.name "github-actions[bot]"

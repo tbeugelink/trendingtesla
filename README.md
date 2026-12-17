@@ -88,7 +88,7 @@ python3 build.py
 
 One commit, then push to `main`. The article file is part of that push. An article push includes the Short. It does not make a long video.
 
-Shorts may go online without the owner's approval, after our own review (owner, 16 Dec 2026). They are not held for his sign-off. After that review, one file `ops/publish-once/<slug>` locks the reviewed bytes and publishes them once: YouTube (thumbnail at the first frame), Buffer to Facebook, Instagram and TikTok, and the video on X with the reply. A second publish for a slug that is already published, or already in progress, is refused. The steps are in `docs/production.md`. A second Short for an article that already has one is not uploaded.
+Shorts may go online without the owner's approval, after our own review (owner, 16 Dec 2026). They are not held for his sign-off. After that review, one file `ops/publish-once/<slug>` locks the reviewed bytes and publishes them once: YouTube (thumbnail at the first frame), Buffer to Facebook, Instagram and TikTok, and the video on X with the reply from a fresh Actions run. A second publish for a slug that is already published, or already in progress, is refused. The steps are in `docs/production.md`. A second Short for an article that already has one is not uploaded.
 
 Long videos stay paused while `ops/videos-paused` exists and still need his approval. Remove that file only when he turns long videos back on.
 

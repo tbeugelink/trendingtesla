@@ -3,7 +3,7 @@
 
 A push that adds or changes ops/preview-once/<slug> renders that Short and does not upload.
 A push that adds or changes ops/publish-once/<slug> publishes that one reviewed Short:
-it locks the reviewed bytes, uploads them to YouTube, sends Buffer, and posts the video on X.
+it locks the reviewed bytes, uploads them to YouTube, sends Buffer, and a fresh run posts the video on X.
 The filename is the article slug. Deleting the file does not render or upload anything.
 ops/videos-paused stays. This file is the one-slug override. It does not make a long video.
 
@@ -20,13 +20,15 @@ before any upload or post.
   python3 tools/once_video.py --note <slug> <run-id> <youtube|buffer|x> <value>
   python3 tools/once_video.py --legacy-x <slug>
   python3 tools/once_video.py --require-lock <slug>
+  python3 tools/once_video.py --require-file <slug> <path>
   python3 tools/once_video.py --x-caption <slug>
   python3 tools/once_video.py --x-reply <slug> <youtube-url>
   python3 tools/once_video.py --youtube-id <slug>
 
 Stdout is GitHub Actions outputs (key=value) or one decision word. Notices go to stderr.
---drop removes ops/publish-once/<slug> only when that Short is already recorded or the
-publish state exists, then pushes the deletion so the same file cannot start a second copy.
+--drop removes ops/publish-once/<slug> only when X succeeded and the publish state
+is published with a status id, then pushes the deletion. A pending or failed X post
+leaves the trigger in place so it can be tried again.
 """
 import hashlib
 import json
@@ -376,16 +378,29 @@ def allow_buffer_word(state, run_id):
 
 
 def allow_x_word(state, run_id):
-    """ok only when this run still owes the X post. skip when that post is already recorded."""
+    """ok when this run still owes the X post, including an interrupted pending claim.
+
+    skip only when a real status id is already stored. x == "pending" is a claim
+    that did not finish, so the same run posts again. Any other run is refused.
+    """
     state = state or {}
-    if (str(state.get("run") or "") == str(run_id) and run_id
-            and state.get("x") not in ("", None, "pending")):
+    marker = state.get("x")
+    posted = marker not in ("", None, "pending")
+    same_run = bool(run_id) and str(state.get("run") or "") == str(run_id)
+    if same_run and posted:
         return "skip"
     if not hold(state, run_id) or not state.get("youtube"):
         return "refuse"
-    if state.get("x"):
+    if posted:
         return "skip"
     return "ok"
+
+
+def x_is_published(state):
+    """True only when X succeeded and the publish state records a status id."""
+    state = state or {}
+    marker = str(state.get("x") or "")
+    return state.get("state") == "published" and bool(TWEET_ID.fullmatch(marker))
 
 
 def upload_refused(slug, run_id):
@@ -401,7 +416,7 @@ def x_refused(slug, run_id):
     state = load_state(slug) or {}
     if allow_x_word(state, run_id) == "ok":
         return False
-    # The winning run notes x=pending, then posts. A different run is refused.
+    # The holding run notes x=pending, then posts. A failed pending claim is retried.
     if state.get("x") == "pending" and hold(state, run_id) and state.get("youtube"):
         return False
     if state:
@@ -683,16 +698,40 @@ def x_caption(slug):
     return x_video_post.post_text(spec["title"])
 
 
+def require_file(slug, path):
+    """Exit unless path is the locked reviewed mp4 for this slug."""
+    if not SLUG.fullmatch(slug or ""):
+        raise SystemExit("::error::reviewed file check needs a slug. Nothing is posted.")
+    spec = durable_lock(slug) or manifest_lock(slug)
+    if not spec:
+        raise SystemExit(f"::error::{slug} has no reviewed lock. Nothing is posted.")
+    file_path = Path(path)
+    if not file_path.is_file():
+        raise SystemExit(f"::error::{slug} reviewed file is missing. Nothing is posted.")
+    got = hashlib.sha256(file_path.read_bytes()).hexdigest()
+    if got != spec["sha256"]:
+        raise SystemExit(
+            f"::error::{slug} file sha256 is {got}, the lock is {spec['sha256']}. Nothing is posted.")
+    state = load_state(slug) or {}
+    claimed = str(state.get("sha256") or "")
+    if claimed and claimed != got:
+        raise SystemExit(
+            f"::error::{slug} file sha256 is {got}, the publish claim is {claimed}. Nothing is posted.")
+    print(f"::notice::{slug} matches the locked sha256 {got}.")
+    return 0
+
+
 def drop(slug):
-    """Delete ops/publish-once/<slug> after the Short is claimed or recorded, and push that deletion."""
+    """Delete ops/publish-once/<slug> only after X succeeded, and push that deletion."""
     if not SLUG.fullmatch(slug or ""):
         raise SystemExit("::error::publish-once slug is not a slug")
     path = ROOT / "ops/publish-once" / slug
     if not path.is_file():
         print(f"::notice::{path.relative_to(ROOT)} is already gone")
         return 0
-    if not recorded(slug) and not load_state(slug):
-        raise SystemExit(f"::error::{slug} was not uploaded. ops/publish-once/{slug} stays, so it can be tried again.")
+    if not x_is_published(load_state(slug)):
+        raise SystemExit(
+            f"::error::{slug} is not published on X. ops/publish-once/{slug} stays, so the X post can be tried again.")
     bot_identity()
     for _attempt in range(1, 6):
         sync_main()
@@ -700,8 +739,9 @@ def drop(slug):
         if not target.is_file():
             print(f"::notice::ops/publish-once/{slug} is already gone")
             return 0
-        if not recorded(slug) and not load_state(slug):
-            raise SystemExit(f"::error::{slug} is not on the upload ledger. The trigger file stays.")
+        if not x_is_published(load_state(slug)):
+            raise SystemExit(
+                f"::error::{slug} is not published on X. ops/publish-once/{slug} stays, so the X post can be tried again.")
         subprocess.run(["git", "rm", "-f", f"ops/publish-once/{slug}"], cwd=ROOT, check=True)
         commit = subprocess.run(
             ["git", "commit", "-qm", f"Remove publish-once trigger for {slug}"], cwd=ROOT)
@@ -750,6 +790,10 @@ def main(argv):
             raise SystemExit(f"::error::{argv[2]}: {problem}. Nothing is rendered, uploaded or posted.")
         print(f"::notice::{argv[2]} is locked to the reviewed file.", file=sys.stderr)
         return 0
+    if len(argv) >= 2 and argv[1] == "--require-file":
+        if len(argv) != 4:
+            raise SystemExit("usage: python3 tools/once_video.py --require-file <slug> <path>")
+        return require_file(argv[2], argv[3])
     if len(argv) >= 2 and argv[1] == "--x-caption":
         if len(argv) != 3:
             raise SystemExit("usage: python3 tools/once_video.py --x-caption <slug>")

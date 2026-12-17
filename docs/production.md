@@ -38,7 +38,8 @@ The moving hook clip (`tools/video_clip.py`) is separate: about $0.41 per clip, 
 
 | Piece | Role |
 |---|---|
-| `.github/workflows/shorts.yml` | One Short. `ops/preview-once/<slug>` renders a preview and does not upload. `ops/publish-once/<slug>` is the one publish route. An article push does not start it. Long videos stay paused while `ops/videos-paused` exists. |
+| `.github/workflows/shorts.yml` | One Short. `ops/preview-once/<slug>` renders a preview and does not upload. `ops/publish-once/<slug>` is the one publish route. An article push does not start it. Long videos stay paused while `ops/videos-paused` exists. YouTube and Buffer run here, then it starts the X workflow. |
+| `.github/workflows/short-x.yml` | Posts that reviewed Short on X in a new run, so the job reads the current `X_REFRESH_TOKEN`. It shares the `x-post-oauth2` lock with the article poster. |
 | `video/story.py` | The Short. Constants for the cut are at the top of the file: `XFADE`, `SHOT_MAX`, `USE_DEFAULT_SFX`. The voice comes from `video/short.py`. |
 | `video/full.py` | The long video. `SCENE_MAX` and `SCENE_XFADE` set the shot length and the crossfade. The voice comes from `video/short.py`. It exits if the article has no `video` script for that language. |
 | `video/upload.py` | Uploads to YouTube. Refuses a Short whose slug or title is already in `content/shorts.json`, `ops/story-pending.json` or `ops/short-uploads.json`, or whose publish is already claimed or finished in `ops/publish-state/`. It records every new Short in `ops/short-uploads.json`. |
@@ -64,9 +65,9 @@ credit: Photos: ...
 tags: Tesla, TrendingTesla
 ```
 
-Pushing that file to main is the only publish step. The workflow claims the slug, copies those bytes (it does not render again), uploads them to YouTube public with the thumbnail at the first frame, sends Buffer to Facebook, Instagram and TikTok, and posts the video on X. The main X post is the title with no link. The reply is the YouTube URL and `https://trendingtesla.com/<slug>/`. The trigger is then removed. The byte lock stays in `ops/approved-renders/<slug>.json`.
+Pushing that file to main is the only publish step. The workflow claims the slug, copies those bytes (it does not render again), uploads them to YouTube public with the thumbnail at the first frame, and sends Buffer to Facebook, Instagram and TikTok. It then starts a new run of `.github/workflows/short-x.yml` for the X video. The main X post is the title with no link. The reply is the YouTube URL and `https://trendingtesla.com/<slug>/`. GitHub Actions keeps the secrets from the moment a run is created, so the X post is its own workflow. The article workflow refreshes `X_REFRESH_TOKEN` before its Cloudflare wait, and a Short run created during that wait sees the rotated secret. If `X_REFRESH_TOKEN` was written at or after the Short run was created, that run dispatches itself again and does not call the token endpoint. The trigger is removed only when the publish state is `published` and `x` is the status id. The byte lock stays in `ops/approved-renders/<slug>.json`.
 
-Do not add `APPROVED_RENDERS` in a separate pull request, and do not push `ops/x-video/<slug>`. That old X trigger is refused and does not post. A second publish for a slug that is already published, or already in progress, is refused before any upload or post. A re-run of the same GitHub run may upload to YouTube only when that upload is not recorded yet. Buffer and X are claimed before they are sent, so a re-run does not send them again.
+Do not add `APPROVED_RENDERS` in a separate pull request, and do not push `ops/x-video/<slug>`. That old X trigger is refused and does not post. A second publish for a slug that is already published, or already in progress, is refused before any upload or post. A re-run of the same GitHub run may upload to YouTube only when that upload is not recorded yet. Buffer is claimed before it is sent, so a re-run does not send it again. An X post left at `pending` is posted again by the publish run that holds the claim. `ops/publish-once/<slug>` stays until that post succeeds.
 
 `ops/videos-paused` stays, so every other slug is still paused. This route does not make or upload a long video. The voice on a new render is Kokoro `am_fenrir` at speed 1.1. A locked file is not spoken again.
 

@@ -1,0 +1,150 @@
+name: Post a published Short on X
+
+# The X video post for one reviewed Short. This is a separate workflow run so it
+# reads X_REFRESH_TOKEN from a snapshot taken when this run is created, not from
+# the Make YouTube videos run that started several minutes earlier.
+# shorts.yml dispatches this after YouTube and Buffer succeed.
+# A manual run retries a publish that already has YouTube and Buffer: pass the
+# run id that holds ops/publish-state/<slug>.json, not this run's id.
+# The reviewed mp4 is the artifact publish-<run id> from that YouTube run, or the
+# locked file in the repo when the artifact is gone. The sha256 must match the lock.
+# Shares x-post-oauth2 with the article poster. The job starts only after that
+# group is free. If X_REFRESH_TOKEN was written at or after this run was created,
+# this run dispatches itself again and does not call the token endpoint.
+# The publish-once file is removed only after X succeeds.
+on:
+  workflow_dispatch:
+    inputs:
+      slug:
+        description: "Article slug"
+        required: true
+      publish_run:
+        description: "Run id that holds the publish claim in ops/publish-state"
+        required: true
+      youtube_url:
+        description: "https://youtu.be/... for the reply"
+        required: true
+      artifact_run:
+        description: "Run id whose publish-<id> artifact is the reviewed mp4. Empty uses publish_run."
+        required: false
+        default: ""
+      attempt:
+        description: "Re-dispatch count after a stale X_REFRESH_TOKEN snapshot"
+        required: false
+        default: "0"
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: x-post-oauth2
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+      - name: Refuse a stale X token snapshot
+        id: fresh
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_SECRETS_TOKEN: ${{ secrets.GH_SECRETS_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          GUARD_ATTEMPT: ${{ github.event.inputs.attempt }}
+          GUARD_SLUG: ${{ github.event.inputs.slug }}
+          GUARD_PUBLISH_RUN: ${{ github.event.inputs.publish_run }}
+          GUARD_YOUTUBE_URL: ${{ github.event.inputs.youtube_url }}
+          GUARD_ARTIFACT_RUN: ${{ github.event.inputs.artifact_run }}
+        run: python3 tools/x_token_guard.py --workflow short-x.yml
+      - name: Download the reviewed Short
+        if: steps.fresh.outputs.stale != '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PUBLISH_RUN_ID: ${{ github.event.inputs.publish_run }}
+          ARTIFACT_RUN: ${{ github.event.inputs.artifact_run }}
+        run: |
+          set -euo pipefail
+          rid="${ARTIFACT_RUN:-}"
+          [ -n "$rid" ] || rid="$PUBLISH_RUN_ID"
+          case "$rid" in
+            ''|*[!0-9]*) echo "::error::artifact run id is not a run id. Nothing is posted."; exit 1 ;;
+          esac
+          mkdir -p video/out
+          if gh run download "$rid" -n "publish-$rid" -D video/out; then
+            echo "::notice::Downloaded artifact publish-$rid"
+          else
+            echo "::notice::Artifact publish-$rid is unavailable. The locked file in the repo will be checked."
+            rm -rf video/out
+            mkdir -p video/out
+          fi
+      - name: Post the video on X
+        if: steps.fresh.outputs.stale != '1'
+        env:
+          SLUG: ${{ github.event.inputs.slug }}
+          YOUTUBE_URL: ${{ github.event.inputs.youtube_url }}
+          PUBLISH_RUN_ID: ${{ github.event.inputs.publish_run }}
+          X_CLIENT_ID: ${{ secrets.X_CLIENT_ID }}
+          X_CLIENT_SECRET: ${{ secrets.X_CLIENT_SECRET }}
+          X_REFRESH_TOKEN: ${{ secrets.X_REFRESH_TOKEN }}
+          GH_SECRETS_TOKEN: ${{ secrets.GH_SECRETS_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          python3 -c 'import os,sys; sys.path.insert(0,"tools"); import once_video; slug,run,url=os.environ["SLUG"],os.environ["PUBLISH_RUN_ID"],os.environ["YOUTUBE_URL"]; ok=once_video.SLUG.fullmatch(slug) and once_video.RUN_ID.fullmatch(run) and once_video.YT_URL.fullmatch(url); sys.exit(0 if ok else "::error::X post inputs are not a slug, run id, and youtu.be url. Nothing is posted.")'
+          git fetch -q origin main
+          git checkout origin/main -- "ops/publish-state/${SLUG}.json"
+          git checkout origin/main -- "ops/approved-renders/${SLUG}.json" || true
+          git checkout origin/main -- "ops/publish-once/${SLUG}" || true
+          video=""
+          for f in video/out/*-short.mp4; do
+            [ -f "$f" ] || continue
+            video="$f"
+            break
+          done
+          if [ -z "$video" ]; then
+            video=$(python3 -c 'import os,sys; sys.path.insert(0,"tools"); import once_video; spec=once_video.resolved_lock(os.environ["SLUG"]); sys.stdout.write(spec["file"] if spec else "")')
+          fi
+          if [ -z "$video" ] || [ ! -f "$video" ]; then
+            echo "::error::No reviewed Short file for $SLUG. Nothing is posted."
+            exit 1
+          fi
+          python3 tools/once_video.py --require-file "$SLUG" "$video"
+          decision=$(python3 tools/once_video.py --allow-x "$SLUG" "$PUBLISH_RUN_ID")
+          if [ "$decision" = "skip" ]; then
+            echo "::notice::X was already posted for $SLUG. Not posting again."
+            exit 0
+          fi
+          if [ "$decision" != "ok" ]; then
+            echo "::error::Refusing a second X post for $SLUG. Nothing is posted."
+            exit 1
+          fi
+          # pending already recorded still returns noted=0. That claim is ours, so post.
+          python3 tools/once_video.py --note "$SLUG" "$PUBLISH_RUN_ID" x pending >/dev/null
+          title=$(python3 tools/once_video.py --x-caption "$SLUG")
+          reply=$(python3 tools/once_video.py --x-reply "$SLUG" "$YOUTUBE_URL")
+          set +e
+          python3 tools/x_video_post.py --video "$video" --text "$title" --reply "$reply" | tee "$RUNNER_TEMP/xpost.txt"
+          code=${PIPESTATUS[0]}
+          set -e
+          xid=$(grep -o 'status/[0-9][0-9]*' "$RUNNER_TEMP/xpost.txt" | head -1 | cut -d/ -f2 || true)
+          if [ -n "$xid" ]; then
+            python3 tools/once_video.py --note "$SLUG" "$PUBLISH_RUN_ID" x "$xid" >/dev/null
+          fi
+          if [ "$code" -ne 0 ]; then
+            echo "::error::X video post failed (exit $code). The publish-once file stays. A token HTTP 400 means X_REFRESH_TOKEN is dead: do not dispatch this again until the token is replaced."
+            exit "$code"
+          fi
+          if [ -z "$xid" ]; then
+            echo "::error::X post finished without a status id. The publish-once file stays."
+            exit 1
+          fi
+      - name: Remove the publish-once trigger
+        if: success() && steps.fresh.outputs.stale != '1'
+        env:
+          SLUG: ${{ github.event.inputs.slug }}
+        run: python3 tools/once_video.py --drop "$SLUG"

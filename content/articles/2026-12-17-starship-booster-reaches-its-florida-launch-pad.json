@@ -151,24 +151,24 @@
         "t": "2-5s",
         "text": "Here's why the tower arms still took it.",
         "overlay": "Here's why the arms still took it",
-        "visual": "The chopstick arms holding a Super Heavy booster beside the launch tower, then the bare booster. An earlier booster at a Starship tower, not a Falcon 9.",
+        "visual": "The chopstick arms holding a Super Heavy booster beside the launch tower. An earlier booster at a Starship tower, not a Falcon 9.",
         "img": [
-          "news/starship-booster-reaches-its-florida-launch-pad-2.jpg",
-          "news/starship-booster-reaches-its-florida-launch-pad-1.jpg"
+          "news/starship-booster-reaches-its-florida-launch-pad-2.jpg"
         ],
-        "stock": false
+        "stock": false,
+        "lock": true
       },
       {
         "part": "tension",
         "t": "5-9s",
         "text": "Overnight they set that booster on the mount at pad 39A.",
         "overlay": "On the mount at pad 39A",
-        "visual": "The chopstick arms and the Super Heavy booster at the tower, then the bare booster. The arms and the stage, not a Falcon 9.",
+        "visual": "The same chopstick arms and Super Heavy booster at the tower. The arms and the stage on the tower, not a Falcon 9 and not a Saturn V.",
         "img": [
-          "news/starship-booster-reaches-its-florida-launch-pad-2.jpg",
-          "news/starship-booster-reaches-its-florida-launch-pad-1.jpg"
+          "news/starship-booster-reaches-its-florida-launch-pad-2.jpg"
         ],
-        "stock": false
+        "stock": false,
+        "lock": true
       },
       {
         "part": "tension",
@@ -208,14 +208,25 @@
       },
       {
         "part": "tension",
-        "t": "22-28s",
-        "text": "The ship follows in January, while Sunday's flight from Texas tries to catch both stages.",
-        "overlay": "Sunday tries to catch both stages",
-        "visual": "A Starship upper stage inside a bay, then the ship beside the tower arms, then a Super Heavy booster held by the chopstick arms. The ship that is still to come, and an earlier catch of both kinds of stage. Not a Falcon 9.",
+        "t": "22-25s",
+        "text": "The ship follows in January.",
+        "overlay": "The ship follows in January",
+        "visual": "A Starship upper stage standing inside a bay, heat-shield tiles on the nose. The ship that is still to come, not a booster and not a Falcon 9.",
         "img": [
-          "news/musk-lock-up-waiver-spacex-shares-trump-accounts-3.jpg",
+          "news/musk-lock-up-waiver-spacex-shares-trump-accounts-3.jpg"
+        ],
+        "stock": false,
+        "lock": true
+      },
+      {
+        "part": "tension",
+        "t": "25-30s",
+        "text": "Sunday's flight from Texas tries to catch both stages.",
+        "overlay": "Sunday tries to catch both stages",
+        "visual": "A Starship upper stage beside the tower arms, then a Super Heavy booster held by the chopstick arms. An earlier catch of each stage, not a Falcon 9.",
+        "img": [
           "hubs/starship-15.jpg",
-          "news/starship-booster-reaches-its-florida-launch-pad-2.jpg"
+          "hubs/starship-5-catch.jpg"
         ],
         "stock": false
       },
@@ -232,8 +243,8 @@
         "lock": true
       }
     ],
-    "en": "Booster 24 arrived with no engines. Here's why the tower arms still took it. Overnight they set that booster on the mount at pad 39A. This is the first Starship tanking test outside Texas. That pad launched Saturn V. The stage is more than 200 feet tall, and the 33 engines go on after the test. The ship follows in January, while Sunday's flight from Texas tries to catch both stages. Those engines are still not on it.",
-    "nl": "Booster 24 kwam aan zonder motoren. Daarom namen de torenarmen hem toch mee. In de nacht zetten ze die booster op het platform van pad 39A. Dit is de eerste tanktest van Starship buiten Texas. Dat platform lanceerde de Saturn V. De trap is meer dan 200 voet hoog, en de 33 motoren komen er pas na de test op. Het schip volgt in januari, terwijl de vlucht vanuit Texas op zondag beide trappen probeert te vangen. Die motoren zitten er nog niet op."
+    "en": "Booster 24 arrived with no engines. Here's why the tower arms still took it. Overnight they set that booster on the mount at pad 39A. This is the first Starship tanking test outside Texas. That pad launched Saturn V. The stage is more than 200 feet tall, and the 33 engines go on after the test. The ship follows in January. Sunday's flight from Texas tries to catch both stages. Those engines are still not on it.",
+    "nl": "Booster 24 kwam aan zonder motoren. Daarom namen de torenarmen hem toch mee. In de nacht zetten ze die booster op het platform van pad 39A. Dit is de eerste tanktest van Starship buiten Texas. Dat platform lanceerde de Saturn V. De trap is meer dan 200 voet hoog, en de 33 motoren komen er pas na de test op. Het schip volgt in januari. De vlucht vanuit Texas probeert zondag beide trappen te vangen. Die motoren zitten er nog niet op."
   },
   "credits": [
     {

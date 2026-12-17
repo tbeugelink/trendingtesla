@@ -6,6 +6,8 @@ name: Post a published Short on X
 # shorts.yml dispatches this after YouTube and Buffer succeed.
 # A manual run retries a publish that already has YouTube and Buffer: pass the
 # run id that holds ops/publish-state/<slug>.json, not this run's id.
+# Pushing ops/retry-x/<slug> does the same from the publish state. The file is
+# only a marker. A deletion does not post. YouTube and Buffer are not called.
 # The reviewed mp4 is the artifact publish-<run id> from that YouTube run, or the
 # locked file in the repo when the artifact is gone. The sha256 must match the lock.
 # Shares x-post-oauth2 with the article poster. The job starts only after that
@@ -32,6 +34,10 @@ on:
         description: "Re-dispatch count after a stale X_REFRESH_TOKEN snapshot"
         required: false
         default: "0"
+  push:
+    branches: [main]
+    paths:
+      - ops/retry-x/**
 
 permissions:
   contents: write
@@ -49,24 +55,49 @@ jobs:
       - uses: actions/checkout@v5
         with:
           fetch-depth: 0
+      - name: Read the X request
+        id: req
+        env:
+          SLUG: ${{ github.event.inputs.slug }}
+          PUBLISH_RUN_ID: ${{ github.event.inputs.publish_run }}
+          YOUTUBE_URL: ${{ github.event.inputs.youtube_url }}
+          ARTIFACT_RUN: ${{ github.event.inputs.artifact_run }}
+          BEFORE: ${{ github.event.before }}
+        run: |
+          set -euo pipefail
+          if [ "$GITHUB_EVENT_NAME" = "workflow_dispatch" ]; then
+            python3 -c 'import os,sys; sys.path.insert(0,"tools"); import once_video; slug,run,url=os.environ["SLUG"],os.environ["PUBLISH_RUN_ID"],os.environ["YOUTUBE_URL"]; ok=once_video.SLUG.fullmatch(slug) and once_video.RUN_ID.fullmatch(run) and once_video.YT_URL.fullmatch(url); sys.exit(0 if ok else "::error::X post inputs are not a slug, run id, and youtu.be url. Nothing is posted.")'
+            {
+              echo "skip=0"
+              echo "slug=$SLUG"
+              echo "publish_run=$PUBLISH_RUN_ID"
+              echo "youtube_url=$YOUTUBE_URL"
+              artifact="${ARTIFACT_RUN:-}"
+              [ -n "$artifact" ] || artifact="$PUBLISH_RUN_ID"
+              echo "artifact_run=$artifact"
+            } >> "$GITHUB_OUTPUT"
+          else
+            python3 tools/once_video.py --retry-push "$BEFORE" "$GITHUB_SHA" >> "$GITHUB_OUTPUT"
+          fi
       - name: Refuse a stale X token snapshot
         id: fresh
+        if: success() && steps.req.outputs.skip != '1'
         env:
           GH_TOKEN: ${{ github.token }}
           GH_SECRETS_TOKEN: ${{ secrets.GH_SECRETS_TOKEN }}
           GITHUB_REPOSITORY: ${{ github.repository }}
           GUARD_ATTEMPT: ${{ github.event.inputs.attempt }}
-          GUARD_SLUG: ${{ github.event.inputs.slug }}
-          GUARD_PUBLISH_RUN: ${{ github.event.inputs.publish_run }}
-          GUARD_YOUTUBE_URL: ${{ github.event.inputs.youtube_url }}
-          GUARD_ARTIFACT_RUN: ${{ github.event.inputs.artifact_run }}
+          GUARD_SLUG: ${{ steps.req.outputs.slug }}
+          GUARD_PUBLISH_RUN: ${{ steps.req.outputs.publish_run }}
+          GUARD_YOUTUBE_URL: ${{ steps.req.outputs.youtube_url }}
+          GUARD_ARTIFACT_RUN: ${{ steps.req.outputs.artifact_run }}
         run: python3 tools/x_token_guard.py --workflow short-x.yml
       - name: Download the reviewed Short
-        if: steps.fresh.outputs.stale != '1'
+        if: success() && steps.req.outputs.skip != '1' && steps.fresh.outputs.stale != '1'
         env:
           GH_TOKEN: ${{ github.token }}
-          PUBLISH_RUN_ID: ${{ github.event.inputs.publish_run }}
-          ARTIFACT_RUN: ${{ github.event.inputs.artifact_run }}
+          PUBLISH_RUN_ID: ${{ steps.req.outputs.publish_run }}
+          ARTIFACT_RUN: ${{ steps.req.outputs.artifact_run }}
         run: |
           set -euo pipefail
           rid="${ARTIFACT_RUN:-}"
@@ -83,11 +114,12 @@ jobs:
             mkdir -p video/out
           fi
       - name: Post the video on X
-        if: steps.fresh.outputs.stale != '1'
+        id: post
+        if: success() && steps.req.outputs.skip != '1' && steps.fresh.outputs.stale != '1'
         env:
-          SLUG: ${{ github.event.inputs.slug }}
-          YOUTUBE_URL: ${{ github.event.inputs.youtube_url }}
-          PUBLISH_RUN_ID: ${{ github.event.inputs.publish_run }}
+          SLUG: ${{ steps.req.outputs.slug }}
+          YOUTUBE_URL: ${{ steps.req.outputs.youtube_url }}
+          PUBLISH_RUN_ID: ${{ steps.req.outputs.publish_run }}
           X_CLIENT_ID: ${{ secrets.X_CLIENT_ID }}
           X_CLIENT_SECRET: ${{ secrets.X_CLIENT_SECRET }}
           X_REFRESH_TOKEN: ${{ secrets.X_REFRESH_TOKEN }}
@@ -95,7 +127,6 @@ jobs:
           GITHUB_REPOSITORY: ${{ github.repository }}
         run: |
           set -euo pipefail
-          python3 -c 'import os,sys; sys.path.insert(0,"tools"); import once_video; slug,run,url=os.environ["SLUG"],os.environ["PUBLISH_RUN_ID"],os.environ["YOUTUBE_URL"]; ok=once_video.SLUG.fullmatch(slug) and once_video.RUN_ID.fullmatch(run) and once_video.YT_URL.fullmatch(url); sys.exit(0 if ok else "::error::X post inputs are not a slug, run id, and youtu.be url. Nothing is posted.")'
           git fetch -q origin main
           git checkout origin/main -- "ops/publish-state/${SLUG}.json"
           git checkout origin/main -- "ops/approved-renders/${SLUG}.json" || true
@@ -144,7 +175,12 @@ jobs:
             exit 1
           fi
       - name: Remove the publish-once trigger
-        if: success() && steps.fresh.outputs.stale != '1'
+        if: success() && steps.req.outputs.skip != '1' && steps.fresh.outputs.stale != '1'
         env:
-          SLUG: ${{ github.event.inputs.slug }}
+          SLUG: ${{ steps.req.outputs.slug }}
         run: python3 tools/once_video.py --drop "$SLUG"
+      - name: Remove the X retry file
+        if: success() && steps.req.outputs.slug != '' && steps.fresh.outputs.stale != '1' && (steps.post.outcome == 'success' || steps.req.outputs.skip == '1')
+        env:
+          SLUG: ${{ steps.req.outputs.slug }}
+        run: python3 tools/once_video.py --drop-retry "$SLUG"

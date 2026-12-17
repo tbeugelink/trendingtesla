@@ -24,6 +24,8 @@ before any upload or post.
   python3 tools/once_video.py --x-caption <slug>
   python3 tools/once_video.py --x-reply <slug> <youtube-url>
   python3 tools/once_video.py --youtube-id <slug>
+  python3 tools/once_video.py --retry-push <before> <head>
+  python3 tools/once_video.py --drop-retry <slug>
 
 Stdout is GitHub Actions outputs (key=value) or one decision word. Notices go to stderr.
 --drop removes ops/publish-once/<slug> only when X succeeded and the publish state
@@ -403,6 +405,35 @@ def x_is_published(state):
     return state.get("state") == "published" and bool(TWEET_ID.fullmatch(marker))
 
 
+def retry_word(state):
+    """ok when a publish still owes X. skip when X already succeeded. refuse otherwise."""
+    state = state or {}
+    if x_is_published(state):
+        return "skip"
+    if state.get("state") != "publishing":
+        return "refuse"
+    if state.get("x") not in ("", None, "pending"):
+        return "refuse"
+    if not YT_ID.fullmatch(str(state.get("youtube") or "")) or not RUN_ID.fullmatch(str(state.get("run") or "")):
+        return "refuse"
+    return "ok"
+
+
+def retry_lines(state, slug):
+    """GitHub output lines for one ops/retry-x/<slug> file."""
+    word = retry_word(state)
+    if word == "refuse":
+        raise SystemExit(f"::error::{slug} is not waiting on X. Nothing is posted.")
+    if word != "ok":
+        return ["skip=1", f"slug={slug}"]
+    return [
+        "skip=0",
+        f"slug={slug}",
+        f"publish_run={state['run']}",
+        f"youtube_url=https://youtu.be/{state['youtube']}",
+    ]
+
+
 def upload_refused(slug, run_id):
     """True when video/upload.py must not call YouTube for this Short."""
     state = load_state(slug)
@@ -721,6 +752,70 @@ def require_file(slug, path):
     return 0
 
 
+def retry_push(before, head):
+    """Outputs for a push of ops/retry-x/<slug>. A deletion does not post."""
+    if not before or set(str(before)) <= {"0"}:
+        args = ["diff-tree", "--root", "--no-commit-id", "--name-status", "-r", head, "--", "ops/retry-x"]
+    else:
+        args = ["diff", "--name-status", before, head, "--", "ops/retry-x"]
+    result = subprocess.run(["git", *args], cwd=ROOT, capture_output=True, text=True)
+    if result.returncode != 0:
+        raise SystemExit(f"::error::git {' '.join(args)} failed: {result.stderr.strip()[:200]}")
+    slugs = []
+    for line in result.stdout.splitlines():
+        parts = line.split("\t")
+        if len(parts) < 2:
+            continue
+        status, path = parts[0][:1], parts[-1]
+        if status in ("R", "C"):
+            status = "A"
+        if status not in ("A", "M"):
+            continue
+        slug = Path(path).name
+        if not SLUG.fullmatch(slug) or not (ROOT / "ops" / "retry-x" / slug).is_file():
+            continue
+        slugs.append(slug)
+    if not slugs:
+        print("skip=1")
+        return 0
+    if len(slugs) != 1:
+        raise SystemExit(f"::error::one X retry file only, found {', '.join(slugs)}. Nothing is posted.")
+    for line in retry_lines(load_state(slugs[0]), slugs[0]):
+        print(line)
+    return 0
+
+
+def drop_retry(slug):
+    """Delete ops/retry-x/<slug> after X succeeded, and push that deletion."""
+    if not SLUG.fullmatch(slug or ""):
+        raise SystemExit("::error::X retry slug is not a slug")
+    path = ROOT / "ops" / "retry-x" / slug
+    if not path.is_file():
+        print(f"::notice::ops/retry-x/{slug} is already gone")
+        return 0
+    if not x_is_published(load_state(slug)):
+        raise SystemExit(f"::error::{slug} is not published on X. ops/retry-x/{slug} stays.")
+    bot_identity()
+    for _attempt in range(1, 6):
+        sync_main()
+        target = ROOT / "ops" / "retry-x" / slug
+        if not target.is_file():
+            print(f"::notice::ops/retry-x/{slug} is already gone")
+            return 0
+        if not x_is_published(load_state(slug)):
+            raise SystemExit(f"::error::{slug} is not published on X. ops/retry-x/{slug} stays.")
+        subprocess.run(["git", "rm", "-f", f"ops/retry-x/{slug}"], cwd=ROOT, check=True)
+        commit = subprocess.run(["git", "commit", "-qm", f"Remove X retry for {slug}"], cwd=ROOT)
+        if commit.returncode != 0:
+            raise SystemExit("::error::could not commit the X retry removal")
+        push = subprocess.run(["git", "push", "-q", "origin", "HEAD:main"], cwd=ROOT)
+        if push.returncode == 0:
+            print(f"::notice::Removed ops/retry-x/{slug}")
+            return 0
+        subprocess.run(["git", "reset", "-q", "--hard", "HEAD~1"], cwd=ROOT, check=False)
+    raise SystemExit(f"::error::could not push the removal of ops/retry-x/{slug}")
+
+
 def drop(slug):
     """Delete ops/publish-once/<slug> only after X succeeded, and push that deletion."""
     if not SLUG.fullmatch(slug or ""):
@@ -760,6 +855,14 @@ def main(argv):
         if len(argv) != 3:
             raise SystemExit("usage: python3 tools/once_video.py --drop <slug>")
         return drop(argv[2])
+    if len(argv) >= 2 and argv[1] == "--drop-retry":
+        if len(argv) != 3:
+            raise SystemExit("usage: python3 tools/once_video.py --drop-retry <slug>")
+        return drop_retry(argv[2])
+    if len(argv) >= 2 and argv[1] == "--retry-push":
+        if len(argv) != 4:
+            raise SystemExit("usage: python3 tools/once_video.py --retry-push <before> <head>")
+        return retry_push(argv[2], argv[3])
     if len(argv) >= 2 and argv[1] == "--claim":
         if len(argv) != 4:
             raise SystemExit("usage: python3 tools/once_video.py --claim <slug> <run-id>")

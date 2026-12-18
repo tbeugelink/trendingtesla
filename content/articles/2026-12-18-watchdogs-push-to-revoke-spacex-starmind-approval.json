@@ -136,7 +136,7 @@
       "why": "Both outlets report Frequency Forward's letter asking the FCC to revoke the Starmind approval, and the FCC, Ars Technica and NASASpaceFlight describe the 1 million-satellite license."
     },
     "learning": {
-      "test": "The satellite field is on screen for the revocation and the license, the night-sky train for the 50-fold warning, and the upper stage plus the rocket for the deployment the license still allows."
+      "test": "Each beat uses stills that are not reused: the night-sky train for the revocation, one satellite for the license, the release for the approval, the landscape train for the NEPA review, Earth from orbit for the territory line, the liftoff and the tower for 2040, the constellation for the fifty-fold increase, and the clean-room stack plus the pad for the license they want back."
     },
     "signals": {
       "hook": "claim",
@@ -148,10 +148,9 @@
         "t": "0-2s",
         "text": "One million satellites face revocation.",
         "overlay": "1 million satellites face revocation",
-        "visual": "A train of satellites crossing the Milky Way above a dark road, then one large satellite among many above Earth. The million-satellite claim. Not a photograph of the letter.",
+        "visual": "A train of satellites crossing the Milky Way above a dark road. The million-satellite claim. Not a photograph of the letter.",
         "img": [
-          "lib/starlink-satellites.jpg",
-          "topics/starlink-2.jpg"
+          "lib/starlink-satellites.jpg"
         ],
         "stock": false,
         "sfx": "a quiet night wind under a train of satellites"
@@ -159,90 +158,88 @@
       {
         "part": "tension",
         "t": "2-6s",
-        "text": "Here's why: Frequency Forward wants the FCC to revoke the license.",
+        "text": "Here's why: Frequency Forward wants it revoked.",
         "overlay": "Frequency Forward wants it revoked",
-        "visual": "The large satellite, then a stack of flat satellites on an upper stage. The hardware the license covers. Not the letter.",
+        "visual": "A satellite among many above Earth. The hardware whose license Frequency Forward wants revoked. Not the letter.",
         "img": [
-          "topics/starlink-2.jpg",
-          "gen/spacex-first-starlink-launch-2019-satellites-stacked-like-deck-of-cards.jpg"
-        ],
-        "stock": false
-      },
-      {
-        "part": "tension",
-        "t": "6-11s",
-        "text": "The group wrote it was alarmed the approval came before Congress.",
-        "overlay": "Alarmed it came before Congress",
-        "visual": "Satellites leaving an upper stage above Earth, then the large satellite among many. The approval that came before Congress. Not a hearing.",
-        "img": [
-          "topics/starlink-launch-stack.jpg",
           "topics/starlink-2.jpg"
         ],
         "stock": false
       },
       {
         "part": "tension",
-        "t": "11-16s",
-        "text": "That means environmental groups want Congress to demand a NEPA review.",
-        "overlay": "They want a full NEPA review",
-        "visual": "A train of satellites crossing the Milky Way, then the same kind of train over a dark landscape. The night sky the groups want reviewed.",
+        "t": "6-10s",
+        "text": "The group was alarmed the approval came before Congress.",
+        "overlay": "Alarmed it came before Congress",
+        "visual": "Satellites leaving an upper stage above Earth, then a stack of flat satellites fanning out from that stage. The approval already moving. Not a hearing.",
         "img": [
-          "lib/starlink-satellites.jpg",
+          "topics/starlink-launch-stack.jpg",
+          "gen/spacex-first-starlink-launch-2019-satellites-stacked-like-deck-of-cards.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "10-13s",
+        "text": "So environmental groups want a NEPA review.",
+        "overlay": "Groups want a NEPA review",
+        "visual": "A train of satellites over a dark landscape and a windmill. The night sky those groups want reviewed.",
+        "img": [
           "gen/spacex-first-starlink-launch-2019-satellites-stacked-like-deck-of-cards-x3-11042050.jpg"
         ],
         "stock": false
       },
       {
         "part": "tension",
-        "t": "16-21s",
-        "text": "The FCC skipped that review because it said space is not US territory.",
+        "t": "13-18s",
+        "text": "The FCC skipped it and said space is not US territory.",
         "overlay": "FCC said space is not US territory",
-        "visual": "A field of satellites above the curve of Earth, then satellites released from an upper stage. Orbit, which the FCC said is not US territory.",
+        "visual": "A satellite above Earth's limb, then Earth filling the frame from orbit. Outer space, which the FCC said is not US territory.",
         "img": [
-          "topics/starlink-1.jpg",
-          "topics/starlink-launch-stack.jpg"
+          "topics/satellite-ai.jpg",
+          "gen/how-spacex-catches-both-starship-stages-why-ship-takes-22-hours-booster-7-minutes.jpg"
         ],
         "stock": false
       },
       {
         "part": "tension",
-        "t": "21-26s",
-        "text": "The license still allows up to one million satellites by twenty forty.",
-        "overlay": "Up to 1 million satellites by 2040",
-        "visual": "A stack of flat satellites leaving an upper stage, then a rocket on a pad in steam. The deployment the license still allows through 2040. Not a Starmind launch.",
+        "t": "18-22s",
+        "text": "That license still allows one million satellites by twenty forty.",
+        "overlay": "1 million satellites by 2040",
+        "visual": "A Falcon 9 climbing through cloud, then a rocket stacked beside its tower at dawn. The launches the license still allows through 2040. Not a Starmind launch.",
         "img": [
-          "gen/spacex-first-starlink-launch-2019-satellites-stacked-like-deck-of-cards.jpg",
-          "topics/spacex-1.jpg"
+          "news/starlink-falcon9-gracefo.jpg",
+          "topics/spacex-7.jpg"
         ],
         "stock": false,
-        "sfx": "steam venting around a rocket on the pad"
+        "sfx": "a rocket roar as the Falcon climbs"
       },
       {
         "part": "tension",
-        "t": "26-31s",
-        "text": "A full build would be about fifty times the satellites flying now.",
-        "overlay": "About 50 times the satellites now",
-        "visual": "A bright train of satellites across the stars, then the same kind of train over a dark landscape. About 50 times the satellites already visible from the ground.",
+        "t": "22-26s",
+        "text": "A full build means about fifty times more satellites.",
+        "overlay": "About 50 times more satellites",
+        "visual": "A field of satellites above Earth, then a row of flat satellites released in orbit. About 50 times the satellites flying now.",
         "img": [
-          "lib/starlink-satellites.jpg",
-          "gen/spacex-first-starlink-launch-2019-satellites-stacked-like-deck-of-cards-x3-11042050.jpg"
+          "topics/starlink-1.jpg",
+          "gen/how-much-does-it-cost-to-send-1-kg-into-space-shuttle-falcon-9-starship-x2-11081151.jpg"
         ],
         "stock": false
       },
       {
         "part": "payoff",
-        "t": "31-34s",
+        "t": "26-29s",
         "text": "And that license is what they want taken back.",
         "overlay": "That license is what they want gone",
-        "visual": "The large satellite among many again, then the wider field. The license they want taken back, which runs into the million satellites when the Short restarts.",
+        "visual": "A tall stack of flat satellites in a clean room, then a full rocket on its coastal pad. The license they want taken back, which runs into the million satellites when the Short restarts.",
         "img": [
-          "topics/starlink-2.jpg",
-          "topics/starlink-1.jpg"
+          "gen/spacex-first-starlink-launch-2019-satellites-stacked-like-deck-of-cards-x2-11042048.jpg",
+          "lib/starship-pad.jpg"
         ],
         "stock": false
       }
     ],
-    "en": "One million satellites face revocation. Here's why: Frequency Forward wants the FCC to revoke the license. The group wrote it was alarmed the approval came before Congress. That means environmental groups want Congress to demand a NEPA review. The FCC skipped that review because it said space is not US territory. The license still allows up to one million satellites by twenty forty. A full build would be about fifty times the satellites flying now. And that license is what they want taken back.",
-    "nl": "Eén miljoen satellieten kunnen hun vergunning kwijtraken. Daarom: Frequency Forward wil dat de FCC de vergunning van SpaceX intrekt. De groep schreef dat ze gealarmeerd was omdat de goedkeuring er was voordat het Congres keek. Dat betekent dat milieugroepen willen dat het Congres een volledige NEPA-toets eist. De FCC sloeg die toets over, omdat de ruimte volgens de commissie geen Amerikaans grondgebied is. De vergunning staat nog steeds maximaal één miljoen satellieten toe tot 2040. Een volledige opbouw zou ongeveer vijftig keer de satellieten zijn die nu vliegen. En die vergunning is precies wat ze terug willen draaien."
+    "en": "One million satellites face revocation. Here's why: Frequency Forward wants it revoked. The group was alarmed the approval came before Congress. So environmental groups want a NEPA review. The FCC skipped it and said space is not US territory. That license still allows one million satellites by twenty forty. A full build means about fifty times more satellites. And that license is what they want taken back.",
+    "nl": "Eén miljoen satellieten kunnen hun vergunning kwijtraken. Daarom: Frequency Forward wil die vergunning intrekken. De groep was gealarmeerd omdat de goedkeuring er was voordat het Congres keek. Dus milieugroepen willen een NEPA-toets. De FCC sloeg die over en zei dat de ruimte geen Amerikaans grondgebied is. Die vergunning staat nog steeds één miljoen satellieten toe tot 2040. Een volledige opbouw betekent ongeveer vijftig keer zoveel satellieten. En die vergunning is precies wat ze terug willen draaien."
   }
 }

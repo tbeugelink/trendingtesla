@@ -1218,5 +1218,37 @@
     "license": "Public domain",
     "credit": "NASA, Public domain, Wikimedia Commons",
     "added": "2026-12-17"
+  },
+  "news/musk-says-grok-4-8-arrives-next-week-1.jpg": {
+    "article": "musk-says-grok-4-8-arrives-next-week",
+    "real": true,
+    "page": "https://commons.wikimedia.org/wiki/File:2019-06-11-tesla-shareholder-meeting-elon-musk.jpg",
+    "license": "CC BY 2.0",
+    "credit": "Steve Jurvetson, CC BY 2.0, Wikimedia Commons",
+    "added": "2026-12-18"
+  },
+  "news/musk-says-grok-4-8-arrives-next-week-2.jpg": {
+    "article": "musk-says-grok-4-8-arrives-next-week",
+    "real": true,
+    "page": "https://commons.wikimedia.org/wiki/File:Frontier_Supercomputer_(3).jpg",
+    "license": "CC BY 2.0",
+    "credit": "OLCF at ORNL, CC BY 2.0, Wikimedia Commons",
+    "added": "2026-12-18"
+  },
+  "news/musk-says-grok-4-8-arrives-next-week-3.jpg": {
+    "article": "musk-says-grok-4-8-arrives-next-week",
+    "real": true,
+    "page": "https://commons.wikimedia.org/wiki/File:Frontier_Supercomputer_(2).jpg",
+    "license": "CC BY 2.0",
+    "credit": "OLCF at ORNL, CC BY 2.0, Wikimedia Commons",
+    "added": "2026-12-18"
+  },
+  "news/musk-says-grok-4-8-arrives-next-week-4.jpg": {
+    "article": "musk-says-grok-4-8-arrives-next-week",
+    "real": true,
+    "page": "https://commons.wikimedia.org/wiki/File:Frontier_Supercomputer_(1).jpg",
+    "license": "CC BY 2.0",
+    "credit": "OLCF at ORNL, CC BY 2.0, Wikimedia Commons",
+    "added": "2026-12-18"
   }
 }

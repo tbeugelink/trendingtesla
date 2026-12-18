@@ -40,6 +40,36 @@
       "file": "news/musk-says-grok-4-8-arrives-next-week-4.jpg",
       "credit": "OLCF at ORNL, CC BY 2.0, via Wikimedia Commons. The aisle between the racks of Frontier at Oak Ridge. A public supercomputer, not an xAI site",
       "page": "https://commons.wikimedia.org/wiki/File:Frontier_Supercomputer_(1).jpg"
+    },
+    {
+      "file": "news/musk-says-grok-4-8-arrives-next-week-5.jpg",
+      "credit": "Steve Jurvetson, CC BY 2.0, via Wikimedia Commons. Elon Musk speaking with a microphone at Tesla's annual shareholder meeting on 11 June 2019, framed so the whole head stays in view. Not a photograph of the December 2026 post",
+      "page": "https://commons.wikimedia.org/wiki/File:2019-06-11-tesla-shareholder-meeting-elon-musk.jpg"
+    },
+    {
+      "file": "news/musk-says-grok-4-8-arrives-next-week-8.jpg",
+      "credit": "OLCF at ORNL, CC BY 2.0, via Wikimedia Commons. A row of cabinets in Oak Ridge's Summit supercomputer hall. A public machine room, not an xAI data center",
+      "page": "https://commons.wikimedia.org/wiki/File:Summit_Supercomputer_2018.jpg"
+    },
+    {
+      "file": "news/musk-says-grok-4-8-arrives-next-week-9.jpg",
+      "credit": "Derrick Coetzee, CC0, via Wikimedia Commons. The back of a server rack at the NERSC data center, blades and white network cables. Not an xAI site",
+      "page": "https://commons.wikimedia.org/wiki/File:Rear_of_rack_at_NERSC_data_center_-_closeup.jpg"
+    },
+    {
+      "file": "news/musk-says-grok-4-8-arrives-next-week-10.jpg",
+      "credit": "Javils00, CC0, via Wikimedia Commons. An NVIDIA GPU server node in a rack. Not an xAI machine",
+      "page": "https://commons.wikimedia.org/wiki/File:Grafica_Nvidia_B200.jpg"
+    },
+    {
+      "file": "news/musk-says-grok-4-8-arrives-next-week-11.jpg",
+      "credit": "Diego3336, CC BY 2.0, via Wikimedia Commons. An NVIDIA graphics chip on a circuit board. Not a photograph of a Grok model",
+      "page": "https://commons.wikimedia.org/wiki/File:NVidia_G71_GPU.jpg"
+    },
+    {
+      "file": "news/musk-says-grok-4-8-arrives-next-week-12.jpg",
+      "credit": "D Coetzee, CC0, via Wikimedia Commons. A dense column of servers and network cables in the NERSC data center. Not an xAI site",
+      "page": "https://commons.wikimedia.org/wiki/File:UPS_Power_Management_Module,_iDataPlex_racks_with_network_cabling_in_NERSC_data_center_(2).jpg"
     }
   ],
   "real_photos": [
@@ -167,13 +197,14 @@
         "t": "0-2s",
         "text": "Musk says Grok four point eight arrives next week.",
         "overlay": "Musk says Grok 4.8 arrives next week",
-        "visual": "Elon Musk on a dark stage, microphone in one hand, the other hand open, speaking. The 2019 shareholder meeting, not the December post.",
+        "visual": "Elon Musk on a dark stage, full head and microphone in frame, speaking. The 2019 shareholder meeting, not the December post.",
         "img": [
           "news/musk-says-grok-4-8-arrives-next-week-5.jpg",
-          "news/musk-says-grok-4-8-arrives-next-week-5.jpg"
+          "news/musk-says-grok-4-8-arrives-next-week-6.jpg",
+          "news/musk-says-grok-4-8-arrives-next-week-7.jpg"
         ],
         "stock": false,
-        "lock": true,
+        "lock": false,
         "sfx": "a quiet stage and one voice close to a microphone"
       },
       {
@@ -181,104 +212,105 @@
         "t": "2-6s",
         "text": "Here's why: the one point seven trillion model is in reinforcement learning.",
         "overlay": "1.7 trillion model is in learning",
-        "visual": "Rows of blue and red cable looms on a supercomputer, the kind of machine that trains a model this size.",
+        "visual": "Blue and red cable looms on a supercomputer, then a row of black cabinets in a machine hall.",
         "img": [
           "news/musk-says-grok-4-8-arrives-next-week-2.jpg",
-          "news/musk-says-grok-4-8-arrives-next-week-3.jpg"
+          "news/musk-says-grok-4-8-arrives-next-week-8.jpg"
         ],
         "stock": false,
-        "lock": true
+        "lock": false
       },
       {
         "part": "tension",
         "t": "6-11s",
         "text": "He calls it a major improvement over Grok four point seven, and not leading yet.",
         "overlay": "A major improvement over Grok 4.7",
-        "visual": "A closer wall of the same cable looms, compute without a car or a rocket.",
+        "visual": "A long row of supercomputer cabinets, then the back of a rack of servers.",
         "img": [
-          "news/musk-says-grok-4-8-arrives-next-week-3.jpg",
-          "news/musk-says-grok-4-8-arrives-next-week-2.jpg"
+          "news/musk-says-grok-4-8-arrives-next-week-8.jpg",
+          "news/musk-says-grok-4-8-arrives-next-week-9.jpg"
         ],
         "stock": false,
-        "lock": true
+        "lock": false
       },
       {
         "part": "tension",
         "t": "11-15s",
         "text": "A looped one point eight trillion model has much improved data.",
         "overlay": "A looped 1.8 trillion model",
-        "visual": "The cable loops again, the same path running more than once.",
+        "visual": "Server blades in a rack, then the aisle of a machine room.",
         "img": [
-          "news/musk-says-grok-4-8-arrives-next-week-3.jpg",
-          "news/musk-says-grok-4-8-arrives-next-week-2.jpg"
+          "news/musk-says-grok-4-8-arrives-next-week-9.jpg",
+          "news/musk-says-grok-4-8-arrives-next-week-4.jpg"
         ],
         "stock": false,
-        "lock": true
+        "lock": false
       },
       {
         "part": "tension",
         "t": "15-19s",
         "text": "It finishes training next week, then reinforcement learning.",
         "overlay": "It finishes training next week",
-        "visual": "The aisle between the racks, the line the model still has to travel.",
+        "visual": "The machine-room aisle, then a GPU server node.",
         "img": [
-          "news/musk-says-grok-4-8-arrives-next-week-2.jpg",
-          "news/musk-says-grok-4-8-arrives-next-week-3.jpg"
+          "news/musk-says-grok-4-8-arrives-next-week-4.jpg",
+          "news/musk-says-grok-4-8-arrives-next-week-10.jpg"
         ],
         "stock": false,
-        "lock": true
+        "lock": false
       },
       {
         "part": "tension",
         "t": "19-23s",
         "text": "It releases in three or four weeks as Grok four point nine.",
         "overlay": "Grok 4.9 in three or four weeks",
-        "visual": "The long rack aisle, a few weeks further down the same line.",
+        "visual": "A GPU server node, then a graphics chip on a board.",
         "img": [
-          "news/musk-says-grok-4-8-arrives-next-week-3.jpg",
-          "news/musk-says-grok-4-8-arrives-next-week-2.jpg"
+          "news/musk-says-grok-4-8-arrives-next-week-10.jpg",
+          "news/musk-says-grok-4-8-arrives-next-week-11.jpg"
         ],
         "stock": false,
-        "lock": true
+        "lock": false
       },
       {
         "part": "tension",
         "t": "23-26s",
         "text": "All signs suggest it will be strong.",
         "overlay": "All signs suggest it will be strong",
-        "visual": "Dense cable looms, the machine he says the signs favor.",
+        "visual": "A graphics chip, then a dense column of servers and network cables.",
         "img": [
-          "news/musk-says-grok-4-8-arrives-next-week-2.jpg",
-          "news/musk-says-grok-4-8-arrives-next-week-3.jpg"
+          "news/musk-says-grok-4-8-arrives-next-week-11.jpg",
+          "news/musk-says-grok-4-8-arrives-next-week-12.jpg"
         ],
         "stock": false,
-        "lock": true
+        "lock": false
       },
       {
         "part": "tension",
         "t": "26-30s",
         "text": "A looped three point six trillion model starts training on Christmas Eve.",
         "overlay": "3.6 trillion starts on Christmas Eve",
-        "visual": "The machine-room aisle again. Training starts here. Nothing has shipped.",
+        "visual": "A server column, a supercomputer row, and a rack of blades. Training has not started.",
         "img": [
-          "news/musk-says-grok-4-8-arrives-next-week-2.jpg",
-          "news/musk-says-grok-4-8-arrives-next-week-3.jpg"
+          "news/musk-says-grok-4-8-arrives-next-week-12.jpg",
+          "news/musk-says-grok-4-8-arrives-next-week-8.jpg",
+          "news/musk-says-grok-4-8-arrives-next-week-9.jpg"
         ],
         "stock": false,
-        "lock": true
+        "lock": false
       },
       {
         "part": "payoff",
         "t": "30-34s",
         "text": "No benchmark is out yet.",
         "overlay": "No benchmark is out yet",
-        "visual": "Musk with the microphone again. The line he described, and no published score.",
+        "visual": "Elon Musk again, full head and microphone, the same frame as the opening.",
         "img": [
           "news/musk-says-grok-4-8-arrives-next-week-5.jpg",
-          "news/musk-says-grok-4-8-arrives-next-week-5.jpg"
+          "news/musk-says-grok-4-8-arrives-next-week-6.jpg"
         ],
         "stock": false,
-        "lock": true
+        "lock": false
       }
     ],
     "en": "Musk says Grok four point eight arrives next week. Here's why: the one point seven trillion model is in reinforcement learning. He calls it a major improvement over Grok four point seven, and not leading yet. A looped one point eight trillion model has much improved data. It finishes training next week, then reinforcement learning. It releases in three or four weeks as Grok four point nine. All signs suggest it will be strong. A looped three point six trillion model starts training on Christmas Eve. No benchmark is out yet.",

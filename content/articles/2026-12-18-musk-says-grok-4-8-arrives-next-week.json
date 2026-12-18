@@ -147,7 +147,7 @@
       "why": "The release he named is the claim, and the first frame is Musk speaking into a microphone."
     },
     "loop": {
-      "last": "And no benchmark is out yet.",
+      "last": "No benchmark is out yet.",
       "how": "No published benchmark runs straight back into Musk saying Grok 4.8 arrives next week when the Short restarts."
     },
     "proof": {
@@ -165,12 +165,12 @@
       {
         "part": "hook",
         "t": "0-2s",
-        "text": "Musk says Grok 4.8 arrives next week.",
+        "text": "Musk says Grok four point eight arrives next week.",
         "overlay": "Musk says Grok 4.8 arrives next week",
         "visual": "Elon Musk on a dark stage, microphone in one hand, the other hand open, speaking. The 2019 shareholder meeting, not the December post.",
         "img": [
-          "news/musk-says-grok-4-8-arrives-next-week-1.jpg",
-          "news/musk-says-grok-4-8-arrives-next-week-2.jpg"
+          "news/musk-says-grok-4-8-arrives-next-week-5.jpg",
+          "news/musk-says-grok-4-8-arrives-next-week-5.jpg"
         ],
         "stock": false,
         "lock": true,
@@ -179,7 +179,7 @@
       {
         "part": "tension",
         "t": "2-6s",
-        "text": "Here's why: the 1.7 trillion model is in reinforcement learning.",
+        "text": "Here's why: the one point seven trillion model is in reinforcement learning.",
         "overlay": "1.7 trillion model is in learning",
         "visual": "Rows of blue and red cable looms on a supercomputer, the kind of machine that trains a model this size.",
         "img": [
@@ -192,7 +192,7 @@
       {
         "part": "tension",
         "t": "6-11s",
-        "text": "He calls it a major improvement over Grok 4.7, and not leading yet.",
+        "text": "He calls it a major improvement over Grok four point seven, and not leading yet.",
         "overlay": "A major improvement over Grok 4.7",
         "visual": "A closer wall of the same cable looms, compute without a car or a rocket.",
         "img": [
@@ -205,24 +205,11 @@
       {
         "part": "tension",
         "t": "11-15s",
-        "text": "A looped 1.8 trillion model has much improved data.",
+        "text": "A looped one point eight trillion model has much improved data.",
         "overlay": "A looped 1.8 trillion model",
         "visual": "The cable loops again, the same path running more than once.",
         "img": [
           "news/musk-says-grok-4-8-arrives-next-week-3.jpg",
-          "news/musk-says-grok-4-8-arrives-next-week-4.jpg"
-        ],
-        "stock": false,
-        "lock": true
-      },
-      {
-        "part": "tension",
-        "t": "15-19s",
-        "text": "It finishes training next week, then goes to reinforcement learning.",
-        "overlay": "It finishes training next week",
-        "visual": "The aisle between the racks, the line the model still has to travel.",
-        "img": [
-          "news/musk-says-grok-4-8-arrives-next-week-4.jpg",
           "news/musk-says-grok-4-8-arrives-next-week-2.jpg"
         ],
         "stock": false,
@@ -230,13 +217,26 @@
       },
       {
         "part": "tension",
+        "t": "15-19s",
+        "text": "It finishes training next week, then reinforcement learning.",
+        "overlay": "It finishes training next week",
+        "visual": "The aisle between the racks, the line the model still has to travel.",
+        "img": [
+          "news/musk-says-grok-4-8-arrives-next-week-2.jpg",
+          "news/musk-says-grok-4-8-arrives-next-week-3.jpg"
+        ],
+        "stock": false,
+        "lock": true
+      },
+      {
+        "part": "tension",
         "t": "19-23s",
-        "text": "It releases in about three or four weeks as Grok 4.9.",
+        "text": "It releases in three or four weeks as Grok four point nine.",
         "overlay": "Grok 4.9 in three or four weeks",
         "visual": "The long rack aisle, a few weeks further down the same line.",
         "img": [
-          "news/musk-says-grok-4-8-arrives-next-week-4.jpg",
-          "news/musk-says-grok-4-8-arrives-next-week-3.jpg"
+          "news/musk-says-grok-4-8-arrives-next-week-3.jpg",
+          "news/musk-says-grok-4-8-arrives-next-week-2.jpg"
         ],
         "stock": false,
         "lock": true
@@ -248,7 +248,8 @@
         "overlay": "All signs suggest it will be strong",
         "visual": "Dense cable looms, the machine he says the signs favor.",
         "img": [
-          "news/musk-says-grok-4-8-arrives-next-week-2.jpg"
+          "news/musk-says-grok-4-8-arrives-next-week-2.jpg",
+          "news/musk-says-grok-4-8-arrives-next-week-3.jpg"
         ],
         "stock": false,
         "lock": true
@@ -256,12 +257,12 @@
       {
         "part": "tension",
         "t": "26-30s",
-        "text": "A looped 3.6 trillion model starts training on Christmas Eve.",
+        "text": "A looped three point six trillion model starts training on Christmas Eve.",
         "overlay": "3.6 trillion starts on Christmas Eve",
         "visual": "The machine-room aisle again. Training starts here. Nothing has shipped.",
         "img": [
-          "news/musk-says-grok-4-8-arrives-next-week-4.jpg",
-          "news/musk-says-grok-4-8-arrives-next-week-2.jpg"
+          "news/musk-says-grok-4-8-arrives-next-week-2.jpg",
+          "news/musk-says-grok-4-8-arrives-next-week-3.jpg"
         ],
         "stock": false,
         "lock": true
@@ -269,18 +270,18 @@
       {
         "part": "payoff",
         "t": "30-34s",
-        "text": "And no benchmark is out yet.",
-        "overlay": "And no benchmark is out yet",
+        "text": "No benchmark is out yet.",
+        "overlay": "No benchmark is out yet",
         "visual": "Musk with the microphone again. The line he described, and no published score.",
         "img": [
-          "news/musk-says-grok-4-8-arrives-next-week-1.jpg",
-          "news/musk-says-grok-4-8-arrives-next-week-4.jpg"
+          "news/musk-says-grok-4-8-arrives-next-week-5.jpg",
+          "news/musk-says-grok-4-8-arrives-next-week-5.jpg"
         ],
         "stock": false,
         "lock": true
       }
     ],
-    "en": "Musk says Grok 4.8 arrives next week. Here's why: the 1.7 trillion model is in reinforcement learning. He calls it a major improvement over Grok 4.7, and not leading yet. A looped 1.8 trillion model has much improved data. It finishes training next week, then goes to reinforcement learning. It releases in about three or four weeks as Grok 4.9. All signs suggest it will be strong. A looped 3.6 trillion model starts training on Christmas Eve. And no benchmark is out yet.",
+    "en": "Musk says Grok four point eight arrives next week. Here's why: the one point seven trillion model is in reinforcement learning. He calls it a major improvement over Grok four point seven, and not leading yet. A looped one point eight trillion model has much improved data. It finishes training next week, then reinforcement learning. It releases in three or four weeks as Grok four point nine. All signs suggest it will be strong. A looped three point six trillion model starts training on Christmas Eve. No benchmark is out yet.",
     "nl": "Musk zegt dat Grok 4.8 volgende week uitkomt. Daarom: het model van 1,7 biljoen zit in reinforcement learning. Hij noemt het een grote verbetering op Grok 4.7, en nog niet toonaangevend. Een looped model van 1,8 biljoen heeft veel betere data. De training is volgende week af, en daarna gaat het naar reinforcement learning. Het komt over een week of drie, vier uit als Grok 4.9. Alle signalen wijzen erop dat het sterk wordt. Een looped model van 3,6 biljoen begint op kerstavond met trainen. En er is nog geen benchmark."
   }
 }

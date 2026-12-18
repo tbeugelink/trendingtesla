@@ -15,40 +15,61 @@
     "en": "Musk denies SpaceX Broadcom AI chip report",
     "nl": "Musk ontkent bericht over SpaceX-chip met Broadcom"
   },
-  "image": "lib/ai-chip-closeup.jpg",
+  "image": "news/musk-says-grok-4-8-arrives-next-week-5.jpg",
   "image_lock": true,
   "images": [
+    "news/musk-says-grok-4-8-arrives-next-week-5.jpg",
     "lib/ai-chip-closeup.jpg",
+    "news/two-states-sue-spacex-over-grok-images-1.jpg",
     "lib/ai-datacenter.jpg",
-    "news/musk-says-grok-4-8-arrives-next-week-11.jpg",
-    "news/musk-says-grok-4-8-arrives-next-week-10.jpg",
     "topics/chip-fab.jpg",
     "topics/terafab-keynote.jpg"
   ],
   "credits": [
     {
+      "file": "news/musk-says-grok-4-8-arrives-next-week-5.jpg",
+      "credit": "Steve Jurvetson, CC BY 2.0, via Wikimedia Commons. Elon Musk speaking at Tesla's annual shareholder meeting on 11 June 2019. Not a photograph of the December 2026 reply",
+      "page": "https://commons.wikimedia.org/wiki/File:2019-06-11-tesla-shareholder-meeting-elon-musk.jpg"
+    },
+    {
+      "file": "news/two-states-sue-spacex-over-grok-images-1.jpg",
+      "credit": "SpaceX, CC0, via Wikimedia Commons. SpaceX headquarters in Hawthorne, California. Not a photograph of a chip announcement",
+      "page": "https://commons.wikimedia.org/wiki/File:SpaceX_Headquarters,_Hawthorne,_CA.jpg"
+    },
+    {
+      "file": "news/musk-says-grok-4-8-arrives-next-week-4.jpg",
+      "credit": "OLCF at ORNL, CC BY 2.0, via Wikimedia Commons. The aisle between Frontier's racks at Oak Ridge. A public supercomputer, not a SpaceX data center",
+      "page": "https://commons.wikimedia.org/wiki/File:Frontier_Supercomputer_(1).jpg"
+    },
+    {
+      "file": "news/musk-says-grok-4-8-arrives-next-week-12.jpg",
+      "credit": "D Coetzee, CC0, via Wikimedia Commons. Servers and network cables in the NERSC data center. Not a SpaceX site",
+      "page": "https://commons.wikimedia.org/wiki/File:UPS_Power_Management_Module,_iDataPlex_racks_with_network_cabling_in_NERSC_data_center_(2).jpg"
+    },
+    {
       "file": "news/musk-says-grok-4-8-arrives-next-week-11.jpg",
       "credit": "Diego3336, CC BY 2.0, via Wikimedia Commons. An NVIDIA graphics chip on a circuit board. Not Vera Rubin hardware and not a photograph of the lease",
       "page": "https://commons.wikimedia.org/wiki/File:NVidia_G71_GPU.jpg"
-    },
-    {
-      "file": "news/musk-says-grok-4-8-arrives-next-week-10.jpg",
-      "credit": "Javils00, CC0, via Wikimedia Commons. An NVIDIA GPU server node in a rack. Not Vera Rubin hardware and not a photograph of the lease",
-      "page": "https://commons.wikimedia.org/wiki/File:Grafica_Nvidia_B200.jpg"
     }
   ],
   "real_photos": [
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:2019-06-11-tesla-shareholder-meeting-elon-musk.jpg",
+      "describe": "Elon Musk speaking into a microphone at Tesla's 2019 shareholder meeting. Not the December 2026 reply",
+      "file": "news/musk-says-grok-4-8-arrives-next-week-5.jpg",
+      "credit": "Steve Jurvetson, CC BY 2.0, Wikimedia Commons"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:SpaceX_Headquarters,_Hawthorne,_CA.jpg",
+      "describe": "SpaceX headquarters in Hawthorne, the company name on the wall, no rocket in frame",
+      "file": "news/two-states-sue-spacex-over-grok-images-1.jpg",
+      "credit": "SpaceX, CC0, Wikimedia Commons"
+    },
     {
       "page": "https://commons.wikimedia.org/wiki/File:NVidia_G71_GPU.jpg",
       "describe": "An NVIDIA graphics chip on a green circuit board. Not Vera Rubin and not the December lease",
       "file": "news/musk-says-grok-4-8-arrives-next-week-11.jpg",
       "credit": "Diego3336, CC BY 2.0, Wikimedia Commons"
-    },
-    {
-      "page": "https://commons.wikimedia.org/wiki/File:Grafica_Nvidia_B200.jpg",
-      "describe": "An NVIDIA GPU server node in a rack. Not Vera Rubin hardware and not a photograph of the lease",
-      "file": "news/musk-says-grok-4-8-arrives-next-week-10.jpg",
-      "credit": "Javils00, CC0, Wikimedia Commons"
     }
   ],
   "sources": [
@@ -105,16 +126,16 @@
   "en": {
     "title": "Musk denies SpaceX Broadcom AI chip report",
     "description": "Elon Musk replied \"Not true\" on X after Reuters reported that SpaceX is developing an in-house AI chip with Broadcom. The report sits beside a lease of up to $51.3 billion in Nvidia Vera Rubin hardware.",
-    "body": "<p>Elon Musk replied \"Not true\" on X after <a href=\"https://www.reuters.com/business/media-telecom/spacex-developing-in-house-ai-chip-with-broadcom-sources-say-2026-12-16/\" rel=\"nofollow noopener\">Reuters</a> reported that SpaceX is developing an in-house custom AI chip with Broadcom. Reuters published that account on 16 December 2026 and cited two people briefed on the plans. <a href=\"https://www.thestar.com.my/business/business-news/2026/12/18/spacex-making-in-house-ai-chip-with-broadcom\" rel=\"nofollow noopener\">The Star</a> carried the same Reuters copy on 18 December. <a href=\"https://www.datacenterdynamics.com/en/news/elon-musk-denies-claims-that-spacex-is-co-designing-in-house-ai-chip-with-broadcom/\" rel=\"nofollow noopener\">Data Center Dynamics</a> and <a href=\"https://www.techspot.com/news/115008-spacex-reportedly-designing-own-ai-chip-broadcom-but.html\" rel=\"nofollow noopener\">TechSpot</a> both report the reply and the claim under it. The chip those sources described would be a shift from the Nvidia-only stance Musk set out on an August 2026 earnings call, and it would sit beside a lease of up to $51.3 billion in Nvidia Vera Rubin chips and related hardware. The processor and the machine-room aisle in the pictures are illustrations. The Nvidia chip and the Nvidia server are photographs of Nvidia hardware, not of Vera Rubin and not of that lease. The wafer is a cleanroom, and the stage is a Terafab keynote. The two-word answer and the Reuters account do not match.</p>\n<h2>What did Reuters report?</h2>\n<p><strong>That SpaceX is developing an in-house custom AI chip with Broadcom, according to two people briefed on the plans.</strong> Reuters published the story on 16 December 2026. The Star syndicated that copy on 18 December. Data Center Dynamics describes the same plan as co-designing an in-house AI chip with Broadcom, and TechSpot reports it the same way. The two people are the basis Reuters gave. SpaceX, Broadcom and Nvidia did not immediately respond to Reuters' requests for comment. That silence is not a confirmation of the plan. Musk then answered the report in public.</p>\n<h2>So what did Musk reply?</h2>\n<p><strong>He replied \"Not true\" on X.</strong> Data Center Dynamics and TechSpot both carry that reply, posted shortly after the Reuters story, on 16 or 17 December 2026. The words they quote are those two, and they describe the post as a dismissal of the claim that SpaceX is co-designing the chip with Broadcom. The people who spoke to Reuters still attached dates to the design he dismissed.</p>\n<h2>When did those sources say the chip would be ready?</h2>\n<p><strong>One source told Reuters that SpaceX targeted production as early as mid-2028, and both sources said the design might not be ready for fabrication until 2029.</strong> Both also said the effort is in its early stages and could change. TechSpot carries that timeline from the Reuters account, and The Star carries the Reuters copy that contains it. A production target from one source and a later fabrication window from both of them sit inside the story Musk answered with \"Not true.\" An effort that is early and could change is not a chip on a production line. A date still does not say where the chip would run or who would fabricate it.</p>\n<h2>Where would it run and who would make it?</h2>\n<p><strong>In SpaceX's data centers on Earth, with fabrication contracted to TSMC rather than to Terafab, according to the sources.</strong> The chip would be used in data centers on Earth rather than in orbital data centers. The plan the sources described includes contracting fabrication to Taiwan's TSMC, and not manufacturing the chip at Terafab. Terafab is the Texas chip plant Tesla and SpaceX are building together in Grimes County. TSMC declined to comment. Data Center Dynamics and TechSpot report the same Earth-and-TSMC account. The aisle in the pictures is a machine room, the wafer is a cleanroom illustration, and the stage is a Terafab keynote with the plant's name on the screen. They show the kind of place the sources named. They are not this chip, and they are not that plant under construction. Broadcom, the partner named in the report, was already describing other custom-chip work.</p>\n<h2>So what has Broadcom said about custom AI chips?</h2>\n<p><strong>Chief executive Hock Tan said the previous week that Broadcom is engaged with five unnamed frontier AI model builders on custom chips for deployment in 2029 and beyond.</strong> Broadcom shipped custom chips to three customers in fiscal 2026 and expects to ship to four in fiscal 2027. Broadcom also designs custom AI processors, the TPUs, for Alphabet's Google. Reuters, TechSpot and Data Center Dynamics all report those figures. The five builders are unnamed, so the remark does not identify SpaceX. A custom chip for deployment in 2029 and beyond is the window Tan gave. SpaceX had already described its own AI hardware as Nvidia's.</p>\n<h2>What has SpaceX committed to Nvidia?</h2>\n<p><strong>On an August 2026 earnings call, Musk said SpaceX had decided to build its AI chips and infrastructure exclusively with Nvidia, and he called Vera Rubin the best architecture.</strong> In December 2026, Reuters and TechSpot report that SpaceX finalized a deal with an entity affiliated with Apollo Global Management to lease up to $51.3 billion in Nvidia Vera Rubin chips and related hardware. That lease expands on an earlier $40 billion commitment. The graphics chip and the server in the pictures carry the Nvidia name. They are not a photograph of Vera Rubin hardware, and they are not a photograph of the lease. The custom chip Reuters described would have been a second path beside that exclusive stance and beside that lease. Musk's public reply to the Broadcom report remains the two words he posted: \"Not true.\"</p>"
+    "body": "<p>Elon Musk replied \"Not true\" on X after <a href=\"https://www.reuters.com/business/media-telecom/spacex-developing-in-house-ai-chip-with-broadcom-sources-say-2026-12-16/\" rel=\"nofollow noopener\">Reuters</a> reported that SpaceX is developing an in-house custom AI chip with Broadcom. Reuters published that account on 16 December 2026 and cited two people briefed on the plans. <a href=\"https://www.thestar.com.my/business/business-news/2026/12/18/spacex-making-in-house-ai-chip-with-broadcom\" rel=\"nofollow noopener\">The Star</a> carried the same Reuters copy on 18 December. <a href=\"https://www.datacenterdynamics.com/en/news/elon-musk-denies-claims-that-spacex-is-co-designing-in-house-ai-chip-with-broadcom/\" rel=\"nofollow noopener\">Data Center Dynamics</a> and <a href=\"https://www.techspot.com/news/115008-spacex-reportedly-designing-own-ai-chip-broadcom-but.html\" rel=\"nofollow noopener\">TechSpot</a> both report the reply and the claim under it. The chip those sources described would be a shift from the Nvidia-only stance Musk set out on an August 2026 earnings call, and it would sit beside a lease of up to $51.3 billion in Nvidia Vera Rubin chips and related hardware. The portrait is Musk speaking at a shareholder meeting in 2019, and the building is SpaceX headquarters in Hawthorne. The processor, the machine-room aisle and the wafer are illustrations. The Nvidia chip is a photograph of an Nvidia graphics chip, not of Vera Rubin and not of that lease. The stage is a Terafab keynote. The two-word answer and the Reuters account do not match.</p>\n<h2>What did Reuters report?</h2>\n<p><strong>That SpaceX is developing an in-house custom AI chip with Broadcom, according to two people briefed on the plans.</strong> Reuters published the story on 16 December 2026. The Star syndicated that copy on 18 December. Data Center Dynamics describes the same plan as co-designing an in-house AI chip with Broadcom, and TechSpot reports it the same way. The two people are the basis Reuters gave. SpaceX, Broadcom and Nvidia did not immediately respond to Reuters' requests for comment. That silence is not a confirmation of the plan. Musk then answered the report in public.</p>\n<h2>So what did Musk reply?</h2>\n<p><strong>He replied \"Not true\" on X.</strong> Data Center Dynamics and TechSpot both carry that reply, posted shortly after the Reuters story, on 16 or 17 December 2026. The words they quote are those two, and they describe the post as a dismissal of the claim that SpaceX is co-designing the chip with Broadcom. The people who spoke to Reuters still attached dates to the design he dismissed.</p>\n<h2>When did those sources say the chip would be ready?</h2>\n<p><strong>One source told Reuters that SpaceX targeted production as early as mid-2028, and both sources said the design might not be ready for fabrication until 2029.</strong> Both also said the effort is in its early stages and could change. TechSpot carries that timeline from the Reuters account, and The Star carries the Reuters copy that contains it. A production target from one source and a later fabrication window from both of them sit inside the story Musk answered with \"Not true.\" An effort that is early and could change is not a chip on a production line. A date still does not say where the chip would run or who would fabricate it.</p>\n<h2>Where would it run and who would make it?</h2>\n<p><strong>In SpaceX's data centers on Earth, with fabrication contracted to TSMC rather than to Terafab, according to the sources.</strong> The chip would be used in data centers on Earth rather than in orbital data centers. The plan the sources described includes contracting fabrication to Taiwan's TSMC, and not manufacturing the chip at Terafab. Terafab is the Texas chip plant Tesla and SpaceX are building together in Grimes County. TSMC declined to comment. Data Center Dynamics and TechSpot report the same Earth-and-TSMC account. The aisle in the pictures is a machine room, the wafer is a cleanroom illustration, and the stage is a Terafab keynote with the plant's name on the screen. They show the kind of place the sources named. They are not this chip, and they are not that plant under construction. Broadcom, the partner named in the report, was already describing other custom-chip work.</p>\n<h2>So what has Broadcom said about custom AI chips?</h2>\n<p><strong>Chief executive Hock Tan said the previous week that Broadcom is engaged with five unnamed frontier AI model builders on custom chips for deployment in 2029 and beyond.</strong> Broadcom shipped custom chips to three customers in fiscal 2026 and expects to ship to four in fiscal 2027. Broadcom also designs custom AI processors, the TPUs, for Alphabet's Google. Reuters, TechSpot and Data Center Dynamics all report those figures. The five builders are unnamed, so the remark does not identify SpaceX. A custom chip for deployment in 2029 and beyond is the window Tan gave. SpaceX had already described its own AI hardware as Nvidia's.</p>\n<h2>What has SpaceX committed to Nvidia?</h2>\n<p><strong>On an August 2026 earnings call, Musk said SpaceX had decided to build its AI chips and infrastructure exclusively with Nvidia, and he called Vera Rubin the best architecture.</strong> In December 2026, Reuters and TechSpot report that SpaceX finalized a deal with an entity affiliated with Apollo Global Management to lease up to $51.3 billion in Nvidia Vera Rubin chips and related hardware. That lease expands on an earlier $40 billion commitment. The graphics chip in the pictures carries the Nvidia name. It is not a photograph of Vera Rubin hardware, and it is not a photograph of the lease. The rack beside it is a liquid-cooled server, not that lease. The custom chip Reuters described would have been a second path beside that exclusive stance and beside that lease. Musk's public reply to the Broadcom report remains the two words he posted: \"Not true.\"</p>"
   },
   "nl": {
     "title": "Musk ontkent bericht over SpaceX-chip met Broadcom",
     "description": "Elon Musk antwoordde \"Not true\" op X nadat Reuters meldde dat SpaceX met Broadcom een eigen AI-chip ontwikkelt. Dat bericht staat naast een lease van maximaal 51,3 miljard dollar aan Nvidia Vera Rubin-hardware.",
-    "body": "<p>Elon Musk antwoordde \"Not true\" op X nadat <a href=\"https://www.reuters.com/business/media-telecom/spacex-developing-in-house-ai-chip-with-broadcom-sources-say-2026-12-16/\" rel=\"nofollow noopener\">Reuters</a> had gemeld dat SpaceX met Broadcom een eigen AI-chip ontwikkelt. Reuters publiceerde dat verslag op 16 december 2026 en beriep zich op twee mensen die over de plannen waren ingelicht. <a href=\"https://www.thestar.com.my/business/business-news/2026/12/18/spacex-making-in-house-ai-chip-with-broadcom\" rel=\"nofollow noopener\">The Star</a> nam dezelfde Reuters-tekst op 18 december over. <a href=\"https://www.datacenterdynamics.com/en/news/elon-musk-denies-claims-that-spacex-is-co-designing-in-house-ai-chip-with-broadcom/\" rel=\"nofollow noopener\">Data Center Dynamics</a> en <a href=\"https://www.techspot.com/news/115008-spacex-reportedly-designing-own-ai-chip-broadcom-but.html\" rel=\"nofollow noopener\">TechSpot</a> brengen het antwoord en de bewering eronder allebei. De chip die die bronnen beschreven zou afwijken van de lijn die Musk in augustus 2026 tijdens een toelichting op de cijfers uitzette, namelijk uitsluitend Nvidia, en hij zou naast een lease van maximaal 51,3 miljard dollar aan Nvidia Vera Rubin-chips en bijbehorende hardware staan. De processor en de machinezaal op de foto's zijn illustraties. De Nvidia-chip en de Nvidia-server zijn foto's van Nvidia-hardware, niet van Vera Rubin en niet van die lease. De wafer is een cleanroom, en het podium is een Terafab-keynote. Het antwoord van twee woorden en het Reuters-verslag zeggen niet hetzelfde.</p>\n<h2>Wat meldde Reuters?</h2>\n<p><strong>Dat SpaceX met Broadcom een eigen AI-chip ontwikkelt, volgens twee mensen die over de plannen waren ingelicht.</strong> Reuters publiceerde het verhaal op 16 december 2026. The Star nam die tekst op 18 december over. Data Center Dynamics beschrijft hetzelfde plan als het samen ontwerpen van een eigen AI-chip met Broadcom, en TechSpot brengt het op dezelfde manier. Die twee mensen zijn de basis die Reuters gaf. SpaceX, Broadcom en Nvidia reageerden niet meteen op de vragen van Reuters om commentaar. Die stilte is geen bevestiging van het plan. Musk beantwoordde het bericht daarna in het openbaar.</p>\n<h2>Dus wat antwoordde Musk?</h2>\n<p><strong>Hij antwoordde \"Not true\" op X.</strong> Data Center Dynamics en TechSpot nemen dat antwoord allebei over. Het kwam kort na het Reuters-verhaal, op 16 of 17 december 2026. De woorden die zij citeren zijn die twee, en zij beschrijven de post als een afwijzing van de bewering dat SpaceX de chip samen met Broadcom ontwerpt. De mensen die met Reuters spraken, hingen nog steeds data aan het ontwerp dat hij afwees.</p>\n<h2>Wanneer zou die chip volgens de bronnen klaar zijn?</h2>\n<p><strong>Eén bron zei tegen Reuters dat SpaceX productie al medio 2028 nastreefde, en beide bronnen zeiden dat het ontwerp misschien pas in 2029 klaar is om te fabriceren.</strong> Beide zeiden ook dat het project in een vroeg stadium zit en nog kan veranderen. TechSpot neemt die tijdlijn over uit het Reuters-verslag, en The Star heeft de Reuters-tekst waarin die staat. Een productiedoel van één bron en een later fabricagevenster van beide bronnen zitten in het verhaal waarop Musk \"Not true\" antwoordde. Een project dat vroeg is en nog kan veranderen is geen chip op een productielijn. Een datum zegt nog niet waar de chip zou draaien of wie hem zou maken.</p>\n<h2>Waar zou hij draaien en wie zou hem maken?</h2>\n<p><strong>In de datacenters van SpaceX op aarde, met fabricage bij TSMC en niet bij Terafab, volgens de bronnen.</strong> De chip zou worden gebruikt in datacenters op aarde, en niet in datacenters in een baan om de aarde. Het plan dat de bronnen beschreven omvat het uitbesteden van de fabricage aan het Taiwanese TSMC, en niet het maken van de chip bij Terafab. Terafab is de chipfabriek in Texas die Tesla en SpaceX samen bouwen in Grimes County. TSMC wilde geen commentaar geven. Data Center Dynamics en TechSpot brengen hetzelfde verslag over aarde en TSMC. De gang op de foto's is een machinezaal, de wafer is een cleanroom-illustratie, en het podium is een Terafab-keynote met de naam van de fabriek op het scherm. Ze tonen het soort plek dat de bronnen noemden. Ze zijn deze chip niet, en ze zijn die fabriek in aanbouw niet. Broadcom, de partner die in het bericht wordt genoemd, beschreef al ander werk aan custom chips.</p>\n<h2>Dus wat zei Broadcom over custom AI-chips?</h2>\n<p><strong>Topman Hock Tan zei de week ervoor dat Broadcom met vijf niet bij naam genoemde bouwers van frontier-AI-modellen werkt aan custom chips voor gebruik in 2029 en daarna.</strong> Broadcom leverde in boekjaar 2026 custom chips aan drie klanten en verwacht dat in boekjaar 2027 aan vier te doen. Broadcom ontwerpt ook custom AI-processors, de TPU's, voor Alphabet's Google. Reuters, TechSpot en Data Center Dynamics melden die cijfers alle drie. De vijf bouwers zijn niet genoemd, dus de opmerking wijst SpaceX niet aan. Een custom chip voor 2029 en daarna is het venster dat Tan gaf. SpaceX had zijn eigen AI-hardware al als die van Nvidia beschreven.</p>\n<h2>Wat heeft SpaceX bij Nvidia vastgelegd?</h2>\n<p><strong>Tijdens een toelichting op de cijfers in augustus 2026 zei Musk dat SpaceX had besloten zijn AI-chips en infrastructuur uitsluitend met Nvidia te bouwen, en hij noemde Vera Rubin de beste architectuur.</strong> In december 2026 melden Reuters en TechSpot dat SpaceX een deal afrondde met een entiteit die gelieerd is aan Apollo Global Management, voor de lease van maximaal 51,3 miljard dollar aan Nvidia Vera Rubin-chips en bijbehorende hardware. Die lease bouwt voort op een eerdere toezegging van 40 miljard dollar. De grafische chip en de server op de foto's dragen de naam Nvidia. Het zijn geen foto's van Vera Rubin-hardware, en het is geen foto van de lease. De custom chip die Reuters beschreef zou een tweede pad zijn geweest naast die exclusieve lijn en naast die lease. Musks openbare antwoord op het Broadcom-bericht blijft de twee woorden die hij plaatste: \"Not true.\"</p>"
+    "body": "<p>Elon Musk antwoordde \"Not true\" op X nadat <a href=\"https://www.reuters.com/business/media-telecom/spacex-developing-in-house-ai-chip-with-broadcom-sources-say-2026-12-16/\" rel=\"nofollow noopener\">Reuters</a> had gemeld dat SpaceX met Broadcom een eigen AI-chip ontwikkelt. Reuters publiceerde dat verslag op 16 december 2026 en beriep zich op twee mensen die over de plannen waren ingelicht. <a href=\"https://www.thestar.com.my/business/business-news/2026/12/18/spacex-making-in-house-ai-chip-with-broadcom\" rel=\"nofollow noopener\">The Star</a> nam dezelfde Reuters-tekst op 18 december over. <a href=\"https://www.datacenterdynamics.com/en/news/elon-musk-denies-claims-that-spacex-is-co-designing-in-house-ai-chip-with-broadcom/\" rel=\"nofollow noopener\">Data Center Dynamics</a> en <a href=\"https://www.techspot.com/news/115008-spacex-reportedly-designing-own-ai-chip-broadcom-but.html\" rel=\"nofollow noopener\">TechSpot</a> brengen het antwoord en de bewering eronder allebei. De chip die die bronnen beschreven zou afwijken van de lijn die Musk in augustus 2026 tijdens een toelichting op de cijfers uitzette, namelijk uitsluitend Nvidia, en hij zou naast een lease van maximaal 51,3 miljard dollar aan Nvidia Vera Rubin-chips en bijbehorende hardware staan. Het portret is Musk in 2019 en het gebouw is het SpaceX-hoofdkantoor in Hawthorne. De processor, de machinezaal en de wafer zijn illustraties. De Nvidia-chip is een foto van een Nvidia-grafische chip, niet van Vera Rubin en niet van die lease. Het podium is een Terafab-keynote. Het antwoord van twee woorden en het Reuters-verslag zeggen niet hetzelfde.</p>\n<h2>Wat meldde Reuters?</h2>\n<p><strong>Dat SpaceX met Broadcom een eigen AI-chip ontwikkelt, volgens twee mensen die over de plannen waren ingelicht.</strong> Reuters publiceerde het verhaal op 16 december 2026. The Star nam die tekst op 18 december over. Data Center Dynamics beschrijft hetzelfde plan als het samen ontwerpen van een eigen AI-chip met Broadcom, en TechSpot brengt het op dezelfde manier. Die twee mensen zijn de basis die Reuters gaf. SpaceX, Broadcom en Nvidia reageerden niet meteen op de vragen van Reuters om commentaar. Die stilte is geen bevestiging van het plan. Musk beantwoordde het bericht daarna in het openbaar.</p>\n<h2>Dus wat antwoordde Musk?</h2>\n<p><strong>Hij antwoordde \"Not true\" op X.</strong> Data Center Dynamics en TechSpot nemen dat antwoord allebei over. Het kwam kort na het Reuters-verhaal, op 16 of 17 december 2026. De woorden die zij citeren zijn die twee, en zij beschrijven de post als een afwijzing van de bewering dat SpaceX de chip samen met Broadcom ontwerpt. De mensen die met Reuters spraken, hingen nog steeds data aan het ontwerp dat hij afwees.</p>\n<h2>Wanneer zou die chip volgens de bronnen klaar zijn?</h2>\n<p><strong>Eén bron zei tegen Reuters dat SpaceX productie al medio 2028 nastreefde, en beide bronnen zeiden dat het ontwerp misschien pas in 2029 klaar is om te fabriceren.</strong> Beide zeiden ook dat het project in een vroeg stadium zit en nog kan veranderen. TechSpot neemt die tijdlijn over uit het Reuters-verslag, en The Star heeft de Reuters-tekst waarin die staat. Een productiedoel van één bron en een later fabricagevenster van beide bronnen zitten in het verhaal waarop Musk \"Not true\" antwoordde. Een project dat vroeg is en nog kan veranderen is geen chip op een productielijn. Een datum zegt nog niet waar de chip zou draaien of wie hem zou maken.</p>\n<h2>Waar zou hij draaien en wie zou hem maken?</h2>\n<p><strong>In de datacenters van SpaceX op aarde, met fabricage bij TSMC en niet bij Terafab, volgens de bronnen.</strong> De chip zou worden gebruikt in datacenters op aarde, en niet in datacenters in een baan om de aarde. Het plan dat de bronnen beschreven omvat het uitbesteden van de fabricage aan het Taiwanese TSMC, en niet het maken van de chip bij Terafab. Terafab is de chipfabriek in Texas die Tesla en SpaceX samen bouwen in Grimes County. TSMC wilde geen commentaar geven. Data Center Dynamics en TechSpot brengen hetzelfde verslag over aarde en TSMC. De gang op de foto's is een machinezaal, de wafer is een cleanroom-illustratie, en het podium is een Terafab-keynote met de naam van de fabriek op het scherm. Ze tonen het soort plek dat de bronnen noemden. Ze zijn deze chip niet, en ze zijn die fabriek in aanbouw niet. Broadcom, de partner die in het bericht wordt genoemd, beschreef al ander werk aan custom chips.</p>\n<h2>Dus wat zei Broadcom over custom AI-chips?</h2>\n<p><strong>Topman Hock Tan zei de week ervoor dat Broadcom met vijf niet bij naam genoemde bouwers van frontier-AI-modellen werkt aan custom chips voor gebruik in 2029 en daarna.</strong> Broadcom leverde in boekjaar 2026 custom chips aan drie klanten en verwacht dat in boekjaar 2027 aan vier te doen. Broadcom ontwerpt ook custom AI-processors, de TPU's, voor Alphabet's Google. Reuters, TechSpot en Data Center Dynamics melden die cijfers alle drie. De vijf bouwers zijn niet genoemd, dus de opmerking wijst SpaceX niet aan. Een custom chip voor 2029 en daarna is het venster dat Tan gaf. SpaceX had zijn eigen AI-hardware al als die van Nvidia beschreven.</p>\n<h2>Wat heeft SpaceX bij Nvidia vastgelegd?</h2>\n<p><strong>Tijdens een toelichting op de cijfers in augustus 2026 zei Musk dat SpaceX had besloten zijn AI-chips en infrastructuur uitsluitend met Nvidia te bouwen, en hij noemde Vera Rubin de beste architectuur.</strong> In december 2026 melden Reuters en TechSpot dat SpaceX een deal afrondde met een entiteit die gelieerd is aan Apollo Global Management, voor de lease van maximaal 51,3 miljard dollar aan Nvidia Vera Rubin-chips en bijbehorende hardware. Die lease bouwt voort op een eerdere toezegging van 40 miljard dollar. De grafische chip op de foto's draagt de naam Nvidia. Het is geen foto van Vera Rubin-hardware, en het is geen foto van de lease. Het rek ernaast is een vloeistofgekoelde server, niet die lease. De custom chip die Reuters beschreef zou een tweede pad zijn geweest naast die exclusieve lijn en naast die lease. Musks openbare antwoord op het Broadcom-bericht blijft de twee woorden die hij plaatste: \"Not true.\"</p>"
   },
   "short": {
     "hook_clip": false,
-    "hook_motion": "The camera eases closer on the processor die. The reflection on the silicon can shift. Nothing new enters the frame.",
+    "hook_motion": "Musk's mouth and the hand on the microphone stay still. The camera eases a little closer. Nothing new enters the frame.",
     "yt_title_en": "Musk Denied a SpaceX Broadcom Chip",
     "yt_title_nl": "Musk ontkende een SpaceX-chip met Broadcom",
     "hooks": [
@@ -136,15 +157,15 @@
       "why": "The denial is the claim, and the first frame is the processor the report described."
     },
     "loop": {
-      "last": "He answered the report in two words.",
-      "how": "Those two words run straight into Musk saying the chip is not true when the Short starts again."
+      "last": "Musk brushed the whole report off in two words: not true.",
+      "how": "The two words not true run straight into Musk says that chip is not true when the Short starts again."
     },
     "proof": {
       "source": "Reuters, The Star, Data Center Dynamics and TechSpot, 16 to 18 December 2026",
       "why": "Reuters reported the Broadcom chip from two briefed sources, and Data Center Dynamics and TechSpot both carry Musk's reply of Not true."
     },
     "learning": {
-      "test": "The processor is on screen for the denial and the Broadcom line, the machine-room aisle for Earth data centers, the wafer and the Terafab stage for TSMC and Terafab, and the NVIDIA chip for the lease."
+      "test": "Musk is on screen for the denial, SpaceX headquarters for the Reuters line, a data-center campus for Earth, the wafer and the Terafab stage for TSMC and Terafab, and a liquid-cooled GPU rack plus an NVIDIA chip for the lease."
     },
     "signals": {
       "hook": "claim",
@@ -156,68 +177,56 @@
         "t": "0-2s",
         "text": "Musk says that chip is not true.",
         "overlay": "Musk says that chip is not true",
-        "visual": "A large processor with a rainbow die on a circuit board, then a second processor on a green board. The chip the report described. Not a Broadcom part and not the post.",
+        "visual": "Elon Musk speaking into a microphone, full head in frame, then one processor with a rainbow die. The 2019 meeting, not the December reply. The chip appears only here.",
         "img": [
-          "lib/ai-chip-closeup.jpg",
-          "topics/ai-chip.jpg"
+          "news/musk-says-grok-4-8-arrives-next-week-5.jpg",
+          "lib/ai-chip-closeup.jpg"
         ],
         "stock": false,
-        "sfx": "a low electrical hum from a powered circuit board"
+        "sfx": "a quiet room and one voice close to a microphone"
       },
       {
         "part": "tension",
         "t": "2-6s",
         "text": "Here's why: Reuters says SpaceX is co-designing it with Broadcom.",
         "overlay": "SpaceX is co-designing with Broadcom",
-        "visual": "The same kind of processor, large in the frame. A custom chip on a board, not a named Broadcom product.",
+        "visual": "SpaceX headquarters in Hawthorne, the name on the wall and no rocket, then a different processor with a gold die. Not the rainbow chip again.",
         "img": [
-          "lib/ai-chip-closeup.jpg",
+          "news/two-states-sue-spacex-over-grok-images-1.jpg",
           "topics/ai-chip.jpg"
         ],
         "stock": false
       },
       {
         "part": "tension",
-        "t": "6-10s",
-        "text": "Two briefed sources put it in data centers on Earth.",
-        "overlay": "Data centers on Earth",
-        "visual": "A long aisle of server racks with blue lights, then a second machine-room aisle. Data centers on Earth. Not an orbital computer.",
+        "t": "6-11s",
+        "text": "Two people briefed on the plans put it in Earth data centers.",
+        "overlay": "Earth data centers",
+        "visual": "A data-center campus at night, then a long aisle of server racks with blue lights. Data centers on Earth, not an orbital computer.",
         "img": [
-          "lib/ai-datacenter.jpg",
-          "topics/xai-dc-2.jpg"
+          "topics/xai-dc-night.jpg",
+          "lib/ai-datacenter.jpg"
         ],
         "stock": false
       },
       {
         "part": "tension",
-        "t": "10-16s",
-        "text": "One source put production at mid 2028, and both said fabrication might wait until 2029.",
+        "t": "11-17s",
+        "text": "One source aimed production at mid 2028, and both said fabrication might wait until 2029.",
         "overlay": "Fabrication might wait until 2029",
-        "visual": "A cleanroom and a silicon wafer at a tool, then the processor. Fabrication, not a finished SpaceX chip.",
+        "visual": "A data-center building in daylight, then the cable aisle of a public supercomputer. The production window, not a finished SpaceX chip.",
         "img": [
-          "topics/chip-fab.jpg",
-          "lib/ai-chip-closeup.jpg"
+          "topics/xai-dc-1.jpg",
+          "news/musk-says-grok-4-8-arrives-next-week-4.jpg"
         ],
         "stock": false
       },
       {
         "part": "tension",
-        "t": "16-20s",
-        "text": "That means it is early and could change.",
-        "overlay": "It is early and could change",
-        "visual": "The processor, then the wafer still at the tool. An early design, not a chip in production.",
-        "img": [
-          "topics/ai-chip.jpg",
-          "topics/chip-fab.jpg"
-        ],
-        "stock": false
-      },
-      {
-        "part": "tension",
-        "t": "20-24s",
-        "text": "The sources say TSMC would make it, not Terafab.",
-        "overlay": "TSMC would make it, not Terafab",
-        "visual": "The cleanroom wafer first, for the foundry the sources named, then a stage with TERAFAB and SpaceX on the screen. The Texas plant the sources say would not make this chip.",
+        "t": "17-23s",
+        "text": "It is early and could change, and TSMC would make it, not Texas's Terafab plant.",
+        "overlay": "Not Texas's Terafab plant",
+        "visual": "A cleanroom wafer at a tool, for the foundry the sources named, then a stage with TERAFAB and SpaceX on the screen. The Texas plant they say would not make this chip.",
         "img": [
           "topics/chip-fab.jpg",
           "topics/terafab-keynote.jpg"
@@ -226,42 +235,42 @@
       },
       {
         "part": "tension",
-        "t": "24-28s",
+        "t": "23-27s",
         "text": "Broadcom's CEO cites five unnamed builders for 2029 and beyond.",
         "overlay": "Five unnamed builders for 2029",
-        "visual": "Two close views of a processor on a board. Custom chips. The five builders are unnamed, so this is not one customer's chip.",
+        "visual": "A packed column of servers and network cables, then an open row of server racks. Custom-chip customers, none of them named.",
         "img": [
-          "lib/ai-chip-closeup.jpg",
-          "topics/ai-chip.jpg"
+          "news/musk-says-grok-4-8-arrives-next-week-12.jpg",
+          "news/datacenter-server-racks.jpg"
         ],
         "stock": false
       },
       {
         "part": "tension",
-        "t": "28-33s",
-        "text": "SpaceX has leased up to fifty-one point three billion in Nvidia Vera Rubin hardware.",
-        "overlay": "Up to $51.3 billion in Nvidia chips",
-        "visual": "An NVIDIA graphics chip on a board, then an NVIDIA server node. The company in the lease. Not Vera Rubin hardware and not the lease.",
+        "t": "27-32s",
+        "text": "SpaceX leased up to fifty-one point three billion in Nvidia Vera Rubin.",
+        "overlay": "Up to $51.3 billion in Nvidia",
+        "visual": "A liquid-cooled GPU server rack with blue and magenta tubes, then an NVIDIA graphics chip with the name readable on the package. Not the grey server panel, and not Vera Rubin.",
         "img": [
-          "news/musk-says-grok-4-8-arrives-next-week-11.jpg",
-          "news/musk-says-grok-4-8-arrives-next-week-10.jpg"
+          "topics/xai-gpu-rack.jpg",
+          "news/musk-says-grok-4-8-arrives-next-week-11.jpg"
         ],
         "stock": false
       },
       {
         "part": "payoff",
-        "t": "33-36s",
-        "text": "He answered the report in two words.",
-        "overlay": "He answered the report in two words",
-        "visual": "The processor again, the die large in the frame. The chip the two-word reply was about.",
+        "t": "32-36s",
+        "text": "Musk brushed the whole report off in two words: not true.",
+        "overlay": "Two words: not true",
+        "visual": "A hand holding a phone with a dark social feed, then a wide keynote stage. The reply, not the rainbow chip and not the opening portrait.",
         "img": [
-          "lib/ai-chip-closeup.jpg",
-          "topics/ai-chip.jpg"
+          "lib/musk-phone-feed.jpg",
+          "topics/musk-1.jpg"
         ],
         "stock": false
       }
     ],
-    "en": "Musk says that chip is not true. Here's why: Reuters says SpaceX is co-designing it with Broadcom. Two briefed sources put it in data centers on Earth. One source put production at mid 2028, and both said fabrication might wait until 2029. That means it is early and could change. The sources say TSMC would make it, not Terafab. Broadcom's CEO cites five unnamed builders for 2029 and beyond. SpaceX has leased up to fifty-one point three billion in Nvidia Vera Rubin hardware. He answered the report in two words.",
-    "nl": "Musk zegt dat die chip niet waar is. Daarom: Reuters zegt dat SpaceX hem samen met Broadcom ontwerpt. Twee ingelichte bronnen plaatsen hem in datacenters op aarde. Eén bron mikte op medio 2028, en beide zeiden dat de fabricage kan wachten tot 2029. Dat betekent dat het nog vroeg is en nog kan veranderen. De bronnen zeggen dat TSMC hem maakt, niet Terafab. De CEO van Broadcom noemt vijf niet genoemde bouwers voor 2029 en daarna. SpaceX least tot 51,3 miljard dollar aan Nvidia Vera Rubin-hardware. Hij beantwoordde het bericht in twee woorden."
+    "en": "Musk says that chip is not true. Here's why: Reuters says SpaceX is co-designing it with Broadcom. Two people briefed on the plans put it in Earth data centers. One source aimed production at mid 2028, and both said fabrication might wait until 2029. It is early and could change, and TSMC would make it, not Texas's Terafab plant. Broadcom's CEO cites five unnamed builders for 2029 and beyond. SpaceX leased up to fifty-one point three billion in Nvidia Vera Rubin. Musk brushed the whole report off in two words: not true.",
+    "nl": "Musk zegt dat die chip niet waar is. Daarom: Reuters zegt dat SpaceX hem samen met Broadcom ontwerpt. Twee mensen die over de plannen waren ingelicht plaatsen hem in datacenters op aarde. Eén bron mikte met de productie op medio 2028, en beide zeiden dat de fabricage kan wachten tot 2029. Het is nog vroeg en het kan nog veranderen, en TSMC zou hem maken, niet de Terafab-fabriek in Texas. De CEO van Broadcom noemt vijf niet genoemde bouwers voor 2029 en daarna. SpaceX leasde tot 51,3 miljard dollar aan Nvidia Vera Rubin. Musk veegde het hele bericht weg in twee woorden: niet waar."
   }
 }

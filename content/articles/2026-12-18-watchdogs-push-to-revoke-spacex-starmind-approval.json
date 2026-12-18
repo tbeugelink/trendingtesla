@@ -1,0 +1,248 @@
+{
+  "slug": "watchdogs-push-to-revoke-spacex-starmind-approval",
+  "date": "2026-12-18",
+  "time": "20:01",
+  "category": "spacex",
+  "also_topics": [
+    "ai-compute"
+  ],
+  "layer": "spacex",
+  "topic": "datacenters",
+  "card": {
+    "en": "Watchdogs Push to Revoke SpaceX Starmind Approval",
+    "nl": "Waakhonden willen SpaceX Starmind vergunning intrekken"
+  },
+  "image": "lib/starlink-satellites.jpg",
+  "image_lock": true,
+  "images": [
+    "lib/starlink-satellites.jpg",
+    "topics/starlink-2.jpg",
+    "topics/starlink-1.jpg",
+    "topics/starlink-launch-stack.jpg",
+    "gen/spacex-first-starlink-launch-2019-satellites-stacked-like-deck-of-cards.jpg",
+    "topics/spacex-1.jpg"
+  ],
+  "real_photos": [
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Starlink_Satellites_Overhead.jpg",
+      "describe": "A train of Starlink satellites crossing the night sky. Not a Starmind satellite, not the Frequency Forward letter, and not a photograph of Congress."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Payload Space — FCC watchdog urges congressional oversight of orbital data center approvals",
+      "url": "https://payloadspace.com/fcc-watchdog-urges-congressional-oversight-of-odc-approvals/"
+    },
+    {
+      "title": "SatNews — FCC watchdog urges congressional oversight and revocation of SpaceX's Starmind approval",
+      "url": "https://satnews.com/2026/12/17/fcc-watchdog-urges-congressional-oversight-and-revocation-of-spacexs-starmind-approval/"
+    },
+    {
+      "title": "Advanced Television — Could the 1 million satellite plan come unstuck",
+      "url": "https://www.advanced-television.com/2026/12/18/could-musks-1-million-satellite-plan-come-unstuck/"
+    },
+    {
+      "title": "The Guardian — Experts on the approval of 1 million space data centers",
+      "url": "https://www.theguardian.com/us-news/2026/dec/13/trump-approval-1m-space-datacenters-reckless-experts-say"
+    },
+    {
+      "title": "FCC — FCC authorizes 1 million satellites for data centers in space",
+      "url": "https://www.fcc.gov/document/fcc-authorizes-1-million-satellites-data-centers-space-0"
+    },
+    {
+      "title": "Ars Technica — The FCC has authorized SpaceX to deploy 1 million satellites",
+      "url": "https://arstechnica.com/space/2026/11/the-fcc-has-authorized-spacex-to-deploy-1-million-satellites/"
+    },
+    {
+      "title": "NASASpaceFlight — FCC authorizes SpaceX 1 million Starmind satellites by 2040",
+      "url": "https://www.nasaspaceflight.com/2026/11/fcc-authorizes-spacex-1-million-starmind-2040/"
+    },
+    {
+      "title": "Space.com — Opponents cite pollution and collision risks and look to overturn the 1 million satellite approval",
+      "url": "https://www.space.com/space-exploration/satellites/pollution-and-collision-risks-opponents-look-to-overturn-approval-of-1-million-spacex-data-center-satellites"
+    }
+  ],
+  "label": {
+    "style": "a",
+    "en": {
+      "sub": "1 MILLION",
+      "text": "REVOKE"
+    },
+    "nl": {
+      "sub": "1 MILJOEN",
+      "text": "INTREKKEN"
+    }
+  },
+  "gen_image": {
+    "prompt": "Editorial illustration of a long train of bright satellites crossing the Milky Way above a dark horizon, the same string of points as the reference, the train running through the horizontal centre, calm dark ground in the lower-left third, no car, no people, no faces, no text, no logos, no rocket, no buildings. An illustration of satellites in the night sky, not a photograph of a letter, a hearing, or a Starmind satellite.",
+    "subject": "a train of bright satellites crossing the Milky Way",
+    "refs": [
+      {
+        "src": "lib/starlink-satellites.jpg"
+      }
+    ],
+    "profile": "editorial",
+    "category": "A",
+    "describe": "Illustration of a satellite train across the Milky Way. Not a photograph of the Frequency Forward letter and not a Starmind satellite.",
+    "extra": [
+      {
+        "prompt": "Closer editorial illustration of the same train of bright satellites across the Milky Way, the points large through the horizontal centre, calm dark ground in the lower-left third, no car, no people, no faces, no text, no logos, no rocket",
+        "describe": "The same satellite train, closer on the string of points"
+      },
+      {
+        "prompt": "The same train of bright satellites higher in a darker sky, still crossing the horizontal centre above a low dark horizon, calm darkness in the lower-left third, no car, no people, no faces, no text, no logos, no rocket",
+        "describe": "The same satellite train higher above a darker horizon"
+      }
+    ]
+  },
+  "en": {
+    "title": "Watchdogs Push to Revoke SpaceX Starmind Approval",
+    "description": "Frequency Forward has asked the FCC to revoke SpaceX's approval for up to 1 million Starmind computing satellites, and environmental groups want the incoming Congress to require a full NEPA review. The 25 November 2026 authorization set deployment deadlines through 2040.",
+    "body": "<p>Frequency Forward has asked the FCC to revoke SpaceX's approval for up to 1 million Starmind satellites, and public-interest and environmental groups want the incoming Congress to overturn that same authorization. The watchdog sent its letter to FCC Chairman Brendan Carr on Wednesday, 16 December 2026. <a href=\"https://payloadspace.com/fcc-watchdog-urges-congressional-oversight-of-odc-approvals/\" rel=\"nofollow noopener\">Payload Space</a> and <a href=\"https://satnews.com/2026/12/17/fcc-watchdog-urges-congressional-oversight-and-revocation-of-spacexs-starmind-approval/\" rel=\"nofollow noopener\">SatNews</a> both reported the letter on 17 December. The pictures show satellites, a night-sky train, a deploying stack and a rocket on a pad. They are illustrations, not the letter and not a Starmind satellite. The approval those groups want withdrawn already names altitudes and deadlines, and the FCC granted it without the environmental review they are demanding.</p>\n<h2>What did Frequency Forward ask the FCC to do?</h2>\n<p><strong>It asked Chairman Brendan Carr to revoke the approval of SpaceX's 1 million-satellite Starmind orbital data-center constellation.</strong> Payload Space and SatNews report that Frequency Forward, an FCC watchdog, sent the letter on 16 December 2026. The group wrote that it was \"alarmed\" that Starmind received regulatory approval ahead of Congressional oversight. Democrats are set to control both chambers of Congress in 2027, the accounts say, and the letter urged Congress to demand a comprehensive assessment of the project's environmental, economic, technical and national-security implications. A letter to the chairman is one route. A separate set of organizations is asking Congress for an environmental review the commission did not conduct.</p>\n<h2>So what are environmental groups asking Congress for?</h2>\n<p><strong>They want the incoming Congress to investigate or overturn the 25 November authorization and to require a full review under the National Environmental Policy Act.</strong> The organizations include DarkSky International, Earthjustice, Environment America and Public Employees for Environmental Responsibility, known as PEER. <a href=\"https://www.theguardian.com/us-news/2026/dec/13/trump-approval-1m-space-datacenters-reckless-experts-say\" rel=\"nofollow noopener\">The Guardian</a> reported that push on 13 December 2026. <a href=\"https://payloadspace.com/fcc-watchdog-urges-congressional-oversight-of-odc-approvals/\" rel=\"nofollow noopener\">Payload Space</a> reported it on 17 December, and <a href=\"https://www.advanced-television.com/2026/12/18/could-musks-1-million-satellite-plan-come-unstuck/\" rel=\"nofollow noopener\">Advanced Television</a> reported it on 18 December. The FCC approved Starmind without conducting a NEPA environmental review. Its reason was that outer space is not US territory. Advanced Television and The Guardian both describe that reasoning, and Payload Space reports the same demand for a review. The review they want would land on a license that already sets how many satellites may fly and how high.</p>\n<h2>What did the FCC authorize on 25 November 2026?</h2>\n<p><strong>A conditional authorization, the first U.S. license of its kind, for up to 1 million Starmind AI computing satellites.</strong> The FCC's Space Bureau, under Chairman Brendan Carr, granted it on 25 November 2026. The satellites would occupy six orbital shells between about 500 kilometers and 1,002 kilometers altitude. The <a href=\"https://www.fcc.gov/document/fcc-authorizes-1-million-satellites-data-centers-space-0\" rel=\"nofollow noopener\">FCC announcement</a>, <a href=\"https://arstechnica.com/space/2026/11/the-fcc-has-authorized-spacex-to-deploy-1-million-satellites/\" rel=\"nofollow noopener\">Ars Technica</a> and <a href=\"https://www.nasaspaceflight.com/2026/11/fcc-authorizes-spacex-1-million-starmind-2040/\" rel=\"nofollow noopener\">NASASpaceFlight</a> describe that grant, and SatNews restates it. <a href=\"/fcc-authorizes-one-million-starmind-data-satellites/\">That November order is the license now under challenge.</a> Carr defended the ruling. He said space-based computing infrastructure is needed to maintain US leadership in artificial intelligence. SatNews reports that defense. The number is a ceiling of 1 million. The authorization keeps that ceiling only if SpaceX hits a 14-year set of deadlines.</p>\n<h2>So when does the authorization lapse?</h2>\n<p><strong>It lapses if SpaceX misses a deployment milestone between 2033 and 2040.</strong> SpaceX must place its first operational Starmind satellite in orbit by 25 November 2033. It must deploy at least 10 percent, which is 100,000 satellites, by November 2035. It must reach 50 percent, which is 500,000 satellites, by November 2038. It must complete the full 1 million-satellite constellation by 25 November 2040. Ars Technica and NASASpaceFlight set out those checkpoints, and the FCC announcement is the grant they describe. SatNews reports the same 14-year window. Missing one of the milestones ends the authorization. Those dates matter only if the license survives the challenge. Astronomers say a completed constellation would change the night sky and the orbits under it.</p>\n<h2>What would 1 million satellites do to orbit?</h2>\n<p><strong>A full deployment would increase the number of active satellites in Earth orbit roughly 50-fold.</strong> About 17,200 satellites are active now, and more than 11,100 of them are Starlink spacecraft. <a href=\"https://www.space.com/space-exploration/satellites/pollution-and-collision-risks-opponents-look-to-overturn-approval-of-1-million-spacex-data-center-satellites\" rel=\"nofollow noopener\">Space.com</a>, Advanced Television and Ars Technica report that comparison. The American Astronomical Society and DarkSky International warn that Starmind would cause severe night-sky light pollution, disrupt optical and radio astronomy, increase orbital debris and collision risks, and degrade the upper atmosphere during satellite reentries. Space.com and NASASpaceFlight both carry those warnings. The night-sky trains in the pictures are satellites already overhead, not a million computing satellites. The warnings are the case for overturning the order. The order itself did not come from the full commission, and that is the opening a challenge can use.</p>\n<h2>Where can opponents take the challenge?</h2>\n<p><strong>Before the full FCC, or in federal court, because the Space Bureau issued the decision rather than the full commission.</strong> Space law experts note that opponents can challenge a bureau decision on either of those paths. Space.com and Payload Space report that route, and SatNews reports the push to revoke the approval. Meanwhile the FCC is also reviewing Blue Origin's competing Project Sunrise application for more than 51,000 orbital data-center satellites. Payload Space and SatNews both say that application is under review. A second orbital data-center filing is in the same queue. The Starmind license is the one Frequency Forward has asked the commission to revoke.</p>"
+  },
+  "nl": {
+    "title": "Waakhonden willen SpaceX Starmind vergunning intrekken",
+    "description": "Frequency Forward heeft de FCC gevraagd de goedkeuring voor maximaal 1 miljoen Starmind-rekensatellieten in te trekken, en milieugroepen willen dat het komende Congres een volledige NEPA-toets eist. De vergunning van 25 november 2026 legt deadlines tot 2040 vast.",
+    "body": "<p>Frequency Forward heeft de FCC gevraagd de goedkeuring voor maximaal 1 miljoen Starmind-satellieten in te trekken, en maatschappelijke en milieuorganisaties willen dat het komende Congres diezelfde vergunning terugdraait. De waakhond stuurde de brief op woensdag 16 december 2026 aan FCC-voorzitter Brendan Carr. <a href=\"https://payloadspace.com/fcc-watchdog-urges-congressional-oversight-of-odc-approvals/\" rel=\"nofollow noopener\">Payload Space</a> en <a href=\"https://satnews.com/2026/12/17/fcc-watchdog-urges-congressional-oversight-and-revocation-of-spacexs-starmind-approval/\" rel=\"nofollow noopener\">SatNews</a> meldden de brief allebei op 17 december. De foto's tonen satellieten boven de aarde, een sliert ervan aan de nachtelijke hemel, een stapel die een bovenste trap verlaat, en een raket die op een platform stoom afblaast. Ze illustreren dat soort hardware. Het zijn geen foto's van de brief, van een hoorzitting of van een Starmind-satelliet. De goedkeuring die deze groepen willen intrekken noemt al hoogtes en deadlines, en de FCC verleende haar zonder de milieutoets die zij eisen.</p>\n<h2>Wat vroeg Frequency Forward de FCC te doen?</h2>\n<p><strong>Frequency Forward vroeg voorzitter Brendan Carr de goedkeuring in te trekken voor Starmind, de constellatie van maximaal 1 miljoen datacentersatellieten van SpaceX.</strong> Payload Space en SatNews melden dat Frequency Forward, een waakhond bij de FCC, de brief op 16 december 2026 verstuurde. De groep schreef dat ze \"alarmed\" was, gealarmeerd dus, omdat Starmind regelgevende goedkeuring kreeg voordat het Congres er toezicht op hield. Democraten staan volgens die verslagen op het punt in 2027 beide kamers van het Congres te beheersen, en de brief riep het Congres op een brede beoordeling te eisen van de gevolgen voor milieu, economie, techniek en nationale veiligheid. Beide media brengen dat verzoek. Een brief aan de voorzitter is één route. Een andere groep organisaties vraagt het Congres om een milieutoets die de commissie niet heeft gedaan.</p>\n<h2>Dus wat vragen milieugroepen van het Congres?</h2>\n<p><strong>Zij willen dat het komende Congres de vergunning van 25 november onderzoekt of terugdraait, en een volledige toets eist onder de National Environmental Policy Act.</strong> Tot de organisaties behoren DarkSky International, Earthjustice, Environment America en Public Employees for Environmental Responsibility, afgekort PEER. <a href=\"https://www.theguardian.com/us-news/2026/dec/13/trump-approval-1m-space-datacenters-reckless-experts-say\" rel=\"nofollow noopener\">The Guardian</a> meldde die druk op 13 december 2026. <a href=\"https://payloadspace.com/fcc-watchdog-urges-congressional-oversight-of-odc-approvals/\" rel=\"nofollow noopener\">Payload Space</a> meldde hem op 17 december, en <a href=\"https://www.advanced-television.com/2026/12/18/could-musks-1-million-satellite-plan-come-unstuck/\" rel=\"nofollow noopener\">Advanced Television</a> op 18 december. De FCC keurde Starmind goed zonder een NEPA-milieutoets. De redenering was dat de ruimte buiten de aarde geen Amerikaans grondgebied is. Advanced Television en The Guardian beschrijven die redenering allebei, en Payload Space meldt dezelfde eis voor een toets. De toets die zij willen, zou landen op een vergunning die al vastlegt hoeveel satellieten mogen vliegen en hoe hoog.</p>\n<h2>Wat heeft de FCC op 25 november 2026 vergund?</h2>\n<p><strong>Een voorwaardelijke vergunning, de eerste Amerikaanse vergunning van deze soort, voor maximaal 1 miljoen Starmind-satellieten die AI-rekenwerk doen.</strong> Het Space Bureau van de FCC, onder voorzitter Brendan Carr, verleende haar op 25 november 2026. De satellieten zouden in zes baanschillen vliegen, tussen ongeveer 500 kilometer en 1.002 kilometer hoogte. De <a href=\"https://www.fcc.gov/document/fcc-authorizes-1-million-satellites-data-centers-space-0\" rel=\"nofollow noopener\">aankondiging van de FCC</a>, <a href=\"https://arstechnica.com/space/2026/11/the-fcc-has-authorized-spacex-to-deploy-1-million-satellites/\" rel=\"nofollow noopener\">Ars Technica</a> en <a href=\"https://www.nasaspaceflight.com/2026/11/fcc-authorizes-spacex-1-million-starmind-2040/\" rel=\"nofollow noopener\">NASASpaceFlight</a> beschrijven die vergunning, en SatNews herhaalt haar. <a href=\"/nl/fcc-authorizes-one-million-starmind-data-satellites/\">Dat novemberbesluit is de vergunning die nu wordt aangevochten.</a> Carr verdedigde de uitspraak. Hij zei dat rekeninfrastructuur in de ruimte nodig is om het Amerikaanse leiderschap in kunstmatige intelligentie te behouden. SatNews meldt die verdediging. Het getal is een plafond van 1 miljoen. De vergunning houdt dat plafond alleen als SpaceX een reeks deadlines over 14 jaar haalt.</p>\n<h2>Dus wanneer vervalt de vergunning?</h2>\n<p><strong>Zij vervalt als SpaceX een mijlpaal voor de uitrol tussen 2033 en 2040 mist.</strong> SpaceX moet zijn eerste operationele Starmind-satelliet op 25 november 2033 in een baan hebben. Het moet uiterlijk november 2035 minstens 10 procent hebben uitgezet, dat is 100.000 satellieten. Het moet uiterlijk november 2038 50 procent halen, dat is 500.000 satellieten. De volledige constellatie van 1 miljoen satellieten moet op 25 november 2040 af zijn. Ars Technica en NASASpaceFlight zetten die ijkpunten uiteen, en de aankondiging van de FCC is de vergunning die zij beschrijven. SatNews meldt hetzelfde venster van 14 jaar. Eén gemiste mijlpaal beëindigt de vergunning. Die data doen er alleen toe als de vergunning de aanvechting overleeft. Astronomen zeggen dat een afgebouwde constellatie de nachtelijke hemel en de banen daaronder zou veranderen.</p>\n<h2>Wat zou 1 miljoen satellieten doen met de banen om de aarde?</h2>\n<p><strong>Een volledige uitrol zou het aantal actieve satellieten in een baan om de aarde ongeveer 50 keer zo groot maken.</strong> Nu zijn ongeveer 17.200 satellieten actief, en meer dan 11.100 daarvan zijn Starlink-satellieten. <a href=\"https://www.space.com/space-exploration/satellites/pollution-and-collision-risks-opponents-look-to-overturn-approval-of-1-million-spacex-data-center-satellites\" rel=\"nofollow noopener\">Space.com</a>, Advanced Television en Ars Technica melden die vergelijking. De American Astronomical Society en DarkSky International waarschuwen dat Starmind ernstige lichtvervuiling van de nachtelijke hemel zou veroorzaken, optische en radioastronomie zou verstoren, het risico op ruimteschroot en botsingen zou vergroten, en de hoge atmosfeer zou aantasten bij het terugkeren van satellieten. Space.com en NASASpaceFlight brengen die waarschuwingen allebei. De slierten aan de nachtelijke hemel op de foto's zijn satellieten die vanaf de grond al te zien zijn. Het is geen foto van een miljoen rekensatellieten, en de raket op het platform is geen Starmind-lancering. De waarschuwingen zijn het argument om het besluit terug te draaien. Het besluit kwam niet van de voltallige commissie, en dat is de opening die een aanvechting kan gebruiken.</p>\n<h2>Waar kunnen tegenstanders het besluit aanvechten?</h2>\n<p><strong>Bij de voltallige FCC, of bij de federale rechter, omdat het Space Bureau het besluit nam en niet de voltallige commissie.</strong> Deskundigen in het ruimterecht merken op dat tegenstanders een bureaubesluit langs elk van die twee wegen kunnen aanvechten. Space.com en Payload Space melden die route, en SatNews meldt de druk om de goedkeuring in te trekken. Ondertussen beoordeelt de FCC ook de concurrerende aanvraag Project Sunrise van Blue Origin, voor meer dan 51.000 datacentersatellieten in een baan. Payload Space en SatNews zeggen allebei dat die aanvraag in behandeling is. Een tweede aanvraag voor een datacenter in een baan ligt in dezelfde rij. De Starmind-vergunning is de vergunning die Frequency Forward door de commissie ingetrokken wil zien.</p>"
+  },
+  "short": {
+    "hook_motion": "The train of satellites drifts along the Milky Way. The camera can ease with that line. Nothing new enters the frame.",
+    "yt_title_en": "Watchdogs Fight SpaceX's 1 Million Satellite Plan",
+    "yt_title_nl": "Waakhonden vechten tegen één miljoen satellieten",
+    "hooks": [
+      {
+        "text": "One million satellites face revocation.",
+        "type": "claim"
+      },
+      {
+        "text": "Watchdogs want that satellite license revoked.",
+        "type": "claim"
+      },
+      {
+        "text": "A full build would mean fifty times more.",
+        "type": "number"
+      }
+    ],
+    "hook_pick": {
+      "index": 0,
+      "why": "The million-satellite number and the revocation are the claim, and the first frame is the satellites that license covers."
+    },
+    "loop": {
+      "last": "And that license is what they want taken back.",
+      "how": "Taken back runs straight into the million satellites that face revocation when the Short starts again."
+    },
+    "proof": {
+      "source": "Payload Space and SatNews, 17 December 2026, with the FCC grant of 25 November 2026",
+      "why": "Both outlets report Frequency Forward's letter asking the FCC to revoke the Starmind approval, and the FCC, Ars Technica and NASASpaceFlight describe the 1 million-satellite license."
+    },
+    "learning": {
+      "test": "The satellite field is on screen for the revocation and the license, the night-sky train for the 50-fold warning, and the upper stage plus the rocket for the deployment the license still allows."
+    },
+    "signals": {
+      "hook": "claim",
+      "note": "A revocation demand against a license for up to 1 million satellites, paid off with the 2040 deadline and a roughly 50-fold increase."
+    },
+    "story": [
+      {
+        "part": "hook",
+        "t": "0-2s",
+        "text": "One million satellites face revocation.",
+        "overlay": "1 million satellites face revocation",
+        "visual": "A train of satellites crossing the Milky Way above a dark road, then one large satellite among many above Earth. The million-satellite claim. Not a photograph of the letter.",
+        "img": [
+          "lib/starlink-satellites.jpg",
+          "topics/starlink-2.jpg"
+        ],
+        "stock": false,
+        "sfx": "a quiet night wind under a train of satellites"
+      },
+      {
+        "part": "tension",
+        "t": "2-6s",
+        "text": "Here's why: Frequency Forward wants the FCC to revoke the license.",
+        "overlay": "Frequency Forward wants it revoked",
+        "visual": "The large satellite, then a stack of flat satellites on an upper stage. The hardware the license covers. Not the letter.",
+        "img": [
+          "topics/starlink-2.jpg",
+          "gen/spacex-first-starlink-launch-2019-satellites-stacked-like-deck-of-cards.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "6-11s",
+        "text": "The group wrote it was alarmed the approval came before Congress.",
+        "overlay": "Alarmed it came before Congress",
+        "visual": "Satellites leaving an upper stage above Earth, then the large satellite among many. The approval that came before Congress. Not a hearing.",
+        "img": [
+          "topics/starlink-launch-stack.jpg",
+          "topics/starlink-2.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "11-16s",
+        "text": "That means environmental groups want Congress to demand a NEPA review.",
+        "overlay": "They want a full NEPA review",
+        "visual": "A train of satellites crossing the Milky Way, then the same kind of train over a dark landscape. The night sky the groups want reviewed.",
+        "img": [
+          "lib/starlink-satellites.jpg",
+          "gen/spacex-first-starlink-launch-2019-satellites-stacked-like-deck-of-cards-x3-11042050.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "16-21s",
+        "text": "The FCC skipped that review because it said space is not US territory.",
+        "overlay": "FCC said space is not US territory",
+        "visual": "A field of satellites above the curve of Earth, then satellites released from an upper stage. Orbit, which the FCC said is not US territory.",
+        "img": [
+          "topics/starlink-1.jpg",
+          "topics/starlink-launch-stack.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "21-26s",
+        "text": "The license still allows up to one million satellites by twenty forty.",
+        "overlay": "Up to 1 million satellites by 2040",
+        "visual": "A stack of flat satellites leaving an upper stage, then a rocket on a pad in steam. The deployment the license still allows through 2040. Not a Starmind launch.",
+        "img": [
+          "gen/spacex-first-starlink-launch-2019-satellites-stacked-like-deck-of-cards.jpg",
+          "topics/spacex-1.jpg"
+        ],
+        "stock": false,
+        "sfx": "steam venting around a rocket on the pad"
+      },
+      {
+        "part": "tension",
+        "t": "26-31s",
+        "text": "A full build would be about fifty times the satellites flying now.",
+        "overlay": "About 50 times the satellites now",
+        "visual": "A bright train of satellites across the stars, then the same kind of train over a dark landscape. About 50 times the satellites already visible from the ground.",
+        "img": [
+          "lib/starlink-satellites.jpg",
+          "gen/spacex-first-starlink-launch-2019-satellites-stacked-like-deck-of-cards-x3-11042050.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "payoff",
+        "t": "31-34s",
+        "text": "And that license is what they want taken back.",
+        "overlay": "That license is what they want gone",
+        "visual": "The large satellite among many again, then the wider field. The license they want taken back, which runs into the million satellites when the Short restarts.",
+        "img": [
+          "topics/starlink-2.jpg",
+          "topics/starlink-1.jpg"
+        ],
+        "stock": false
+      }
+    ],
+    "en": "One million satellites face revocation. Here's why: Frequency Forward wants the FCC to revoke the license. The group wrote it was alarmed the approval came before Congress. That means environmental groups want Congress to demand a NEPA review. The FCC skipped that review because it said space is not US territory. The license still allows up to one million satellites by twenty forty. A full build would be about fifty times the satellites flying now. And that license is what they want taken back.",
+    "nl": "Eén miljoen satellieten kunnen hun vergunning kwijtraken. Daarom: Frequency Forward wil dat de FCC de vergunning van SpaceX intrekt. De groep schreef dat ze gealarmeerd was omdat de goedkeuring er was voordat het Congres keek. Dat betekent dat milieugroepen willen dat het Congres een volledige NEPA-toets eist. De FCC sloeg die toets over, omdat de ruimte volgens de commissie geen Amerikaans grondgebied is. De vergunning staat nog steeds maximaal één miljoen satellieten toe tot 2040. Een volledige opbouw zou ongeveer vijftig keer de satellieten zijn die nu vliegen. En die vergunning is precies wat ze terug willen draaien."
+  }
+}

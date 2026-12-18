@@ -251,11 +251,11 @@
         "part": "payoff",
         "t": "27-30s",
         "text": "And that license is what they want taken back.",
-        "overlay": "That license is what they want gone",
-        "visual": "Satellites leaving an upper stage, then a full rocket on its coastal pad. The license they want taken back, which runs into the million satellites when the Short restarts.",
+        "overlay": "They want that license taken back",
+        "visual": "Satellites leaving an upper stage, then a Falcon 9 standing on its pad at Vandenberg in daylight. The license they want taken back, which runs into the million satellites when the Short restarts.",
         "img": [
           "topics/starlink-launch-stack.jpg",
-          "lib/starship-pad.jpg"
+          "news/spacex-relaunched-one-pad-after-32-hours-1.jpg"
         ],
         "stock": false
       }
@@ -298,6 +298,11 @@
       "file": "news/starmind-capitol-night.jpg",
       "credit": "E.O. Buckingham, public domain, Wikimedia Commons",
       "page": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_at_night.jpg"
+    },
+    {
+      "file": "news/spacex-relaunched-one-pad-after-32-hours-1.jpg",
+      "credit": "SpaceX, CC0, Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:2016_Falcon_9_at_Vandenberg_Air_Force_Base.jpg"
     }
   ]
 }

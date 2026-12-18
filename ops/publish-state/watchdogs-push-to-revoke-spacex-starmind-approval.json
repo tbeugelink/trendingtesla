@@ -4,6 +4,6 @@
   "run": "50375404250",
   "sha256": "9da720218ca29ae55cd1105e6df62e273580740ba2c2cadc71f5e92e5e1f25cf",
   "youtube": "1S9QX1FcbsU",
-  "buffer": "pending",
+  "buffer": true,
   "x": ""
 }

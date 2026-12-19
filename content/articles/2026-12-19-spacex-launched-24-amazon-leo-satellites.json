@@ -236,11 +236,12 @@
         "t": "29-33s",
         "text": "Nine more Falcon 9 flights are still on that contract.",
         "overlay": "Nine Falcon 9 flights remain",
-        "visual": "A Falcon 9 lifting off at night, then a Falcon 9 standing on a coastal pad.",
+        "visual": "A Falcon 9 lifting off at night from Cape Canaveral, the rocket square in the horizontal centre of a portrait crop so it stays visible through the whole beat.",
         "img": [
-          "news/spacex-launched-24-amazon-leo-satellites-2.jpg",
-          "topics/spacex-1.jpg"
+          "news/spacex-launched-24-amazon-leo-satellites-night.jpg",
+          "news/spacex-launched-24-amazon-leo-satellites-night.jpg"
         ],
+        "lock": true,
         "stock": false
       }
     ],

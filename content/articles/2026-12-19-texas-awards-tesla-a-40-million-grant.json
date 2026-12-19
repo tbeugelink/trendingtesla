@@ -1,0 +1,229 @@
+{
+  "slug": "texas-awards-tesla-a-40-million-grant",
+  "date": "2026-12-19",
+  "time": "14:01",
+  "category": "factories",
+  "layer": "tesla",
+  "topic": "chips",
+  "card": {
+    "en": "Texas Awards Tesla A $40 Million Grant",
+    "nl": "Texas kent Tesla 40 miljoen dollar toe"
+  },
+  "image": "lib/giga-texas-aerial.jpg",
+  "image_lock": true,
+  "images": [
+    "lib/giga-texas-aerial.jpg",
+    "topics/gigafactory-texas.jpg",
+    "lib/ai-chip-closeup.jpg",
+    "topics/chip-fab.jpg",
+    "topics/ai-chip.jpg"
+  ],
+  "real_photos": [
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Gigafactory_Texas_Building_1_June_2022.jpg",
+      "describe": "Tesla Gigafactory Texas Building 1, a long factory building near Austin. Not a photograph of the 18 December 2026 grant announcement and not a photograph of a chip cleanroom."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Office of the Texas Governor — Governor Abbott Announces Texas Semiconductor Innovation Fund Grant To Tesla",
+      "url": "https://gov.texas.gov/news/post/governor-abbott-announces-texas-semiconductor-innovation-fund-grant-to-tesla"
+    },
+    {
+      "title": "FOX 7 Austin — Tesla gets $40M grant from Texas to build semiconductor facility at Gigafactory",
+      "url": "https://www.fox7austin.com/news/tesla-gets-40m-texas-grant-build-semiconductor-facility"
+    },
+    {
+      "title": "KXXV — Tesla to build $8 billion semiconductor facility in Austin, backed by state grant",
+      "url": "https://www.kxxv.com/news/local-news/tesla-to-build-8-billion-semiconductor-facility-in-austin-backed-by-state-grant"
+    },
+    {
+      "title": "Tesla North — Tesla Gets $40 Million Texas Grant for $8 Billion Chip Lab",
+      "url": "https://teslanorth.com/2026/12/18/tesla-texas-chip-research-fab-grant/"
+    }
+  ],
+  "label": {
+    "style": "n",
+    "en": {
+      "sub": "GIGA TEXAS",
+      "text": "$40 MILLION"
+    },
+    "nl": {
+      "sub": "GIGA TEXAS",
+      "text": "40 MILJOEN"
+    }
+  },
+  "gen_image": {
+    "prompt": "Editorial illustration of Tesla Gigafactory Texas, the same huge white factory as the reference, solar panels on the roof, a river along one side and a distant city skyline, golden hour, the building large and sharp in the horizontal centre, calm water in the lower-left third, no people, no faces, no podium, no crowd, no flags, no text, no logos. An illustration of the factory building, not a photograph of a grant announcement and not a photograph of any person.",
+    "subject": "Tesla Gigafactory Texas, a huge white factory with solar panels on the roof beside a river",
+    "refs": [
+      {
+        "src": "lib/giga-texas-aerial.jpg"
+      }
+    ],
+    "profile": "editorial",
+    "category": "A",
+    "describe": "Illustration of the Gigafactory Texas building beside the river. Not a photograph of the 18 December 2026 grant announcement and not a photograph of any person.",
+    "extra": [
+      {
+        "prompt": "Closer editorial illustration of the same Gigafactory Texas, the white roof with solar panels filling the centre, river along the near edge, golden hour, calm water in the lower-left third, no people, no faces, no podium, no crowd, no flags, no text, no logos",
+        "describe": "The same Gigafactory Texas building, closer on the roof and the river"
+      },
+      {
+        "prompt": "The same Gigafactory Texas seen from farther along the river at golden hour, the white factory still large in the horizontal centre, solar panels on the roof, distant skyline small, calm water in the lower-left third, no people, no faces, no podium, no crowd, no flags, no text, no logos",
+        "describe": "The same Gigafactory Texas building from farther along the river"
+      }
+    ]
+  },
+  "en": {
+    "title": "Texas Awards Tesla A $40 Million Grant",
+    "description": "Texas awarded Tesla a $40 million grant from the Texas Semiconductor Innovation Fund for an $8 billion semiconductor research and fabrication facility at Gigafactory Texas in Austin.",
+    "body": "<p>Texas awarded Tesla a $40 million grant from the Texas Semiconductor Innovation Fund for an $8 billion semiconductor research and fabrication facility at Gigafactory Texas in Austin. Governor Greg Abbott announced the award on 18 December 2026. The Office of the Texas Governor, FOX 7 Austin, KXXV and Tesla North all report the grant to Tesla, Inc. The project is a 2-million-square-foot expansion at the Austin campus, which also houses Tesla's global headquarters, and it is expected to create 500 new jobs. The pictures of the factory, the wafer and the processors are illustrations of that campus and of chip work. They are not photographs of the announcement. The grant is now on the record. What the Austin building is meant to do still needs to be named.</p>\n<h2>What did Texas actually award Tesla?</h2>\n<p><strong>A $40 million grant from the Texas Semiconductor Innovation Fund, announced by Governor Greg Abbott for Tesla, Inc.</strong> The Office of the Texas Governor published that award on 18 December 2026. FOX 7 Austin, KXXV and Tesla North report the same $40 million figure and the same state fund. The money is a state grant, not the full cost of the project. Tesla's side of the project is the much larger capital investment attached to the same announcement. Naming the grant still leaves the work inside the Austin expansion to be stated.</p>\n<h2>So what will the Austin facility do?</h2>\n<p><strong>It will be a semiconductor research and fabrication learning facility supporting chip design, prototyping, process-development, testing and validation.</strong> The Office of the Texas Governor, FOX 7 Austin and KXXV all describe that purpose. The work is research and fabrication learning, covering design through validation. It is not described as a finished high-volume chip plant already running on the campus. The 2-million-square-foot expansion sits at Tesla's Gigafactory Texas campus in Austin, the same campus that houses Tesla's global headquarters. Tesla North reports that location as well. The purpose of the building is now named. The size of the state cheque next to the capital investment still needs to be set beside it.</p>\n<h2>How large is the grant next to the investment?</h2>\n<p><strong>The $40 million state grant equals 0.5 percent of the $8 billion capital investment.</strong> That ratio is the arithmetic of the two figures in the governor's announcement: $40 million divided by $8 billion. Tesla North also notes that the grant is 0.5 percent of the capital investment. The Office of the Texas Governor, FOX 7 Austin, KXXV and Tesla North all carry both the $40 million grant and the $8 billion investment. The same four sources say the project is expected to create 500 new jobs. A grant of that share does not pay for the expansion. It sits beside an $8 billion capital investment and a 500-job expectation. Those two project figures still leave the state programme behind the grant to be named.</p>\n<h2>Why does Texas have a semiconductor fund?</h2>\n<p><strong>Governor Abbott signed the Texas CHIPS Act into law in June 2023 to establish the Texas Semiconductor Innovation Fund, to encourage semiconductor research, design and manufacturing in Texas.</strong> The Office of the Texas Governor, FOX 7 Austin, KXXV and Tesla North all place this Tesla grant inside that fund. The fund's stated purpose is to encourage semiconductor research, design and manufacturing in the state. The December 2026 award is one grant from that programme, tied to Tesla's Austin research and fabrication learning facility. The programme explains why a state cheque exists. The public statements from the governor and from Tesla still need to be quoted.</p>\n<h2>What did the governor and Tesla say?</h2>\n<p><strong>Governor Greg Abbott said the investment would advance semiconductor research, create hundreds of skilled Texas jobs and support chip development in the state, and a Tesla spokesperson thanked the fund for supporting the new research fab at Giga Texas.</strong> The governor's words, carried by the Office of the Texas Governor and by FOX 7 Austin, were: \"Texas is where innovation flourishes and jobs grow. This significant new investment by Tesla in Texas will advance semiconductor research, create hundreds of new skilled Texas jobs, and secure Texas' dominance in advanced chip development and manufacturing. The future is accelerating in Texas.\" The Tesla spokesperson, carried by the Office of the Texas Governor and by Tesla North, said: \"Tesla is grateful to the Texas Semiconductor Innovation Fund for supporting our new research fab at Giga Texas. Building advanced chip development and fabrication capability here in Texas strengthens American innovation and the TSIF is helping make sure the future of this industry is built in the U.S.\" Those statements sit beside the grant, the $8 billion investment and the 500-job expectation. They still leave the construction calendar unstated.</p>\n<h2>When will the chip facility open?</h2>\n<p><strong>No construction completion date and no opening date were announced on 18 December 2026.</strong> The Office of the Texas Governor's announcement does not give a timeline. FOX 7 Austin likewise reports the grant, the investment, the jobs and the Austin expansion without a completion or opening date from state officials or from Tesla. What is on the record is the $40 million Texas Semiconductor Innovation Fund grant, the $8 billion capital investment, the 2-million-square-foot expansion at Gigafactory Texas, the 500 expected jobs, and the research and fabrication learning work covering chip design, prototyping, process-development, testing and validation. The calendar for finishing that Austin expansion remains unannounced.</p>"
+  },
+  "nl": {
+    "title": "Texas kent Tesla 40 miljoen dollar toe",
+    "description": "Texas kende Tesla een subsidie van 40 miljoen dollar toe uit het Texas Semiconductor Innovation Fund, voor een chipfaciliteit van 8 miljard dollar bij Gigafactory Texas in Austin.",
+    "body": "<p>Texas kende Tesla een subsidie van 40 miljoen dollar toe uit het Texas Semiconductor Innovation Fund, voor een onderzoeks- en productiefaciliteit voor halfgeleiders van 8 miljard dollar bij Gigafactory Texas in Austin. Gouverneur Greg Abbott maakte die toekenning bekend op 18 december 2026. Het kantoor van de gouverneur van Texas, FOX 7 Austin, KXXV en Tesla North melden alle vier de subsidie aan Tesla, Inc. Het project is een uitbreiding van 2 miljoen vierkante voet op de campus in Austin, waar ook het wereldwijde hoofdkantoor van Tesla zit, en het moet 500 nieuwe banen opleveren. De foto's zijn illustraties van de campus en van chipwerk. De subsidie staat nu op papier. Wat het gebouw in Austin moet gaan doen, moet nog worden benoemd.</p>\n<h2>Wat kende Texas Tesla precies toe?</h2>\n<p><strong>Een subsidie van 40 miljoen dollar uit het Texas Semiconductor Innovation Fund, bekendgemaakt door gouverneur Greg Abbott voor Tesla, Inc.</strong> Het kantoor van de gouverneur van Texas publiceerde die toekenning op 18 december 2026. FOX 7 Austin, KXXV en Tesla North noemen hetzelfde bedrag van 40 miljoen dollar en hetzelfde staatsfonds. Het geld is een staatssubsidie, niet de volledige kosten van het project. Aan Tesla's kant hangt de veel grotere kapitaalinvestering aan dezelfde bekendmaking. Met de subsidie benoemd, moet het werk in de uitbreiding in Austin nog worden gezegd.</p>\n<h2>Dus wat gaat de faciliteit in Austin doen?</h2>\n<p><strong>Het wordt een onderzoeks- en productiefaciliteit voor halfgeleiders, gericht op leren, voor chipontwerp, prototyping, procesontwikkeling, testen en validatie.</strong> Het kantoor van de gouverneur, FOX 7 Austin en KXXV beschrijven dat doel. Het wordt niet beschreven als een voltooide chipfabriek die al op grote schaal draait. De uitbreiding van 2 miljoen vierkante voet komt op de campus van Gigafactory Texas in Austin, dezelfde campus waar het wereldwijde hoofdkantoor van Tesla zit. Tesla North noemt die locatie ook. Het doel van het gebouw is nu benoemd. De omvang van de staatssubsidie naast de kapitaalinvestering moet daar nog naast worden gezet.</p>\n<h2>Hoe groot is de subsidie naast de investering?</h2>\n<p><strong>De staatssubsidie van 40 miljoen dollar is 0,5 procent van de kapitaalinvestering van 8 miljard dollar.</strong> Die verhouding is de rekensom van de twee bedragen in de bekendmaking van de gouverneur: 40 miljoen dollar gedeeld door 8 miljard dollar. Tesla North merkt ook op dat de subsidie 0,5 procent van de kapitaalinvestering is. Het kantoor van de gouverneur van Texas, FOX 7 Austin, KXXV en Tesla North noemen alle vier zowel de subsidie van 40 miljoen dollar als de investering van 8 miljard dollar. Die bronnen noemen ook 500 verwachte nieuwe banen. Een subsidie van die omvang betaalt de uitbreiding niet. Ze staat naast een kapitaalinvestering van 8 miljard dollar en de verwachting van 500 banen. Die twee projectcijfers laten het staatsprogramma achter de subsidie nog open.</p>\n<h2>Waarom heeft Texas een fonds voor halfgeleiders?</h2>\n<p><strong>Gouverneur Abbott ondertekende in juni 2023 de Texas CHIPS Act, waarmee het Texas Semiconductor Innovation Fund werd opgericht om onderzoek, ontwerp en productie van halfgeleiders in Texas aan te moedigen.</strong> Het kantoor van de gouverneur van Texas, FOX 7 Austin, KXXV en Tesla North plaatsen deze Tesla-subsidie alle vier in dat fonds. Het fonds is bedoeld om onderzoek, ontwerp en productie van halfgeleiders in de staat aan te moedigen. De toekenning van december 2026 is één subsidie uit dat programma, gekoppeld aan Tesla's onderzoeks- en leerfabriek in Austin. Het programma verklaart waarom er een staatssubsidie is. De openbare uitspraken van de gouverneur en van Tesla moeten nog worden geciteerd.</p>\n<h2>Wat zeiden de gouverneur en Tesla?</h2>\n<p><strong>Gouverneur Greg Abbott zei dat de investering onderzoek naar halfgeleiders zou bevorderen, honderden geschoolde banen in Texas zou opleveren en chipontwikkeling in de staat zou steunen, en een woordvoerder van Tesla dankte het fonds voor de steun aan de nieuwe researchfabriek bij Giga Texas.</strong> De woorden van de gouverneur, overgenomen door het kantoor van de gouverneur van Texas en door FOX 7 Austin, waren: \"Texas is where innovation flourishes and jobs grow. This significant new investment by Tesla in Texas will advance semiconductor research, create hundreds of new skilled Texas jobs, and secure Texas' dominance in advanced chip development and manufacturing. The future is accelerating in Texas.\" De woordvoerder van Tesla, overgenomen door het kantoor van de gouverneur van Texas en door Tesla North, zei: \"Tesla is grateful to the Texas Semiconductor Innovation Fund for supporting our new research fab at Giga Texas. Building advanced chip development and fabrication capability here in Texas strengthens American innovation and the TSIF is helping make sure the future of this industry is built in the U.S.\" Die uitspraken staan naast de subsidie, de investering van 8 miljard dollar en de verwachting van 500 banen. Ze laten de bouwkalender nog ongenoemd.</p>\n<h2>Wanneer gaat de chipfaciliteit open?</h2>\n<p><strong>Op 18 december 2026 werd geen opleverdatum en geen openingsdatum genoemd.</strong> De bekendmaking van het kantoor van de gouverneur van Texas geeft geen tijdlijn. FOX 7 Austin meldt de subsidie, de investering, de banen en de uitbreiding in Austin, zonder oplever- of openingsdatum van de staat of van Tesla. Wat vastligt, is de subsidie van 40 miljoen dollar, de kapitaalinvestering van 8 miljard dollar, de uitbreiding van 2 miljoen vierkante voet bij Gigafactory Texas, de verwachte 500 banen, en het leerwerk rond chipontwerp, prototyping, procesontwikkeling, testen en validatie. De kalender voor het afronden van die uitbreiding in Austin blijft onaangekondigd.</p>"
+  },
+  "short": {
+    "hook": "claim",
+    "hook_clip": false,
+    "hook_motion": "The river stays still. Light shifts on the factory roof. Nothing new enters the frame.",
+    "yt_title_en": "Texas Awarded Tesla A $40 Million Grant",
+    "yt_title_nl": "Texas kende Tesla 40 miljoen dollar toe",
+    "hooks": [
+      {
+        "text": "Texas awarded Tesla forty million dollars.",
+        "type": "claim"
+      },
+      {
+        "text": "An eight billion dollar chip facility in Austin.",
+        "type": "number"
+      },
+      {
+        "text": "Five hundred jobs at Gigafactory Texas.",
+        "type": "number"
+      }
+    ],
+    "hook_pick": {
+      "index": 0,
+      "why": "The $40 million grant is the claim, and the first frame is Gigafactory Texas in Austin."
+    },
+    "loop": {
+      "last": "The next step is still that Austin chip plant.",
+      "how": "That Austin chip plant runs straight back into Texas awarding Tesla forty million dollars when the Short restarts."
+    },
+    "proof": {
+      "source": "Office of the Texas Governor, FOX 7 Austin, KXXV and Tesla North, 18 December 2026",
+      "why": "All four carry the $40 million Texas Semiconductor Innovation Fund grant for Tesla's $8 billion Austin chip facility."
+    },
+    "learning": {
+      "test": "Gigafactory Texas stays on screen for the grant and the Austin expansion, and chip or wafer pictures appear when design, fabrication and testing are spoken."
+    },
+    "signals": {
+      "hook": "claim",
+      "note": "A $40 million state grant, paid off by an $8 billion chip facility and 500 expected jobs at Gigafactory Texas."
+    },
+    "story": [
+      {
+        "part": "hook",
+        "t": "0-2s",
+        "text": "Texas awarded Tesla forty million dollars.",
+        "overlay": "Texas awarded Tesla $40 million",
+        "visual": "Aerial of Gigafactory Texas beside the river, Austin skyline far behind, then a second aerial of the same campus.",
+        "img": [
+          "lib/giga-texas-aerial.jpg",
+          "topics/gigafactory-texas.jpg"
+        ],
+        "stock": false,
+        "sfx": "wind over the factory roof and the river"
+      },
+      {
+        "part": "tension",
+        "t": "2-6s",
+        "text": "Here's why: that grant backs an eight billion dollar chip facility in Austin.",
+        "overlay": "An $8 billion chip facility",
+        "visual": "A processor with a rainbow die on a circuit board, then the Gigafactory Texas campus by the river.",
+        "img": [
+          "lib/ai-chip-closeup.jpg",
+          "lib/giga-texas-aerial.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "6-10s",
+        "text": "That means a two million square foot expansion, expected to create five hundred jobs.",
+        "overlay": "2 million square feet, 500 jobs",
+        "visual": "The Gigafactory Texas campus from the air, then a cleanroom wafer at a fabrication tool.",
+        "img": [
+          "topics/gigafactory-texas.jpg",
+          "topics/chip-fab.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "10-15s",
+        "text": "The site is a learning facility for chip design, prototyping, testing and validation.",
+        "overlay": "Chip design, testing, validation",
+        "visual": "A cleanroom worker holding a silicon wafer, then a processor close-up on a green circuit board.",
+        "img": [
+          "topics/chip-fab.jpg",
+          "topics/ai-chip.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "15-19s",
+        "text": "Forty million is half a percent of that eight billion.",
+        "overlay": "$40 million is 0.5 percent",
+        "visual": "The processor with the rainbow die, then the aerial of Gigafactory Texas.",
+        "img": [
+          "lib/ai-chip-closeup.jpg",
+          "lib/giga-texas-aerial.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "payoff",
+        "t": "19-23s",
+        "text": "Texas created the chip fund after its CHIPS Act in June 2023.",
+        "overlay": "Texas CHIPS Act in June 2023",
+        "visual": "Gigafactory Texas by the river, then a silicon wafer in the cleanroom.",
+        "img": [
+          "topics/gigafactory-texas.jpg",
+          "topics/chip-fab.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "payoff",
+        "t": "23-26s",
+        "text": "No opening date was announced.",
+        "overlay": "No opening date announced",
+        "visual": "The aerial of Gigafactory Texas at golden hour.",
+        "img": [
+          "lib/giga-texas-aerial.jpg",
+          "topics/gigafactory-texas.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "payoff",
+        "t": "26-29s",
+        "text": "The next step is still that Austin chip plant.",
+        "overlay": "Still that Austin chip plant",
+        "visual": "Gigafactory Texas beside the river, then the processor on the circuit board.",
+        "img": [
+          "lib/giga-texas-aerial.jpg",
+          "lib/ai-chip-closeup.jpg"
+        ],
+        "stock": false
+      }
+    ],
+    "en": "Texas awarded Tesla forty million dollars. Here's why: that grant backs an eight billion dollar chip facility in Austin. That means a two million square foot expansion, expected to create five hundred jobs. The site is a learning facility for chip design, prototyping, testing and validation. Forty million is half a percent of that eight billion. Texas created the chip fund after its CHIPS Act in June 2023. No opening date was announced. The next step is still that Austin chip plant.",
+    "nl": "Texas kende Tesla veertig miljoen dollar toe. Daarom: die subsidie steunt een chipfaciliteit van acht miljard dollar in Austin. Dat betekent een uitbreiding van twee miljoen vierkante voet, die naar verwachting vijfhonderd banen oplevert. Het is een leerfabriek voor chipontwerp, prototyping, testen en validatie. Veertig miljoen is een half procent van die acht miljard. Texas richtte het chipfonds op na de CHIPS Act in juni 2023. Er werd geen openingsdatum genoemd. De volgende stap is nog altijd die chipfabriek in Austin."
+  }
+}

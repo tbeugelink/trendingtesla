@@ -141,7 +141,7 @@
       {
         "part": "tension",
         "t": "2-6s",
-        "text": "Here's why: that grant backs an eight billion dollar chip facility in Austin.",
+        "text": "Here's why: that grant backs an eight billion dollar chip facility at Gigafactory Texas.",
         "overlay": "An $8 billion chip facility",
         "visual": "A processor with a rainbow die on a circuit board, then the Gigafactory Texas campus by the river.",
         "img": [
@@ -165,7 +165,7 @@
       {
         "part": "tension",
         "t": "10-15s",
-        "text": "The site is a learning facility for chip design, prototyping, testing and validation.",
+        "text": "The site is a research learning facility for chip design, prototyping, testing and validation.",
         "overlay": "Chip design, testing, validation",
         "visual": "A cleanroom worker holding a silicon wafer, then a processor close-up on a green circuit board.",
         "img": [
@@ -177,7 +177,7 @@
       {
         "part": "tension",
         "t": "15-19s",
-        "text": "Forty million is half a percent of that eight billion.",
+        "text": "Forty million dollars is half a percent of that eight billion investment.",
         "overlay": "$40 million is 0.5 percent",
         "visual": "The processor with the rainbow die, then the aerial of Gigafactory Texas.",
         "img": [
@@ -189,7 +189,7 @@
       {
         "part": "payoff",
         "t": "19-23s",
-        "text": "Texas created the chip fund after its CHIPS Act in June 2023.",
+        "text": "Texas created the chip fund after the Texas CHIPS Act in June 2023.",
         "overlay": "Texas CHIPS Act in June 2023",
         "visual": "Gigafactory Texas by the river, then a silicon wafer in the cleanroom.",
         "img": [
@@ -201,7 +201,7 @@
       {
         "part": "payoff",
         "t": "23-26s",
-        "text": "No opening date was announced.",
+        "text": "No opening date was announced for Austin.",
         "overlay": "No opening date announced",
         "visual": "The aerial of Gigafactory Texas at golden hour.",
         "img": [
@@ -223,7 +223,7 @@
         "stock": false
       }
     ],
-    "en": "Texas awarded Tesla forty million dollars. Here's why: that grant backs an eight billion dollar chip facility in Austin. That means a two million square foot expansion, expected to create five hundred jobs. The site is a learning facility for chip design, prototyping, testing and validation. Forty million is half a percent of that eight billion. Texas created the chip fund after its CHIPS Act in June 2023. No opening date was announced. The next step is still that Austin chip plant.",
-    "nl": "Texas kende Tesla veertig miljoen dollar toe. Daarom: die subsidie steunt een chipfaciliteit van acht miljard dollar in Austin. Dat betekent een uitbreiding van twee miljoen vierkante voet, die naar verwachting vijfhonderd banen oplevert. Het is een leerfabriek voor chipontwerp, prototyping, testen en validatie. Veertig miljoen is een half procent van die acht miljard. Texas richtte het chipfonds op na de CHIPS Act in juni 2023. Er werd geen openingsdatum genoemd. De volgende stap is nog altijd die chipfabriek in Austin."
+    "en": "Texas awarded Tesla forty million dollars. Here's why: that grant backs an eight billion dollar chip facility at Gigafactory Texas. That means a two million square foot expansion, expected to create five hundred jobs. The site is a research learning facility for chip design, prototyping, testing and validation. Forty million dollars is half a percent of that eight billion investment. Texas created the chip fund after the Texas CHIPS Act in June 2023. No opening date was announced for Austin. The next step is still that Austin chip plant.",
+    "nl": "Texas kende Tesla veertig miljoen dollar toe. Daarom: die subsidie steunt een chipfaciliteit van acht miljard dollar bij Gigafactory Texas. Dat betekent een uitbreiding van twee miljoen vierkante voet, die naar verwachting vijfhonderd banen oplevert. Het is een leerfabriek voor chipontwerp, prototyping, testen en validatie. Veertig miljoen dollar is een half procent van die investering van acht miljard. Texas richtte het chipfonds op na de Texas CHIPS Act in juni 2023. Er werd geen openingsdatum genoemd voor Austin. De volgende stap is nog altijd die chipfabriek in Austin."
   }
 }

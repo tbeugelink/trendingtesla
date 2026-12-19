@@ -150,10 +150,10 @@
         "t": "0-2s",
         "text": "A Falcon 9 just flew thirty times.",
         "overlay": "A Falcon 9 flew 30 times",
-        "visual": "A Falcon 9 lifting off at night from Cape Canaveral, the rocket large and centred, then a Falcon 9 climbing from the same coast.",
+        "visual": "A Falcon 9 lifting off at night from Cape Canaveral, the rocket large and centred, then a Falcon 9 standing on a coastal pad.",
         "img": [
           "news/spacex-launched-24-amazon-leo-satellites-2.jpg",
-          "news/spacex-launched-24-amazon-leo-satellites-1.jpg"
+          "topics/spacex-1.jpg"
         ],
         "stock": false,
         "sfx": "roar of a Falcon 9 climbing from the pad"
@@ -163,9 +163,9 @@
         "t": "2-6s",
         "text": "Here's why: it lifted twenty-four Amazon Leo satellites from Florida.",
         "overlay": "24 Amazon Leo satellites",
-        "visual": "A Falcon 9 climbing from Cape Canaveral, then a Falcon 9 lifting off at night from the same pad complex.",
+        "visual": "A Falcon 9 standing on a coastal pad, then a Falcon 9 lifting off at night from Cape Canaveral.",
         "img": [
-          "news/spacex-launched-24-amazon-leo-satellites-1.jpg",
+          "topics/spacex-1.jpg",
           "news/spacex-launched-24-amazon-leo-satellites-2.jpg"
         ],
         "stock": false
@@ -199,10 +199,10 @@
         "t": "15-20s",
         "text": "Then the twenty-four satellites deployed across seven and a half minutes.",
         "overlay": "Deployed in 7.5 minutes",
-        "visual": "A Falcon 9 climbing away from Cape Canaveral, then the same kind of Falcon 9 night liftoff.",
+        "visual": "A Falcon 9 lifting off at night from Cape Canaveral, then a Falcon 9 standing on a coastal pad.",
         "img": [
-          "news/spacex-launched-24-amazon-leo-satellites-1.jpg",
-          "news/spacex-launched-24-amazon-leo-satellites-2.jpg"
+          "news/spacex-launched-24-amazon-leo-satellites-2.jpg",
+          "topics/spacex-1.jpg"
         ],
         "stock": false
       },
@@ -211,10 +211,10 @@
         "t": "20-24s",
         "text": "This was Amazon's fourth Falcon 9 flight, with nine still booked.",
         "overlay": "Fourth of 13 Falcon 9 flights",
-        "visual": "A Falcon 9 on the pad, then a Falcon 9 climbing from Cape Canaveral.",
+        "visual": "A Falcon 9 on the pad, then a Falcon 9 lifting off at night from Cape Canaveral.",
         "img": [
           "topics/spacex-1.jpg",
-          "news/spacex-launched-24-amazon-leo-satellites-1.jpg"
+          "news/spacex-launched-24-amazon-leo-satellites-2.jpg"
         ],
         "stock": false
       },
@@ -223,11 +223,12 @@
         "t": "24-29s",
         "text": "Vulcan failed to reach orbit on Amazon's only Leo flight with that rocket so far.",
         "overlay": "Vulcan failed to reach orbit",
-        "visual": "ULA's Vulcan lifting off from Cape Canaveral on an Amazon Leo flight, then a Falcon 9 lifting off from the same coast.",
+        "visual": "ULA's Vulcan lifting off from Cape Canaveral on an Amazon Leo flight, the rocket centred in the frame.",
         "img": [
           "news/spacex-launched-24-amazon-leo-satellites-4.jpg",
-          "news/spacex-launched-24-amazon-leo-satellites-2.jpg"
+          "news/spacex-launched-24-amazon-leo-satellites-4.jpg"
         ],
+        "lock": true,
         "stock": false
       },
       {

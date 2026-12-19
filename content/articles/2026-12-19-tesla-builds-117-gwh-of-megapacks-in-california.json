@@ -163,7 +163,7 @@
       {
         "part": "tension",
         "t": "6-10s",
-        "text": "Here's why: that plant hit 10,000 in November 2024.",
+        "text": "Here's why: it hit 10,000 in November 2024.",
         "overlay": "10,000 units in November 2024",
         "visual": "A long row of Megapacks at sunset, then a single Megapack cabinet.",
         "img": [
@@ -175,7 +175,7 @@
       {
         "part": "tension",
         "t": "10-14s",
-        "text": "Output then tripled, with roughly 20,000 more units.",
+        "text": "That means output then tripled.",
         "overlay": "Output tripled to 30,000",
         "visual": "Rows of Megapacks on concrete, then the aerial battery park.",
         "img": [
@@ -187,7 +187,7 @@
       {
         "part": "tension",
         "t": "14-17s",
-        "text": "Each Megapack 2 XL stores roughly 3.9 megawatt hours.",
+        "text": "Each unit stores 3.9 megawatt hours.",
         "overlay": "Each unit stores 3.9 MWh",
         "visual": "A single Megapack cabinet, then a closer row of the same cabinets.",
         "img": [
@@ -199,7 +199,7 @@
       {
         "part": "tension",
         "t": "17-21s",
-        "text": "Those 117 gigawatt hours are capacity built, not grid power.",
+        "text": "That 117 is capacity built, not grid power.",
         "overlay": "Capacity built, not grid power",
         "visual": "The aerial Megapack park, then cabinets beside a substation.",
         "img": [
@@ -211,7 +211,7 @@
       {
         "part": "payoff",
         "t": "21-25s",
-        "text": "Lathrop can build 10,000 a year, while Megapack 3 ramps in Texas.",
+        "text": "Megapack 3 is ramping in Texas.",
         "overlay": "Megapack 3 ramping in Texas",
         "visual": "A factory hall with Megapack cabinets on the line, then a row of finished cabinets.",
         "img": [
@@ -233,7 +233,7 @@
         "stock": false
       }
     ],
-    "en": "Thirty thousand giant grid batteries. One California factory made 117 gigawatt hours in four years. Here's why: that plant hit 10,000 in November 2024. Output then tripled, with roughly 20,000 more units. Each Megapack 2 XL stores roughly 3.9 megawatt hours. Those 117 gigawatt hours are capacity built, not grid power. Lathrop can build 10,000 a year, while Megapack 3 ramps in Texas. The next cabinet is still one more giant grid battery.",
-    "nl": "Dertigduizend reusachtige netbatterijen. Eén fabriek in Californië maakte in vier jaar 117 gigawattuur. Daarom: die fabriek haalde in november 2024 de 10.000. Daarna verdrievoudigde de productie, met ongeveer 20.000 extra eenheden. Elke Megapack 2 XL slaat ongeveer 3,9 megawattuur op. Die 117 gigawattuur is gebouwde capaciteit, geen netstroom. Lathrop kan er 10.000 per jaar bouwen, terwijl Megapack 3 in Texas wordt opgevoerd. De volgende kast is nog altijd één extra reusachtige netbatterij."
+    "en": "Thirty thousand giant grid batteries. One California factory made 117 gigawatt hours in four years. Here's why: it hit 10,000 in November 2024. That means output then tripled. Each unit stores 3.9 megawatt hours. That 117 is capacity built, not grid power. Megapack 3 is ramping in Texas. The next cabinet is still one more giant grid battery.",
+    "nl": "Dertigduizend reusachtige netbatterijen. Eén fabriek in Californië maakte in vier jaar 117 gigawattuur. Daarom: in november 2024 haalde ze de 10.000. Dat betekent dat de productie daarna verdrievoudigde. Elke eenheid slaat 3,9 megawattuur op. Die 117 is gebouwde capaciteit, geen netstroom. Megapack 3 wordt in Texas opgevoerd. De volgende kast is nog altijd één extra reusachtige netbatterij."
   }
 }

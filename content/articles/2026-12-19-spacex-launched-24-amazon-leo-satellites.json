@@ -223,10 +223,10 @@
         "t": "24-29s",
         "text": "Vulcan failed to reach orbit on Amazon's only Leo flight with that rocket so far.",
         "overlay": "Vulcan failed to reach orbit",
-        "visual": "ULA's Vulcan lifting off from Cape Canaveral on an Amazon Leo flight, the rocket centred in the frame.",
+        "visual": "ULA's Vulcan lifting off from Cape Canaveral on an Amazon Leo flight, the rocket square in the horizontal centre of a portrait crop so it stays visible through the whole beat.",
         "img": [
-          "news/spacex-launched-24-amazon-leo-satellites-4.jpg",
-          "news/spacex-launched-24-amazon-leo-satellites-4.jpg"
+          "news/spacex-launched-24-amazon-leo-satellites-vulcan.jpg",
+          "news/spacex-launched-24-amazon-leo-satellites-vulcan.jpg"
         ],
         "lock": true,
         "stock": false

@@ -1,8 +1,8 @@
 # What works on the TrendingTesla YouTube channel
 
-Updated 2026-12-18 10:30 UTC by tools/learn.py from daily YouTube statistics (81 videos at least 48 hours old). Do not edit by hand.
+Updated 2026-12-19 10:00 UTC by tools/learn.py from daily YouTube statistics (85 videos at least 48 hours old). Do not edit by hand.
 
-- Shorts: 50 videos, typical 844 views after 48 hours.
+- Shorts: 54 videos, typical 804 views after 48 hours.
 - Long videos: 31 videos, typical 26 views after 48 hours.
 
 ## By feature
@@ -10,66 +10,67 @@ Updated 2026-12-18 10:30 UTC by tools/learn.py from daily YouTube statistics (81
 Views after 48 hours compared with a typical video of the same kind (1.0x = typical); with YouTube Analytics also how much of the video people watch, in percentage points vs typical. n = number of videos; below 3 it is only a hint.
 
 **Short hook type**
-- question: 1.1x views, watched -3 pts vs typical (n=4)
-- contrast: 1.1x views, watched +8 pts vs typical (n=19)
-- consequence: 1.0x views, watched +1 pts vs typical (n=13)
-- first: 1.0x views, watched +13 pts vs typical (n=9)
-- number: 0.7x views, watched +0 pts vs typical (n=11)
-- not tagged: 0.6x views, watched +0 pts vs typical (n=24)
-- claim: 0.1x views, watched -7 pts vs typical (n=1)
+- question: 1.2x views, watched -2 pts vs typical (n=4)
+- contrast: 1.1x views, watched +9 pts vs typical (n=19)
+- consequence: 1.0x views, watched +2 pts vs typical (n=13)
+- first: 1.0x views, watched +14 pts vs typical (n=9)
+- number: 0.7x views, watched +2 pts vs typical (n=11)
+- not tagged: 0.6x views, watched +1 pts vs typical (n=27)
+- claim: 0.1x views, watched -10 pts vs typical (n=2)
 
 **about a specific car**
-- cybertruck, model-s, model-x: 2.5x views, watched -4 pts vs typical (n=2)
-- semi: 1.8x views, watched +5 pts vs typical (n=6)
-- model-3, model-y, model-y-l: 1.5x views, watched -4 pts vs typical (n=2)
-- cybertruck: 1.2x views, watched -10 pts vs typical (n=2)
-- roadster: 1.1x views, watched -6 pts vs typical (n=3)
-- model-x, model-x-classic: 1.0x views, watched -17 pts vs typical (n=1)
-- model-s, model-s-classic, model-s-plaid: 0.9x views, watched -14 pts vs typical (n=1)
-- cybercab: 0.7x views, watched +0 pts vs typical (n=4)
-- no (company-wide): 0.7x views, watched +6 pts vs typical (n=57)
-- model-3-classic: 0.5x views, watched -1 pts vs typical (n=2)
-- cybercab, model-y: 0.4x views, watched +1 pts vs typical (n=1)
+- cybertruck, model-s, model-x: 2.5x views, watched -3 pts vs typical (n=2)
+- semi: 1.8x views, watched +6 pts vs typical (n=6)
+- model-3, model-y, model-y-l: 1.6x views, watched -3 pts vs typical (n=2)
+- cybertruck: 1.3x views, watched -9 pts vs typical (n=2)
+- roadster: 1.2x views, watched -5 pts vs typical (n=3)
+- model-x, model-x-classic: 1.0x views, watched -16 pts vs typical (n=1)
+- model-s, model-s-classic, model-s-plaid: 0.9x views, watched -12 pts vs typical (n=1)
+- cybercab: 0.7x views, watched +1 pts vs typical (n=4)
+- no (company-wide): 0.7x views, watched +7 pts vs typical (n=60)
+- model-3-classic: 0.5x views, watched -0 pts vs typical (n=2)
+- cybercab, model-y: 0.1x views, watched -5 pts vs typical (n=2)
 
 **explainer or news**
-- explainer: 1.1x views, watched +27 pts vs typical (n=2)
-- news: 0.8x views, watched +3 pts vs typical (n=79)
+- explainer: 1.2x views, watched +27 pts vs typical (n=2)
+- news: 0.7x views, watched +4 pts vs typical (n=83)
 
 **label has a question**
-- yes: 1.0x views, watched +4 pts vs typical (n=36)
-- no: 0.7x views, watched +3 pts vs typical (n=45)
+- yes: 1.0x views, watched +5 pts vs typical (n=36)
+- no: 0.6x views, watched +4 pts vs typical (n=49)
 
 **label starts with a number**
-- no: 0.8x views, watched +3 pts vs typical (n=68)
-- yes: 0.5x views, watched +3 pts vs typical (n=13)
+- no: 0.8x views, watched +4 pts vs typical (n=72)
+- yes: 0.5x views, watched +5 pts vs typical (n=13)
 
 **label type**
-- c (yellow + red block): 0.9x views, watched +4 pts vs typical (n=50)
-- n (number): 0.7x views, watched -2 pts vs typical (n=7)
-- a (red kicker + yellow line): 0.5x views, watched +3 pts vs typical (n=24)
+- c (yellow + red block): 1.0x views, watched +5 pts vs typical (n=50)
+- n (number): 0.8x views, watched -1 pts vs typical (n=8)
+- a (red kicker + yellow line): 0.4x views, watched +3 pts vs typical (n=27)
 
 **published**
-- morning: 0.9x views, watched +5 pts vs typical (n=45)
-- evening: 0.7x views, watched +1 pts vs typical (n=36)
+- morning: 0.8x views, watched +6 pts vs typical (n=48)
+- evening: 0.6x views, watched +2 pts vs typical (n=37)
 
 **title has a number**
-- yes: 1.3x views, watched +7 pts vs typical (n=20)
-- no: 0.7x views, watched +2 pts vs typical (n=61)
+- yes: 1.3x views, watched +8 pts vs typical (n=20)
+- no: 0.6x views, watched +3 pts vs typical (n=65)
 
 **title length**
-- short (<= 10 words): 0.8x views, watched +3 pts vs typical (n=81)
+- short (<= 10 words): 0.7x views, watched +4 pts vs typical (n=85)
 
 **topic**
-- models: 1.4x views, watched -3 pts vs typical (n=21)
-- software: 1.1x views, watched +3 pts vs typical (n=4)
-- spacex: 1.1x views, watched +10 pts vs typical (n=23)
-- starlink: 0.7x views, watched +20 pts vs typical (n=4)
-- robotaxi: 0.6x views, watched +9 pts vs typical (n=9)
-- factories: 0.4x views, watched +4 pts vs typical (n=4)
-- fsd: 0.4x views, watched -11 pts vs typical (n=9)
-- charging: 0.3x views, watched +33 pts vs typical (n=3)
-- energy: 0.2x views, watched -18 pts vs typical (n=1)
-- news: 0.2x views, watched -22 pts vs typical (n=3)
+- models: 1.5x views, watched -2 pts vs typical (n=21)
+- software: 1.1x views, watched +4 pts vs typical (n=4)
+- spacex: 1.1x views, watched +12 pts vs typical (n=25)
+- starlink: 0.7x views, watched +21 pts vs typical (n=4)
+- factories: 0.4x views, watched +5 pts vs typical (n=4)
+- fsd: 0.4x views, watched -10 pts vs typical (n=9)
+- robotaxi: 0.3x views, watched +8 pts vs typical (n=10)
+- charging: 0.3x views, watched +34 pts vs typical (n=3)
+- energy: 0.3x views, watched -15 pts vs typical (n=1)
+- news: 0.2x views, watched -20 pts vs typical (n=3)
+- xai: 0.1x views, watched -29 pts vs typical (n=1)
 
 ## Best performers
 
@@ -88,19 +89,19 @@ Views after 48 hours compared with a typical video of the same kind (1.0x = typi
 ## Guidance for the next articles
 
 Does well (prefer this when two stories are about equally newsworthy, and use these styles):
-- topic: charging (people keep watching longer: +33 pts, n=3)
+- topic: charging (people keep watching longer: +34 pts, n=3)
 - about a specific car: semi (1.8x, n=6)
-- topic: starlink (people keep watching longer: +20 pts, n=4)
-- Short hook type: first (people keep watching longer: +13 pts, n=9)
-- topic: spacex (people keep watching longer: +10 pts, n=23)
-- topic: robotaxi (people keep watching longer: +9 pts, n=9)
+- topic: starlink (people keep watching longer: +21 pts, n=4)
+- Short hook type: first (people keep watching longer: +14 pts, n=9)
+- topic: spacex (people keep watching longer: +12 pts, n=24)
+- Short hook type: contrast (people keep watching longer: +9 pts, n=19)
 Does less well (still cover it when it is the important news, but give it a sharper hook):
 - topic: news (0.2x, n=3)
 - topic: charging (0.3x, n=3)
+- topic: robotaxi (0.3x, n=10)
 - topic: fsd (0.4x, n=9)
 - topic: factories (0.4x, n=4)
-- label starts with a number: yes (0.5x, n=13)
-- label type: a (red kicker + yellow line) (0.5x, n=24)
+- label type: a (red kicker + yellow line) (0.4x, n=27)
 
 ## Rules for using this
 
@@ -110,41 +111,41 @@ Does less well (still cover it when it is the important news, but give it a shar
 
 ## What works at other Tesla / SpaceX / xAI channels
 
-Updated 2026-12-18 10:30 UTC by tools/scout.py (videos from the last 7 days, 31 judged, 463 API units). Do not edit by hand.
+Updated 2026-12-19 09:59 UTC by tools/scout.py (videos from the last 7 days, 28 judged, 463 API units). Do not edit by hand.
 
 Outlier = views divided by what that channel normally gets for the same kind of video. A 5x video shows a topic or angle that pulls viewers, regardless of channel size.
 
 ### Outliers
 
-- **95.8x** (462K views vs 5K usual, short, Now Illustrated, 4K subs) - [Why the Shuttle's Tank Was Orange, in Musk's Words](https://youtu.be/mIbMa1HP3c8)
-- **65.8x** (318K views vs 5K usual, short, Now Illustrated, 4K subs) - [Musk: One Starship Launch Equals 10 Falcon 9 Launches](https://youtu.be/sV0r6oIuaXE)
-- **48.9x** (189K views vs 4K usual, short, Spaceflightpedia, 27K subs) - [The tower caught a 70 m rocket #shorts](https://youtu.be/Ixp-7EWTEEg)
-- **38.6x** (108K views vs 3K usual, long, Plain View Cam, 1K subs) - [Cop Said a Dad's Tesla Cameras Were "Not Admissible." A Judge Watched Them and Acquitted Him](https://youtu.be/sGbEwcRr4Gc)
-- **32.0x** (124K views vs 4K usual, short, Fully Charged Zone, 61K subs) - [Tesla Optimus Learns to Solder Electronics Like a Human Technician! 🤖⚡](https://youtu.be/odW8dj9ul3E)
-- **26.8x** (193K views vs 7K usual, short, Multiplanetary, 2K subs) - [Elon: "Your Requirements Are Definitely Dumb" | Why SpaceX Deletes Parts #shorts](https://youtu.be/1eg2bEJbfUI)
-- **18.0x** (162K views vs 9K usual, short, VideoFromSpace, 2.2M subs) - [SpaceX Fires Up Super Heavy’s 33 Engines Ahead of Starship Flight 16](https://youtu.be/mfPKDtqnAJI)
-- **14.0x** (268K views vs 19K usual, long, Tesla Insider Economics, 4K subs) - [Tesla's New Optimus Robot FOOTAGE Is Shocking the Entire World!](https://youtu.be/ou5igUTr81Y)
-- **14.0x** (112K views vs 8K usual, long, Tesla Tech Brief, 3K subs) - [Tesla Cybercab Jigs SCRAPPED at Giga Texas… Signaling a MAJOR Production Ramp!](https://youtu.be/75xpaK5tHeY)
-- **12.8x** (128K views vs 10K usual, long, Auto Garage, 3K subs) - [Tesla's HUGE 2027 SURPRISE! Elon Musk Just Revealed What's Coming Next — And It's WILD!](https://youtu.be/wggafex9Blc)
-- **11.3x** (239K views vs 21K usual, short, Prof G Markets, 159K subs) - [Proof the market is broken?](https://youtu.be/HJIhycjSRd4)
-- **11.2x** (138K views vs 12K usual, short, Machine Souls, 4K subs) - [Transformers in China EP2: Will Optimus Prime Save Me?](https://youtu.be/RyBxcUhO6Eg)
+- **100.0x** (465K views vs 5K usual, short, Now Illustrated, 4K subs) - [Why the Shuttle's Tank Was Orange, in Musk's Words](https://youtu.be/mIbMa1HP3c8)
+- **72.1x** (335K views vs 5K usual, short, Now Illustrated, 4K subs) - [Musk: One Starship Launch Equals 10 Falcon 9 Launches](https://youtu.be/sV0r6oIuaXE)
+- **52.7x** (113K views vs 2K usual, long, Plain View Cam, 1K subs) - [Cop Said a Dad's Tesla Cameras Were "Not Admissible." A Judge Watched Them and Acquitted Him](https://youtu.be/sGbEwcRr4Gc)
+- **31.8x** (129K views vs 4K usual, short, Fully Charged Zone, 62K subs) - [Tesla Optimus Learns to Solder Electronics Like a Human Technician! 🤖⚡](https://youtu.be/odW8dj9ul3E)
+- **22.7x** (199K views vs 9K usual, short, Multiplanetary, 2K subs) - [Elon: "Your Requirements Are Definitely Dumb" | Why SpaceX Deletes Parts #shorts](https://youtu.be/1eg2bEJbfUI)
+- **19.3x** (269K views vs 14K usual, long, Tesla Insider Economics, 4K subs) - [Tesla's New Optimus Robot FOOTAGE Is Shocking the Entire World!](https://youtu.be/ou5igUTr81Y)
+- **17.4x** (145K views vs 8K usual, short, The Curious Gamer, 2K subs) - [# Elon Musk on Aging, White Collar Jobs and Robot Surgeons](https://youtu.be/XNKddnVk6rU)
+- **16.9x** (124K views vs 7K usual, long, Future Files, 40K subs) - [Nobody Saw Tesla's INSANE New Battery Coming — Now the EV Industry Is in Shock!](https://youtu.be/QFFYCtGUTaw)
+- **13.0x** (137K views vs 11K usual, long, Auto Garage, 3K subs) - [Tesla's 2027 MASTER PLAN! Elon Musk Reveals the Future of Tesla!](https://youtu.be/wggafex9Blc)
+- **11.5x** (144K views vs 12K usual, short, Machine Souls, 4K subs) - [Transformers in China EP2: Will Optimus Prime Save Me?](https://youtu.be/RyBxcUhO6Eg)
+- **10.6x** (290K views vs 27K usual, long, Williamson, 36K subs) - [Elon Musk's New Optimus Robot FOOTAGE Is Shocking the Entire World!](https://youtu.be/8MtHnJdsdQ0)
+- **9.2x** (765K views vs 84K usual, short, Explorix, 42K subs) - [How SpaceX’s Starship Could Take 100 People to Mars](https://youtu.be/0Gg0GZBmOKY)
 
 ### Questions viewers asked that the creator did not answer
 
 Each is a possible article or video with proven interest (check first that it is still open and that the answer is factual and current).
 
-- "Okay but can it roll joints?" (23 likes, under [Tesla Optimus Learns to Solder Electronics Like a Human Technician! 🤖⚡](https://youtu.be/odW8dj9ul3E))
+- "Okay but can it roll joints?" (24 likes, under [Tesla Optimus Learns to Solder Electronics Like a Human Technician! 🤖⚡](https://youtu.be/odW8dj9ul3E))
 - "As cops love to say, where'd he go to law school?" (6 likes, under [Cop Said a Dad's Tesla Cameras Were "Not Admissible." A Judge Watched Them and Acquitted Him](https://youtu.be/sGbEwcRr4Gc))
 - "Im sure it's better stainless than on the Cybertruck ???" (5 likes, under [Why the Shuttle's Tank Was Orange, in Musk's Words](https://youtu.be/mIbMa1HP3c8))
+- "The holy grail of rocketry? Naaaaaa! There is no way you can make a good rocket sound with two halves of a coconut shell." (4 likes, under [Elon: "Your Requirements Are Definitely Dumb" | Why SpaceX Deletes Parts #shorts](https://youtu.be/1eg2bEJbfUI))
 - "What's it called when you can change the color of metal by electric current? Electro plating or something? It happens when welding ss,too. It would take a large tank but wouldn't add any weight." (3 likes, under [Why the Shuttle's Tank Was Orange, in Musk's Words](https://youtu.be/mIbMa1HP3c8))
 - "So the booster ran out of fuel with a half load?" (3 likes, under [Musk: One Starship Launch Equals 10 Falcon 9 Launches](https://youtu.be/sV0r6oIuaXE))
 - "Why wasn't the officer charged with lying to and filing a false information with the court?" (3 likes, under [Cop Said a Dad's Tesla Cameras Were "Not Admissible." A Judge Watched Them and Acquitted Him](https://youtu.be/sGbEwcRr4Gc))
-- "is there so little actual crime occuring that cops need to fabricate a crime?" (2 likes, under [Cop Said a Dad's Tesla Cameras Were "Not Admissible." A Judge Watched Them and Acquitted Him](https://youtu.be/sGbEwcRr4Gc))
 - "Cop: "Your Honor, the Tesla cams should not be allowed into evidence." Judge: "And why is that?" Cop: "BECAUSE THEY'RE DEVASTATING TO MY CASE!"" (2 likes, under [Cop Said a Dad's Tesla Cameras Were "Not Admissible." A Judge Watched Them and Acquitted Him](https://youtu.be/sGbEwcRr4Gc))
+- "is there so little actual crime occuring that cops need to fabricate a crime?" (2 likes, under [Cop Said a Dad's Tesla Cameras Were "Not Admissible." A Judge Watched Them and Acquitted Him](https://youtu.be/sGbEwcRr4Gc))
 - "so the cop determines what the lawyer and judge will allow?? Cop is playing Judge, Jury, and Prosecutor." (2 likes, under [Cop Said a Dad's Tesla Cameras Were "Not Admissible." A Judge Watched Them and Acquitted Him](https://youtu.be/sGbEwcRr4Gc))
 - "Did you know 75% of all earths sattleights were launched by SpaceX ?? Talk about space debree 14k sattleights btw" (1 likes, under [Musk: One Starship Launch Equals 10 Falcon 9 Launches](https://youtu.be/sV0r6oIuaXE))
-- "At what point did this "officer" decide Tesla cameras aren't admissible? You looked up "alluding". Now look up "Impersonating an Officer of the Law."" (1 likes, under [Cop Said a Dad's Tesla Cameras Were "Not Admissible." A Judge Watched Them and Acquitted Him](https://youtu.be/sGbEwcRr4Gc))
-- "How do you manipulate electronic components? As a class 3 certified electrical assembly worker I have never heard of that before." (1 likes, under [Tesla Optimus Learns to Solder Electronics Like a Human Technician! 🤖⚡](https://youtu.be/odW8dj9ul3E))
+- "What possible rationalization could he have for claiming the Tesla videos are not admissible?" (1 likes, under [Cop Said a Dad's Tesla Cameras Were "Not Admissible." A Judge Watched Them and Acquitted Him](https://youtu.be/sGbEwcRr4Gc))
 
 ### How to use this
 

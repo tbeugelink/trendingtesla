@@ -1,0 +1,239 @@
+{
+  "slug": "tesla-builds-117-gwh-of-megapacks-in-california",
+  "date": "2026-12-19",
+  "time": "09:05",
+  "category": "energy",
+  "layer": "tesla-energy",
+  "topic": "megapack",
+  "card": {
+    "en": "Tesla Builds 117 GWh Of Megapacks In California",
+    "nl": "Tesla bouwt 117 GWh aan Megapacks in Californië"
+  },
+  "image": "topics/energy.jpg",
+  "image_lock": true,
+  "images": [
+    "topics/energy.jpg",
+    "topics/energy-2.jpg",
+    "lib/megapack-aerial.jpg",
+    "lib/megapack-row-sunset.jpg",
+    "topics/megapack-3.jpg",
+    "topics/megafactory.jpg"
+  ],
+  "sources": [
+    {
+      "title": "X — Tesla Megapack on the 30,000th Megapack 2 XL from Megafactory California",
+      "url": "https://x.com/Tesla_Megapack/status/2133681560952140197"
+    },
+    {
+      "title": "Drive Tesla Canada — Tesla Megafactory California builds its 30,000th Megapack 2 XL, topping 117 GWh in four years",
+      "url": "https://driveteslacanada.ca/news/tesla-megafactory-california-30000th-megapack-2-xl/"
+    },
+    {
+      "title": "TeslaNorth — Tesla Builds Its 30,000th Megapack in California",
+      "url": "https://teslanorth.com/2026/12/17/tesla-lathrop-30000-megapack-california/"
+    },
+    {
+      "title": "X — Tesla Megapack on the 10,000th Megapack built in Lathrop",
+      "url": "https://x.com/Tesla_Megapack/status/1853488814091829646"
+    },
+    {
+      "title": "Drive Tesla Canada — Tesla celebrates 10,000th Megapack produced at Lathrop Megafactory",
+      "url": "https://driveteslacanada.ca/news/tesla-celebrates-10000th-megapack-produced-at-lathrop-megafactory/"
+    },
+    {
+      "title": "TeslaNorth — Tesla Milestone: 10,000th Megapack Built at California Factory",
+      "url": "https://teslanorth.com/2024/11/04/tesla-milestone-10000th-megapack-built-at-california-factory/"
+    },
+    {
+      "title": "Coloprice — Tesla Megapack 2 XL datasheet",
+      "url": "https://coloprice.com/bess/catalog/tesla/tesla-megapack-2-xl/"
+    }
+  ],
+  "label": {
+    "style": "n",
+    "en": {
+      "sub": "MEGAPACK 2 XL",
+      "text": "30,000"
+    },
+    "nl": {
+      "sub": "MEGAPACK 2 XL",
+      "text": "30.000"
+    }
+  },
+  "gen_image": {
+    "prompt": "A long row of the same white Megapack battery cabinets as the references, standing on concrete beside a utility yard, late afternoon light, the nearest cabinets large and sharp in the horizontal centre, calm open concrete in the lower-left third, no people, no faces, no readable signs, no logos, no text, no cars.",
+    "subject": "white Megapack battery cabinets in a row on concrete, as in the references",
+    "refs": [
+      {
+        "src": "lib/megapack-row-sunset.jpg"
+      },
+      {
+        "src": "lib/megapack-aerial.jpg"
+      }
+    ],
+    "profile": "editorial",
+    "category": "A",
+    "describe": "White Megapack cabinets in a row on concrete. Not a photograph of the Lathrop factory floor or of the 30,000th unit.",
+    "extra": [
+      {
+        "prompt": "The same white Megapack battery cabinets seen from the air, neat rows on gravel with a substation at the edge of the site, late afternoon, the rows large in the horizontal centre, calm ground in the lower-left third, no people, no faces, no readable signs, no logos, no text",
+        "describe": "The same white Megapack cabinets in rows, seen from the air, with a substation at the edge"
+      },
+      {
+        "prompt": "A closer view of a few of the same white Megapack battery cabinets on gravel, transformers beside them, warm late light, the cabinets large in the horizontal centre, calm gravel in the lower-left third, no people, no faces, no readable signs, no logos, no text",
+        "describe": "A closer view of the same white Megapack cabinets with transformers beside them"
+      }
+    ]
+  },
+  "en": {
+    "title": "Tesla Builds 117 GWh Of Megapacks In California",
+    "description": "Tesla's Megafactory in Lathrop, California, has built its 30,000th Megapack 2 XL, more than 117 GWh of energy storage across four years of production.",
+    "body": "<p>Tesla's Megafactory in Lathrop, California, has built its 30,000th Megapack 2 XL. Tesla Megapack posted that milestone on 17 December 2026, saying the unit came off the line last week, in early December, and that four years of production add up to more than 117 GWh of energy storage. Drive Tesla Canada reported the same count on 18 December, and TeslaNorth reported it on 17 December. The 30,000th cabinet is a factory count. It still leaves open what the 117 GWh figure actually measures.</p>\n<h2>What does 117 GWh actually count?</h2>\n<p><strong>The combined storage capacity of the Megapack 2 XL units built at Lathrop, not electricity those units generated and not storage already connected to the grid.</strong> TeslaNorth states that distinction in the 17 December report. A gigawatt-hour here is stored energy the cabinets can hold, added up across the units the California plant has produced. It is not a meter reading of power sent out to customers, and it is not a tally of projects already switched on. Tesla's own line was that four years of output is over 117 GWh of energy storage. Drive Tesla Canada uses the same ceiling, more than 117 GWh in four years. The combined figure still leaves the size of one cabinet to be named.</p>\n<h2>So how much does one Megapack 2 XL store?</h2>\n<p><strong>Roughly 3.9 MWh, given as 3.916 MWh of LFP utility-scale battery storage.</strong> LFP is lithium iron phosphate. TeslaNorth puts each Megapack 2 XL at roughly 3.9 megawatt-hours. The Coloprice datasheet lists 3.916 MWh for the same product. One cabinet is a large battery that can take in electricity and hold it. Thirty thousand of those cabinets is how a factory count becomes a gigawatt-hour count. The 117 GWh figure is that combined storage capacity of the units produced at Lathrop. Naming one cabinet still leaves the earlier milestone at the same plant to be placed.</p>\n<h2>When did Lathrop pass 10,000 Megapacks?</h2>\n<p><strong>In November 2024, after roughly two years of production.</strong> Tesla Megapack posted that earlier milestone on 4 November 2024. Drive Tesla Canada and TeslaNorth both covered the 10,000th Megapack from the Lathrop Megafactory on the same day. Drive Tesla Canada's later report on the 30,000th unit says the plant had marked 10,000 after roughly two years of output. The first 10,000 units therefore sit in the opening stretch of the four years Tesla now cites. That earlier count still leaves the pace of the second stretch to be stated.</p>\n<h2>How did output change after 10,000 units?</h2>\n<p><strong>Output tripled from 10,000 to 30,000 units, adding roughly 20,000 Megapacks in the second two-year stretch.</strong> Drive Tesla Canada describes the new count as tripling the 10,000-unit milestone. From 10,000 to 30,000 is 20,000 further units. The first stretch took roughly two years to reach 10,000. The second stretch, from November 2024 to the 30,000th unit in early December 2026, added roughly 20,000 more. Tesla's four-year line and the 30,000-unit line are the same production run, counted two ways. The cumulative count still leaves the factory's yearly capacity to be named.</p>\n<h2>What can Megafactory California build in a year?</h2>\n<p><strong>10,000 Megapacks, or about 40 GWh of storage per year.</strong> TeslaNorth reports that Lathrop is capable of producing 10,000 Megapack units every year, or about 40 gigawatt-hours of storage. Drive Tesla Canada reports the same yearly capacity for the California plant. That figure is annual capacity, not a shipment total and not the 117 GWh already built. The milestone itself is the 30,000th Megapack 2 XL. Yearly capacity still leaves the product name on this count, and the other Megapack plants, to be stated.</p>\n<h2>So is this milestone only the Megapack 2 XL?</h2>\n<p><strong>Yes. California's 30,000-unit milestone specifically covers the Megapack 2 XL.</strong> Tesla's post names the 30,000th Megapack 2 XL out of Megafactory California. Drive Tesla Canada and TeslaNorth both say the latest count covers Megapack 2 XL units. Tesla is also ramping production of its newer Megapack 3 at its Texas Megafactory, and it also operates a Megapack factory in Shanghai. Those other plants are not part of the 30,000-unit California count, and they are not part of the 117 GWh Tesla attached to Lathrop. The California number is a production total for one product at one plant: 30,000 Megapack 2 XL units, more than 117 GWh of combined storage capacity, across four years.</p>"
+  },
+  "nl": {
+    "title": "Tesla bouwt 117 GWh aan Megapacks in Californië",
+    "description": "Tesla's Megafactory in Lathrop, Californië, heeft de 30.000ste Megapack 2 XL gebouwd, ruim 117 GWh aan energieopslag in vier jaar productie.",
+    "body": "<p>Tesla's Megafactory in Lathrop, Californië, heeft de 30.000ste Megapack 2 XL gebouwd. Tesla Megapack zette die mijlpaal op 17 december 2026 op X, met de mededeling dat de eenheid vorige week van de band kwam, begin december, en dat vier jaar productie samen meer dan 117 GWh aan energieopslag opleveren. Drive Tesla Canada meldde dezelfde telling op 18 december, en TeslaNorth deed dat op 17 december. De 30.000ste kast is een fabriekstelling. Daarmee is nog niet gezegd wat die 117 GWh precies meet.</p>\n<h2>Wat telt die 117 GWh eigenlijk?</h2>\n<p><strong>De gezamenlijke opslagcapaciteit van de Megapack 2 XL-eenheden die in Lathrop zijn gebouwd, niet de stroom die ze hebben geleverd en niet de opslag die al op het net is aangesloten.</strong> TeslaNorth zet dat onderscheid in het stuk van 17 december. Een gigawattuur is hier de energie die de kasten kunnen vasthouden, opgeteld over de eenheden die de Californische fabriek heeft gemaakt. Het is geen meterstand van stroom naar klanten, en het is geen telling van projecten die al aan staan. Tesla zelf schreef dat vier jaar productie goed is voor meer dan 117 GWh aan energieopslag. Drive Tesla Canada gebruikt hetzelfde plafond, meer dan 117 GWh in vier jaar. Het gezamenlijke cijfer laat de grootte van één kast nog open.</p>\n<h2>Dus hoeveel slaat één Megapack 2 XL op?</h2>\n<p><strong>Ongeveer 3,9 MWh, opgegeven als 3,916 MWh aan LFP-opslag voor het elektriciteitsnet.</strong> LFP staat voor lithium-ijzerfosfaat. TeslaNorth zet elke Megapack 2 XL op ongeveer 3,9 megawattuur. Het datasheet van Coloprice noemt 3,916 MWh voor hetzelfde product. Eén kast is een grote batterij die stroom kan opnemen en vasthouden. Dertigduizend van die kasten maken van een fabriekstelling een telling in gigawattuur. Die 117 GWh is de gezamenlijke opslagcapaciteit van de eenheden uit Lathrop. Met één kast benoemd, moet de eerdere mijlpaal in dezelfde fabriek nog worden geplaatst.</p>\n<h2>Wanneer haalde Lathrop de 10.000 Megapacks?</h2>\n<p><strong>In november 2024, na ongeveer twee jaar productie.</strong> Tesla Megapack zette die eerdere mijlpaal op 4 november 2024 op X. Drive Tesla Canada en TeslaNorth schreven dezelfde dag over de 10.000ste Megapack uit de Megafactory in Lathrop. In het latere stuk over de 30.000ste eenheid schrijft Drive Tesla Canada dat de fabriek de 10.000 haalde na ongeveer twee jaar productie. De eerste 10.000 eenheden vallen daarmee in het eerste deel van de vier jaar die Tesla nu noemt. Die eerdere telling laat het tempo van het tweede stuk nog open.</p>\n<h2>Hoe veranderde de productie na 10.000 stuks?</h2>\n<p><strong>De productie verdrievoudigde van 10.000 naar 30.000 eenheden, met ongeveer 20.000 extra Megapacks in het tweede blok van twee jaar.</strong> Drive Tesla Canada beschrijft de nieuwe telling als een verdrievoudiging van de mijlpaal van 10.000. Van 10.000 naar 30.000 is 20.000 extra eenheden. Het eerste stuk had ongeveer twee jaar nodig voor 10.000. Het tweede stuk, van november 2024 tot de 30.000ste eenheid begin december 2026, leverde ongeveer 20.000 extra. Tesla's zin over vier jaar en de telling van 30.000 gaan over dezelfde productierun, op twee manieren geteld. De cumulatieve telling laat de jaarcapaciteit van de fabriek nog open.</p>\n<h2>Wat kan Megafactory California in een jaar bouwen?</h2>\n<p><strong>10.000 Megapacks, of ongeveer 40 GWh aan opslag per jaar.</strong> TeslaNorth schrijft dat Lathrop 10.000 Megapack-eenheden per jaar kan maken, of ongeveer 40 gigawattuur aan opslag. Drive Tesla Canada noemt dezelfde jaarcapaciteit voor de Californische fabriek. Dat cijfer is de jaarcapaciteit, geen verzendtotaal en niet de 117 GWh die al is gebouwd. De mijlpaal zelf is de 30.000ste Megapack 2 XL. De jaarcapaciteit laat de productnaam van deze telling, en de andere Megapack-fabrieken, nog open.</p>\n<h2>Dus gaat deze mijlpaal alleen over de Megapack 2 XL?</h2>\n<p><strong>Ja. De mijlpaal van 30.000 eenheden in Californië gaat specifiek over de Megapack 2 XL.</strong> Tesla's bericht noemt de 30.000ste Megapack 2 XL uit Megafactory California. Drive Tesla Canada en TeslaNorth schrijven allebei dat de laatste telling Megapack 2 XL-eenheden betreft. Tesla voert ook de productie van de nieuwere Megapack 3 op in zijn Megafactory in Texas, en het heeft ook een Megapack-fabriek in Shanghai. Die andere fabrieken horen niet bij de Californische telling van 30.000, en niet bij de 117 GWh die Tesla aan Lathrop koppelde. Het Californische cijfer is een productietotaal van één product in één fabriek: 30.000 Megapack 2 XL-eenheden, meer dan 117 GWh aan gezamenlijke opslagcapaciteit, in vier jaar.</p>"
+  },
+  "short": {
+    "hook": "number",
+    "hook_clip": false,
+    "hook_motion": "The nearest Megapack stays still. The camera eases a little closer along the row. Nothing new enters the frame.",
+    "yt_title_en": "Tesla Builds 117 GWh Of Megapacks",
+    "yt_title_nl": "Tesla bouwt 117 GWh aan Megapacks",
+    "hooks": [
+      {
+        "text": "Thirty thousand giant grid batteries.",
+        "type": "number"
+      },
+      {
+        "text": "Tesla built 117 gigawatt hours in California.",
+        "type": "claim"
+      },
+      {
+        "text": "One factory, four years, 30,000 Megapacks.",
+        "type": "number"
+      }
+    ],
+    "hook_pick": {
+      "index": 0,
+      "why": "The 30,000-unit count is the claim, and the first frame is a row of Megapack cabinets."
+    },
+    "loop": {
+      "last": "The next cabinet is still one more giant grid battery.",
+      "how": "One more giant grid battery runs straight back into thirty thousand giant grid batteries when the Short restarts."
+    },
+    "proof": {
+      "source": "Tesla Megapack on X, Drive Tesla Canada and TeslaNorth, 17 and 18 December 2026",
+      "why": "All three carry the 30,000th Megapack 2 XL from Megafactory California and more than 117 GWh in four years."
+    },
+    "learning": {
+      "test": "Megapack cabinets stay on screen when the 30,000-unit count and the 117 GWh figure are spoken."
+    },
+    "signals": {
+      "hook": "number",
+      "note": "A factory count of 30,000 Megapacks, paid off by 117 GWh of combined storage capacity."
+    },
+    "story": [
+      {
+        "part": "hook",
+        "t": "0-2s",
+        "text": "Thirty thousand giant grid batteries.",
+        "overlay": "30,000 giant grid batteries",
+        "visual": "A row of white Megapack cabinets on concrete, the nearest cabinet large in the frame.",
+        "img": [
+          "topics/energy.jpg",
+          "lib/megapack-row-sunset.jpg"
+        ],
+        "stock": false,
+        "sfx": "wind across a quiet battery yard"
+      },
+      {
+        "part": "tension",
+        "t": "2-6s",
+        "text": "That is one California factory, adding up to 117 gigawatt hours in four years.",
+        "overlay": "117 GWh in four years",
+        "visual": "An aerial view of a Megapack battery park, then rows of white cabinets beside a substation.",
+        "img": [
+          "topics/energy-2.jpg",
+          "lib/megapack-aerial.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "6-10s",
+        "text": "Here's why: the same plant hit 10,000 Megapacks in November 2024.",
+        "overlay": "10,000 units in November 2024",
+        "visual": "A long row of Megapacks at sunset, then a single Megapack cabinet.",
+        "img": [
+          "lib/megapack-row-sunset.jpg",
+          "topics/megapack-3.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "10-14s",
+        "text": "That means output tripled, with roughly 20,000 more units after that.",
+        "overlay": "Output tripled to 30,000",
+        "visual": "Rows of Megapacks on concrete, then the aerial battery park.",
+        "img": [
+          "topics/energy.jpg",
+          "topics/energy-2.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "14-17s",
+        "text": "Each Megapack 2 XL stores roughly 3.9 megawatt hours.",
+        "overlay": "Each unit stores 3.9 MWh",
+        "visual": "A single Megapack cabinet, then a closer row of the same cabinets.",
+        "img": [
+          "topics/megapack-3.jpg",
+          "lib/megapack-row-sunset.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "17-21s",
+        "text": "And 117 gigawatt hours is capacity built, not power already on the grid.",
+        "overlay": "Capacity built, not grid power",
+        "visual": "The aerial Megapack park, then cabinets beside a substation.",
+        "img": [
+          "lib/megapack-aerial.jpg",
+          "lib/megapack-row-sunset.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "payoff",
+        "t": "21-25s",
+        "text": "Lathrop can build 10,000 Megapacks a year, while Megapack 3 ramps in Texas.",
+        "overlay": "Megapack 3 ramping in Texas",
+        "visual": "A factory hall with Megapack cabinets on the line, then a row of finished cabinets.",
+        "img": [
+          "topics/megafactory.jpg",
+          "topics/energy.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "payoff",
+        "t": "25-28s",
+        "text": "The next cabinet is still one more giant grid battery.",
+        "overlay": "One more giant grid battery",
+        "visual": "The same row of Megapack cabinets as the opening frame.",
+        "img": [
+          "topics/energy.jpg",
+          "lib/megapack-aerial.jpg"
+        ],
+        "stock": false
+      }
+    ],
+    "en": "Thirty thousand giant grid batteries. That is one California factory, adding up to 117 gigawatt hours in four years. Here's why: the same plant hit 10,000 Megapacks in November 2024. That means output tripled, with roughly 20,000 more units after that. Each Megapack 2 XL stores roughly 3.9 megawatt hours. And 117 gigawatt hours is capacity built, not power already on the grid. Lathrop can build 10,000 Megapacks a year, while Megapack 3 ramps in Texas. The next cabinet is still one more giant grid battery.",
+    "nl": "Dertigduizend reusachtige netbatterijen. Dat is één fabriek in Californië, en in vier jaar is dat samen 117 gigawattuur. Daarom: dezelfde fabriek haalde in november 2024 de 10.000 Megapacks. Dat betekent dat de productie verdrievoudigde, met daarna ongeveer 20.000 extra eenheden. Elke Megapack 2 XL slaat ongeveer 3,9 megawattuur op. En 117 gigawattuur is gebouwde opslagcapaciteit, niet stroom die al op het net staat. Lathrop kan 10.000 Megapacks per jaar bouwen, terwijl Megapack 3 in Texas wordt opgevoerd. De volgende kast is nog altijd één extra reusachtige netbatterij."
+  }
+}

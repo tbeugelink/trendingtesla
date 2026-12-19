@@ -1,0 +1,271 @@
+{
+  "slug": "spacex-launched-24-amazon-leo-satellites",
+  "date": "2026-12-19",
+  "time": "19:57",
+  "category": "spacex",
+  "also": [
+    "starlink"
+  ],
+  "layer": "spacex",
+  "topic": "falcon",
+  "also_topics": [
+    "starlink"
+  ],
+  "card": {
+    "en": "SpaceX Launched 24 Amazon Leo Satellites",
+    "nl": "SpaceX lanceerde 24 Amazon Leo-satellieten"
+  },
+  "image": "news/spacex-launched-24-amazon-leo-satellites-2.jpg",
+  "image_lock": true,
+  "images": [
+    "news/spacex-launched-24-amazon-leo-satellites-2.jpg",
+    "news/spacex-launched-24-amazon-leo-satellites-1.jpg",
+    "news/spacex-launched-24-amazon-leo-satellites-3.jpg",
+    "news/spacex-launched-24-amazon-leo-satellites-4.jpg",
+    "topics/spacex-6.jpg",
+    "topics/spacex-1.jpg"
+  ],
+  "real_photos": [
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Kuiper_KF-02_Launches_from_Cape_Canaveral_Space_Force_Station_(9250313).jpg",
+      "describe": "A Falcon 9 climbing away from Cape Canaveral on the earlier KF-02 Amazon Leo flight, with the Vehicle Assembly Building on the right. Not a photograph of LF-04 on 19 December 2026.",
+      "file": "news/spacex-launched-24-amazon-leo-satellites-1.jpg",
+      "credit": "U.S. Space Force photo by Robert Mason, Public domain, Wikimedia Commons"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:KF-01_Launches_from_Cape_Canaveral_Space_Force_Station_(9225745).jpg",
+      "describe": "A Falcon 9 lifting off at night from the Cape Canaveral pad used for the earlier KF-01 Amazon Leo flight, flame and steam under the rocket. Not a photograph of LF-04 on 19 December 2026.",
+      "file": "news/spacex-launched-24-amazon-leo-satellites-2.jpg",
+      "credit": "U.S. Space Force photo by Gwendolyn Kurzen, Public domain, Wikimedia Commons"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:SpaceX_Falcon_9_Booster_B1060-10-01-22_(51837166644).jpg",
+      "describe": "A Falcon 9 first-stage booster standing on a droneship after an earlier landing, the white-and-black booster large in the frame. Not a photograph of the LF-04 landing on A Shortfall of Gravitas.",
+      "file": "news/spacex-launched-24-amazon-leo-satellites-3.jpg",
+      "credit": "Charles Boyer, CC BY 2.0, Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "title": "SpaceX — LF-04 Mission",
+      "url": "https://www.spacex.com/launches/lf-04/"
+    },
+    {
+      "title": "Space.com — SpaceX launches 24 Amazon internet satellites to orbit from Florida",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-amazon-leo-internet-satellites-lf-4-launch"
+    },
+    {
+      "title": "Spaceflight Now — SpaceX launches Amazon Leo satellites from Florida",
+      "url": "https://spaceflightnow.com/2026/12/18/live-coverage-spacex-to-launch-amazon-leo-satellites-from-florida/"
+    }
+  ],
+  "label": {
+    "style": "n",
+    "en": {
+      "sub": "FALCON 9",
+      "text": "30TH FLIGHT"
+    },
+    "nl": {
+      "sub": "FALCON 9",
+      "text": "30E VLUCHT"
+    }
+  },
+  "gen_image": {
+    "prompt": "Editorial illustration of a white Falcon 9 rocket standing on a coastal Florida launch pad at dawn, the same Falcon 9 shape as the reference, a payload fairing on top, the rocket large and sharp in the horizontal centre, calm concrete and water in the lower-left third, no Starship, no chopsticks, no people, no faces, no text, no logos. An illustration of a Falcon 9 on a pad, not a photograph of the LF-04 launch and not a photograph of any person.",
+    "subject": "a white Falcon 9 rocket on a coastal launch pad",
+    "refs": [
+      {
+        "src": "news/spacex-launched-24-amazon-leo-satellites-2.jpg"
+      },
+      {
+        "src": "topics/spacex-1.jpg"
+      }
+    ],
+    "profile": "editorial",
+    "category": "A",
+    "describe": "Illustration of a Falcon 9 on a coastal pad. Not a photograph of LF-04 and not a photograph of any person.",
+    "extra": [
+      {
+        "prompt": "Closer editorial illustration of the same white Falcon 9 lifting off from a coastal pad, flame and steam under the engines, the rocket large in the horizontal centre, calm water in the lower-left third, no Starship, no people, no faces, no text, no logos",
+        "describe": "The same Falcon 9 climbing from a coastal pad, closer on the rocket and the flame"
+      },
+      {
+        "prompt": "Editorial illustration of a Falcon 9 first-stage booster landing on a droneship at sea, the same Falcon 9 booster shape as the landing reference, landing legs down, the booster large and sharp in the horizontal centre, calm ocean in the lower-left third, no Starship, no people, no faces, no text, no logos",
+        "describe": "A Falcon 9 booster landing on a droneship at sea"
+      }
+    ]
+  },
+  "en": {
+    "title": "SpaceX Launched 24 Amazon Leo Satellites",
+    "description": "SpaceX flew a Falcon 9 booster for the 30th time and launched 24 Amazon Leo satellites from Cape Canaveral, the fourth Falcon 9 flight on Amazon's 13-launch agreement.",
+    "body": "<p>SpaceX flew a Falcon 9 booster for the 30th time and launched 24 Amazon Leo satellites for its direct broadband rival. The LF-04 mission, also named Leo Falcon-4, lifted off on Saturday, 19 December 2026, at 6:18 a.m. ET (11:18 UTC / 12:18 CET) from Space Launch Complex 40 at Cape Canaveral Space Force Station in Florida. SpaceX, Space.com and Spaceflight Now all report that flight, that pad and that payload of 24 satellites. Amazon Leo, formerly known as Project Kuiper, is Amazon's low Earth orbit broadband constellation, built to compete with SpaceX's Starlink network. The pictures with this story show Falcon 9 rockets from earlier Cape Canaveral flights and a Falcon 9 booster on a droneship. They are not photographs of LF-04 itself. The launch itself is on the record. The booster still had to come home after the climb.</p>\n<h2>What did the Falcon 9 carry into orbit?</h2>\n<p><strong>The Falcon 9 carried 24 Amazon Leo broadband internet satellites into low Earth orbit.</strong> Space.com and Spaceflight Now both report that payload of 24 satellites. SpaceX lists the flight as LF-04. The spacecraft on this mission are Amazon Leo broadband satellites, heading into low Earth orbit on a Falcon 9. That is the same constellation Amazon is building as a Starlink competitor. Naming the payload still leaves the first-stage flight count, and the landing, to be stated.</p>\n<h2>So how did the 30th booster flight end?</h2>\n<p><strong>It was the 30th flight for this Falcon 9 first-stage booster, and about 8.5 minutes after liftoff the first stage landed on the autonomous droneship A Shortfall of Gravitas in the Atlantic Ocean.</strong> SpaceX's flight timeline puts that landing at T+00:08:24. SpaceX, Space.com and Spaceflight Now all report the 30th flight and the droneship landing. The same first stage flew for the 30th time and then landed on a ship at sea. The landing closed the booster's part of LF-04. The 24 satellites still had to leave the rocket.</p>\n<h2>When did the 24 satellites leave the rocket?</h2>\n<p><strong>Deployment of the 24 Amazon Leo satellites began about 58.5 minutes after liftoff and finished roughly 1 hour and 6 minutes after launch.</strong> SpaceX's timeline marks the start at T+00:58:27 and the finish at T+01:06:07, a 7.5-minute sequence. SpaceX, Space.com and Spaceflight Now all carry that deployment sequence. The satellites were released in that window after the booster had already landed. With deployment finished, the next question is where this flight sits in Amazon's deal with SpaceX.</p>\n<h2>Where does LF-04 sit in Amazon's SpaceX deal?</h2>\n<p><strong>LF-04 was the fourth Falcon 9 mission for Amazon Leo, leaving nine Falcon 9 launches still remaining under Amazon's agreement with SpaceX.</strong> Space.com and Spaceflight Now both report that this was the fourth Falcon 9 flight for Amazon out of 13 booked. Four flown and nine remaining is the whole of that 13-launch agreement. The booking is with SpaceX's Falcon 9. Amazon Leo is built to compete with Starlink. Four flights done still leaves Amazon's wider launch plan, across several rockets, to be named.</p>\n<h2>Why is Amazon flying on more than one rocket?</h2>\n<p><strong>Amazon Leo is Amazon's low Earth orbit broadband constellation built to compete with Starlink, and alongside Falcon 9 Amazon has booked launches on ULA's Atlas V, Arianespace's Ariane 6, ULA's Vulcan, Blue Origin's New Glenn and Relativity Space's Terran R.</strong> Space.com and Spaceflight Now both describe that Starlink rivalry and that multi-rocket strategy. Amazon is buying rides from several launch companies while it builds the constellation. SpaceX is one of those providers, and LF-04 is one Falcon 9 flight inside that mix. The multi-rocket plan still leaves the result of Amazon's Vulcan launch to be stated.</p>\n<h2>What happened on Amazon's Vulcan launch?</h2>\n<p><strong>ULA's Vulcan rocket failed to reach orbit on its sole Amazon Leo launch so far.</strong> Space.com and Spaceflight Now both report that Vulcan failure. Vulcan is one of the other rockets Amazon booked for Leo. After that failed orbital attempt, SpaceX has now flown four Falcon 9 missions for Amazon Leo, including this 30th flight of the booster that launched LF-04 from SLC-40. Nine Falcon 9 launches remain under Amazon's agreement with SpaceX.</p>"
+  },
+  "nl": {
+    "title": "SpaceX lanceerde 24 Amazon Leo-satellieten",
+    "description": "SpaceX liet een Falcon 9-booster voor de 30e keer vliegen en lanceerde 24 Amazon Leo-satellieten vanaf Cape Canaveral, de vierde Falcon 9-vlucht in Amazons overeenkomst van 13 lanceringen.",
+    "body": "<p>SpaceX liet een Falcon 9-booster voor de 30e keer vliegen en lanceerde 24 Amazon Leo-satellieten voor zijn directe concurrent in breedband. De missie LF-04, ook Leo Falcon-4 genoemd, steeg op zaterdag 19 december 2026 om 6.18 uur ET (11.18 UTC / 12.18 uur CET) op vanaf Space Launch Complex 40 op Cape Canaveral Space Force Station in Florida. SpaceX, Space.com en Spaceflight Now melden alle drie die vlucht, dat platform en die lading van 24 satellieten. Amazon Leo, eerder bekend als Project Kuiper, is Amazons breedbandnetwerk in een lage baan om de aarde, gebouwd om te concurreren met Starlink van SpaceX. De beelden bij dit verhaal tonen Falcon 9-raketten van eerdere vluchten vanaf Cape Canaveral en een Falcon 9-booster op een droneschip. Het zijn geen foto's van LF-04 zelf. De lancering zelf staat vast. De booster moest na de klim nog terugkeren.</p>\n<h2>Wat nam de Falcon 9 mee de ruimte in?</h2>\n<p><strong>De Falcon 9 bracht 24 breedbandsatellieten van Amazon Leo in een lage baan om de aarde.</strong> Space.com en Spaceflight Now melden allebei die lading van 24 satellieten. SpaceX noemt de vlucht LF-04. De toestellen op deze missie zijn breedbandsatellieten van Amazon Leo, onderweg naar een lage baan op een Falcon 9. Dat is hetzelfde netwerk dat Amazon bouwt als concurrent van Starlink. Met de lading benoemd, moeten de vluchttelling van de eerste trap en de landing nog worden gezegd.</p>\n<h2>Dus hoe eindigde de 30e vlucht van de booster?</h2>\n<p><strong>Het was de 30e vlucht van deze Falcon 9-eerste trap, en ongeveer 8,5 minuut na de start landde de eerste trap op het autonome droneschip A Shortfall of Gravitas in de Atlantische Oceaan.</strong> De vluchttijdlijn van SpaceX zet die landing op T+00:08:24. SpaceX, Space.com en Spaceflight Now melden alle drie de 30e vlucht en de landing op het droneschip. Dezelfde eerste trap vloog voor de 30e keer en landde daarna op een schip op zee. De landing sloot het boosterdeel van LF-04 af. De 24 satellieten moesten de raket nog verlaten.</p>\n<h2>Wanneer verlieten de 24 satellieten de raket?</h2>\n<p><strong>Het uitzetten van de 24 Amazon Leo-satellieten begon ongeveer 58,5 minuut na de start en was klaar ruwweg 1 uur en 6 minuten na de lancering.</strong> De tijdlijn van SpaceX zet het begin op T+00:58:27 en het einde op T+01:06:07, een reeks van 7,5 minuut. SpaceX, Space.com en Spaceflight Now noemen alle drie die uitzetreeks. De satellieten werden in dat venster losgelaten, nadat de booster al was geland. Nu het uitzetten klaar is, is de volgende vraag waar deze vlucht staat in Amazons deal met SpaceX.</p>\n<h2>Waar staat LF-04 in Amazons overeenkomst met SpaceX?</h2>\n<p><strong>LF-04 was de vierde Falcon 9-missie voor Amazon Leo, zodat er nog negen Falcon 9-lanceringen overblijven onder Amazons overeenkomst met SpaceX.</strong> Space.com en Spaceflight Now melden allebei dat dit de vierde Falcon 9-vlucht voor Amazon was, van de 13 die zijn geboekt. Vier gevlogen en negen resterend is de hele overeenkomst van 13 lanceringen. De boeking ligt bij de Falcon 9 van SpaceX. Amazon Leo is gebouwd om te concurreren met Starlink. Vier vluchten gedaan laat Amazons bredere lanceerplan, over meerdere raketten, nog open.</p>\n<h2>Waarom vliegt Amazon op meer dan één raket?</h2>\n<p><strong>Amazon Leo is Amazons breedbandnetwerk in een lage baan, gebouwd om te concurreren met Starlink, en naast de Falcon 9 heeft Amazon lanceringen geboekt op Atlas V van ULA, Ariane 6 van Arianespace, Vulcan van ULA, New Glenn van Blue Origin en Terran R van Relativity Space.</strong> Space.com en Spaceflight Now beschrijven allebei die rivaliteit met Starlink en die strategie met meerdere raketten. Amazon koopt vluchten in bij verschillende lanceerders terwijl het het netwerk bouwt. SpaceX is een van die aanbieders, en LF-04 is één Falcon 9-vlucht in die mix. Het plan met meerdere raketten laat de uitkomst van Amazons Vulcan-lancering nog open.</p>\n<h2>Wat gebeurde er bij Amazons Vulcan-lancering?</h2>\n<p><strong>De Vulcan-raket van ULA haalde de baan niet bij zijn enige Amazon Leo-lancering tot nu toe.</strong> Space.com en Spaceflight Now melden allebei dat falen van Vulcan. Vulcan is een van de andere raketten die Amazon voor Leo boekte. Na die mislukte poging om de baan te halen, heeft SpaceX nu vier Falcon 9-missies voor Amazon Leo gevlogen, waaronder deze 30e vlucht van de booster die LF-04 vanaf SLC-40 lanceerde. Er resteren nog negen Falcon 9-lanceringen onder Amazons overeenkomst met SpaceX.</p>"
+  },
+  "short": {
+    "hook": "number",
+    "hook_clip": false,
+    "hook_motion": "The Falcon 9 stays centred. Flame and steam shift under the rocket. Nothing new enters the frame.",
+    "yt_title_en": "A Falcon 9 Flew Its 30th Mission",
+    "yt_title_nl": "Een Falcon 9 vloog voor de 30e keer",
+    "hooks": [
+      {
+        "text": "A Falcon 9 just flew thirty times.",
+        "type": "number"
+      },
+      {
+        "text": "SpaceX launched twenty-four Amazon satellites.",
+        "type": "number"
+      },
+      {
+        "text": "SpaceX flew satellites for its Starlink rival.",
+        "type": "contrast"
+      }
+    ],
+    "hook_pick": {
+      "index": 0,
+      "why": "The 30th booster flight is the claim, and the first frame is a Falcon 9 climbing from the pad."
+    },
+    "loop": {
+      "last": "Nine more Falcon 9 flights are still on that contract.",
+      "how": "Nine more Falcon 9 flights runs straight back into a Falcon 9 that just flew thirty times when the Short restarts."
+    },
+    "proof": {
+      "source": "SpaceX, Space.com and Spaceflight Now, 19 December 2026",
+      "why": "All three carry the LF-04 Falcon 9 launch of 24 Amazon Leo satellites and the booster's 30th flight."
+    },
+    "learning": {
+      "test": "A Falcon 9 stays on screen for the launch and the 30th flight, and a droneship landing appears when the booster landing is spoken."
+    },
+    "signals": {
+      "hook": "number",
+      "note": "A 30th Falcon 9 booster flight, paid off by 24 Amazon Leo satellites and nine launches still booked."
+    },
+    "story": [
+      {
+        "part": "hook",
+        "t": "0-2s",
+        "text": "A Falcon 9 just flew thirty times.",
+        "overlay": "A Falcon 9 flew 30 times",
+        "visual": "A Falcon 9 lifting off at night from Cape Canaveral, the rocket large and centred, then a Falcon 9 climbing from the same coast.",
+        "img": [
+          "news/spacex-launched-24-amazon-leo-satellites-2.jpg",
+          "news/spacex-launched-24-amazon-leo-satellites-1.jpg"
+        ],
+        "stock": false,
+        "sfx": "roar of a Falcon 9 climbing from the pad"
+      },
+      {
+        "part": "tension",
+        "t": "2-6s",
+        "text": "Here's why: it lifted twenty-four Amazon Leo satellites from Florida.",
+        "overlay": "24 Amazon Leo satellites",
+        "visual": "A Falcon 9 climbing from Cape Canaveral, then a Falcon 9 lifting off at night from the same pad complex.",
+        "img": [
+          "news/spacex-launched-24-amazon-leo-satellites-1.jpg",
+          "news/spacex-launched-24-amazon-leo-satellites-2.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "6-10s",
+        "text": "That means SpaceX launched them for Amazon, its Starlink rival.",
+        "overlay": "Amazon Leo rival to Starlink",
+        "visual": "A Falcon 9 lifting off at night, then a Falcon 9 standing on a coastal pad.",
+        "img": [
+          "news/spacex-launched-24-amazon-leo-satellites-2.jpg",
+          "topics/spacex-1.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "10-15s",
+        "text": "About eight and a half minutes later, the booster landed on a droneship at sea.",
+        "overlay": "Landed on a droneship",
+        "visual": "A Falcon 9 booster landing on a droneship at sea, then a Falcon 9 booster standing on a droneship.",
+        "img": [
+          "topics/spacex-6.jpg",
+          "news/spacex-launched-24-amazon-leo-satellites-3.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "15-20s",
+        "text": "Then the twenty-four satellites deployed across seven and a half minutes.",
+        "overlay": "Deployed in 7.5 minutes",
+        "visual": "A Falcon 9 climbing away from Cape Canaveral, then the same kind of Falcon 9 night liftoff.",
+        "img": [
+          "news/spacex-launched-24-amazon-leo-satellites-1.jpg",
+          "news/spacex-launched-24-amazon-leo-satellites-2.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "payoff",
+        "t": "20-24s",
+        "text": "This was Amazon's fourth Falcon 9 flight, with nine still booked.",
+        "overlay": "Fourth of 13 Falcon 9 flights",
+        "visual": "A Falcon 9 on the pad, then a Falcon 9 climbing from Cape Canaveral.",
+        "img": [
+          "topics/spacex-1.jpg",
+          "news/spacex-launched-24-amazon-leo-satellites-1.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "payoff",
+        "t": "24-29s",
+        "text": "Vulcan failed to reach orbit on Amazon's only Leo flight with that rocket so far.",
+        "overlay": "Vulcan failed to reach orbit",
+        "visual": "ULA's Vulcan lifting off from Cape Canaveral on an Amazon Leo flight, then a Falcon 9 lifting off from the same coast.",
+        "img": [
+          "news/spacex-launched-24-amazon-leo-satellites-4.jpg",
+          "news/spacex-launched-24-amazon-leo-satellites-2.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "payoff",
+        "t": "29-33s",
+        "text": "Nine more Falcon 9 flights are still on that contract.",
+        "overlay": "Nine Falcon 9 flights remain",
+        "visual": "A Falcon 9 lifting off at night, then a Falcon 9 standing on a coastal pad.",
+        "img": [
+          "news/spacex-launched-24-amazon-leo-satellites-2.jpg",
+          "topics/spacex-1.jpg"
+        ],
+        "stock": false
+      }
+    ],
+    "en": "A Falcon 9 just flew thirty times. Here's why: it lifted twenty-four Amazon Leo satellites from Florida. That means SpaceX launched them for Amazon, its Starlink rival. About eight and a half minutes later, the booster landed on a droneship at sea. Then the twenty-four satellites deployed across seven and a half minutes. This was Amazon's fourth Falcon 9 flight, with nine still booked. Vulcan failed to reach orbit on Amazon's only Leo flight with that rocket so far. Nine more Falcon 9 flights are still on that contract.",
+    "nl": "Een Falcon 9 vloog net dertig keer. Daarom: hij bracht vierentwintig Amazon Leo-satellieten omhoog vanaf Florida. Dat betekent dat SpaceX ze lanceerde voor Amazon, de Starlink-concurrent. Ongeveer acht en een halve minuut later landde de booster op een droneschip op zee. Daarna werden de vierentwintig satellieten uitgezet in zeven en een halve minuut. Dit was Amazons vierde Falcon 9-vlucht, met nog negen geboekt. Vulcan haalde de baan niet bij Amazons enige Leo-vlucht met die raket tot nu toe. Er staan nog negen Falcon 9-vluchten op dat contract."
+  },
+  "credits": [
+    {
+      "file": "news/spacex-launched-24-amazon-leo-satellites-1.jpg",
+      "credit": "U.S. Space Force photo by Robert Mason, Public domain, Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Kuiper_KF-02_Launches_from_Cape_Canaveral_Space_Force_Station_(9250313).jpg"
+    },
+    {
+      "file": "news/spacex-launched-24-amazon-leo-satellites-2.jpg",
+      "credit": "U.S. Space Force photo by Gwendolyn Kurzen, Public domain, Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:KF-01_Launches_from_Cape_Canaveral_Space_Force_Station_(9225745).jpg"
+    },
+    {
+      "file": "news/spacex-launched-24-amazon-leo-satellites-3.jpg",
+      "credit": "Charles Boyer, CC BY 2.0, Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:SpaceX_Falcon_9_Booster_B1060-10-01-22_(51837166644).jpg"
+    },
+    {
+      "file": "news/spacex-launched-24-amazon-leo-satellites-4.jpg",
+      "credit": "U.S. Space Force photo by Gwendolyn Kurzen, Public domain, Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Vulcan_Launches_First_Amazon_Leo_Mission_from_Cape_Canaveral_Space_Force_Station_(10134915).jpg"
+    }
+  ]
+}

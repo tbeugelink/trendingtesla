@@ -1306,5 +1306,41 @@
     "license": "CC0",
     "credit": "D Coetzee, CC0, Wikimedia Commons",
     "added": "2026-12-18"
+  },
+  "news/spacex-launched-24-amazon-leo-satellites-1.jpg": {
+    "article": "spacex-launched-24-amazon-leo-satellites",
+    "real": true,
+    "page": "https://commons.wikimedia.org/wiki/File:Kuiper_KF-02_Launches_from_Cape_Canaveral_Space_Force_Station_(9250313).jpg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Kuiper_KF-02_Launches_from_Cape_Canaveral_Space_Force_Station_%289250313%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "license": "Public domain",
+    "credit": "U.S. Space Force photo by Robert Mason, Public domain, Wikimedia Commons",
+    "added": "2026-12-19"
+  },
+  "news/spacex-launched-24-amazon-leo-satellites-2.jpg": {
+    "article": "spacex-launched-24-amazon-leo-satellites",
+    "real": true,
+    "page": "https://commons.wikimedia.org/wiki/File:KF-01_Launches_from_Cape_Canaveral_Space_Force_Station_(9225745).jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/KF-01_Launches_from_Cape_Canaveral_Space_Force_Station_%289225745%29.jpg/3840px-KF-01_Launches_from_Cape_Canaveral_Space_Force_Station_%289225745%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "license": "Public domain",
+    "credit": "U.S. Space Force photo by Gwendolyn Kurzen, Public domain, Wikimedia Commons",
+    "added": "2026-12-19"
+  },
+  "news/spacex-launched-24-amazon-leo-satellites-3.jpg": {
+    "article": "spacex-launched-24-amazon-leo-satellites",
+    "real": true,
+    "page": "https://commons.wikimedia.org/wiki/File:SpaceX_Falcon_9_Booster_B1060-10-01-22_(51837166644).jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/SpaceX_Falcon_9_Booster_B1060-10-01-22_%2851837166644%29.jpg/3840px-SpaceX_Falcon_9_Booster_B1060-10-01-22_%2851837166644%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "license": "CC BY 2.0",
+    "credit": "Charles Boyer, CC BY 2.0, Wikimedia Commons",
+    "added": "2026-12-19"
+  },
+  "news/spacex-launched-24-amazon-leo-satellites-4.jpg": {
+    "article": "spacex-launched-24-amazon-leo-satellites",
+    "real": true,
+    "page": "https://commons.wikimedia.org/wiki/File:Vulcan_Launches_First_Amazon_Leo_Mission_from_Cape_Canaveral_Space_Force_Station_(10134915).jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Vulcan_Launches_First_Amazon_Leo_Mission_from_Cape_Canaveral_Space_Force_Station_%2810134915%29.jpg/3840px-Vulcan_Launches_First_Amazon_Leo_Mission_from_Cape_Canaveral_Space_Force_Station_%2810134915%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "license": "Public domain",
+    "credit": "U.S. Space Force photo by Gwendolyn Kurzen, Public domain, Wikimedia Commons",
+    "added": "2026-12-19"
   }
 }

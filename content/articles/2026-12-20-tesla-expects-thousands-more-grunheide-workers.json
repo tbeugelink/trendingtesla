@@ -1,0 +1,239 @@
+{
+  "slug": "tesla-expects-thousands-more-grunheide-workers",
+  "date": "2026-12-20",
+  "time": "21:33",
+  "category": "factories",
+  "models": [
+    "cybercab"
+  ],
+  "also_topics": [
+    "robotaxi"
+  ],
+  "layer": "tesla",
+  "topic": "robotaxi",
+  "card": {
+    "en": "Tesla expects thousands more Grünheide workers",
+    "nl": "Tesla verwacht duizenden extra mensen in Grünheide"
+  },
+  "image": "lib/giga-berlin-forest.jpg",
+  "image_lock": true,
+  "images": [
+    "lib/giga-berlin-forest.jpg",
+    "topics/gigafactory-berlin.jpg",
+    "lib/cybercab-line-front.jpg",
+    "lib/cybercab-line-robots.jpg",
+    "lib/cybercab.jpg",
+    "lib/cybercab-line-closeup.jpg"
+  ],
+  "real_photos": [
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:GigaBerlinSept2024.jpg",
+      "describe": "The entrance facade of Gigafactory Berlin-Brandenburg in Grünheide, with large TESLA lettering, glass doors and a dark Model Y on the forecourt. Not a photograph of the planned Cybercab hall and not a photograph of the 20 December 2026 interview."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Der Spiegel — Tesla in Grünheide: Neue Halle für Robotaxis, Tausende Jobs geplant",
+      "url": "https://www.spiegel.de/wirtschaft/unternehmen/teslawerk-in-gruenheide-produktion-von-robotaxis-erfordert-tausende-mitarbeiter-a-e887a470-62ff-4880-ad3e-79f070559ad6"
+    },
+    {
+      "title": "WELT — Cybercab-Produktion: Tesla will Tausende neue Mitarbeiter für Ausbau in Grünheide einstellen",
+      "url": "https://www.welt.de/wirtschaft/article6b2761ef8046f03a1d38e080/cybercab-produktion-tesla-will-tausende-neue-mitarbeiter-fuer-ausbau-in-gruenheide-einstellen.html"
+    },
+    {
+      "title": "Golem — Grünheide: Tesla plant Tausende neue Jobs für Robotaxi-Produktion",
+      "url": "https://www.golem.de/news/gruenheide-tesla-plant-tausende-neue-jobs-fuer-robotaxi-produktion-2612-216580.html"
+    },
+    {
+      "title": "EVXL — Tesla Bets €3 Billion on Berlin Cybercabs; EU Allows 1,500 a Year",
+      "url": "https://evxl.co/2026/11/16/tesla-cybercab-giga-berlin-3-billion-eu-1500-cap/"
+    },
+    {
+      "title": "Learn My EV — Tesla Cybercab Factory at Giga Berlin: €3 Billion Hall for Up to 1 Million Robotaxis a Year",
+      "url": "https://www.learnmyev.com/post/tesla-cybercab-giga-berlin-3-billion-1-million-2029"
+    }
+  ],
+  "label": {
+    "style": "n",
+    "en": {
+      "sub": "GIGA BERLIN",
+      "text": "20,000 PILES"
+    },
+    "nl": {
+      "sub": "GIGA BERLIN",
+      "text": "20.000 PALEN"
+    }
+  },
+  "gen_image": {
+    "prompt": "Editorial aerial illustration of Tesla Giga Berlin, the same long factory with the colourful geometric mural as the reference, pine forest around the site, a railway and a motorway along the edge, morning mist, the factory large and sharp in the horizontal centre, calm forest in the lower-left third, no people, no faces, no readable signs, no extra logos, no text. An illustration of the existing Grünheide plant, not a photograph of a new hall and not a photograph of any person.",
+    "subject": "Tesla Giga Berlin in Grünheide, the long factory with the colourful mural in pine forest",
+    "refs": [
+      {
+        "src": "lib/giga-berlin-forest.jpg"
+      }
+    ],
+    "profile": "editorial",
+    "category": "A",
+    "describe": "Illustration of the existing Giga Berlin plant in the pine forest. Not a photograph of the planned Cybercab hall and not a photograph of the 20 December 2026 interview.",
+    "extra": [
+      {
+        "prompt": "Closer editorial illustration of the same Giga Berlin factory, the colourful mural and white roof filling the centre, pine trees at the edge, morning light, calm trees in the lower-left third, no people, no faces, no readable signs, no extra logos, no text",
+        "describe": "A closer illustration of the same Giga Berlin factory and its colourful mural"
+      },
+      {
+        "prompt": "The same Giga Berlin factory seen from farther over the pine forest, the long white halls still large in the horizontal centre, railway and motorway small at the edge, morning mist, calm forest in the lower-left third, no people, no faces, no readable signs, no extra logos, no text",
+        "describe": "The same Giga Berlin plant from farther over the surrounding pine forest"
+      }
+    ]
+  },
+  "en": {
+    "title": "Tesla expects thousands more Grünheide workers",
+    "description": "Plant manager André Thierig told dpa that Tesla expects a substantial four-digit number of extra workers at Grünheide for a new Cybercab hall, on top of about 13,000 people already at the plant.",
+    "body": "<p>Tesla expects to hire a substantial four-digit number of extra workers for a new Cybercab hall at Grünheide, on top of the roughly 13,000 people already employed at the plant. Plant manager André Thierig said that in an interview with the German news agency dpa. Der Spiegel, WELT and Golem published that interview on 20 December 2026. The hiring sits beside a hall Tesla had already announced in November, with about 3 billion euros of investment and room for up to 1 million Cybercabs a year. Those extra jobs still depend on a building that is not yet standing.</p>\n<h2>How many extra workers does Tesla expect?</h2>\n<p><strong>A substantial four-digit number, on top of the roughly 13,000 people already at Grünheide.</strong> Thierig told dpa he was fairly sure that a substantial four-digit number of employees would still be added. WELT and Golem both carry that line and both note that he said the figure cannot yet be quantified exactly. Der Spiegel reports the same four-digit expectation and the same current headcount of about 13,000. The four-digit range is the new detail from this interview. The construction calendar for the hall is the next piece that has to be set beside it.</p>\n<h2>When does construction preparation start?</h2>\n<p><strong>Thierig expects construction preparation to start in the first quarter of 2027, and then wants the main building to go up as quickly as possible.</strong> WELT and Golem both quote him on that first-quarter start. Der Spiegel reports that construction is to be prepared in the first quarter as well. In a 20 December 2026 interview, that first quarter is the first quarter of 2027. The hall itself is the second partial permit in Tesla's wider expansion of the site. Preparation can start only if the ground is ready before the next breeding season. That wildlife deadline is now the tighter clock.</p>\n<h2>So why must the site be cleared by the end of February?</h2>\n<p><strong>The building site has to be cleared by the end of February, outside the breeding season, to avoid wildlife-protection bans.</strong> Der Spiegel and Golem both report that requirement from Tesla's application to Brandenburg's state environment office. Both say the application can be viewed online until February. The land was already cleared in 2023, and no trees need to be felled for the new hall. The new filing is needed because plant and animal life on the plot has changed since that earlier clearing. Tesla plans to mow the site and create compensation habitat before the growing season starts in spring 2027. Clearing the ground is one filing. The permit for the hall itself is a second filing, due this month.</p>\n<h2>How large is the new hall?</h2>\n<p><strong>The two-storey hall has almost two and a half times the production area of the main building, and it needs around 20,000 foundation piles.</strong> Thierig gave both figures in the dpa interview. Der Spiegel, WELT and Golem all report the production-area comparison and the roughly 20,000 piles. He said the piles are needed because the new building is two storeys, so the columns have to carry higher loads. Tesla is filing the second partial-permit application in December, including a request for an early construction start. Size and piles describe the building. The production calendar is the remaining question.</p>\n<h2>When can Cybercab production start?</h2>\n<p><strong>Thierig expects first areas of the building to be ready for production equipment around mid-2028, and the goal is to start Cybercab production in 2029.</strong> Der Spiegel, WELT and Golem all carry those two dates from the same interview. Mid-2028 is when the first parts of the hall could be handed over for machinery, not when the first cars leave the line. The 2029 start is a stated goal. The two-seat Cybercab is meant to run as a robotaxi. A production goal in 2029 still sits on top of a November investment figure that this interview restates.</p>\n<h2>What had Tesla already announced in November?</h2>\n<p><strong>On 16 November 2026 Tesla announced about 3 billion euros for the new hall, built for up to 1 million Cybercabs a year, with production planned from 2029.</strong> EVXL reported that announcement on 16 November, and Learn My EV reported the same investment, capacity and 2029 start the next day. Der Spiegel, WELT and Golem now repeat the roughly 3 billion euros and the long-term capacity of up to 1 million Cybercabs in their 20 December reports of the dpa interview. Those November figures are background. What is new on 20 December is the four-digit hiring range, the February clearing deadline, the December permit filing with an early-start request, the two-storey hall with almost two and a half times the production area, the roughly 20,000 piles, and the mid-2028 handover of the first production areas.</p>"
+  },
+  "nl": {
+    "title": "Tesla verwacht duizenden extra mensen in Grünheide",
+    "description": "Fabrieksdirecteur André Thierig zei tegen dpa dat Tesla in Grünheide een substantieel viercijferig aantal extra medewerkers verwacht voor een nieuwe Cybercab-hal, bovenop de ongeveer 13.000 mensen die er nu werken.",
+    "body": "<p>Tesla verwacht een substantieel viercijferig aantal extra medewerkers aan te nemen voor een nieuwe Cybercab-hal in Grünheide, bovenop de ongeveer 13.000 mensen die nu al in de fabriek werken. Fabrieksdirecteur André Thierig zei dat in een interview met het Duitse persbureau dpa. Der Spiegel, WELT en Golem publiceerden dat interview op 20 december 2026. Die extra banen horen bij een hal die Tesla in november al had aangekondigd, met een investering van ongeveer 3 miljard euro en ruimte voor maximaal 1 miljoen Cybercabs per jaar. Die extra banen hangen nog af van een gebouw dat er nog niet staat.</p>\n<h2>Hoeveel extra mensen verwacht Tesla?</h2>\n<p><strong>Een substantieel viercijferig aantal, bovenop de ongeveer 13.000 mensen die al in Grünheide werken.</strong> Thierig zei tegen dpa dat hij er vrij zeker van was dat er nog een substantieel viercijferig aantal medewerkers bij komt. WELT en Golem nemen die zin allebei over en merken allebei op dat hij zei dat het aantal nog niet precies te becijferen is. Der Spiegel meldt dezelfde viercijferige verwachting en hetzelfde huidige personeelsbestand van ongeveer 13.000. Die viercijferige bandbreedte is het nieuwe detail uit dit interview. De bouwkalender van de hal moet daar nog naast worden gezet.</p>\n<h2>Wanneer begint de voorbereiding van de bouw?</h2>\n<p><strong>Thierig verwacht dat de bouwvoorbereiding in het eerste kwartaal van 2027 begint, en daarna moet het hoofdgebouw zo snel mogelijk omhoog.</strong> WELT en Golem citeren hem allebei over die start in het eerste kwartaal. Der Spiegel meldt ook dat de bouw in het eerste kwartaal wordt voorbereid. In een interview van 20 december 2026 is dat eerste kwartaal het eerste kwartaal van 2027. De hal zelf is de tweede deelvergunning in Tesla's bredere uitbreiding van de locatie. De voorbereiding kan pas beginnen als de grond klaar is voor het volgende broedseizoen. Die deadline voor de natuur is nu de krapste klok.</p>\n<h2>Dus waarom moet het terrein eind februari leeg zijn?</h2>\n<p><strong>Het bouwterrein moet eind februari leeg zijn, buiten het broedseizoen, om verboden uit de natuurbescherming te vermijden.</strong> Der Spiegel en Golem melden die eis allebei uit Tesla's aanvraag bij het Brandenburger Landesumweltamt. Allebei schrijven ze dat de aanvraag tot februari online in te zien is. Het terrein is in 2023 al vrijgemaakt, en voor de nieuwe hal hoeven geen bomen te worden gekapt. De nieuwe aanvraag is nodig omdat de planten- en dierenwereld op het perceel sinds die eerdere kap is veranderd. Tesla wil het terrein maaien en compensatiegebied aanleggen voordat het groeiseizoen in het voorjaar van 2027 begint. Het vrijmaken van de grond is één aanvraag. De vergunning voor de hal zelf is een tweede aanvraag, die deze maand moet worden ingediend.</p>\n<h2>Hoe groot wordt de nieuwe hal?</h2>\n<p><strong>De hal van twee verdiepingen heeft bijna tweeënhalf keer zoveel productieoppervlak als het hoofdgebouw, en er moeten ongeveer 20.000 funderingspalen de grond in.</strong> Thierig gaf beide cijfers in het dpa-interview. Der Spiegel, WELT en Golem melden alle drie de vergelijking van het productieoppervlak en de ongeveer 20.000 palen. Hij zei dat die palen nodig zijn omdat het nieuwe gebouw twee verdiepingen krijgt, waardoor de pijlers hogere lasten moeten dragen. Tesla dient in december de aanvraag voor de tweede deelvergunning in, inclusief een verzoek om vroegtijdig met de bouw te beginnen. Omvang en palen beschrijven het gebouw. De productiekalender is de vraag die nog openstaat.</p>\n<h2>Wanneer kan de Cybercab-productie starten?</h2>\n<p><strong>Thierig verwacht dat eerste delen van het gebouw rond medio 2028 klaar zijn voor productiemachines, en het doel is om in 2029 met de Cybercab-productie te starten.</strong> Der Spiegel, WELT en Golem nemen alle drie die twee data uit hetzelfde interview over. Medio 2028 is het moment waarop de eerste delen van de hal kunnen worden overgedragen voor machines, niet het moment waarop de eerste auto's van de band komen. De start in 2029 is een uitgesproken doel. De tweezits Cybercab is bedoeld als robotaxi. Een productiedoel in 2029 rust nog op een investeringsbedrag uit november dat dit interview opnieuw noemt.</p>\n<h2>Wat had Tesla in november al aangekondigd?</h2>\n<p><strong>Op 16 november 2026 kondigde Tesla ongeveer 3 miljard euro aan voor de nieuwe hal, gebouwd voor maximaal 1 miljoen Cybercabs per jaar, met productie gepland vanaf 2029.</strong> EVXL meldde die aankondiging op 16 november, en Learn My EV meldde dezelfde investering, capaciteit en start in 2029 een dag later. Der Spiegel, WELT en Golem herhalen in hun berichten van 20 december over het dpa-interview opnieuw de ongeveer 3 miljard euro en de langetermijncapaciteit van maximaal 1 miljoen Cybercabs. Die novembercijfers zijn achtergrond. Nieuw op 20 december zijn de viercijferige wervingsbandbreedte, de deadline eind februari voor het vrijmaken van het terrein, de vergunningsaanvraag in december met een verzoek om vroegtijdig te bouwen, de hal van twee verdiepingen met bijna tweeënhalf keer zoveel productieoppervlak, de ongeveer 20.000 palen, en de overdracht van de eerste productiedelen medio 2028.</p>"
+  },
+  "short": {
+    "hook": "number",
+    "hook_clip": false,
+    "hook_motion": "Morning mist drifts slowly across the pine forest around Giga Berlin. The factory stays still. The camera holds steady.",
+    "yt_title_en": "Giga Berlin Needs 20,000 Foundation Piles",
+    "yt_title_nl": "Giga Berlin heeft 20.000 funderingspalen nodig",
+    "hooks": [
+      {
+        "text": "The new hall needs 20,000 piles.",
+        "type": "number"
+      },
+      {
+        "text": "Tesla expects thousands more Grünheide workers.",
+        "type": "claim"
+      },
+      {
+        "text": "The Cybercab hall is almost 2.5 times larger.",
+        "type": "contrast"
+      }
+    ],
+    "hook_pick": {
+      "index": 0,
+      "why": "Twenty thousand foundation piles is the sharpest new number from the dpa interview. The first frame is the existing Giga Berlin plant in the pine forest, the site where that hall is planned."
+    },
+    "loop": {
+      "last": "Production is meant to start in 2029.",
+      "how": "A 2029 production start runs straight into the new hall that needs 20,000 piles when the Short restarts."
+    },
+    "proof": {
+      "source": "Der Spiegel, WELT and Golem, 20 December 2026",
+      "why": "All three report André Thierig's dpa interview: a four-digit hiring range on top of about 13,000 workers, almost 2.5 times the production area, around 20,000 piles, first areas around mid-2028 and a 2029 production goal."
+    },
+    "learning": {
+      "test": "Open on the 20,000 foundation piles, then pay it off with the 2029 production goal that loops back into the hall."
+    },
+    "signals": {
+      "hook": "number",
+      "note": "20,000 piles for the two-storey Cybercab hall, paid off by mid-2028 equipment areas and a 2029 start."
+    },
+    "story": [
+      {
+        "part": "hook",
+        "t": "0-2s",
+        "text": "The new hall needs 20,000 piles.",
+        "overlay": "The new hall needs 20,000 piles",
+        "visual": "Aerial of Giga Berlin in pine forest, colourful mural, railway and motorway. The existing plant, not the unbuilt Cybercab hall.",
+        "img": [
+          "lib/giga-berlin-forest.jpg"
+        ],
+        "sfx": "wind over the factory roof",
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "2-6s",
+        "text": "Here's why: Tesla is preparing a two-storey Cybercab hall.",
+        "overlay": "A two-storey Cybercab hall",
+        "visual": "A second aerial of Giga Berlin, then a gold Cybercab hanging on a factory line. Illustrations of the plant and the car the hall is meant to build.",
+        "img": [
+          "topics/gigafactory-berlin.jpg",
+          "lib/cybercab-line-front.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "6-11s",
+        "text": "That hall has almost 2.5 times the main building's production area.",
+        "overlay": "Almost 2.5 times the main hall",
+        "visual": "The Giga Berlin aerial with the mural, then the wider factory aerial. The existing main building, not the planned hall.",
+        "img": [
+          "lib/giga-berlin-forest.jpg",
+          "topics/gigafactory-berlin.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "11-16s",
+        "text": "Thierig expects a four-digit rise above 13,000 workers.",
+        "overlay": "Four-digit extra workers",
+        "visual": "Gold Cybercab bodies on the line between yellow robots, then a close-up of a gold Cybercab front on the line. Illustrations of Cybercab production, not a photograph of Grünheide hiring.",
+        "img": [
+          "lib/cybercab-line-robots.jpg",
+          "lib/cybercab-line-closeup.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "16-21s",
+        "text": "Prep starts in early 2027, and the site must be cleared by February.",
+        "overlay": "Clear the site by February",
+        "visual": "Giga Berlin from the air in the forest, then the factory entrance facade. The existing site, not a photograph of the clearing work.",
+        "img": [
+          "topics/gigafactory-berlin.jpg",
+          "lib/giga-berlin-forest.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "21-26s",
+        "text": "Tesla files the second permit in December.",
+        "overlay": "Second permit filed in December",
+        "visual": "The Giga Berlin entrance with TESLA lettering if the real photo is ready, otherwise the forest aerial, then a Cybercab on the line.",
+        "img": [
+          "lib/giga-berlin-forest.jpg",
+          "lib/cybercab-line-front.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "26-30s",
+        "text": "First areas should be ready for equipment around mid-2028.",
+        "overlay": "First areas ready mid-2028",
+        "visual": "A gold Cybercab on the assembly line, then robots around a gold Cybercab body. Illustrations of production equipment, not a photograph of the unbuilt hall.",
+        "img": [
+          "lib/cybercab-line-front.jpg",
+          "lib/cybercab-line-robots.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "payoff",
+        "t": "30-34s",
+        "text": "Production is meant to start in 2029.",
+        "overlay": "Production is meant for 2029",
+        "visual": "The gold Cybercab with butterfly doors open, then the Giga Berlin aerial. The car the hall is meant to build, and the plant where it is planned.",
+        "img": [
+          "lib/cybercab.jpg",
+          "lib/giga-berlin-forest.jpg"
+        ],
+        "stock": false
+      }
+    ],
+    "en": "The new hall needs 20,000 piles. Here's why: Tesla is preparing a two-storey Cybercab hall. That hall has almost 2.5 times the main building's production area. Thierig expects a four-digit rise above 13,000 workers. Prep starts in early 2027, and the site must be cleared by February. Tesla files the second permit in December. First areas should be ready for equipment around mid-2028. Production is meant to start in 2029.",
+    "nl": "De nieuwe hal heeft 20.000 palen nodig. Daarom: Tesla bereidt een Cybercab-hal van twee verdiepingen voor. Die hal heeft bijna 2,5 keer zoveel productieoppervlak als het hoofdgebouw. Thierig verwacht een viercijferige stijging boven 13.000 medewerkers. De voorbereiding start begin 2027, en het terrein moet in februari leeg zijn. Tesla dient in december de tweede vergunning in. De eerste delen moeten rond medio 2028 klaar zijn voor machines. De productie moet in 2029 starten."
+  }
+}

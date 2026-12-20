@@ -1,40 +1,40 @@
 # What works at other Tesla / SpaceX / xAI channels
 
-Updated 2026-12-19 09:59 UTC by tools/scout.py (videos from the last 7 days, 28 judged, 463 API units). Do not edit by hand.
+Updated 2026-12-20 10:05 UTC by tools/scout.py (videos from the last 7 days, 32 judged, 461 API units). Do not edit by hand.
 
 Outlier = views divided by what that channel normally gets for the same kind of video. A 5x video shows a topic or angle that pulls viewers, regardless of channel size.
 
 ## Outliers
 
-- **100.0x** (465K views vs 5K usual, short, Now Illustrated, 4K subs) - [Why the Shuttle's Tank Was Orange, in Musk's Words](https://youtu.be/mIbMa1HP3c8)
-- **72.1x** (335K views vs 5K usual, short, Now Illustrated, 4K subs) - [Musk: One Starship Launch Equals 10 Falcon 9 Launches](https://youtu.be/sV0r6oIuaXE)
-- **52.7x** (113K views vs 2K usual, long, Plain View Cam, 1K subs) - [Cop Said a Dad's Tesla Cameras Were "Not Admissible." A Judge Watched Them and Acquitted Him](https://youtu.be/sGbEwcRr4Gc)
-- **31.8x** (129K views vs 4K usual, short, Fully Charged Zone, 62K subs) - [Tesla Optimus Learns to Solder Electronics Like a Human Technician! 🤖⚡](https://youtu.be/odW8dj9ul3E)
-- **22.7x** (199K views vs 9K usual, short, Multiplanetary, 2K subs) - [Elon: "Your Requirements Are Definitely Dumb" | Why SpaceX Deletes Parts #shorts](https://youtu.be/1eg2bEJbfUI)
-- **19.3x** (269K views vs 14K usual, long, Tesla Insider Economics, 4K subs) - [Tesla's New Optimus Robot FOOTAGE Is Shocking the Entire World!](https://youtu.be/ou5igUTr81Y)
-- **17.4x** (145K views vs 8K usual, short, The Curious Gamer, 2K subs) - [# Elon Musk on Aging, White Collar Jobs and Robot Surgeons](https://youtu.be/XNKddnVk6rU)
-- **16.9x** (124K views vs 7K usual, long, Future Files, 40K subs) - [Nobody Saw Tesla's INSANE New Battery Coming — Now the EV Industry Is in Shock!](https://youtu.be/QFFYCtGUTaw)
-- **13.0x** (137K views vs 11K usual, long, Auto Garage, 3K subs) - [Tesla's 2027 MASTER PLAN! Elon Musk Reveals the Future of Tesla!](https://youtu.be/wggafex9Blc)
-- **11.5x** (144K views vs 12K usual, short, Machine Souls, 4K subs) - [Transformers in China EP2: Will Optimus Prime Save Me?](https://youtu.be/RyBxcUhO6Eg)
-- **10.6x** (290K views vs 27K usual, long, Williamson, 36K subs) - [Elon Musk's New Optimus Robot FOOTAGE Is Shocking the Entire World!](https://youtu.be/8MtHnJdsdQ0)
-- **9.2x** (765K views vs 84K usual, short, Explorix, 42K subs) - [How SpaceX’s Starship Could Take 100 People to Mars](https://youtu.be/0Gg0GZBmOKY)
+- **2084.2x** (2.1M views vs 1K usual, short, Intelligent Black People , 20K subs) - [They Said Manual Labor Was Safe From AI 🤖](https://youtu.be/V8q0lhoyYXg)
+- **226.6x** (113K views vs 498 usual, long, Giga Foundry, 375 subs) - [Elon Musk's New Optimus Robot UPGRADE Is Shocking the Entire World!](https://youtu.be/kyfsYucKh18)
+- **162.8x** (184K views vs 1K usual, short, The Curious Gamer, 2K subs) - [# Elon Musk on Aging, White Collar Jobs and Robot Surgeons](https://youtu.be/XNKddnVk6rU)
+- **113.5x** (152K views vs 1K usual, short, Reframe Lab, 532 subs) - [How a Launch Pad Survives a Rocket #shorts](https://youtu.be/H7XtQrJtrhA)
+- **110.6x** (130K views vs 1K usual, short, Orbit Brief, 341 subs) - [First Starship Super Heavy Booster Arrives at Kennedy Space Center in Florida!](https://youtu.be/lv5XGHIdPaw)
+- **99.2x** (472K views vs 5K usual, short, Now Illustrated, 4K subs) - [Why the Shuttle's Tank Was Orange, in Musk's Words](https://youtu.be/mIbMa1HP3c8)
+- **72.1x** (343K views vs 5K usual, short, Now Illustrated, 4K subs) - [Musk: One Starship Launch Equals 10 Falcon 9 Launches](https://youtu.be/sV0r6oIuaXE)
+- **56.3x** (131K views vs 2K usual, short, Fully Charged Zone, 62K subs) - [Tesla Optimus Learns to Solder Electronics Like a Human Technician! 🤖⚡](https://youtu.be/odW8dj9ul3E)
+- **18.4x** (125K views vs 7K usual, long, Future Files, 40K subs) - [Nobody Saw Tesla's INSANE New Battery Coming — Now the EV Industry Is in Shock!](https://youtu.be/QFFYCtGUTaw)
+- **12.4x** (139K views vs 11K usual, long, Auto Garage, 4K subs) - [Tesla's 2027 MASTER PLAN! Elon Musk Reveals the Future of Tesla!](https://youtu.be/wggafex9Blc)
+- **12.0x** (299K views vs 25K usual, long, Williamson, 36K subs) - [Elon Musk's New Optimus Robot FOOTAGE Is Shocking the Entire World!](https://youtu.be/8MtHnJdsdQ0)
+- **9.2x** (319K views vs 35K usual, short, MultiplanetHQ, 103 subs) - [Musk: Five Ships to Mars. Do All Five Land?](https://youtu.be/HMJXE3vYQXE)
 
 ## Questions viewers asked that the creator did not answer
 
 Each is a possible article or video with proven interest (check first that it is still open and that the answer is factual and current).
 
-- "Okay but can it roll joints?" (24 likes, under [Tesla Optimus Learns to Solder Electronics Like a Human Technician! 🤖⚡](https://youtu.be/odW8dj9ul3E))
-- "As cops love to say, where'd he go to law school?" (6 likes, under [Cop Said a Dad's Tesla Cameras Were "Not Admissible." A Judge Watched Them and Acquitted Him](https://youtu.be/sGbEwcRr4Gc))
-- "Im sure it's better stainless than on the Cybertruck ???" (5 likes, under [Why the Shuttle's Tank Was Orange, in Musk's Words](https://youtu.be/mIbMa1HP3c8))
-- "The holy grail of rocketry? Naaaaaa! There is no way you can make a good rocket sound with two halves of a coconut shell." (4 likes, under [Elon: "Your Requirements Are Definitely Dumb" | Why SpaceX Deletes Parts #shorts](https://youtu.be/1eg2bEJbfUI))
-- "What's it called when you can change the color of metal by electric current? Electro plating or something? It happens when welding ss,too. It would take a large tank but wouldn't add any weight." (3 likes, under [Why the Shuttle's Tank Was Orange, in Musk's Words](https://youtu.be/mIbMa1HP3c8))
-- "So the booster ran out of fuel with a half load?" (3 likes, under [Musk: One Starship Launch Equals 10 Falcon 9 Launches](https://youtu.be/sV0r6oIuaXE))
-- "Why wasn't the officer charged with lying to and filing a false information with the court?" (3 likes, under [Cop Said a Dad's Tesla Cameras Were "Not Admissible." A Judge Watched Them and Acquitted Him](https://youtu.be/sGbEwcRr4Gc))
-- "Cop: "Your Honor, the Tesla cams should not be allowed into evidence." Judge: "And why is that?" Cop: "BECAUSE THEY'RE DEVASTATING TO MY CASE!"" (2 likes, under [Cop Said a Dad's Tesla Cameras Were "Not Admissible." A Judge Watched Them and Acquitted Him](https://youtu.be/sGbEwcRr4Gc))
-- "is there so little actual crime occuring that cops need to fabricate a crime?" (2 likes, under [Cop Said a Dad's Tesla Cameras Were "Not Admissible." A Judge Watched Them and Acquitted Him](https://youtu.be/sGbEwcRr4Gc))
-- "so the cop determines what the lawyer and judge will allow?? Cop is playing Judge, Jury, and Prosecutor." (2 likes, under [Cop Said a Dad's Tesla Cameras Were "Not Admissible." A Judge Watched Them and Acquitted Him](https://youtu.be/sGbEwcRr4Gc))
-- "Did you know 75% of all earths sattleights were launched by SpaceX ?? Talk about space debree 14k sattleights btw" (1 likes, under [Musk: One Starship Launch Equals 10 Falcon 9 Launches](https://youtu.be/sV0r6oIuaXE))
-- "What possible rationalization could he have for claiming the Tesla videos are not admissible?" (1 likes, under [Cop Said a Dad's Tesla Cameras Were "Not Admissible." A Judge Watched Them and Acquitted Him](https://youtu.be/sGbEwcRr4Gc))
+- "“Aahhhh Mr. George…uhhh how much you pay the new guy?”" (48 likes, under [They Said Manual Labor Was Safe From AI 🤖](https://youtu.be/V8q0lhoyYXg))
+- "What if you just dug a deep enough hole instead of a flame deflector?" (5 likes, under [How a Launch Pad Survives a Rocket #shorts](https://youtu.be/H7XtQrJtrhA))
+- "what's it like on oil ? 🏂 🤸 🍌" (1 likes, under [Elon Musk's New Optimus Robot UPGRADE Is Shocking the Entire World!](https://youtu.be/kyfsYucKh18))
+- "At this point, does anyone actually believe Elon's predictions?" (1 likes, under [# Elon Musk on Aging, White Collar Jobs and Robot Surgeons](https://youtu.be/XNKddnVk6rU))
+- "Couldn’t make it any Bigger?" (1 likes, under [First Starship Super Heavy Booster Arrives at Kennedy Space Center in Florida!](https://youtu.be/lv5XGHIdPaw))
+- "I wonder what happens to AI when all the humans are gone? Do their batteries just go dead? 🤣😊" (0 likes, under [They Said Manual Labor Was Safe From AI 🤖](https://youtu.be/V8q0lhoyYXg))
+- "It's a robot, what is he looking at?😂" (0 likes, under [They Said Manual Labor Was Safe From AI 🤖](https://youtu.be/V8q0lhoyYXg))
+- "Is this one of those where they paid a guy to film working, only to replace him in the video with the "robot" using ai?" (0 likes, under [They Said Manual Labor Was Safe From AI 🤖](https://youtu.be/V8q0lhoyYXg))
+- "And what testing is going to happen in the next 3 years to make it better?..." (0 likes, under [# Elon Musk on Aging, White Collar Jobs and Robot Surgeons](https://youtu.be/XNKddnVk6rU))
+- "Elon is blowing smoke. FSD barely works at level 2 versus after 10+ years. Robot is going to do a repair of an ascending aortic dissection that also involves the coronaries and may be MI? Or multiple trauma patient after high speed mva?" (0 likes, under [# Elon Musk on Aging, White Collar Jobs and Robot Surgeons](https://youtu.be/XNKddnVk6rU))
+- "Remember when they were trying to build a Tower of Babel to the heavens and the annunaki said the humans are advancing too fast and altered their dna to live only 80-100 years? That’s in the bible. This guy wants to alter DNA again to live longer." (0 likes, under [# Elon Musk on Aging, White Collar Jobs and Robot Surgeons](https://youtu.be/XNKddnVk6rU))
+- "rocket exhaust destroy concrete of several feet thick and you replace it with bricks? I thought spaceX uses steel plates and pipes on its flame deflector not bricks" (0 likes, under [How a Launch Pad Survives a Rocket #shorts](https://youtu.be/H7XtQrJtrhA))
 
 ## How to use this
 

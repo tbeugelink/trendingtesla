@@ -23,7 +23,7 @@
     "lib/cybercab-line-front.jpg",
     "lib/cybercab-line-robots.jpg",
     "lib/cybercab.jpg",
-    "lib/cybercab-line-closeup.jpg"
+    "lib/cybercab-rear-fixture.jpg"
   ],
   "real_photos": [
     {
@@ -143,7 +143,8 @@
         "overlay": "The new hall needs 20,000 piles",
         "visual": "Aerial of Giga Berlin in pine forest, colourful mural, railway and motorway. The existing plant, not the unbuilt Cybercab hall.",
         "img": [
-          "lib/giga-berlin-forest.jpg"
+          "lib/giga-berlin-forest.jpg",
+          "topics/gigafactory-berlin.jpg"
         ],
         "sfx": "wind over the factory roof",
         "stock": false
@@ -177,10 +178,10 @@
         "t": "10-14s",
         "text": "Thierig expects thousands more workers.",
         "overlay": "Thousands more workers",
-        "visual": "Gold Cybercab bodies on the line between yellow robots, then a close-up of a gold Cybercab front on the line. Illustrations of Cybercab production, not a photograph of Grünheide hiring.",
+        "visual": "Gold Cybercab bodies on the line between yellow robots, then a gold Cybercab from the rear in a body fixture. Illustrations of Cybercab production, not a photograph of Grünheide hiring.",
         "img": [
           "lib/cybercab-line-robots.jpg",
-          "lib/cybercab-line-closeup.jpg"
+          "lib/cybercab-rear-fixture.jpg"
         ],
         "stock": false
       },

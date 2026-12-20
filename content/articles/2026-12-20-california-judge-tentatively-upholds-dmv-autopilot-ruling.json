@@ -1,0 +1,258 @@
+{
+  "slug": "california-judge-tentatively-upholds-dmv-autopilot-ruling",
+  "date": "2026-12-20",
+  "time": "20:05",
+  "category": "fsd",
+  "layer": "tesla",
+  "topic": "fsd",
+  "card": {
+    "en": "California judge tentatively upholds DMV Autopilot ruling",
+    "nl": "Rechter steunt voorlopig oordeel over Tesla Autopilot"
+  },
+  "image": "news/california-judge-tentatively-upholds-dmv-autopilot-ruling-1.jpg",
+  "image_lock": true,
+  "images": [
+    "news/california-judge-tentatively-upholds-dmv-autopilot-ruling-1.jpg",
+    "topics/fsd-highway-sunset.jpg",
+    "lib/fsd-screen-highway.jpg",
+    "topics/courtroom.jpg",
+    "topics/camera-rain.jpg",
+    "lib/modely-front.jpg"
+  ],
+  "real_photos": [
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Stanley_Mosk_Courthouse_(cropped).jpg",
+      "describe": "The Los Angeles Superior Court Stanley Mosk Courthouse in downtown Los Angeles, with the court name on the facade. Not a photograph of the 18 December 2026 hearing.",
+      "file": "news/california-judge-tentatively-upholds-dmv-autopilot-ruling-1.jpg",
+      "credit": "Carol M. Highsmith, Public domain, Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bloomberg Law — Tesla falters in California DMV fight over Autopilot marketing",
+      "url": "https://news.bloomberglaw.com/california-brief/tesla-falters-in-california-dmv-fight-over-autopilot-marketing"
+    },
+    {
+      "title": "Drive Tesla — California judge tentatively upholds DMV finding that Tesla misled buyers",
+      "url": "https://driveteslacanada.ca/news/california-judge-tentatively-upholds-dmv-tesla-autopilot-fsd-finding/"
+    },
+    {
+      "title": "California DMV — DMV Finds Tesla Violated California State Law",
+      "url": "https://www.dmv.ca.gov/portal/news-and-media/news-releases/dmv-finds-tesla-violated-california-state-law/"
+    },
+    {
+      "title": "California DMV — Tesla Takes Corrective Action to Avoid DMV Suspension",
+      "url": "https://www.dmv.ca.gov/portal/news-and-media/tesla-takes-corrective-action-to-avoid-dmv-suspension/"
+    },
+    {
+      "title": "TechCrunch — Tesla's battle with the California Department of Motor Vehicles isn't over after all",
+      "url": "https://techcrunch.com/2026/02/23/teslas-battle-with-the-california-department-of-motor-vehicles-isnt-over-after-all/"
+    },
+    {
+      "title": "TechCrunch — Tesla dodges 30-day suspension in California after removing Autopilot",
+      "url": "https://techcrunch.com/2026/02/17/tesla-dodges-30-day-suspension-in-california-after-removing-autopilot/"
+    },
+    {
+      "title": "Class Action Pulse — Tesla challenges California DMV ruling that its Autopilot and Full Self-Driving ads misled buyers",
+      "url": "https://www.classactionpulse.com/news/california-dmv-tesla-autopilot-full-self-driving-false-advertising-decision"
+    },
+    {
+      "title": "Reuters — Tesla seeks a driverless vehicle testing permit in California, Bloomberg News reports",
+      "url": "https://www.reuters.com/business/autos-transportation/tesla-seeks-driverless-vehicle-testing-permit-california-bloomberg-news-reports-2026-12-16/"
+    },
+    {
+      "title": "TechCrunch — Tesla kicks off regulatory push to bring robotaxi service to California",
+      "url": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/"
+    }
+  ],
+  "label": {
+    "style": "a",
+    "en": {
+      "sub": "TENTATIVE",
+      "text": "DMV UPHELD"
+    },
+    "nl": {
+      "sub": "VOORLOPIG",
+      "text": "DMV BLIJFT"
+    }
+  },
+  "gen_image": {
+    "prompt": "Editorial illustration of a left-hand-drive Tesla cabin on a US desert highway at sunset, the same kind of centre screen as the reference with a blue driving path, the driver's hands on the wheel, right-hand traffic, the screen and wheel large in the horizontal centre, calm dashboard in the lower-left third, no faces, no readable text, no logos other than the car's own mark, no licence plate. An illustration of supervised driver assistance, not a photograph of a court hearing or a DMV office.",
+    "subject": "Tesla cabin with hands on the wheel and a driving visualisation on the centre screen, left-hand drive",
+    "refs": [
+      {
+        "src": "lib/fsd-screen-highway.jpg"
+      }
+    ],
+    "profile": "editorial",
+    "category": "A",
+    "describe": "Tesla cabin on a highway with the driver's hands on the wheel and a driving path on the centre screen. Not a photograph of the California hearing.",
+    "extra": [
+      {
+        "prompt": "Closer view of the same Tesla centre screen showing a blue driving path on a highway, driver's hands on the wheel at the edge of the frame, left-hand drive, sunset light, no faces, no readable text, calm dashboard in the lower left",
+        "describe": "Closer view of the same driving screen with hands on the wheel"
+      },
+      {
+        "prompt": "The same left-hand-drive Tesla on the right side of a wide California boulevard with palm trees, late daylight, driver's hands on the wheel visible through the glass, the car large in the horizontal centre, calm road in the lower-left third, no faces, no readable signs, no text, no licence plate",
+        "describe": "The same Tesla on a palm-lined California street with the driver supervising"
+      }
+    ]
+  },
+  "en": {
+    "title": "California judge tentatively upholds DMV Autopilot ruling",
+    "description": "A Los Angeles judge tentatively denied Tesla's bid to vacate the California DMV finding that Autopilot and Full Self Driving Capability marketing misled buyers. The ruling is not yet final, and nothing changes in owners' cars.",
+    "body": "<p>A California judge has tentatively upheld the state DMV's finding that Tesla misled buyers with the names Autopilot and Full Self Driving Capability. On Friday, 18 December 2026, Judge Joseph Lipner of the Los Angeles County Superior Court denied Tesla's petition to vacate the California DMV's December 2025 finding that Tesla violated state law by misleading consumers about the automated-driving capabilities of its vehicles. Bloomberg Law and Drive Tesla both report that tentative ruling. Judge Lipner wrote: \"The court has concluded that the terms 'Autopilot' and 'Full Self Driving Capability' are actually misleading because the terms suggest Tesla cars have powers that the cars do not actually have.\" Because the ruling is tentative, it is not yet the final word and may be adopted later. The photograph at the top shows the Los Angeles Superior Court courthouse. It is not a photograph of the hearing. The other pictures show a Tesla cabin with hands on the wheel, a driving screen and a courtroom. A tentative denial still leaves open what the judge concluded about those two names.</p>\n<h2>What did the judge conclude about the names?</h2>\n<p><strong>The court concluded that Autopilot and Full Self Driving Capability are actually misleading, because the terms suggest Tesla cars have powers that the cars do not actually have.</strong> Bloomberg Law and Drive Tesla both quote that sentence from Judge Lipner. Tesla's petition asked the court to vacate the DMV finding, and the tentative ruling denies that petition. Drive Tesla reports that Tesla had argued the agency mischaracterized how it marketed the two features. The judge's sentence goes to the names themselves. A tentative ruling can still be adopted later, so the denial is not yet the last step. Those names were already the subject of a DMV decision a year earlier.</p>\n<h2>What had the California DMV already decided?</h2>\n<p><strong>On 16 December 2025 the California DMV adopted an administrative law judge's finding that Tesla's use of Autopilot and Full Self-Driving Capability to market its driver-assistance features was misleading and violated California state law.</strong> The DMV issued that decision in administrative Case Nos. 21-02188 and 21-02189. The California DMV news release, Class Action Pulse and TechCrunch all describe that December 2025 decision. The administrative law judge had proposed 30-day suspensions of both Tesla's manufacturer license and its dealer license. The DMV permanently stayed the manufacturer-license suspension and gave Tesla 60 days to take corrective action on the term Autopilot to avoid a 30-day dealer-license suspension. That 60-day window put Tesla's California marketing on a clock. What Tesla did with that clock is the next step.</p>\n<h2>So how did Tesla keep its California licenses?</h2>\n<p><strong>On 17 February 2026 the California DMV announced that Tesla had stopped using the term Autopilot in its California vehicle marketing, so Tesla avoided the 30-day suspension of its California dealer and manufacturer licenses.</strong> The DMV news release, TechCrunch and Drive Tesla all report that outcome. The DMV also said Tesla had previously modified Full Self-Driving to clarify that driver supervision is required. The license threat from the December 2025 decision was closed by that corrective action. Keeping the licenses did not end the fight over the finding itself. Tesla still wanted the false-advertising finding overturned.</p>\n<h2>Why did Tesla still sue the DMV?</h2>\n<p><strong>Even after taking steps to keep its California licenses, Tesla sued the DMV in February 2026 to overturn the December 2025 false-advertising finding, arguing the agency mischaracterized how it marketed the features.</strong> The case is Los Angeles County Superior Court Case No. 26STCP00629, filed on 13 February 2026. TechCrunch, Bloomberg Law and Class Action Pulse all report that lawsuit. Class Action Pulse records the filing date and the later hearing set for 18 December 2026. Tesla's aim, as Drive Tesla describes it, was to reverse the finding that labelled it a false advertiser. The licenses stayed, and the finding stayed in dispute. Owners reading that dispute still need a plain answer about the cars they already drive.</p>\n<h2>What changes for Tesla owners?</h2>\n<p><strong>Nothing changes in their vehicles, and there is no refund or claim process.</strong> Drive Tesla and Class Action Pulse both say that for owners. Both Autopilot and Full Self-Driving (Supervised) require active human supervision and do not make the vehicles autonomous. The DMV case was about marketing names and Tesla's California licenses. Separately, on 16 December 2026, the California DMV confirmed Tesla has applied for a permit to test driverless vehicles in California. Reuters and TechCrunch both reported that application. This site covered that filing in <a href=\"/tesla-applied-to-test-driverless-cars-in-california/\">Tesla applied to test driverless cars in California</a>. A driverless testing application is a different California file from the marketing case. The marketing case itself is still waiting on a final word from the court.</p>\n<h2>So is the ruling final?</h2>\n<p><strong>No. Because it is a tentative ruling, it is not yet the final word and may be adopted later.</strong> Bloomberg Law and Drive Tesla both describe the 18 December 2026 ruling as tentative. Judge Lipner's tentative denial leaves the December 2025 DMV finding in place for now. Tesla's petition asked the court to vacate that finding. Drive Tesla notes that even though the threat of a suspension is gone, a tentative ruling is not the final word. Owners still supervise Autopilot and Full Self-Driving (Supervised) in the cars they drive. The court still has to decide whether the tentative ruling becomes the adopted ruling.</p>"
+  },
+  "nl": {
+    "title": "Rechter steunt voorlopig oordeel over Tesla Autopilot",
+    "description": "Een rechter in Los Angeles wees Tesla's verzoek om het DMV-oordeel over Autopilot en Full Self Driving Capability voorlopig af. De uitspraak is nog niet definitief, en in de auto's van eigenaren verandert niets.",
+    "body": "<p>Een Californische rechter heeft het oordeel van de DMV voorlopig overeind gehouden dat Tesla kopers misleidde met de namen Autopilot en Full Self Driving Capability. Op vrijdag 18 december 2026 wees rechter Joseph Lipner van de Los Angeles County Superior Court Tesla's verzoek af om het besluit van de Californische DMV uit december 2025 te vernietigen. Dat besluit hield in dat Tesla de staatswet had geschonden door consumenten te misleiden over de zelfrijmogelijkheden van zijn auto's. Bloomberg Law en Drive Tesla berichten allebei over die voorlopige uitspraak. Rechter Lipner schreef: \"The court has concluded that the terms 'Autopilot' and 'Full Self Driving Capability' are actually misleading because the terms suggest Tesla cars have powers that the cars do not actually have.\" Omdat de uitspraak voorlopig is, is zij nog niet het laatste woord en kan zij later worden overgenomen. De foto bovenaan toont het gerechtsgebouw van de Los Angeles Superior Court, niet de zitting zelf. Een voorlopige afwijzing laat nog open wat de rechter over die twee namen concludeerde.</p>\n<h2>Wat concludeerde de rechter over de namen?</h2>\n<p><strong>De rechtbank concludeerde dat Autopilot en Full Self Driving Capability daadwerkelijk misleidend zijn, omdat de termen suggereren dat Tesla-auto's vermogens hebben die de auto's in werkelijkheid niet hebben.</strong> Bloomberg Law en Drive Tesla citeren allebei die zin van rechter Lipner. Tesla vroeg de rechtbank het DMV-oordeel te vernietigen, en de voorlopige uitspraak wijst dat verzoek af. Drive Tesla meldt dat Tesla had aangevoerd dat de dienst verkeerd had weergegeven hoe het bedrijf de twee functies aanprees. De zin van de rechter gaat over de namen zelf. Die namen waren een jaar eerder al het onderwerp van een DMV-besluit.</p>\n<h2>Wat had de Californische DMV al besloten?</h2>\n<p><strong>Op 16 december 2025 nam de Californische DMV de bevinding van een bestuursrechter over dat Tesla's gebruik van Autopilot en Full Self-Driving Capability om zijn rijhulpsystemen aan te prijzen misleidend was en de Californische staatswet schond.</strong> De DMV nam dat besluit in de bestuurszaken 21-02188 en 21-02189. Het persbericht van de Californische DMV, Class Action Pulse en TechCrunch beschrijven alle drie dat besluit van december 2025. De bestuursrechter had voorgesteld zowel de fabrieksvergunning als de dealervergunning van Tesla 30 dagen te schorsen. De DMV schortte de schorsing van de fabrieksvergunning blijvend op en gaf Tesla 60 dagen om de term Autopilot recht te zetten, om een schorsing van 30 dagen van de dealervergunning te vermijden. Wat Tesla met die termijn van 60 dagen deed, is de volgende stap.</p>\n<h2>Dus hoe hield Tesla zijn Californische vergunningen?</h2>\n<p><strong>Op 17 februari 2026 maakte de Californische DMV bekend dat Tesla de term Autopilot niet meer gebruikte in de marketing van zijn auto's in Californië, zodat Tesla de schorsing van 30 dagen van zijn dealer- en fabrieksvergunning in Californië ontliep.</strong> Het persbericht van de DMV, TechCrunch en Drive Tesla melden die uitkomst alle drie. De DMV zei ook dat Tesla Full Self-Driving eerder al had aangepast om duidelijk te maken dat toezicht door de bestuurder verplicht is. De dreiging voor de vergunningen uit het besluit van december 2025 was daarmee van tafel. Het behoud van de vergunningen maakte geen einde aan de strijd over het oordeel zelf. Tesla wilde het oordeel over misleidende reclame nog altijd laten vernietigen.</p>\n<h2>Waarom klaagde Tesla de DMV toch aan?</h2>\n<p><strong>Ook nadat Tesla stappen had gezet om zijn Californische vergunningen te houden, daagde het bedrijf de DMV in februari 2026 voor de rechter om het oordeel over misleidende reclame uit december 2025 te laten vernietigen, met het argument dat de dienst verkeerd had weergegeven hoe Tesla de functies aanprees.</strong> De zaak is Los Angeles County Superior Court, zaaknummer 26STCP00629, ingediend op 13 februari 2026. TechCrunch, Bloomberg Law en Class Action Pulse berichten alle drie over die rechtszaak. Class Action Pulse noemt de indieningsdatum en de latere zitting die op 18 december 2026 stond. Tesla wilde, zoals Drive Tesla het beschrijft, het oordeel terugdraaien dat het bedrijf als misleidende adverteerder bestempelde. Eigenaren willen nog een helder antwoord over de auto's waarin ze al rijden.</p>\n<h2>Wat verandert er voor Tesla-eigenaren?</h2>\n<p><strong>In hun auto's verandert niets, en er is geen terugbetaling of claimprocedure.</strong> Drive Tesla en Class Action Pulse zeggen dat allebei voor eigenaren. Zowel Autopilot als Full Self-Driving (Supervised) vragen actief toezicht van een mens en maken de auto's niet autonoom. De DMV-zaak ging over marketingnamen en Tesla's Californische vergunningen. Los daarvan bevestigde de Californische DMV op 16 december 2026 dat Tesla een vergunning heeft aangevraagd om bestuurderloze voertuigen in Californië te testen. Reuters en TechCrunch berichtten allebei over die aanvraag. Deze site schreef over die aanvraag in <a href=\"/nl/tesla-applied-to-test-driverless-cars-in-california/\">Tesla vroeg Californië om zonder bestuurder te testen</a>. Een aanvraag om bestuurderloos te testen is een ander Californisch dossier dan de marketingzaak. Die marketingzaak wacht zelf nog op het laatste woord van de rechtbank.</p>\n<h2>Dus is de uitspraak definitief?</h2>\n<p><strong>Nee. Omdat het een voorlopige uitspraak is, is zij nog niet het laatste woord en kan zij later worden overgenomen.</strong> Bloomberg Law en Drive Tesla beschrijven de uitspraak van 18 december 2026 allebei als voorlopig. De voorlopige afwijzing van rechter Lipner laat het DMV-oordeel uit december 2025 voorlopig staan. Tesla's verzoek vroeg de rechtbank dat oordeel te vernietigen. Drive Tesla merkt op dat een voorlopige uitspraak niet het laatste woord is. Eigenaren houden Autopilot en Full Self-Driving (Supervised) nog altijd zelf in de gaten.</p>"
+  },
+  "short": {
+    "hook": "claim",
+    "hook_clip": false,
+    "hook_motion": "Light stays on the courthouse facade. The palm trees shift slightly. No people enter the frame.",
+    "yt_title_en": "Judge Backs DMV Autopilot Finding",
+    "yt_title_nl": "Rechter steunt DMV over Autopilot",
+    "hooks": [
+      {
+        "text": "A judge backed the DMV on Autopilot.",
+        "type": "claim"
+      },
+      {
+        "text": "Those names suggest powers cars lack.",
+        "type": "claim"
+      },
+      {
+        "text": "The ruling is still tentative.",
+        "type": "claim"
+      }
+    ],
+    "hook_pick": {
+      "index": 0,
+      "why": "The tentative court win for the DMV is the claim, and the first frame is the Los Angeles Superior Court courthouse."
+    },
+    "loop": {
+      "last": "The cars still do not drive themselves.",
+      "how": "The cars still needing a driver runs straight into the judge backing the DMV on Autopilot when the Short restarts."
+    },
+    "proof": {
+      "source": "Bloomberg Law and Drive Tesla, 18-19 December 2026",
+      "why": "Both report the tentative ruling that denied Tesla's petition to vacate the DMV finding on Autopilot and Full Self Driving Capability."
+    },
+    "learning": {
+      "test": "Open on the judge backing the DMV, then pay it off with owners still having to supervise the cars."
+    },
+    "signals": {
+      "hook": "claim",
+      "note": "A court-claim hook, paid off by the cars still not driving themselves."
+    },
+    "story": [
+      {
+        "part": "hook",
+        "t": "0-2s",
+        "text": "A judge backed the DMV on Autopilot.",
+        "overlay": "A judge backed the DMV on Autopilot",
+        "visual": "The Los Angeles Superior Court courthouse facade with the court name visible. Not a photograph of the hearing.",
+        "img": [
+          "news/california-judge-tentatively-upholds-dmv-autopilot-ruling-1.jpg"
+        ],
+        "sfx": "street noise outside a courthouse",
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "2-6s",
+        "text": "Here's why: those names suggest powers the cars do not have.",
+        "overlay": "Those names suggest powers cars lack",
+        "visual": "A Tesla cabin on a highway with the driver's hands on the wheel, then the driving visualisation on the centre screen.",
+        "img": [
+          "topics/fsd-highway-sunset.jpg",
+          "lib/fsd-screen-highway.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "6-9s",
+        "text": "The ruling is still tentative, so it is not final.",
+        "overlay": "The ruling is still tentative",
+        "visual": "An empty US courtroom with a gavel, then the Los Angeles courthouse facade again.",
+        "img": [
+          "topics/courtroom.jpg",
+          "news/california-judge-tentatively-upholds-dmv-autopilot-ruling-1.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "9-13s",
+        "text": "The DMV first found that marketing misleading in December 2025.",
+        "overlay": "DMV found that marketing misleading",
+        "visual": "The Tesla driving screen on a highway, then the windshield camera behind the mirror.",
+        "img": [
+          "lib/fsd-screen-highway.jpg",
+          "topics/camera-rain.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "13-16s",
+        "text": "Tesla then dropped Autopilot in California and kept its licenses.",
+        "overlay": "Tesla dropped Autopilot in ads",
+        "visual": "A white Model Y on a wet city street, then the highway cabin with hands on the wheel.",
+        "img": [
+          "lib/modely-front.jpg",
+          "topics/fsd-highway-sunset.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "16-19s",
+        "text": "Even so, Tesla sued to clear the finding.",
+        "overlay": "Tesla sued to clear the finding",
+        "visual": "The Los Angeles Superior Court courthouse, then the empty US courtroom.",
+        "img": [
+          "news/california-judge-tentatively-upholds-dmv-autopilot-ruling-1.jpg",
+          "topics/courtroom.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "19-23s",
+        "text": "For owners, nothing in the car changes, and a driver still has to watch.",
+        "overlay": "A driver still has to watch",
+        "visual": "Hands on the Tesla wheel on a highway, then the driving visualisation with traffic ahead.",
+        "img": [
+          "topics/fsd-highway-sunset.jpg",
+          "lib/fsd-screen-highway.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "payoff",
+        "t": "23-27s",
+        "text": "The cars still do not drive themselves.",
+        "overlay": "Cars still do not drive themselves",
+        "visual": "The windshield camera on a wet road, then the cabin with the driver's hands on the wheel.",
+        "img": [
+          "topics/camera-rain.jpg",
+          "lib/fsd-screen-highway.jpg"
+        ],
+        "stock": false
+      }
+    ],
+    "en": "A judge backed the DMV on Autopilot. Here's why: those names suggest powers the cars do not have. The ruling is still tentative, so it is not final. The DMV first found that marketing misleading in December 2025. Tesla then dropped Autopilot in California and kept its licenses. Even so, Tesla sued to clear the finding. For owners, nothing in the car changes, and a driver still has to watch. The cars still do not drive themselves.",
+    "nl": "Een rechter steunde de DMV over Autopilot. Daarom: die namen wekken de indruk dat de auto's meer kunnen dan ze kunnen. De uitspraak is nog voorlopig, dus definitief is zij niet. De DMV vond die marketing in december 2025 al misleidend. Tesla haalde Autopilot daarna in Californië weg en hield zijn vergunningen. Toch stapte Tesla naar de rechter om het oordeel te wissen. Voor eigenaren verandert er niets in de auto, en een bestuurder moet blijven opletten. De auto's rijden nog steeds niet zelf."
+  },
+  "credits": [
+    {
+      "file": "news/california-judge-tentatively-upholds-dmv-autopilot-ruling-1.jpg",
+      "credit": "Carol M. Highsmith, Public domain, Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Stanley_Mosk_Courthouse_(cropped).jpg"
+    }
+  ]
+}

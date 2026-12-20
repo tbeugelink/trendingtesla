@@ -109,7 +109,7 @@
       {
         "part": "tension",
         "t": "2-6s",
-        "text": "Here's why: on Friday Tesla added 52 Cybercabs to the driverless registry.",
+        "text": "Here's why: Tesla added fifty-two Cybercabs Friday.",
         "overlay": "Tesla added 52 Cybercabs Friday",
         "visual": "A row of gold Cybercabs on the assembly line, then many gold Cybercab-style robotaxis on charging pads with the Austin skyline. Illustrations of the Cybercab, not the filing.",
         "img": [
@@ -121,7 +121,7 @@
       {
         "part": "tension",
         "t": "6-12s",
-        "text": "That lifted Tesla to 1,613 Cybercabs, five cars past Waymo's 1,608.",
+        "text": "That made one thousand six hundred thirteen Cybercabs, five past Waymo's one thousand six hundred eight.",
         "overlay": "1,613 Cybercabs past Waymo's 1,608",
         "visual": "The parked gold Cybercab fleet, then a Waymo Jaguar I-Pace. The Cybercab side is an illustration. The Jaguar is a real Waymo vehicle, not a Texas registry photo.",
         "img": [
@@ -141,7 +141,7 @@
       {
         "part": "tension",
         "t": "12-16s",
-        "text": "Those Cybercabs are now 68.7 percent of Tesla's Texas fleet.",
+        "text": "Cybercabs are sixty-eight point seven percent of Tesla's Texas fleet.",
         "overlay": "Cybercabs are 68.7% of the fleet",
         "visual": "A gold Cybercab on a city street, then the parked Cybercab fleet. Illustrations of the Cybercab share.",
         "img": [
@@ -153,35 +153,39 @@
       {
         "part": "tension",
         "t": "16-21s",
-        "text": "The other 31.3 percent is 734 Model Ys, so the total is 2,347.",
+        "text": "The other thirty-one point three percent is seven hundred thirty-four Model Y vehicles, totaling two thousand three hundred forty-seven.",
         "overlay": "734 Model Ys, total now 2,347",
-        "visual": "A black Model Y robotaxi at an Austin kerb at night, then a silver Model Y beside a gold Cybercab with the Austin skyline. The Model Y share of Tesla's Texas list.",
+        "visual": "A black Model Y robotaxi at an Austin kerb at night, then a black Model Y robotaxi facing the camera at a city intersection. One centered car in each frame.",
         "img": [
           "lib/robotaxi-night-curb.jpg",
-          "topics/robotaxi-vs-cybercab.jpg"
+          "topics/robotaxi-my-2.jpg"
         ],
         "stock": false
       },
       {
         "part": "tension",
         "t": "21-26s",
-        "text": "Waymo's 1,608 cars are 934 Jaguars and 674 Zeekr-built vehicles.",
+        "text": "Waymo has nine hundred thirty-four Jaguars and six hundred seventy-four Zeekr vehicles.",
         "overlay": "Waymo: 934 Jaguars, 674 Zeekrs",
-        "visual": "A Waymo Jaguar I-Pace, then a Waymo Ojai built by Zeekr. Real Waymo vehicles, not photographs of the Texas registry and not Tesla cars.",
+        "visual": "A Waymo Jaguar I-Pace, then a white Waymo Ojai van, with a centered Model Y robotaxi if the Ojai photo is unavailable. Real Waymo vehicles where the search finds them, not a Texas registry photo.",
+        "img": [
+          "topics/robotaxi-my-2.jpg"
+        ],
         "photo": [
           {
             "q": [
-              "Waymo Jaguar I-Pace Side View",
+              "Waymo Jaguar I-Pace Front Quarter View",
               "Waymo Jaguar I-Pace"
             ],
-            "want": "a Waymo Jaguar I-Pace robotaxi"
+            "want": "a Waymo Jaguar I-Pace robotaxi with roof sensors"
           },
           {
             "q": [
               "Waymo Ojai",
-              "Waymo Zeekr robotaxi"
+              "Waymo Ojai robotaxi",
+              "Waymo Zeekr vehicle"
             ],
-            "want": "a Waymo Ojai robotaxi built by Zeekr"
+            "want": "a white Waymo Ojai robotaxi van with a roof sensor"
           }
         ],
         "stock": false
@@ -189,7 +193,7 @@
       {
         "part": "tension",
         "t": "26-30s",
-        "text": "Texas requires an active authorization for commercial driverless cars.",
+        "text": "Texas requires an active driverless authorization.",
         "overlay": "Texas requires active authorization",
         "visual": "Gold Cybercabs on charging pads in Austin, then a Model Y robotaxi at the kerb. Illustrations of authorized driverless vehicles, not a photograph of a DMV filing.",
         "img": [
@@ -211,7 +215,7 @@
         "stock": false
       }
     ],
-    "en": "Cybercabs just passed Waymo in Texas. Here's why: on Friday Tesla added 52 Cybercabs to the driverless registry. That lifted Tesla to 1,613 Cybercabs, five cars past Waymo's 1,608. Those Cybercabs are now 68.7 percent of Tesla's Texas fleet. The other 31.3 percent is 734 Model Ys, so the total is 2,347. Waymo's 1,608 cars are 934 Jaguars and 674 Zeekr-built vehicles. Texas requires an active authorization for commercial driverless cars. That list counts cars allowed to run with nobody at the wheel.",
+    "en": "Cybercabs just passed Waymo in Texas. Here's why: Tesla added fifty-two Cybercabs Friday. That made one thousand six hundred thirteen Cybercabs, five past Waymo's one thousand six hundred eight. Cybercabs are sixty-eight point seven percent of Tesla's Texas fleet. The other thirty-one point three percent is seven hundred thirty-four Model Y vehicles, totaling two thousand three hundred forty-seven. Waymo has nine hundred thirty-four Jaguars and six hundred seventy-four Zeekr vehicles. Texas requires an active driverless authorization. That list counts cars allowed to run with nobody at the wheel.",
     "nl": "Cybercabs hebben Waymo in Texas net ingehaald. Daarom: op vrijdag zette Tesla 52 Cybercabs op het register voor bestuurderloos rijden. Daarmee kwam Tesla op 1.613 Cybercabs, vijf auto's voorbij Waymo's 1.608. Die Cybercabs zijn nu 68,7 procent van Tesla's vloot in Texas. De andere 31,3 procent is 734 Model Y's, dus het totaal is 2.347. Waymo's 1.608 auto's zijn 934 Jaguars en 674 door Zeekr gebouwde voertuigen. Texas eist een actieve machtiging voor commerciële bestuurderloze auto's. Die lijst telt auto's die zonder iemand achter het stuur mogen rijden."
   }
 }

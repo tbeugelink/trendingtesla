@@ -127,9 +127,9 @@
         "t": "2-6s",
         "text": "Here's why: Tesla added fifty-two Cybercabs Friday.",
         "overlay": "Tesla added 52 Cybercabs Friday",
-        "visual": "A row of gold Cybercabs on the assembly line, then many gold Cybercab-style robotaxis on charging pads with the Austin skyline. Illustrations of the Cybercab, not the filing.",
+        "visual": "A gold Cybercab driving on an Austin street in daylight, then many gold Cybercabs on charging pads with the Austin skyline. Sharp, recognizable Cybercab stills, not the filing.",
         "img": [
-          "lib/cybercab-line-closeup.jpg",
+          "lib/cybercab-street-day.jpg",
           "topics/wireless-hub-1.jpg"
         ],
         "stock": false
@@ -171,10 +171,10 @@
         "t": "16-21s",
         "text": "The other thirty-one point three percent is seven hundred thirty-four Model Y vehicles, totaling two thousand three hundred forty-seven.",
         "overlay": "734 Model Ys, total now 2,347",
-        "visual": "A black Model Y robotaxi at an Austin kerb at night, then a black Model Y robotaxi driving on a city street. One centered car in each frame.",
+        "visual": "A black Model Y robotaxi at an Austin kerb at night, then a white Model Y robotaxi driving in Austin at sunrise. The whole car stays clear and centered.",
         "img": [
           "lib/robotaxi-night-curb.jpg",
-          "topics/robotaxi-my-1.jpg"
+          "lib/robotaxi-fleet-dawn.jpg"
         ],
         "stock": false
       },

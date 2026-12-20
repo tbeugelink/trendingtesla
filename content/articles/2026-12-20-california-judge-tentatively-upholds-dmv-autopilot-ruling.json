@@ -163,7 +163,7 @@
       {
         "part": "tension",
         "t": "2-6s",
-        "text": "Here's why: those names suggest powers the cars do not have.",
+        "text": "Those names suggest powers the cars do not have.",
         "overlay": "Those names suggest powers cars lack",
         "visual": "A Tesla cabin on a highway with the driver's hands on the wheel, then the driving visualisation on the centre screen.",
         "img": [
@@ -223,7 +223,7 @@
       {
         "part": "tension",
         "t": "19-23s",
-        "text": "For owners, nothing in the car changes, and a driver still has to watch.",
+        "text": "For owners, a driver still has to watch the road.",
         "overlay": "A driver still has to watch",
         "visual": "Hands on the Tesla wheel on a highway, then the driving visualisation with traffic ahead.",
         "img": [
@@ -245,8 +245,8 @@
         "stock": false
       }
     ],
-    "en": "A judge backed the DMV on Autopilot. Here's why: those names suggest powers the cars do not have. The ruling is still tentative, so it is not final. The DMV first found that marketing misleading in December 2025. Tesla then dropped Autopilot in California and kept its licenses. Even so, Tesla sued to clear the finding. For owners, nothing in the car changes, and a driver still has to watch. The cars still do not drive themselves.",
-    "nl": "Een rechter steunde de DMV over Autopilot. Daarom: die namen wekken de indruk dat de auto's meer kunnen dan ze kunnen. De uitspraak is nog voorlopig, dus definitief is zij niet. De DMV vond die marketing in december 2025 al misleidend. Tesla haalde Autopilot daarna in Californië weg en hield zijn vergunningen. Toch stapte Tesla naar de rechter om het oordeel te wissen. Voor eigenaren verandert er niets in de auto, en een bestuurder moet blijven opletten. De auto's rijden nog steeds niet zelf."
+    "en": "A judge backed the DMV on Autopilot. Those names suggest powers the cars do not have. The ruling is still tentative, so it is not final. The DMV first found that marketing misleading in December 2025. Tesla then dropped Autopilot in California and kept its licenses. Even so, Tesla sued to clear the finding. For owners, a driver still has to watch the road. The cars still do not drive themselves.",
+    "nl": "Een rechter steunde de DMV over Autopilot. Die namen wekken de indruk dat de auto's meer kunnen dan ze kunnen. De uitspraak is nog voorlopig, dus definitief is zij niet. De DMV vond die marketing in december 2025 al misleidend. Tesla haalde Autopilot daarna in Californië weg en hield zijn vergunningen. Toch stapte Tesla naar de rechter om het oordeel te wissen. Voor eigenaren moet een bestuurder de weg blijven volgen. De auto's rijden nog steeds niet zelf."
   },
   "credits": [
     {

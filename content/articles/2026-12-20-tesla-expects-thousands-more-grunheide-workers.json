@@ -121,7 +121,7 @@
       "why": "Twenty thousand foundation piles is the sharpest new number from the dpa interview. The first frame is the existing Giga Berlin plant in the pine forest, the site where that hall is planned."
     },
     "loop": {
-      "last": "Production is meant to start in 2029.",
+      "last": "Production starts in 2029.",
       "how": "A 2029 production start runs straight into the new hall that needs 20,000 piles when the Short restarts."
     },
     "proof": {
@@ -162,8 +162,8 @@
       },
       {
         "part": "tension",
-        "t": "6-11s",
-        "text": "That hall has almost 2.5 times the main building's production area.",
+        "t": "6-10s",
+        "text": "It is almost 2.5 times the main hall.",
         "overlay": "Almost 2.5 times the main hall",
         "visual": "The Giga Berlin aerial with the mural, then the wider factory aerial. The existing main building, not the planned hall.",
         "img": [
@@ -174,9 +174,9 @@
       },
       {
         "part": "tension",
-        "t": "11-16s",
-        "text": "Thierig expects a four-digit rise above 13,000 workers.",
-        "overlay": "Four-digit extra workers",
+        "t": "10-14s",
+        "text": "Thierig expects thousands more workers.",
+        "overlay": "Thousands more workers",
         "visual": "Gold Cybercab bodies on the line between yellow robots, then a close-up of a gold Cybercab front on the line. Illustrations of Cybercab production, not a photograph of Grünheide hiring.",
         "img": [
           "lib/cybercab-line-robots.jpg",
@@ -186,9 +186,9 @@
       },
       {
         "part": "tension",
-        "t": "16-21s",
-        "text": "Prep starts in early 2027, and the site must be cleared by February.",
-        "overlay": "Clear the site by February",
+        "t": "14-19s",
+        "text": "Prep starts in early 2027, and clearing must finish by February.",
+        "overlay": "Clearing must finish by February",
         "visual": "Giga Berlin from the air in the forest, then the factory entrance facade. The existing site, not a photograph of the clearing work.",
         "img": [
           "topics/gigafactory-berlin.jpg",
@@ -198,7 +198,7 @@
       },
       {
         "part": "tension",
-        "t": "21-26s",
+        "t": "19-23s",
         "text": "Tesla files the second permit in December.",
         "overlay": "Second permit filed in December",
         "visual": "The Giga Berlin entrance with TESLA lettering if the real photo is ready, otherwise the forest aerial, then a Cybercab on the line.",
@@ -210,9 +210,9 @@
       },
       {
         "part": "tension",
-        "t": "26-30s",
-        "text": "First areas should be ready for equipment around mid-2028.",
-        "overlay": "First areas ready mid-2028",
+        "t": "23-27s",
+        "text": "First areas open around mid-2028.",
+        "overlay": "First areas open around mid-2028",
         "visual": "A gold Cybercab on the assembly line, then robots around a gold Cybercab body. Illustrations of production equipment, not a photograph of the unbuilt hall.",
         "img": [
           "lib/cybercab-line-front.jpg",
@@ -222,9 +222,9 @@
       },
       {
         "part": "payoff",
-        "t": "30-34s",
-        "text": "Production is meant to start in 2029.",
-        "overlay": "Production is meant for 2029",
+        "t": "27-31s",
+        "text": "Production starts in 2029.",
+        "overlay": "Production starts in 2029",
         "visual": "The gold Cybercab with butterfly doors open, then the Giga Berlin aerial. The car the hall is meant to build, and the plant where it is planned.",
         "img": [
           "lib/cybercab.jpg",
@@ -233,7 +233,7 @@
         "stock": false
       }
     ],
-    "en": "The new hall needs 20,000 piles. Here's why: Tesla is preparing a two-storey Cybercab hall. That hall has almost 2.5 times the main building's production area. Thierig expects a four-digit rise above 13,000 workers. Prep starts in early 2027, and the site must be cleared by February. Tesla files the second permit in December. First areas should be ready for equipment around mid-2028. Production is meant to start in 2029.",
-    "nl": "De nieuwe hal heeft 20.000 palen nodig. Daarom: Tesla bereidt een Cybercab-hal van twee verdiepingen voor. Die hal heeft bijna 2,5 keer zoveel productieoppervlak als het hoofdgebouw. Thierig verwacht een viercijferige stijging boven 13.000 medewerkers. De voorbereiding start begin 2027, en het terrein moet in februari leeg zijn. Tesla dient in december de tweede vergunning in. De eerste delen moeten rond medio 2028 klaar zijn voor machines. De productie moet in 2029 starten."
+    "en": "The new hall needs 20,000 piles. Here's why: Tesla is preparing a two-storey Cybercab hall. It is almost 2.5 times the main hall. Thierig expects thousands more workers. Prep starts in early 2027, and clearing must finish by February. Tesla files the second permit in December. First areas open around mid-2028. Production starts in 2029.",
+    "nl": "De nieuwe hal heeft 20.000 palen nodig. Daarom: Tesla bereidt een Cybercab-hal van twee verdiepingen voor. Die is bijna 2,5 keer zo groot als de hoofdhal. Thierig verwacht duizenden extra medewerkers. De voorbereiding start begin 2027, en het terrein moet in februari leeg zijn. Tesla dient in december de tweede vergunning in. De eerste delen gaan rond medio 2028 open. De productie start in 2029."
   }
 }

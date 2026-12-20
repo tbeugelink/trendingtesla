@@ -1342,5 +1342,23 @@
     "license": "Public domain",
     "credit": "U.S. Space Force photo by Gwendolyn Kurzen, Public domain, Wikimedia Commons",
     "added": "2026-12-19"
+  },
+  "news/tesla-cybercabs-pass-waymos-texas-fleet-1.jpg": {
+    "article": "tesla-cybercabs-pass-waymos-texas-fleet",
+    "real": true,
+    "page": "https://commons.wikimedia.org/wiki/File:Waymo_Jaguar_I-Pace_in_San_Francisco_2023_dllu.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Waymo_Jaguar_I-Pace_in_San_Francisco_2023_dllu.jpg/3840px-Waymo_Jaguar_I-Pace_in_San_Francisco_2023_dllu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "license": "CC BY 4.0",
+    "credit": "Dllu, CC BY 4.0, Wikimedia Commons",
+    "added": "2026-12-20"
+  },
+  "news/tesla-cybercabs-pass-waymos-texas-fleet-2.jpg": {
+    "article": "tesla-cybercabs-pass-waymos-texas-fleet",
+    "real": true,
+    "page": "https://commons.wikimedia.org/wiki/File:Waymo_Jaguar_I-Pace_-_Front_Quarter_View_01.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Waymo_Jaguar_I-Pace_-_Front_Quarter_View_01.jpg/3840px-Waymo_Jaguar_I-Pace_-_Front_Quarter_View_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "license": "CC BY 4.0",
+    "credit": "9yz, CC BY 4.0, Wikimedia Commons",
+    "added": "2026-12-20"
   }
 }

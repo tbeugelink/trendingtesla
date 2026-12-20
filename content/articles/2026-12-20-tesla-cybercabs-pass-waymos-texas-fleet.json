@@ -16,12 +16,28 @@
   "image": "topics/cybercab-fleet.jpg",
   "image_lock": true,
   "images": [
+    "news/tesla-cybercabs-pass-waymos-texas-fleet-1.jpg",
+    "news/tesla-cybercabs-pass-waymos-texas-fleet-2.jpg",
     "topics/cybercab-fleet.jpg",
     "topics/wireless-hub-1.jpg",
     "topics/robotaxi-vs-cybercab.jpg",
     "lib/robotaxi-night-curb.jpg",
     "lib/cybercab-line-closeup.jpg",
     "models/cc-1.jpg"
+  ],
+  "real_photos": [
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Waymo_Jaguar_I-Pace_in_San_Francisco_2023_dllu.jpg",
+      "describe": "A Waymo Jaguar I-Pace driving autonomously in San Francisco, roof sensor visible and no person in the driver's seat. Not a photograph of the Texas registry and not a Texas street.",
+      "file": "news/tesla-cybercabs-pass-waymos-texas-fleet-1.jpg",
+      "credit": "Dllu, CC BY 4.0, Wikimedia Commons"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Waymo_Jaguar_I-Pace_-_Front_Quarter_View_01.jpg",
+      "describe": "A Waymo Jaguar I-Pace with roof sensors crossing a bridge in San Francisco. Not a photograph of the Texas registry and not a Zeekr-built Waymo.",
+      "file": "news/tesla-cybercabs-pass-waymos-texas-fleet-2.jpg",
+      "credit": "9yz, CC BY 4.0, Wikimedia Commons"
+    }
   ],
   "sources": [
     {
@@ -155,10 +171,10 @@
         "t": "16-21s",
         "text": "The other thirty-one point three percent is seven hundred thirty-four Model Y vehicles, totaling two thousand three hundred forty-seven.",
         "overlay": "734 Model Ys, total now 2,347",
-        "visual": "A black Model Y robotaxi at an Austin kerb at night, then a black Model Y robotaxi facing the camera at a city intersection. One centered car in each frame.",
+        "visual": "A black Model Y robotaxi at an Austin kerb at night, then a black Model Y robotaxi driving on a city street. One centered car in each frame.",
         "img": [
           "lib/robotaxi-night-curb.jpg",
-          "topics/robotaxi-my-2.jpg"
+          "topics/robotaxi-my-1.jpg"
         ],
         "stock": false
       },
@@ -167,26 +183,10 @@
         "t": "21-26s",
         "text": "Waymo has nine hundred thirty-four Jaguars and six hundred seventy-four Zeekr vehicles.",
         "overlay": "Waymo: 934 Jaguars, 674 Zeekrs",
-        "visual": "A Waymo Jaguar I-Pace, then a white Waymo Ojai van, with a centered Model Y robotaxi if the Ojai photo is unavailable. Real Waymo vehicles where the search finds them, not a Texas registry photo.",
+        "visual": "A Waymo Jaguar I-Pace in San Francisco, then a second Waymo Jaguar I-Pace with roof sensors. Real Waymo vehicles, not a Tesla and not a Texas registry photo.",
         "img": [
-          "topics/robotaxi-my-2.jpg"
-        ],
-        "photo": [
-          {
-            "q": [
-              "Waymo Jaguar I-Pace Front Quarter View",
-              "Waymo Jaguar I-Pace"
-            ],
-            "want": "a Waymo Jaguar I-Pace robotaxi with roof sensors"
-          },
-          {
-            "q": [
-              "Waymo Ojai",
-              "Waymo Ojai robotaxi",
-              "Waymo Zeekr vehicle"
-            ],
-            "want": "a white Waymo Ojai robotaxi van with a roof sensor"
-          }
+          "news/tesla-cybercabs-pass-waymos-texas-fleet-1.jpg",
+          "news/tesla-cybercabs-pass-waymos-texas-fleet-2.jpg"
         ],
         "stock": false
       },
@@ -217,5 +217,17 @@
     ],
     "en": "Cybercabs just passed Waymo in Texas. Here's why: Tesla added fifty-two Cybercabs Friday. That made one thousand six hundred thirteen Cybercabs, five past Waymo's one thousand six hundred eight. Cybercabs are sixty-eight point seven percent of Tesla's Texas fleet. The other thirty-one point three percent is seven hundred thirty-four Model Y vehicles, totaling two thousand three hundred forty-seven. Waymo has nine hundred thirty-four Jaguars and six hundred seventy-four Zeekr vehicles. Texas requires an active driverless authorization. That list counts cars allowed to run with nobody at the wheel.",
     "nl": "Cybercabs hebben Waymo in Texas net ingehaald. Daarom: op vrijdag zette Tesla 52 Cybercabs op het register voor bestuurderloos rijden. Daarmee kwam Tesla op 1.613 Cybercabs, vijf auto's voorbij Waymo's 1.608. Die Cybercabs zijn nu 68,7 procent van Tesla's vloot in Texas. De andere 31,3 procent is 734 Model Y's, dus het totaal is 2.347. Waymo's 1.608 auto's zijn 934 Jaguars en 674 door Zeekr gebouwde voertuigen. Texas eist een actieve machtiging voor commerciële bestuurderloze auto's. Die lijst telt auto's die zonder iemand achter het stuur mogen rijden."
-  }
+  },
+  "credits": [
+    {
+      "file": "news/tesla-cybercabs-pass-waymos-texas-fleet-1.jpg",
+      "credit": "Dllu, CC BY 4.0, Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Waymo_Jaguar_I-Pace_in_San_Francisco_2023_dllu.jpg"
+    },
+    {
+      "file": "news/tesla-cybercabs-pass-waymos-texas-fleet-2.jpg",
+      "credit": "9yz, CC BY 4.0, Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Waymo_Jaguar_I-Pace_-_Front_Quarter_View_01.jpg"
+    }
+  ]
 }

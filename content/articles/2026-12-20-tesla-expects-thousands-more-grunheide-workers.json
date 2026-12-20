@@ -23,7 +23,7 @@
     "lib/cybercab-line-front.jpg",
     "lib/cybercab-line-robots.jpg",
     "lib/cybercab.jpg",
-    "lib/cybercab-rear-fixture.jpg"
+    "lib/cybercab-line-front.jpg"
   ],
   "real_photos": [
     {
@@ -178,10 +178,10 @@
         "t": "10-14s",
         "text": "Thierig expects thousands more workers.",
         "overlay": "Thousands more workers",
-        "visual": "Gold Cybercab bodies on the line between yellow robots, then a gold Cybercab from the rear in a body fixture. Illustrations of Cybercab production, not a photograph of Grünheide hiring.",
+        "visual": "Gold Cybercab bodies on the line between yellow robots, then a gold Cybercab hanging in a red carrier on the line. Illustrations of Cybercab production, not a photograph of Grünheide hiring.",
         "img": [
           "lib/cybercab-line-robots.jpg",
-          "lib/cybercab-rear-fixture.jpg"
+          "lib/cybercab-line-front.jpg"
         ],
         "stock": false
       },

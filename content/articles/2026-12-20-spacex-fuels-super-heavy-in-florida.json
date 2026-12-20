@@ -2,7 +2,7 @@
   "slug": "spacex-fuels-super-heavy-in-florida",
   "date": "2026-12-20",
   "time": "14:03",
-  "updated": "2026-12-20T14:11:01+01:00",
+  "updated": "2026-12-20T14:47:30+01:00",
   "category": "spacex",
   "layer": "spacex",
   "topic": "starship",
@@ -164,30 +164,43 @@
       {
         "part": "tension",
         "t": "6-11s",
-        "text": "Booster 24 took oxygen and methane on pad 39A, and then SpaceX drained it off.",
+        "text": "Booster twenty-four took oxygen and methane on pad thirty-nine A, and then SpaceX drained it off.",
         "overlay": "Oxygen and methane on pad 39A",
-        "visual": "Launch Complex 39A, then the Super Heavy tank skin.",
+        "visual": "Launch Complex 39A held for the oxygen and methane fill on pad 39A.",
         "img": [
           "news/starship-booster-reaches-its-florida-launch-pad-3.jpg",
+          "news/starship-booster-reaches-its-florida-launch-pad-4.jpg"
+        ],
+        "stock": false,
+        "lock": true
+      },
+      {
+        "part": "tension",
+        "t": "11-14s",
+        "text": "That partial fill was a ground test, not a launch.",
+        "overlay": "Partial fill, not a launch",
+        "visual": "The Vehicle Assembly Building at Kennedy, then Launch Complex 39A.",
+        "img": [
+          "news/starship-booster-reaches-its-florida-launch-pad-4.jpg",
+          "news/starship-booster-reaches-its-florida-launch-pad-3.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "14-18s",
+        "text": "The booster had no Raptor engines, so it returns to the Gigabay.",
+        "overlay": "No engines back to Gigabay",
+        "visual": "The full Super Heavy booster on the tower, then the steel tank skin. No engine bay.",
+        "img": [
+          "news/starship-booster-reaches-its-florida-launch-pad-7.jpg",
           "news/starship-booster-reaches-its-florida-launch-pad-1.jpg"
         ],
         "stock": false
       },
       {
         "part": "tension",
-        "t": "11-15s",
-        "text": "The booster had no Raptor engines, so it returns to the Gigabay.",
-        "overlay": "No engines back to Gigabay",
-        "visual": "The Super Heavy tank skin, then the full booster on the tower. No engine bay.",
-        "img": [
-          "news/starship-booster-reaches-its-florida-launch-pad-1.jpg",
-          "news/starship-booster-reaches-its-florida-launch-pad-7.jpg"
-        ],
-        "stock": false
-      },
-      {
-        "part": "tension",
-        "t": "15-18s",
+        "t": "18-21s",
         "text": "SpaceX says a static fire is planned for January.",
         "overlay": "Static fire planned for January",
         "visual": "The Super Heavy booster on the tower, then the Kennedy VAB.",
@@ -199,7 +212,7 @@
       },
       {
         "part": "tension",
-        "t": "18-22s",
+        "t": "21-24s",
         "text": "Fifteen flights so far left from Starbase.",
         "overlay": "Fifteen flights from Starbase",
         "visual": "Starbase from above, then the Starship stack on the Starbase pad.",
@@ -211,8 +224,8 @@
       },
       {
         "part": "tension",
-        "t": "22-26s",
-        "text": "Flight 16 was stacked in Texas.",
+        "t": "24-28s",
+        "text": "Flight sixteen was stacked in Texas with Booster twenty-three and Ship forty-three.",
         "overlay": "Flight 16 stacked in Texas",
         "visual": "The Starship stack on the Starbase pad, then the Starbase aerial.",
         "img": [
@@ -223,7 +236,7 @@
       },
       {
         "part": "payoff",
-        "t": "26-30s",
+        "t": "28-32s",
         "text": "Two Super Heavies stood on two coasts at once.",
         "overlay": "Two Super Heavies on two coasts",
         "visual": "The Super Heavy booster on the tower, then the Starbase stack.",
@@ -234,8 +247,8 @@
         "stock": false
       }
     ],
-    "en": "SpaceX fueled Super Heavy in Florida. Here's why: it was the first Starship tanking outside Texas. Booster 24 took oxygen and methane on pad 39A, and then SpaceX drained it off. The booster had no Raptor engines, so it returns to the Gigabay. SpaceX says a static fire is planned for January. Fifteen flights so far left from Starbase. Flight 16 was stacked in Texas. Two Super Heavies stood on two coasts at once.",
-    "nl": "SpaceX tankte Super Heavy in Florida. Daarom: het was de eerste Starship-tankbeurt buiten Texas. Booster 24 kreeg zuurstof en methaan op pad 39A, en daarna haalde SpaceX de stuwstof er weer af. De booster had geen Raptor-motoren, dus hij gaat terug naar de Gigabay. SpaceX zegt dat er in januari een static fire gepland staat. Vijftien vluchten tot nu toe vertrokken vanaf Starbase. Vlucht 16 stond opgesteld in Texas. Twee Super Heavies stonden tegelijk aan twee kusten."
+    "en": "SpaceX fueled Super Heavy in Florida. Here's why: it was the first Starship tanking outside Texas. Booster twenty-four took oxygen and methane on pad thirty-nine A, and then SpaceX drained it off. That partial fill was a ground test, not a launch. The booster had no Raptor engines, so it returns to the Gigabay. SpaceX says a static fire is planned for January. Fifteen flights so far left from Starbase. Flight sixteen was stacked in Texas with Booster twenty-three and Ship forty-three. Two Super Heavies stood on two coasts at once.",
+    "nl": "SpaceX tankte Super Heavy in Florida. Daarom: het was de eerste Starship-tankbeurt buiten Texas. Booster vierentwintig kreeg zuurstof en methaan op pad negenendertig A, en daarna haalde SpaceX de stuwstof er weer af. Die gedeeltelijke vulling was een grondtest, geen lancering. De booster had geen Raptor-motoren, dus hij gaat terug naar de Gigabay. SpaceX zegt dat er in januari een static fire gepland staat. Vijftien vluchten tot nu toe vertrokken vanaf Starbase. Vlucht zestien stond opgesteld in Texas met booster drieëntwintig en schip drieënveertig. Twee Super Heavies stonden tegelijk aan twee kusten."
   },
   "credits": [
     {

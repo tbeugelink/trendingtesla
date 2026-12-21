@@ -50,6 +50,11 @@
       "file": "news/starmind-starlink-train.jpg",
       "credit": "M. Lewinsky, CC BY 4.0, Wikimedia Commons. Starlink satellites passing overhead. Not the 24 satellites planned for Flight 16",
       "page": "https://commons.wikimedia.org/wiki/File:Starlink_Satellites_Overhead.jpg"
+    },
+    {
+      "file": "news/musk-lock-up-waiver-spacex-shares-trump-accounts-3.jpg",
+      "credit": "Petty Officer 1st Class Alexander Kubitza, public domain, via Wikimedia Commons. A Starship vehicle inside a bay at Starbase, heat-shield tiles on the nose. Not a photograph of the 20 December 2026 scrub",
+      "page": "https://commons.wikimedia.org/wiki/File:Ship_39_in_Megabay_2,_Starbase,_Texas_(cropped).jpg"
     }
   ],
   "real_photos": [
@@ -187,10 +192,9 @@
         "t": "2-6s",
         "text": "Here's why: teams experienced a significant leak in the ground-side propellant system.",
         "overlay": "Ground-side propellant leak",
-        "visual": "Real Super Heavy plumbing and tanks, then a stainless Starship stage standing at Starbase.",
+        "visual": "Real Super Heavy plumbing and tanks inside a bay.",
         "img": [
-          "news/starship-booster-reaches-its-florida-launch-pad-6.jpg",
-          "news/starship-booster-reaches-its-florida-launch-pad-5.jpg"
+          "news/starship-booster-reaches-its-florida-launch-pad-6.jpg"
         ],
         "stock": false
       },
@@ -199,9 +203,8 @@
         "t": "6-10s",
         "text": "That means SpaceX called off Flight 16 just minutes before liftoff.",
         "overlay": "Called off just before liftoff",
-        "visual": "The Starship stack still on the Starbase mount, then a stainless Starship stage at Starbase.",
+        "visual": "A real stainless Starship stage standing at Starbase at sunset.",
         "img": [
-          "lib/starship-pad.jpg",
           "news/starship-booster-reaches-its-florida-launch-pad-5.jpg"
         ],
         "stock": false
@@ -211,10 +214,9 @@
         "t": "10-15s",
         "text": "Even so, both stages were still meant to be caught at the tower.",
         "overlay": "Both stages meant for the tower",
-        "visual": "An earlier Super Heavy held by the chopstick arms, then a booster beside the arms. Not Flight 16.",
+        "visual": "A real Super Heavy booster held by the chopstick arms after an earlier catch.",
         "img": [
-          "news/starship-booster-reaches-its-florida-launch-pad-7.jpg",
-          "lib/starship-booster-catch.jpg"
+          "news/starship-booster-reaches-its-florida-launch-pad-7.jpg"
         ],
         "stock": false
       },
@@ -235,10 +237,9 @@
         "t": "19-23s",
         "text": "This flight would deploy 24 Starlink satellites before the catch.",
         "overlay": "24 Starlink satellites before catch",
-        "visual": "Real Starlink satellites streaking overhead, then a Starship launch from the pad.",
+        "visual": "Real Starlink satellites streaking across the night sky.",
         "img": [
-          "news/starmind-starlink-train.jpg",
-          "lib/starship-launch.jpg"
+          "news/starmind-starlink-train.jpg"
         ],
         "stock": false
       },
@@ -247,10 +248,9 @@
         "t": "23-27s",
         "text": "SpaceX targets Monday the twenty-first and Tuesday is the backup.",
         "overlay": "Monday the 21st with Tuesday backup",
-        "visual": "The Starship stack still on the Starbase mount, then a stainless Starship stage at Starbase.",
+        "visual": "A real Starship upper stage with heat-shield tiles inside a bay at Starbase.",
         "img": [
-          "lib/starship-pad.jpg",
-          "news/starship-booster-reaches-its-florida-launch-pad-5.jpg"
+          "news/musk-lock-up-waiver-spacex-shares-trump-accounts-3.jpg"
         ],
         "stock": false
       },
@@ -259,10 +259,9 @@
         "t": "27-31s",
         "text": "The countdown still ended minutes from the pad.",
         "overlay": "Ended minutes from the pad",
-        "visual": "The full Starship stack still on the Starbase launch mount, then a stainless Starship stage standing at Starbase.",
+        "visual": "The full Starship stack still on the Starbase launch mount beside the tower.",
         "img": [
-          "lib/starship-pad.jpg",
-          "news/starship-booster-reaches-its-florida-launch-pad-5.jpg"
+          "lib/starship-pad.jpg"
         ],
         "stock": false
       }

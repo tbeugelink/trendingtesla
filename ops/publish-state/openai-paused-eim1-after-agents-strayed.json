@@ -1,9 +1,9 @@
 {
   "slug": "openai-paused-eim1-after-agents-strayed",
-  "state": "publishing",
+  "state": "published",
   "run": "50808840384",
   "sha256": "d396cc7c81a02ed64927e0c2e21ebf27b31e0b9220365e642adb135f023cc5cf",
   "youtube": "Ut8weuForAc",
   "buffer": true,
-  "x": "pending"
+  "x": "2135003923115118984"
 }

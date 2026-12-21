@@ -1,0 +1,240 @@
+{
+  "slug": "spacex-scrubbed-starship-flight-16",
+  "date": "2026-12-21",
+  "time": "08:57",
+  "category": "spacex",
+  "also": [
+    "starlink"
+  ],
+  "also_topics": [
+    "starlink"
+  ],
+  "layer": "spacex",
+  "topic": "starship",
+  "card": {
+    "en": "SpaceX scrubbed Starship Flight 16 before liftoff",
+    "nl": "SpaceX schrapte Starship-vlucht 16 voor de start"
+  },
+  "image": "topics/spacex-3.jpg",
+  "image_lock": true,
+  "images": [
+    "topics/spacex-3.jpg",
+    "topics/spacex-5.jpg",
+    "topics/spacex-4.jpg",
+    "topics/spacex-7.jpg",
+    "hubs/starship-15.jpg",
+    "topics/starlink-2.jpg"
+  ],
+  "credits": [
+    {
+      "file": "hubs/starship-15.jpg",
+      "credit": "SpaceX, CC BY 4.0, via Wikimedia Commons. The Starship upper stage of Flight 15 beside the tower during the catch. This is the ship from that earlier flight, not the 20 December 2026 scrub",
+      "page": "https://commons.wikimedia.org/wiki/File:Starship_Flight_15.jpg"
+    }
+  ],
+  "real_photos": [
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Starship_Flight_15.jpg",
+      "describe": "The Starship upper stage of Flight 15 beside the tower arms during the catch, flame under the ship. Not the 20 December 2026 scrub",
+      "file": "hubs/starship-15.jpg",
+      "credit": "SpaceX, CC BY 4.0, via Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Spaceflight Now — Propellant-system leak causes scrub of Starship Flight 16",
+      "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/"
+    },
+    {
+      "title": "CNN — SpaceX aborts Starship megarocket launch attempt due to groundside issue",
+      "url": "https://www.cnn.com/2026/12/20/science/live-news/spacex-starship-flight-16-launch"
+    },
+    {
+      "title": "India Today — SpaceX aborts Starship Super Heavy launch minutes before liftoff",
+      "url": "https://www.indiatoday.in/science/story/spacex-starship-flight-16-live-stream-elon-musks-double-catch-bid-24-starlink-v3-satellite-deployment-3065551-2026-12-21"
+    }
+  ],
+  "label": {
+    "style": "a",
+    "en": {
+      "sub": "FLIGHT 16",
+      "text": "SCRUBBED"
+    },
+    "nl": {
+      "sub": "VLUCHT 16",
+      "text": "GESCHRAPT"
+    }
+  },
+  "gen_image": {
+    "prompt": "Editorial illustration of a stainless Starship stack standing on its launch mount beside the tower at a coastal pad in late daylight, the same stack as the reference, ground pipes and tanks at the base with a faint wisp of white vapor, the stack large and sharp in the horizontal centre, calm ground in the lower-left third, no flame, no liftoff, no catch in progress, no people, no faces, no text, no logos. An illustration of the vehicle still on the pad, not a photograph of the 20 December 2026 scrub.",
+    "subject": "a Starship stack standing on its launch mount beside the tower, with ground pipes at the base",
+    "refs": [
+      {
+        "src": "lib/starship-pad.jpg"
+      }
+    ],
+    "profile": "editorial",
+    "category": "A",
+    "describe": "Illustration of a Starship stack still on the mount, ground pipes at the base. Not a photograph of the 20 December 2026 scrub.",
+    "extra": [
+      {
+        "prompt": "Closer editorial illustration of the same Starship stack and launch tower, the steel ship and booster filling the horizontal centre, ground pipes along the lower edge, a faint wisp of vapor, no flame, no liftoff, calm ground in the lower-left third, no people, no faces, no text, no logos",
+        "describe": "The same Starship stack and tower, closer on the steel stages and the ground pipes"
+      },
+      {
+        "prompt": "The same Starship stack and launch tower seen from farther along the coastal pad in late daylight, the stack still large in the horizontal centre, ground pipes in the foreground, faint vapor, no flame, no liftoff, calm foreground in the lower left, no people, no faces, no text, no logos",
+        "describe": "The same Starship stack and tower from farther along the pad"
+      }
+    ]
+  },
+  "en": {
+    "title": "SpaceX scrubbed Starship Flight 16 before liftoff",
+    "description": "On Sunday, 20 December 2026, SpaceX scrubbed Starship Flight 16 at Starbase minutes before liftoff after a significant leak in the ground-side propellant system. The next attempt is targeted for Monday, 21 December, with Tuesday as backup.",
+    "body": "<p>SpaceX scrubbed the 16th integrated test flight of Starship at Starbase, Texas, on Sunday, 20 December 2026, minutes before liftoff. Flight 16 was the first attempt to catch both the Super Heavy booster and the Starship upper stage at the launch tower. A significant leak in the launchpad's ground-side propellant system forced the abort. SpaceX and Musk are targeting the next try for Monday, 21 December 2026, in the same window, with Tuesday, 22 December, as backup. One picture is the Flight 15 ship beside the tower. The others illustrate the stack, the ground pipes and Starlink satellites. None of them is a photograph of the 20 December scrub. The countdown stopped on the ground, and the double catch has not been flown.</p>\n<h2>What stopped the countdown?</h2>\n<p><strong>A significant leak in the ground-side propellant loading system at the Starbase launchpad.</strong> SpaceX posted on X that teams experienced \"a significant leak in our ground side propellant system.\" Spaceflight Now quotes that fault as a leak in the \"ground side propellant loading system.\" A SpaceX commentator on the livestream confirmed the ground-side propellant leak. Spaceflight Now and CNN both report the leak as the cause of the abort. SpaceX also said, \"We expect to complete repairs quickly and are targeting our next launch attempt tomorrow.\" That line was posted on Sunday, so the word tomorrow points at the Monday attempt. A quick repair is what SpaceX said it expects. It is not a repair already finished, and the Sunday window was already gone.</p>\n<h2>So did the clouds cause the scrub?</h2>\n<p><strong>No. The ground-side propellant leak caused the abort.</strong> Sunday was cloudy, and the weather was questionable. Spaceflight Now and CNN both report that. SpaceX said the weather looked better for Monday. The clouds were a separate concern beside the fault in the ground system. They were not the reason the countdown stopped. A clearer Monday still depends on that ground system being repaired before the same window opens again.</p>\n<h2>When does the next window open?</h2>\n<p><strong>Monday, 21 December 2026, at 4:00 p.m. EST, which is 3:00 p.m. CST, 21:00 UTC and 22:00 CET.</strong> SpaceX and Musk both targeted that Monday attempt inside the same launch window. Tuesday, 22 December, is available as the backup. Spaceflight Now and CNN both report the Monday target and the Tuesday option.</p>\n<ul>\n<li>Monday, 21 December 2026, is the targeted attempt.</li>\n<li>The window opens at 4:00 p.m. EST, 3:00 p.m. CST, 21:00 UTC and 22:00 CET.</li>\n<li>Tuesday, 22 December, is the backup day.</li>\n</ul>\n<p>The clock time is the opening of the window. It is not a promise that the stack will leave the mount at that minute. A backup day only helps if Monday does not fly. The attempt that was scrubbed was the one meant to do something no orbital rocket has done.</p>\n<h2>What was Flight 16 supposed to catch?</h2>\n<p><strong>Both the Super Heavy first-stage booster and the Starship upper stage, back at the Starbase launch tower, using the tower's mechanical arms, the chopsticks.</strong> If both catches work, it would be the first full recovery of an orbital-class launch vehicle in history. Spaceflight Now, CNN and India Today all describe that goal. <a href=\"/spacex-will-try-to-catch-both-starship-stages/\">The plan for that double catch</a> was already set before Sunday's countdown. Catching both stages is still a plan. The last flight showed why both of them are hard.</p>\n<h2>So what happened on Flight 15?</h2>\n<p><strong>In November 2026, Flight 15 caught Starship's upper stage returning from orbit for the first time, and the Super Heavy booster could not return to the tower.</strong> The booster's boostback burn ended early because the fuel reserve was not enough. Spaceflight Now, CNN and India Today all report that split. <a href=\"/spacex-catches-starship-ship-42-first-ever-catch-from-orbit-flight-15/\">The first catch of the ship</a> is an earlier report of that November flight. The ship has been caught once, coming back from orbit. The booster on that flight did not come back to the arms. Flight 16 was the try to do both on one mission, and that mission also has a payload waiting on the ship.</p>\n<h2>What is the ship set to deploy?</h2>\n<p><strong>24 next-generation Starlink V3 satellites, into low Earth orbit, on a planned flight of about 22.5 hours, before the upper stage tries the catch at Starbase.</strong> Multiple of those satellites carry cameras to capture imagery of Starship's heat shield during flight. Spaceflight Now and India Today both report the satellites, the flight length and the cameras. The satellites stay on the ground until the stack leaves the pad. Starship is also central to SpaceX's plan for a fully reusable orbital rocket and to NASA's Artemis lunar landing program. CNN and India Today both place the vehicle in that longer plan. A scrub on the ground delays the catch, the satellites and that plan together. The next chance SpaceX and Musk have named is Monday, with Tuesday behind it.</p>"
+  },
+  "nl": {
+    "title": "SpaceX schrapte Starship-vlucht 16 voor de start",
+    "description": "Op zondag 20 december 2026 schrapte SpaceX Starship-vlucht 16 bij Starbase, minuten voor de start, na een flink lek in het stuwstofsysteem aan de grond. De volgende poging staat gericht op maandag 21 december, met dinsdag als reserve.",
+    "body": "<p>SpaceX schrapte de 16e geïntegreerde testvlucht van Starship op zondag 20 december 2026 bij Starbase in Texas, minuten voor de start. Vlucht 16 was de eerste poging om zowel de Super Heavy-booster als de bovenste trap van Starship bij de lanceertoren te vangen. Een flink lek in het stuwstofsysteem aan de grond van het lanceerplatform dwong de afbreking af. SpaceX en Musk mikken op een nieuwe poging op maandag 21 december 2026, in hetzelfde venster, met dinsdag 22 december als reserve. Eén foto is het schip van vlucht 15 naast de toren. De andere beelden illustreren de stapel, de leidingen aan de grond en Starlink-satellieten. Geen ervan is een foto van de schrapping op 20 december. De aftelling stopte op de grond, en de dubbele vangst is niet gevlogen.</p>\n<h2>Wat stopte de aftelling?</h2>\n<p><strong>Een flink lek in het laadsysteem voor stuwstof aan de grond, op het lanceerplatform van Starbase.</strong> SpaceX schreef op X dat de teams \"a significant leak in our ground side propellant system\" troffen, een flink lek in het stuwstofsysteem aan de grond. Spaceflight Now omschrijft die storing als een lek in het \"ground side propellant loading system\", het laadsysteem aan de grond. Een commentator van SpaceX bevestigde dat lek aan de grond in de livestream. Spaceflight Now en CNN melden het lek allebei als oorzaak van de afbreking. SpaceX zei ook: \"We expect to complete repairs quickly and are targeting our next launch attempt tomorrow.\" Die zin ging op zondag online, dus het woord tomorrow wijst naar de poging van maandag. Een snelle reparatie is wat SpaceX zegt te verwachten. Het is geen reparatie die al klaar is, en het venster van zondag was al voorbij.</p>\n<h2>Dus veroorzaakten de wolken de schrapping?</h2>\n<p><strong>Nee. Het lek in het stuwstofsysteem aan de grond veroorzaakte de afbreking.</strong> Zondag was bewolkt, en het weer was twijfelachtig. Spaceflight Now en CNN melden dat allebei. SpaceX zei dat het weer er voor maandag beter uitzag. De bewolking was een aparte zorg, naast de storing in het systeem aan de grond. De bewolking was niet de reden dat de aftelling stopte. Een helderdere maandag hangt er nog steeds van af of dat systeem aan de grond gerepareerd is voordat hetzelfde venster weer opengaat.</p>\n<h2>Wanneer gaat het volgende venster open?</h2>\n<p><strong>Maandag 21 december 2026, om 16.00 uur EST, dat is 15.00 uur CST, 21.00 UTC en 22.00 uur CET.</strong> SpaceX en Musk mikten allebei op die poging op maandag, binnen hetzelfde lanceervenster. Dinsdag 22 december is beschikbaar als reserve. Spaceflight Now en CNN melden het maandagdoel en de dinsdagoptie allebei.</p>\n<ul>\n<li>Maandag 21 december 2026 is de gerichte poging.</li>\n<li>Het venster gaat open om 16.00 uur EST, 15.00 uur CST, 21.00 UTC en 22.00 uur CET.</li>\n<li>Dinsdag 22 december is de reservedag.</li>\n</ul>\n<p>Het tijdstip is de opening van het venster. Het is geen belofte dat de stapel op die minuut van het platform vertrekt. Een reservedag helpt alleen als het maandag niet vliegt. De poging die werd geschrapt, was de poging die iets moest doen wat nog geen orbitale raket heeft gedaan.</p>\n<h2>Wat moest vlucht 16 vangen?</h2>\n<p><strong>Zowel de Super Heavy-booster, de eerste trap, als de bovenste trap van Starship, terug bij de lanceertoren van Starbase, met de mechanische armen van de toren, de chopsticks.</strong> Lukken beide vangsten, dan is het de eerste volledige berging van een lanceervoertuig van orbitale klasse in de geschiedenis. Spaceflight Now, CNN en India Today beschrijven dat doel alle drie. <a href=\"/nl/spacex-will-try-to-catch-both-starship-stages/\">Het plan voor die dubbele vangst</a> stond al vast vóór de aftelling van zondag. Beide trappen vangen is nog een plan. De vorige vlucht liet zien waarom allebei lastig zijn.</p>\n<h2>Dus wat gebeurde er op vlucht 15?</h2>\n<p><strong>In november 2026 ving vlucht 15 voor het eerst de bovenste trap van Starship die uit een baan terugkwam, en de Super Heavy-booster kon niet naar de toren terug.</strong> De boostback-burn van de booster stopte te vroeg, omdat de brandstofreserve niet genoeg was. Spaceflight Now, CNN en India Today melden die tweedeling alle drie. <a href=\"/nl/spacex-catches-starship-ship-42-first-ever-catch-from-orbit-flight-15/\">De eerste vangst van het schip</a> is een eerder verslag van die novembervlucht. Het schip is één keer gevangen, op de terugweg uit een baan. De booster van die vlucht kwam niet terug bij de armen. Vlucht 16 was de poging om allebei in één missie te doen, en die missie heeft ook nog een lading die op het schip wacht.</p>\n<h2>Wat moet het schip uitzetten?</h2>\n<p><strong>24 Starlink V3-satellieten van de volgende generatie, in een lage baan om de aarde, op een geplande vlucht van ongeveer 22,5 uur, voordat de bovenste trap de vangst bij Starbase probeert.</strong> Meerdere van die satellieten dragen camera's die beelden moeten maken van het hitteschild van Starship tijdens de vlucht. Spaceflight Now en India Today melden de satellieten, de vluchtduur en de camera's allebei. De satellieten blijven op de grond tot de stapel het platform verlaat. Starship staat ook centraal in het plan van SpaceX voor een volledig herbruikbare orbitale raket en in het maanlandingsprogramma Artemis van NASA. CNN en India Today plaatsen het voertuig allebei in dat langere plan. Een schrapping op de grond vertraagt de vangst, de satellieten en dat plan samen. De volgende kans die SpaceX en Musk hebben genoemd is maandag, met dinsdag erachter.</p>"
+  },
+  "short": {
+    "hook_clip": false,
+    "hook_motion": "White vapor drifts across the ground pipes at the base. The stack stays on the mount. The clouds move slowly.",
+    "yt_title_en": "A leak scrubbed the double catch",
+    "yt_title_nl": "Een lek schrapte de dubbele vangst",
+    "hooks": [
+      {
+        "text": "A pad leak stopped Starship.",
+        "type": "claim"
+      },
+      {
+        "text": "SpaceX scrubbed the double catch.",
+        "type": "claim"
+      },
+      {
+        "text": "The countdown ended on the pad.",
+        "type": "claim"
+      }
+    ],
+    "hook_pick": {
+      "index": 0,
+      "why": "The pad leak is the sharpest claim, and the first frame is the stack still on the mount with the ground pipes in view."
+    },
+    "loop": {
+      "last": "The countdown still ended minutes from the pad.",
+      "how": "Minutes from the pad run straight into the pad leak that stopped Starship when the Short restarts."
+    },
+    "proof": {
+      "source": "Spaceflight Now and CNN, 20 December 2026",
+      "why": "Both report the scrub minutes before liftoff and the leak in the ground-side propellant system."
+    },
+    "learning": {
+      "test": "Open on the pad leak, then pay it off with the countdown ending on the pad before the double catch."
+    },
+    "signals": {
+      "hook": "claim",
+      "note": "A scrubbed double catch, paid off by a countdown that ended on the pad."
+    },
+    "en": "A pad leak stopped Starship. Here's why: teams experienced a significant leak in the ground-side propellant system. That means SpaceX scrubbed Flight 16 minutes before liftoff. Even so, both stages were still meant to be caught at the tower. Last time the ship was caught and the booster was not. This flight would deploy 24 Starlink satellites before the catch. SpaceX targets Monday the twenty-first and Tuesday is the backup. The countdown still ended minutes from the pad.",
+    "nl": "Een lek op het lanceerplatform stopte Starship. Daarom: de teams troffen een flink lek in het stuwstofsysteem aan de grond. Dat betekent dat SpaceX vlucht 16 minuten voor de start afbrak. Toch moesten beide trappen nog steeds bij de toren worden gevangen. De vorige keer werd het schip gevangen en de booster niet. Deze vlucht zou eerst 24 Starlink-satellieten inzetten, vóór de vangst. SpaceX mikt op maandag de eenentwintigste, en dinsdag is de reserve. De aftelling eindigde dus alsnog minuten voordat de raket het platform zou verlaten.",
+    "story": [
+      {
+        "part": "hook",
+        "t": "0-2s",
+        "text": "A pad leak stopped Starship.",
+        "overlay": "A pad leak stopped Starship",
+        "visual": "Full Starship stack on the Starbase mount at sunset, vapor at the ground pipes, the tower beside it.",
+        "img": [
+          "topics/spacex-3.jpg"
+        ],
+        "sfx": "vapor hissing at the pad",
+        "stock": false,
+        "lock": true
+      },
+      {
+        "part": "tension",
+        "t": "2-6s",
+        "text": "Here's why: teams experienced a significant leak in the ground-side propellant system.",
+        "overlay": "Ground-side propellant leak",
+        "visual": "Ground pipes and vapor at the base of the stack, then the same pad from farther back.",
+        "img": [
+          "topics/spacex-5.jpg",
+          "topics/spacex-4.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "6-10s",
+        "text": "That means SpaceX scrubbed Flight 16 minutes before liftoff.",
+        "overlay": "Scrubbed minutes before liftoff",
+        "visual": "The stack still on the mount, then the same stack at dawn beside the tower.",
+        "img": [
+          "topics/spacex-3.jpg",
+          "topics/spacex-7.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "10-15s",
+        "text": "Even so, both stages were still meant to be caught at the tower.",
+        "overlay": "Both stages meant for the tower",
+        "visual": "Tower arms beside the stacked ship, then an earlier Super Heavy booster beside the chopstick arms. That booster is not Flight 16.",
+        "img": [
+          "topics/spacex-7.jpg",
+          "lib/starship-booster-catch.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "15-19s",
+        "text": "Last time the ship was caught and the booster was not.",
+        "overlay": "Ship caught and booster was not",
+        "visual": "The Flight 15 upper stage beside the tower arms, then the Starbase tower the booster did not return to.",
+        "img": [
+          "hubs/starship-15.jpg",
+          "topics/spacex-7.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "19-23s",
+        "text": "This flight would deploy 24 Starlink satellites before the catch.",
+        "overlay": "24 Starlink satellites before catch",
+        "visual": "Starlink satellites above Earth, a close satellite and then a line of them.",
+        "img": [
+          "topics/starlink-2.jpg",
+          "topics/starlink-1.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "23-27s",
+        "text": "SpaceX targets Monday the twenty-first and Tuesday is the backup.",
+        "overlay": "Monday the 21st with Tuesday backup",
+        "visual": "The stack still on the mount, waiting, with the tower beside it.",
+        "img": [
+          "topics/spacex-4.jpg",
+          "topics/spacex-3.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "payoff",
+        "t": "27-31s",
+        "text": "The countdown still ended minutes from the pad.",
+        "overlay": "Ended minutes from the pad",
+        "visual": "Vapor at the ground pipes, the full stack still on the pad.",
+        "img": [
+          "topics/spacex-5.jpg",
+          "topics/spacex-3.jpg"
+        ],
+        "stock": false
+      }
+    ]
+  }
+}

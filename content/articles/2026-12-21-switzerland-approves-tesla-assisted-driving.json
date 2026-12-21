@@ -1,0 +1,232 @@
+{
+  "slug": "switzerland-approves-tesla-assisted-driving",
+  "date": "2026-12-21",
+  "time": "20:04",
+  "category": "fsd",
+  "layer": "tesla",
+  "topic": "fsd",
+  "card": {
+    "en": "Switzerland approves Tesla Assisted Driving",
+    "nl": "Zwitserland keurt Tesla Assisted Driving goed"
+  },
+  "image": "topics/fsd-snow.jpg",
+  "image_lock": true,
+  "images": [
+    "topics/fsd-snow.jpg",
+    "lib/fsd-screen-highway.jpg",
+    "lib/eu-oldtown-fsd.jpg",
+    "topics/fsd-roundabout-eu.jpg",
+    "topics/fsd-3.jpg",
+    "lib/software-update-screen.jpg"
+  ],
+  "credits": [
+    {
+      "credit": "TrendingTesla library images of a Tesla cabin on a snowy Alpine road, of the driving screen on a highway and in a European old town, of a European roundabout, of a European motorway, and of a software-update screen. Not photographs of the 21 December 2026 Swiss approval or rollout",
+      "page": "https://trendingtesla.com/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "SRF — Assisted Driving: Tesla bringt neuen Fahrassistenten in die Schweiz",
+      "url": "https://www.srf.ch/news/schweiz/assisted-driving-tesla-bringt-neuen-fahrassistenten-in-die-schweiz"
+    },
+    {
+      "title": "Blick — Teslas neuer Assistent jetzt auch in der Schweiz zugelassen",
+      "url": "https://www.blick.ch/auto/abgefahren/teslas-neuer-assistent-jetzt-auch-in-der-schweiz-zugelassen/mrcnkxs"
+    },
+    {
+      "title": "Not a Tesla App — Tesla launches FSD in Switzerland ahead of EU-wide rollout",
+      "url": "https://www.notateslaapp.com/news/5226/tesla-launches-fsd-in-switzerland-ahead-of-eu-wide-rollout"
+    },
+    {
+      "title": "Teslamag.de — Tesla-Weihnachtswunder Schweiz: sofortiger Start des Assisted-Driving-Systems",
+      "url": "https://teslamag.de/news/tesla-weihnachtswunder-schweiz-sofortiger-start-tad-system-68059"
+    }
+  ],
+  "label": {
+    "style": "c",
+    "en": {
+      "sub": "SWITZERLAND",
+      "text": "APPROVED"
+    },
+    "nl": {
+      "sub": "ZWITSERLAND",
+      "text": "GOEDGEKEURD"
+    }
+  },
+  "gen_image": {
+    "prompt": "Editorial illustration of the same white Model Y as the reference, left-hand drive, driving on the right side of a snowy Alpine road, pine trees and snow-covered peaks behind it, the car large and sharp in the horizontal centre, calm snow in the lower-left third, winter daylight, no people, no faces, no readable signs, no logos other than the car's own mark, no text, no licence plate. An illustration of the car on a winter mountain road, not a photograph of the 21 December 2026 Swiss approval or of any person.",
+    "subject": "white Model Y, left-hand drive, on a snowy Alpine road, as in the Model Y reference",
+    "refs": [
+      {
+        "src": "lib/modely-front.jpg"
+      },
+      {
+        "src": "lib/fsd-screen-highway.jpg"
+      }
+    ],
+    "profile": "editorial",
+    "category": "A",
+    "describe": "Illustration of a white Model Y on a snowy Alpine road. Not a photograph of the 21 December 2026 Swiss approval.",
+    "extra": [
+      {
+        "prompt": "Inside the same white Model Y, left-hand drive, the driver's hands on the wheel, the centre screen showing a blue driving path on a snowy mountain road, winter light through the windscreen, no readable text on the screen, no faces, no logos other than the wheel mark",
+        "describe": "The same Model Y cabin, hands on the wheel, blue driving path on the screen, snowy road ahead"
+      },
+      {
+        "prompt": "The same white Model Y seen from the front three-quarter on a snowy European mountain road, left-hand drive, right side of the road, the car large in the horizontal centre, calm snow in the lower-left third, no people, no faces, no readable signs, no text, no licence plate",
+        "describe": "The same white Model Y on a snowy mountain road, front three-quarter view"
+      }
+    ]
+  },
+  "en": {
+    "title": "Switzerland approves Tesla Assisted Driving",
+    "description": "On 21 December 2026 Switzerland's Federal Roads Office approved Tesla Assisted Driving, and Tesla began rolling it out to Swiss owners at 99 Swiss francs a month, ahead of the EU-wide rollout expected in January 2027.",
+    "body": "<p>Switzerland's Federal Roads Office has approved Tesla Assisted Driving, and Tesla began rolling it out to Swiss owners on 21 December 2026. In Europe that is the name for FSD (Supervised). The subscription costs 99 Swiss francs a month, according to Tesla's Swiss press release. Because Switzerland is outside the European Union, the mid-December vote by EU member states did not cover the country, and Tesla had to apply directly to ASTRA, the Federal Roads Office. Swiss drivers are now getting the system ahead of Germany, France and the EU-wide rollout expected in January 2027. The pictures with this article show a Tesla cabin on a snowy Alpine road, driving screens, a European old town, a European roundabout, a European motorway and a software-update screen. None of them is a photograph of the Swiss approval or of the holiday rollout. The approval is in place, and the system still leaves the driver legally responsible.</p>\n<h2>What did ASTRA approve?</h2>\n<p><strong>Tesla's application for Tesla Assisted Driving.</strong> An ASTRA spokesperson confirmed the approval to Swiss news agency Keystone-SDA on 21 December 2026. SRF and Blick both report that confirmation. Tesla's Europe, Middle East and Africa account posted on X the same day: \"A Christmas miracle now rolling out to Swiss owners,\" and added in a follow-up: \"Local laws apply.\" The post showed a driver with hands on the wheel on a snowy road and a blue driving path on the car's touchscreen. Not a Tesla App and Teslamag.de both report that post. A Christmas rollout still leaves the driver with a legal job, and the first practical question for a Swiss owner is the price.</p>\n<h2>How much does Tesla Assisted Driving cost in Switzerland?</h2>\n<p><strong>99 Swiss francs a month.</strong> SRF and Blick both give that price from Tesla's Swiss press release. The fee is a monthly subscription. Owners who want the system still have to decide whether that monthly cost is worth it, and they still have to know why Switzerland needed its own yes.</p>\n<h2>So why did Switzerland need its own approval?</h2>\n<p><strong>Because Switzerland is not an EU member.</strong> The mid-December 2026 vote by EU member states backing Tesla Assisted Driving across the bloc does not cover Switzerland, so Tesla had to apply directly to ASTRA. Not a Tesla App and Teslamag.de both report that separate Swiss path. <a href=\"/eu-approves-tesla-assisted-driving-for-all-members/\">An earlier report covered the EU member-state vote</a>. That vote can move the rest of the bloc later. It did not put the software on Swiss roads by itself. The Swiss file also moved on its own clock.</p>\n<h2>How quickly did the Swiss application move?</h2>\n<p><strong>From no filing in late October 2026 to approval by 21 December 2026.</strong> In late October 2026, ASTRA had stated that Tesla had not yet filed an application in Switzerland. Tesla submitted its application at the end of November or early December 2026, and ASTRA approved it by 21 December 2026. Teslamag.de and Not a Tesla App both report that timeline. A filing that was still missing in late October was approved before Christmas. Speed of approval does not change what the system is allowed to be.</p>\n<h2>What can the system do, and what must the driver still do?</h2>\n<p><strong>It can steer, accelerate, brake, change lanes, navigate city traffic and handle intersections, and the driver must still supervise it.</strong> Using the vehicle's external cameras and AI, Tesla Assisted Driving can do those driving tasks. Both Tesla, in its press release, and ASTRA emphasize that the system is not autonomous: drivers must actively monitor the system at all times, be ready to intervene immediately, and remain legally responsible. It is delivered via an over-the-air software update to compatible hardware. SRF and Blick both report those capabilities and that supervision rule. Level 2 assistance can take on the driving tasks. The legal responsibility stays with the person in the seat. That split matters because Swiss owners are getting the software before several larger markets.</p>\n<h2>So why are Swiss owners getting it before Germany and France?</h2>\n<p><strong>Because the EU-wide step is still expected in January 2027, and Germany and France had not granted earlier national exemptions.</strong> Formal adoption by the European Commission for the EU-wide rollout is expected in January 2027, so Swiss owners are receiving the system ahead of drivers in those major EU markets. The Netherlands was the first European country to approve it, in April 2026, according to SRF. Twelve EU countries had national approvals before Switzerland became the 13th European country and the first outside the EU. Not a Tesla App, Teslamag.de and SRF all place Switzerland in that order. The Commission adoption is still ahead. Swiss owners can already subscribe, and drivers in Germany and France are still waiting for the EU-wide step.</p>"
+  },
+  "nl": {
+    "title": "Zwitserland keurt Tesla Assisted Driving goed",
+    "description": "Op 21 december 2026 keurde het Zwitserse federale wegenbureau Tesla Assisted Driving goed, en Tesla begon de uitrol naar Zwitserse eigenaren voor 99 Zwitserse frank per maand, eerder dan de EU-brede uitrol die in januari 2027 wordt verwacht.",
+    "body": "<p>Het federale wegenbureau van Zwitserland heeft Tesla Assisted Driving goedgekeurd, en Tesla begon op 21 december 2026 met de uitrol naar Zwitserse eigenaren. In Europa is dat de naam voor FSD (Supervised). Het abonnement kost 99 Zwitserse frank per maand, volgens het Zwitserse persbericht van Tesla. Omdat Zwitserland buiten de Europese Unie ligt, gold de stemming van half december onder EU-lidstaten niet voor het land, en moest Tesla rechtstreeks een aanvraag indienen bij ASTRA, het federale wegenbureau. Zwitserse bestuurders krijgen het systeem nu eerder dan Duitsland, Frankrijk en de EU-brede uitrol die in januari 2027 wordt verwacht. De foto's bij dit artikel tonen een Tesla-cabine op een besneeuwde Alpenweg, rijschermen, een Europese oude binnenstad, een Europese rotonde, een Europese snelweg en een scherm met een software-update. Geen ervan is een foto van de Zwitserse goedkeuring of van de feestdagenuitrol. De goedkeuring ligt er, en het systeem laat de bestuurder nog steeds wettelijk verantwoordelijk.</p>\n<h2>Wat heeft ASTRA goedgekeurd?</h2>\n<p><strong>De aanvraag van Tesla voor Tesla Assisted Driving.</strong> Een woordvoerder van ASTRA bevestigde de goedkeuring op 21 december 2026 tegenover het Zwitserse persbureau Keystone-SDA. SRF en Blick melden die bevestiging allebei. Het account van Tesla voor Europa, het Midden-Oosten en Afrika zette dezelfde dag op X: \"A Christmas miracle now rolling out to Swiss owners\", en voegde in een vervolgbericht toe: \"Local laws apply.\" Een kerstwonder dat nu naar Zwitserse eigenaren gaat, en lokale wetten gelden. De post toonde een bestuurder met de handen aan het stuur op een besneeuwde weg en een blauw rijpad op het touchscreen van de auto. Not a Tesla App en Teslamag.de melden die post allebei. Een kerstuitrol laat de bestuurder nog steeds een wettelijke taak, en de eerste praktische vraag voor een Zwitserse eigenaar is de prijs.</p>\n<h2>Wat kost Tesla Assisted Driving in Zwitserland?</h2>\n<p><strong>99 Zwitserse frank per maand.</strong> SRF en Blick noemen die prijs allebei, uit het Zwitserse persbericht van Tesla. Het bedrag is een maandabonnement. Eigenaren die het systeem willen, moeten nog beslissen of die maandprijs het waard is, en ze moeten nog weten waarom Zwitserland een eigen ja nodig had.</p>\n<h2>Dus waarom had Zwitserland een eigen goedkeuring nodig?</h2>\n<p><strong>Omdat Zwitserland geen EU-lid is.</strong> De stemming van half december 2026 onder EU-lidstaten, die Tesla Assisted Driving in de hele unie steunde, geldt niet voor Zwitserland. Tesla moest daarom rechtstreeks bij ASTRA aankloppen. Not a Tesla App en Teslamag.de melden dat aparte Zwitserse traject allebei. <a href=\"/nl/eu-approves-tesla-assisted-driving-for-all-members/\">Een eerder verslag ging over de stemming van de EU-lidstaten</a>. Die stemming kan de rest van de unie later in beweging zetten. Ze zette de software niet zelf op de Zwitserse weg. Het Zwitserse dossier liep ook op een eigen klok.</p>\n<h2>Hoe snel ging de Zwitserse aanvraag?</h2>\n<p><strong>Van geen aanvraag eind oktober 2026 naar goedkeuring op 21 december 2026.</strong> Eind oktober 2026 had ASTRA gezegd dat Tesla in Zwitserland nog geen aanvraag had ingediend. Tesla diende de aanvraag in eind november of begin december 2026, en ASTRA keurde die goed tegen 21 december 2026. Teslamag.de en Not a Tesla App melden die tijdlijn allebei. Een aanvraag die eind oktober nog ontbrak, was voor kerst goedgekeurd. Een snelle goedkeuring verandert niet wat het systeem mag zijn.</p>\n<h2>Wat kan het systeem, en wat moet de bestuurder nog doen?</h2>\n<p><strong>Het kan sturen, gas geven, remmen, van rijstrook wisselen, stadsverkeer aan en kruispunten nemen, en de bestuurder moet het blijven bewaken.</strong> Met de camera's aan de buitenkant van de auto en AI kan Tesla Assisted Driving die rijtaken uitvoeren. Tesla, in het persbericht, en ASTRA benadrukken allebei dat het systeem niet autonoom is: bestuurders moeten het systeem de hele tijd actief in de gaten houden, klaar zijn om meteen in te grijpen, en wettelijk verantwoordelijk blijven. Het komt via een software-update over the air naar auto's met geschikte hardware. SRF en Blick melden die mogelijkheden en die toezichtsregel allebei. Rijhulp op niveau 2 kan de rijtaken overnemen. De wettelijke verantwoordelijkheid blijft bij de persoon op de bestuurdersstoel. Die splitsing telt, omdat Zwitserse eigenaren de software eerder krijgen dan een paar grotere markten.</p>\n<h2>Dus waarom krijgen Zwitserse eigenaren het eerder dan Duitsland en Frankrijk?</h2>\n<p><strong>Omdat de EU-brede stap nog in januari 2027 wordt verwacht, en Duitsland en Frankrijk geen eerdere nationale uitzondering hadden gegeven.</strong> De formele aanname door de Europese Commissie voor de EU-brede uitrol wordt in januari 2027 verwacht, dus Zwitserse eigenaren krijgen het systeem eerder dan bestuurders in die grote EU-markten. Nederland was het eerste Europese land dat het goedkeurde, in april 2026, volgens SRF. Twaalf EU-landen hadden een nationale goedkeuring voordat Zwitserland het 13e Europese land werd, en het eerste buiten de EU. Not a Tesla App, Teslamag.de en SRF zetten Zwitserland alle drie in die volgorde. De aanname door de Commissie ligt nog voor ons. Zwitserse eigenaren kunnen zich al abonneren, en bestuurders in Duitsland en Frankrijk wachten nog op de EU-brede stap.</p>"
+  },
+  "short": {
+    "hook_clip": false,
+    "hook_motion": "Snow sprays from the plough on the Alpine road. The blue path on the centre screen stays in the lane. The camera holds steady.",
+    "yt_title_en": "FSD Just Reached Its 13th European Country",
+    "yt_title_nl": "FSD bereikte zijn 13e Europese land",
+    "hooks": [
+      {
+        "text": "FSD just reached Switzerland.",
+        "type": "claim"
+      },
+      {
+        "text": "Switzerland approved Tesla Assisted Driving.",
+        "type": "claim"
+      },
+      {
+        "text": "Swiss drivers got FSD before Germany.",
+        "type": "contrast"
+      }
+    ],
+    "hook_pick": {
+      "index": 0,
+      "why": "Switzerland getting FSD is the claim, and the first frame is a Tesla cabin on a snowy Alpine road with the driving path on the screen."
+    },
+    "loop": {
+      "last": "Germany and France still wait on the wider EU rollout.",
+      "how": "Germany and France still waiting runs straight into FSD just reaching Switzerland when the Short restarts."
+    },
+    "proof": {
+      "source": "SRF and Blick, 21 December 2026",
+      "why": "Both report that ASTRA approved Tesla Assisted Driving and that the Swiss subscription costs 99 francs a month."
+    },
+    "learning": {
+      "test": "Open on FSD reaching Switzerland, then pay it off with Germany and France still waiting on the EU rollout."
+    },
+    "signals": {
+      "hook": "claim",
+      "note": "A first-outside-the-EU claim, paid off by Germany and France still waiting."
+    },
+    "en": "FSD just reached Switzerland. Here's why: ASTRA approved Tesla Assisted Driving for Swiss owners. That means ninety-nine Swiss francs a month. Switzerland sits outside the EU, so Tesla applied there separately. So Swiss drivers are getting it ahead of Germany and France. The car can steer, brake and handle city traffic, and the driver still has to watch. Tesla sends it over the air, and the system is not autonomous. Germany and France still wait on the wider EU rollout.",
+    "nl": "FSD heeft Zwitserland bereikt. Daarom: ASTRA keurde Tesla Assisted Driving goed voor Zwitserse eigenaren. Dat betekent negenennegentig Zwitserse frank per maand. Zwitserland ligt buiten de EU, dus Tesla vroeg daar apart goedkeuring. Dus Zwitserse bestuurders krijgen het eerder dan Duitsland en Frankrijk. De auto kan sturen, remmen en stadsverkeer aan, en de bestuurder moet blijven kijken. Tesla stuurt het over the air, en het systeem is niet autonoom. Duitsland en Frankrijk wachten nog op de bredere EU-uitrol.",
+    "story": [
+      {
+        "part": "hook",
+        "t": "0-2s",
+        "text": "FSD just reached Switzerland.",
+        "overlay": "FSD just reached Switzerland",
+        "visual": "Tesla cabin on a snowy Alpine road, driving visualisation on the centre screen.",
+        "img": [
+          "topics/fsd-snow.jpg"
+        ],
+        "sfx": "tyres on a snowy road",
+        "stock": false,
+        "lock": true
+      },
+      {
+        "part": "tension",
+        "t": "2-6s",
+        "text": "Here's why: ASTRA approved Tesla Assisted Driving for Swiss owners.",
+        "overlay": "ASTRA approved Assisted Driving",
+        "visual": "Hands on the wheel with the driving path on a highway screen, then a Tesla cabin on the snowy Alpine road.",
+        "img": [
+          "lib/fsd-screen-highway.jpg",
+          "topics/fsd-snow.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "6-10s",
+        "text": "That means ninety-nine Swiss francs a month.",
+        "overlay": "That means 99 Swiss francs a month",
+        "visual": "The driving screen on a European motorway, then the cabin on the snowy Alpine road.",
+        "img": [
+          "topics/fsd-3.jpg",
+          "topics/fsd-snow.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "10-14s",
+        "text": "Switzerland sits outside the EU, so Tesla applied there separately.",
+        "overlay": "Switzerland sits outside the EU",
+        "visual": "A European old-town street from the driver's seat, then a European roundabout with the blue path on the screen.",
+        "img": [
+          "lib/eu-oldtown-fsd.jpg",
+          "topics/fsd-roundabout-eu.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "14-18s",
+        "text": "So Swiss drivers are getting it ahead of Germany and France.",
+        "overlay": "Ahead of Germany and France",
+        "visual": "A European motorway from the Tesla cabin, then the snowy Alpine road with the driving screen.",
+        "img": [
+          "topics/fsd-3.jpg",
+          "topics/fsd-snow.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "18-23s",
+        "text": "The car can steer, brake and handle city traffic, and the driver still has to watch.",
+        "overlay": "The driver still has to watch",
+        "visual": "The blue path on a European roundabout, then the driving screen in a European old town.",
+        "img": [
+          "topics/fsd-roundabout-eu.jpg",
+          "lib/eu-oldtown-fsd.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "23-27s",
+        "text": "Tesla sends it over the air, and the system is not autonomous.",
+        "overlay": "The system is not autonomous",
+        "visual": "The software-update screen in the Tesla cabin, then hands on the wheel with the highway driving path.",
+        "img": [
+          "lib/software-update-screen.jpg",
+          "lib/fsd-screen-highway.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "payoff",
+        "t": "27-31s",
+        "text": "Germany and France still wait on the wider EU rollout.",
+        "overlay": "Germany and France still wait",
+        "visual": "A European motorway from the driver's seat, then the Tesla cabin on the snowy Alpine road.",
+        "img": [
+          "topics/fsd-3.jpg",
+          "topics/fsd-snow.jpg"
+        ],
+        "stock": false
+      }
+    ]
+  }
+}

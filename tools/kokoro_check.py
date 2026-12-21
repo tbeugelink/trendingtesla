@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Speak one sentence with Kokoro and transcribe it. No upload.
 
-Proves the free Short voice on this machine: am_fenrir at speed 1.1, with
+Proves the free Short voice on this machine: am_fenrir at speed 1.0, with
 Vlissingen spoken as Flissingen. The on-screen spelling is not used here.
 """
 import os
@@ -12,7 +12,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "video"))
 os.environ.setdefault("TTS_ENGINE", "kokoro")
-os.environ.setdefault("FREE_TTS_SPEED", "1.1")
+os.environ.setdefault("FREE_TTS_SPEED", "1.0")
 os.environ.setdefault("FREE_TTS_VOICE", "am_fenrir")
 
 import free_tts  # noqa: E402

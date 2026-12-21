@@ -9,7 +9,7 @@ The script comes from the article's "short":
 Rules of the first story Shorts (Falcon 1, Cybercab): no still image anywhere, subjects kept horizontally centred,
 a hard opening (punch-in + shake + impact), launches move top-to-bottom so the rocket seems to rise ("rise"),
 closing shots zoom in with a light tremble, emphasis via capitals and commas, no artificial cartoon effects.
-Shorts speak with Kokoro (am_fenrir, speed 1.1, video/free_tts.py) unless TTS_ENGINE=elevenlabs.
+Shorts speak with Kokoro (am_fenrir, speed 1.0, video/free_tts.py) unless TTS_ENGINE=elevenlabs.
 Kokoro speaks the whole narration in one pass. Each beat's picture and overlay start when that
 beat's words start in the recording. The ElevenLabs fallback (Tony Smyles, video/short.py short_voice)
 still voices beats separately. A stored Noah id does not override it. Long videos stay on Noah.
@@ -40,7 +40,7 @@ VOICE = (os.environ.get(f"ELEVENLABS_VOICE_ID_{os.environ.get('STORY_VOICE', '1'
 if VOICE == S.NOAH_VOICE_ID:
     VOICE = S.TONY_VOICE_ID
 CAPTIONS = os.environ.get("STORY_CAPTIONS", "0") == "1"  # running subtitles off: only key words pop in
-# Picture pace. The spoken pace is FREE_TTS_SPEED (1.1, Kokoro am_fenrir), not these numbers.
+# Picture pace. The spoken pace is FREE_TTS_SPEED (1.0, Kokoro am_fenrir), not these numbers.
 SPEED = {"hook": 1.05, "tension": 1.05, "payoff": 1.05}
 # Stitched silence between separately voiced beats. The ElevenLabs fallback still uses these.
 # Kokoro speaks the whole Short in one pass and does not insert them.
@@ -1156,7 +1156,7 @@ def main():
     tmp.mkdir(exist_ok=True)
     beats = beats_from(a, lang)
     if S.free_tts_selected("short"):
-        print("::notice::Short voice: Kokoro am_fenrir at speed 1.1")
+        print(f"::notice::Short voice: Kokoro am_fenrir at speed {os.environ.get('FREE_TTS_SPEED', '1.0')}")
     else:
         print("::notice::Short voice: ElevenLabs")
     # the end card speaks the slogan; a script that ends with its own "for the full story..." / "like and

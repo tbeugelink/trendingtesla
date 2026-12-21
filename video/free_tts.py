@@ -17,7 +17,7 @@ only when preset == "short".
 Environment (all optional):
   TTS_ENGINE       kokoro (default for Shorts) or elevenlabs (the old Tony Smyles path)
   FREE_TTS_VOICE   Kokoro voice, default am_fenrir (owner approved 10 Dec 2026)
-  FREE_TTS_SPEED   speaking speed, default 1.1 (owner approved 10 Dec 2026). A per-beat speed is ignored.
+  FREE_TTS_SPEED   speaking speed, default 1.0 (owner: 1.1 was a bit too fast, 21 Dec 2026). A per-beat speed is ignored.
   FREE_TTS_MODEL / FREE_TTS_VOICES   paths of kokoro-v1.0.onnx / voices-v1.0.bin
                    (downloaded to ~/.cache/trendingtesla-tts)
 """
@@ -28,10 +28,15 @@ import subprocess
 import urllib.request
 from pathlib import Path
 
+try:
+    from spoken_numbers import speak_token
+except ImportError:  # imported as video.free_tts
+    from video.spoken_numbers import speak_token
+
 CACHE = Path(os.environ.get("FREE_TTS_CACHE") or Path.home() / ".cache/trendingtesla-tts")
 BASE = "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/"
 VOICE = os.environ.get("FREE_TTS_VOICE", "am_fenrir")
-SPEED = float(os.environ.get("FREE_TTS_SPEED", "1.1"))
+SPEED = float(os.environ.get("FREE_TTS_SPEED", "1.0"))
 # kokoro_onnx.config.MAX_PHONEME_LENGTH. phoneme_limit() reads the installed package when it can.
 PHONEME_LIMIT = 510
 _SPLITS = (
@@ -215,13 +220,17 @@ def _word_times(audio, sr, script_words):
 def tts_free(text, out_mp3, speed=None, voice=None, preset=None):
     """Kokoro speech for `text` -> out_mp3. Returns (chars, starts, ends) like short.tts_elevenlabs.
 
-    `speed` from a story beat is the picture pace, not the voice. FREE_TTS_SPEED (default 1.1) is what is spoken.
+    `speed` from a story beat is the picture pace, not the voice. FREE_TTS_SPEED (default 1.0) is what is spoken.
+    Comma-grouped numbers are spoken as words (spoken_numbers); the captions keep the digits.
     """
     import numpy as np
     import soundfile as sf
     text = (text or "").strip()
     out_mp3 = Path(out_mp3)
-    said = " ".join(_say(w) for w in text.split())
+    words = text.split()
+    # Each script word may become several spoken words (600,000 -> six hundred thousand).
+    groups = [[_say(x) for x in speak_token(w).split()] or [w] for w in words]
+    said = " ".join(x for g in groups for x in g)
     kokoro_voice = voice if (voice and voice.startswith(("am_", "af_", "bm_", "bf_"))) else VOICE
     audio, sr = _synthesize(said, kokoro_voice, SPEED)
     audio = np.concatenate([
@@ -235,8 +244,11 @@ def tts_free(text, out_mp3, speed=None, voice=None, preset=None):
          "loudnorm=I=-16:TP=-1.5:LRA=7", "-ar", "44100", "-c:a", "libmp3lame", "-b:a", "192k", str(out_mp3)],
         check=True)
     wav.unlink(missing_ok=True)
-    words = text.split()
-    times = _word_times(audio, sr, said.split())
+    flat = _word_times(audio, sr, said.split())
+    times, k = [], 0
+    for g in groups:
+        times.append((flat[k][0], flat[k + len(g) - 1][1]))
+        k += len(g)
     chars, starts, ends = [], [], []
     for wi, (w, (t0, t1)) in enumerate(zip(words, times)):
         n = len(w)

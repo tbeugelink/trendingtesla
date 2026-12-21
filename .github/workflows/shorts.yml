@@ -80,7 +80,7 @@ jobs:
       - name: Kokoro sample (no upload)
         env:
           TTS_ENGINE: kokoro
-          FREE_TTS_SPEED: "1.1"
+          FREE_TTS_SPEED: "1.0"
           FREE_TTS_VOICE: am_fenrir
           PYTHONUNBUFFERED: "1"
         run: |
@@ -269,7 +269,7 @@ jobs:
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           STORY_VOICE: "1"
           TTS_ENGINE: kokoro  # free local voice, one pass for the whole Short (video/free_tts.py). Long videos ignore this.
-          FREE_TTS_SPEED: "1.1"
+          FREE_TTS_SPEED: "1.0"
           FREE_TTS_VOICE: am_fenrir
           PYTHONUNBUFFERED: "1"
         run: |

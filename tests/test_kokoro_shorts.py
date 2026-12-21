@@ -88,7 +88,7 @@ class GateTests(unittest.TestCase):
 
     def test_approved_speed_and_voice(self):
         self.assertEqual(free_tts.VOICE, "am_fenrir")
-        self.assertEqual(free_tts.SPEED, 1.1)
+        self.assertEqual(free_tts.SPEED, 1.0)
 
 
 class WorkflowTests(unittest.TestCase):
@@ -97,7 +97,7 @@ class WorkflowTests(unittest.TestCase):
         self.assertIn("ops/videos-paused", text)
         self.assertIn("paused_override", text)
         self.assertIn("TTS_ENGINE: kokoro", text)
-        self.assertIn('FREE_TTS_SPEED: "1.1"', text)
+        self.assertIn('FREE_TTS_SPEED: "1.0"', text)
         self.assertIn("am_fenrir", text)
         self.assertIn("actions/cache@v4", text)
         self.assertIn("kokoro-v1.0", text)

@@ -4,7 +4,7 @@ Usage:  python3 video/short.py <slug> [en|nl] [--voice piper|elevenlabs]
 
 The spoken text is the article's "short" field ({"en": "...", "nl": "..."}): a 45-60 second
 script, one sentence per scene. Without it the script is built from the title and description.
-Voice: Shorts use Kokoro (video/free_tts.py), am_fenrir at speed 1.1, unless TTS_ENGINE=elevenlabs.
+Voice: Shorts use Kokoro (video/free_tts.py), am_fenrir at speed 1.0, unless TTS_ENGINE=elevenlabs.
 Long videos call tts_elevenlabs without preset="short" and stay on ElevenLabs Noah.
 A delivery tag is added before each spoken ElevenLabs sentence and removed again before captions.
 Captions are synced with the word timestamps.

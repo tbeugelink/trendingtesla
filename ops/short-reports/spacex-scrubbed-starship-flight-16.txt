@@ -1,0 +1,2 @@
+Approved render copied unchanged (22.78s, 1080x1920). No re-render and no stock.
+title: A leak scrubbed the double catch

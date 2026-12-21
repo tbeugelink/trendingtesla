@@ -160,9 +160,9 @@
         "t": "6-10s",
         "text": "The subscription costs ninety-nine Swiss francs a month.",
         "overlay": "99 Swiss francs a month",
-        "visual": "A Tesla dashboard and centre screen with a map, countryside ahead.",
+        "visual": "A Tesla cabin at night, centre screen showing the driving path on a roundabout.",
         "img": [
-          "topics/interior-2.jpg"
+          "lib/fsd-screen-rain-night.jpg"
         ],
         "stock": false
       },

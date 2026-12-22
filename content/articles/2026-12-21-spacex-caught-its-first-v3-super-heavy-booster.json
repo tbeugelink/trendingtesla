@@ -113,6 +113,18 @@
     {
       "title": "NASASpaceflight — Starship Flight 16, the ship and the booster",
       "url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/"
+    },
+    {
+      "title": "SpaceX on X — payload deploy complete (22:30 UTC, 21 December 2026)",
+      "url": "https://x.com/SpaceX/status/2135140756843069584"
+    },
+    {
+      "title": "SpaceX on X — mid-Chile checkpoint passed (04:14 UTC, 22 December 2026)",
+      "url": "https://x.com/SpaceX/status/2135227328619819122"
+    },
+    {
+      "title": "The Space Road — Starship landing and catch times",
+      "url": "https://thespaceroad.com/articles/starship-landing-and-catch-times/"
     }
   ],
   "label": {
@@ -150,150 +162,114 @@
   },
   "en": {
     "title": "SpaceX caught its first V3 Super Heavy booster",
-    "description": "On Monday, 21 December 2026, SpaceX caught Super Heavy Booster 23 at Starbase about 6.5 minutes after Starship Flight 16 lifted off. Ship 43 then entered low Earth orbit, with a tower catch for the ship planned for Tuesday and 24 Starlink V3 satellites still only on the plan.",
-    "body": "<p>SpaceX caught Super Heavy Booster 23 with the launch tower's Mechazilla arms on Monday, 21 December 2026, about 6.5 minutes after Starship Flight 16 lifted off from Pad 2 at Starbase, Texas. The catch is the first of a V3 Super Heavy booster. It is also the first booster catch since Flight 8 in March 2025, and the fourth Super Heavy tower catch overall, after the catches on Flights 5, 7 and 8. Flight 16 flew Booster 23 under upper-stage Ship 43. After the booster was back at the tower, Ship 43 completed its orbital insertion burn and entered low Earth orbit. The booster is on the arms, and the ship is still in orbit.</p>\n<h2>What did the tower catch?</h2>\n<p><strong>Super Heavy Booster 23, about 6.5 minutes after liftoff, back at Starbase.</strong> The launch tower's Mechazilla catch arms took the booster. SpaceX posted the line \"Super Heavy has been caught by Mechazilla!\" Space.com, Teslarati and FlightGlobal all report that catch. The previous booster catch was Flight 8, in March 2025. The four Super Heavy tower catches are Flights 5, 7, 8 and 16. Booster 23 is the first V3 Super Heavy booster caught by those arms. A caught booster ends the flight of the first stage. It does not end the mission. Ship 43 was still flying when the arms closed.</p>\n<h2>So when did Flight 16 leave the pad?</h2>\n<p><strong>Around 21:14 UTC on Monday, 21 December 2026, which is 22:14 CET, from Pad 2 at Starbase, Texas.</strong> Teslarati, Space.com and Pblcty report the liftoff. SpaceX posted in that same minute, at 21:14:51 UTC. The flight left one day after a ground-system propellant leak scrubbed the attempt on 20 December. <a href=\"/spacex-scrubbed-starship-flight-16/\">That scrub</a> stopped the countdown before the rocket left the pad. The Monday attempt did lift off. The vehicles were Super Heavy Booster 23 and upper-stage Ship 43. Teslarati, Space.com and The Space Road name both. The booster's return to the tower took about 6.5 minutes from liftoff. The ship kept flying, and its orbital insertion burn was still ahead.</p>\n<h2>Did Ship 43 reach orbit?</h2>\n<p><strong>Yes. Ship 43 completed its orbital insertion burn and entered low Earth orbit.</strong> At 21:41 UTC, which is 22:41 CET, SpaceX posted \"Starship performs its orbital insertion burn and is now orbiting Earth.\" Teslarati, FlightGlobal and Space.com report that insertion. The post describes this flight. Flights 14 and 15 had already reached orbit, so this is not Starship's first time in orbit. Being in orbit is where the plan leaves the ship for now. It is not the ship back at the tower.</p>\n<h2>So what is still only a plan?</h2>\n<p><strong>Deploying 24 Starlink V3 satellites, and catching Ship 43 at a Starbase tower on Tuesday, 22 December 2026.</strong> The mission plan includes those 24 satellites. FlightGlobal, SkywatchDesk and Pblcty describe the satellites as part of the plan. Deployment has not been confirmed, so the satellites remain planned and are not a completed deployment. Ship 43 is scheduled to remain in orbit until a tower-catch attempt on Tuesday, roughly a day after liftoff. Space.com, Pblcty, The Space Road and FlightGlobal report that schedule. The Tuesday attempt has not happened. The booster is on the arms while the ship is still up. The catch planned for the ship is still ahead, and the previous flight had the two stages the other way around.</p>\n<h2>What happened to the booster on Flight 15?</h2>\n<p><strong>It ran low on propellant and diverted to an offshore splashdown, while Ship 42 became the first upper stage caught by the launch tower.</strong> Teslarati and NASASpaceflight both report that split. <a href=\"/spacex-catches-starship-ship-42-first-ever-catch-from-orbit-flight-15/\">The catch of Ship 42</a> was the first time the tower took an upper stage. On Flight 15 the tower caught the ship, and the booster did not come back to the arms. It diverted offshore because it ran low on propellant. Flight 16 reversed the booster half of that result. Booster 23 is on the arms, and it is the first V3 Super Heavy booster caught there. Ship 43 is the stage still in orbit. The catch planned for Tuesday, 22 December 2026, is still in front of it.</p>"
+    "description": "On Monday, 21 December 2026, SpaceX caught Super Heavy Booster 23 at Starbase about 6.5 minutes after Starship Flight 16 lifted off. Ship 43 then entered low Earth orbit and deployed all 24 Starlink V3 satellites at 22:30 UTC. On Tuesday, 22 December 2026, SpaceX said the ship remained healthy after the mid-Chile checkpoint and on track for a tower catch at Starbase, targeting roughly 19:46 UTC.",
+    "body": "<p><strong>Update (22 December 2026):</strong> All 24 Starlink V3 satellites were deployed into orbit at 22:30 UTC on 21 December 2026 (SpaceX, NASASpaceflight). On 22 December 2026 at 04:14 UTC, SpaceX reported Ship 43 passed the mid-Chile checkpoint healthy and remained on track for its return and tower catch attempt at Starbase later on Tuesday, targeting roughly 19:46 UTC (20:46 CET / 1:46 p.m. CST) (SpaceX, The Space Road).</p>\n<p>SpaceX caught Super Heavy Booster 23 with the launch tower's Mechazilla arms on Monday, 21 December 2026, about 6.5 minutes after Starship Flight 16 lifted off from Pad 2 at Starbase, Texas. The catch is the first of a V3 Super Heavy booster. It is also the first booster catch since Flight 8 in March 2025, and the fourth Super Heavy tower catch overall, after the catches on Flights 5, 7 and 8. Flight 16 flew Booster 23 under upper-stage Ship 43. After the booster was back at the tower, Ship 43 completed its orbital insertion burn and entered low Earth orbit. The booster is on the arms, and the ship is still in orbit.</p>\n<h2>What did the tower catch?</h2>\n<p><strong>Super Heavy Booster 23, about 6.5 minutes after liftoff, back at Starbase.</strong> The launch tower's Mechazilla catch arms took the booster. SpaceX posted the line \"Super Heavy has been caught by Mechazilla!\" Space.com, Teslarati and FlightGlobal all report that catch. The previous booster catch was Flight 8, in March 2025. The four Super Heavy tower catches are Flights 5, 7, 8 and 16. Booster 23 is the first V3 Super Heavy booster caught by those arms. A caught booster ends the flight of the first stage. It does not end the mission. Ship 43 was still flying when the arms closed.</p>\n<h2>So when did Flight 16 leave the pad?</h2>\n<p><strong>Around 21:14 UTC on Monday, 21 December 2026, which is 22:14 CET, from Pad 2 at Starbase, Texas.</strong> Teslarati, Space.com and Pblcty report the liftoff. SpaceX posted in that same minute, at 21:14:51 UTC. The flight left one day after a ground-system propellant leak scrubbed the attempt on 20 December. <a href=\"/spacex-scrubbed-starship-flight-16/\">That scrub</a> stopped the countdown before the rocket left the pad. The Monday attempt did lift off. The vehicles were Super Heavy Booster 23 and upper-stage Ship 43. Teslarati, Space.com and The Space Road name both. The booster's return to the tower took about 6.5 minutes from liftoff. The ship kept flying, and its orbital insertion burn was still ahead.</p>\n<h2>Did Ship 43 reach orbit?</h2>\n<p><strong>Yes. Ship 43 completed its orbital insertion burn and entered low Earth orbit.</strong> At 21:41 UTC, which is 22:41 CET, SpaceX posted \"Starship performs its orbital insertion burn and is now orbiting Earth.\" Teslarati, FlightGlobal and Space.com report that insertion. The post describes this flight. Flights 14 and 15 had already reached orbit, so this is not Starship's first time in orbit. Being in orbit is where the plan leaves the ship for now. It is not the ship back at the tower.</p>\n<h2>So what is still only a plan?</h2>\n<p><strong>Catching Ship 43 at a Starbase tower on Tuesday, 22 December 2026.</strong> All 24 Starlink V3 satellites were deployed into orbit at 22:30 UTC on 21 December 2026. SpaceX posted that the payload deploy was complete, and NASASpaceflight reports the same deployment. Ship 43 then stayed in orbit. At 04:14 UTC on 22 December 2026, SpaceX said the ship passed the mid-Chile checkpoint healthy and remained on track for its return and tower catch attempt at Starbase later on Tuesday, targeting roughly 19:46 UTC (20:46 CET / 1:46 p.m. CST), according to SpaceX and The Space Road. The Tuesday attempt has not happened. The booster is on the arms while the ship is still up. The catch planned for the ship is still ahead, and the previous flight had the two stages the other way around.</p>\n<h2>What happened to the booster on Flight 15?</h2>\n<p><strong>It ran low on propellant and diverted to an offshore splashdown, while Ship 42 became the first upper stage caught by the launch tower.</strong> Teslarati and NASASpaceflight both report that split. <a href=\"/spacex-catches-starship-ship-42-first-ever-catch-from-orbit-flight-15/\">The catch of Ship 42</a> was the first time the tower took an upper stage. On Flight 15 the tower caught the ship, and the booster did not come back to the arms. It diverted offshore because it ran low on propellant. Flight 16 reversed the booster half of that result. Booster 23 is on the arms, and it is the first V3 Super Heavy booster caught there. Ship 43 is the stage still in orbit. The catch planned for Tuesday, 22 December 2026, targeting roughly 19:46 UTC, is still in front of it.</p>"
   },
   "nl": {
     "title": "SpaceX ving zijn eerste V3 Super Heavy-booster op",
-    "description": "Op maandag 21 december 2026 ving SpaceX Super Heavy-booster 23 bij Starbase, ongeveer 6,5 minuten na de start van Starship-vlucht 16. Schip 43 kwam daarna in een lage baan om de aarde. Een torenvangst voor het schip staat op dinsdag, en 24 Starlink V3-satellieten staan nog alleen in het plan.",
-    "body": "<p>SpaceX ving op maandag 21 december 2026 Super Heavy-booster 23 met de Mechazilla-armen van de lanceertoren, ongeveer 6,5 minuten nadat Starship-vlucht 16 opsteeg van Pad 2 bij Starbase in Texas. Het is de eerste vangst van een V3 Super Heavy-booster. Het is ook de eerste boostervangst sinds vlucht 8 in maart 2025, en de vierde torenvangst van een Super Heavy, na de vangsten op vlucht 5, 7 en 8. Vlucht 16 vloog met booster 23 onder de bovenste trap, schip 43. Nadat de booster terug bij de toren was, rondde schip 43 zijn baaninzet af en kwam in een lage baan om de aarde. De booster hangt aan de armen, en het schip is nog in die baan.</p>\n<h2>Wat ving de toren?</h2>\n<p><strong>Super Heavy-booster 23, ongeveer 6,5 minuten na de start, terug bij Starbase.</strong> De Mechazilla-vangarmen van de lanceertoren namen de booster aan. SpaceX schreef: \"Super Heavy has been caught by Mechazilla!\", Super Heavy is door Mechazilla gevangen. Space.com, Teslarati en FlightGlobal melden die vangst alle drie. De vorige boostervangst was vlucht 8, in maart 2025. De vier torenvangsten van Super Heavy zijn de vluchten 5, 7, 8 en 16. Booster 23 is de eerste V3 Super Heavy-booster die zo is opgevangen. Een gevangen booster sluit de vlucht van de eerste trap af. De missie is daarmee niet klaar. Schip 43 vloog nog toen de armen sloten.</p>\n<h2>Dus wanneer vertrok vlucht 16?</h2>\n<p><strong>Rond 21.14 UTC op maandag 21 december 2026, dat is 22.14 uur CET, vanaf Pad 2 bij Starbase in Texas.</strong> Teslarati, Space.com en Pblcty melden de start. SpaceX plaatste in diezelfde minuut een bericht, om 21.14.51 UTC. De raket vertrok één dag nadat een lek in het stuwstofsysteem aan de grond de poging van 20 december had geschrapt. <a href=\"/nl/spacex-scrubbed-starship-flight-16/\">Die schrapping</a> stopte de aftelling voordat de raket het platform verliet. De poging van maandag steeg wel op. De voertuigen waren Super Heavy-booster 23 en de bovenste trap, schip 43. Teslarati, Space.com en The Space Road noemen beide. De terugweg van de booster naar de toren duurde ongeveer 6,5 minuten vanaf de start. Het schip vloog door, en zijn baaninzet moest nog komen.</p>\n<h2>Kwam schip 43 in een baan?</h2>\n<p><strong>Ja. Schip 43 rondde zijn baaninzet af en kwam in een lage baan om de aarde.</strong> Om 21.41 UTC, 22.41 uur CET, schreef SpaceX: \"Starship performs its orbital insertion burn and is now orbiting Earth.\" Starship voert zijn baaninzet uit en draait nu om de aarde. Teslarati, FlightGlobal en Space.com melden die inzet. Het bericht gaat over deze vlucht. Vlucht 14 en vlucht 15 hadden de baan al gehaald, dus dit is niet de eerste keer dat Starship in een baan kwam. In een baan zitten is waar het plan het schip voorlopig laat. Het is niet het schip terug bij de toren.</p>\n<h2>Dus wat is nog alleen een plan?</h2>\n<p><strong>Het uitzetten van 24 Starlink V3-satellieten, en een torenvangst van schip 43 bij Starbase op dinsdag 22 december 2026.</strong> Het missieplan omvat die 24 satellieten. FlightGlobal, SkywatchDesk en Pblcty beschrijven de satellieten als onderdeel van het plan. De inzet is niet bevestigd, dus de satellieten blijven gepland en zijn geen voltooide inzet. Schip 43 blijft volgens de planning in zijn baan tot een torenvangst op dinsdag, ongeveer een dag na de start. Space.com, Pblcty, The Space Road en FlightGlobal melden dat schema. De poging van dinsdag is nog niet geweest. De booster hangt aan de armen terwijl het schip nog boven is. De vangst die voor het schip is gepland, ligt nog voor ons, en de vorige vlucht had de twee trappen precies omgekeerd.</p>\n<h2>Wat deed de booster op vlucht 15?</h2>\n<p><strong>Hij kwam stuwstof tekort en week uit naar een landing in zee, uit de kust, terwijl schip 42 de eerste bovenste trap werd die de lanceertoren ving.</strong> Teslarati en NASASpaceflight melden die tweedeling allebei. <a href=\"/nl/spacex-catches-starship-ship-42-first-ever-catch-from-orbit-flight-15/\">De vangst van schip 42</a> was de eerste keer dat de toren een bovenste trap aannam. Op vlucht 15 ving de toren het schip, en de booster kwam niet terug bij de armen. Hij week uit naar zee omdat hij stuwstof tekortkwam. Vlucht 16 draaide de boosterhelft van die uitkomst om. Booster 23 hangt aan de armen, en het is de eerste V3 Super Heavy-booster die daar is opgevangen. Schip 43 is de trap die nog in een baan is. De vangst die voor dinsdag 22 december 2026 is gepland, ligt nog voor hem.</p>"
+    "description": "Op maandag 21 december 2026 ving SpaceX Super Heavy-booster 23 bij Starbase, ongeveer 6,5 minuten na de start van Starship-vlucht 16. Schip 43 kwam daarna in een lage baan om de aarde en zette om 22.30 UTC alle 24 Starlink V3-satellieten uit. Op dinsdag 22 december 2026 meldde SpaceX dat het schip na het controlepunt bij Chili gezond bleef en op koers lag voor een torenvangst bij Starbase, rond 19.46 UTC.",
+    "body": "<p><strong>Update (22 december 2026):</strong> Alle 24 Starlink V3-satellieten zijn om 22.30 UTC op 21 december 2026 in een baan gebracht (SpaceX, NASASpaceflight). Op 22 december 2026 om 04.14 UTC meldde SpaceX dat schip 43 het controlepunt halverwege Chili gezond passeerde en op koers bleef voor de terugkeer en de torenvangst bij Starbase later op dinsdag, rond 19.46 UTC (20.46 uur CET / 13.46 uur CST) (SpaceX, The Space Road).</p>\n<p>SpaceX ving op maandag 21 december 2026 Super Heavy-booster 23 met de Mechazilla-armen van de lanceertoren, ongeveer 6,5 minuten nadat Starship-vlucht 16 opsteeg van Pad 2 bij Starbase in Texas. Het is de eerste vangst van een V3 Super Heavy-booster. Het is ook de eerste boostervangst sinds vlucht 8 in maart 2025, en de vierde torenvangst van een Super Heavy, na de vangsten op vlucht 5, 7 en 8. Vlucht 16 vloog met booster 23 onder de bovenste trap, schip 43. Nadat de booster terug bij de toren was, rondde schip 43 zijn baaninzet af en kwam in een lage baan om de aarde. De booster hangt aan de armen, en het schip is nog in die baan.</p>\n<h2>Wat ving de toren?</h2>\n<p><strong>Super Heavy-booster 23, ongeveer 6,5 minuten na de start, terug bij Starbase.</strong> De Mechazilla-vangarmen van de lanceertoren namen de booster aan. SpaceX schreef: \"Super Heavy has been caught by Mechazilla!\", Super Heavy is door Mechazilla gevangen. Space.com, Teslarati en FlightGlobal melden die vangst alle drie. De vorige boostervangst was vlucht 8, in maart 2025. De vier torenvangsten van Super Heavy zijn de vluchten 5, 7, 8 en 16. Booster 23 is de eerste V3 Super Heavy-booster die zo is opgevangen. Een gevangen booster sluit de vlucht van de eerste trap af. De missie is daarmee niet klaar. Schip 43 vloog nog toen de armen sloten.</p>\n<h2>Dus wanneer vertrok vlucht 16?</h2>\n<p><strong>Rond 21.14 UTC op maandag 21 december 2026, dat is 22.14 uur CET, vanaf Pad 2 bij Starbase in Texas.</strong> Teslarati, Space.com en Pblcty melden de start. SpaceX plaatste in diezelfde minuut een bericht, om 21.14.51 UTC. De raket vertrok één dag nadat een lek in het stuwstofsysteem aan de grond de poging van 20 december had geschrapt. <a href=\"/nl/spacex-scrubbed-starship-flight-16/\">Die schrapping</a> stopte de aftelling voordat de raket het platform verliet. De poging van maandag steeg wel op. De voertuigen waren Super Heavy-booster 23 en de bovenste trap, schip 43. Teslarati, Space.com en The Space Road noemen beide. De terugweg van de booster naar de toren duurde ongeveer 6,5 minuten vanaf de start. Het schip vloog door, en zijn baaninzet moest nog komen.</p>\n<h2>Kwam schip 43 in een baan?</h2>\n<p><strong>Ja. Schip 43 rondde zijn baaninzet af en kwam in een lage baan om de aarde.</strong> Om 21.41 UTC, 22.41 uur CET, schreef SpaceX: \"Starship performs its orbital insertion burn and is now orbiting Earth.\" Starship voert zijn baaninzet uit en draait nu om de aarde. Teslarati, FlightGlobal en Space.com melden die inzet. Het bericht gaat over deze vlucht. Vlucht 14 en vlucht 15 hadden de baan al gehaald, dus dit is niet de eerste keer dat Starship in een baan kwam. In een baan zitten is waar het plan het schip voorlopig laat. Het is niet het schip terug bij de toren.</p>\n<h2>Dus wat is nog alleen een plan?</h2>\n<p><strong>Een torenvangst van schip 43 bij Starbase op dinsdag 22 december 2026.</strong> Alle 24 Starlink V3-satellieten zijn om 22.30 UTC op 21 december 2026 in een baan gebracht. SpaceX schreef dat de lading volledig was uitgezet, en NASASpaceflight meldt dezelfde inzet. Schip 43 bleef daarna in zijn baan. Om 04.14 UTC op 22 december 2026 schreef SpaceX dat het schip het controlepunt halverwege Chili gezond passeerde en op koers bleef voor de terugkeer en de torenvangst bij Starbase later op dinsdag, rond 19.46 UTC (20.46 uur CET / 13.46 uur CST), volgens SpaceX en The Space Road. De poging van dinsdag is nog niet geweest. De booster hangt aan de armen terwijl het schip nog boven is. De vangst die voor het schip is gepland, ligt nog voor ons, en de vorige vlucht had de twee trappen precies omgekeerd.</p>\n<h2>Wat deed de booster op vlucht 15?</h2>\n<p><strong>Hij kwam stuwstof tekort en week uit naar een landing in zee, uit de kust, terwijl schip 42 de eerste bovenste trap werd die de lanceertoren ving.</strong> Teslarati en NASASpaceflight melden die tweedeling allebei. <a href=\"/nl/spacex-catches-starship-ship-42-first-ever-catch-from-orbit-flight-15/\">De vangst van schip 42</a> was de eerste keer dat de toren een bovenste trap aannam. Op vlucht 15 ving de toren het schip, en de booster kwam niet terug bij de armen. Hij week uit naar zee omdat hij stuwstof tekortkwam. Vlucht 16 draaide de boosterhelft van die uitkomst om. Booster 23 hangt aan de armen, en het is de eerste V3 Super Heavy-booster die daar is opgevangen. Schip 43 is de trap die nog in een baan is. De vangst die voor dinsdag 22 december 2026 is gepland, rond 19.46 UTC, ligt nog voor hem.</p>"
   },
   "short": {
     "hook_clip": false,
     "hook_motion": "Engine flame under the booster shrinks as the stage meets the tower arms. The arms stay closed around the booster.",
-    "yt_title_en": "SpaceX caught a V3 booster",
-    "yt_title_nl": "SpaceX ving een V3-booster",
+    "yt_title_en": "SpaceX Caught Its First V3 Booster",
+    "yt_title_nl": "SpaceX ving zijn eerste V3-booster",
     "hooks": [
       {
-        "text": "SpaceX caught its first V3 booster.",
+        "text": "SpaceX just caught its first V3 booster, and today the ship could follow.",
         "type": "claim"
       },
       {
-        "text": "Mechazilla caught Booster 23.",
+        "text": "Mechazilla grabbed Booster 23 right at Pad 2.",
         "type": "claim"
       },
       {
-        "text": "The fourth tower catch landed.",
+        "text": "SpaceX is halfway to a double catch.",
         "type": "claim"
       }
     ],
     "hook_pick": {
       "index": 0,
-      "why": "The first V3 catch is the sharpest claim, and the first frame is a Super Heavy booster held by the tower arms."
+      "why": "First V3 booster catch plus the live today payoff for Ship 43 uses the proven double-catch curiosity arc."
     },
     "loop": {
-      "last": "The booster is home, and the ship is still overhead.",
-      "how": "Still overhead runs straight into SpaceX catching its first V3 booster when the Short restarts."
+      "last": "Now healthy after roughly 21 hours overhead, Ship 43 heads back to the tower today to chase SpaceX's first full double catch.",
+      "how": "Today's double-catch attempt loops straight back into SpaceX catching its first V3 booster while the ship could follow."
     },
     "proof": {
-      "source": "Space.com, Teslarati and FlightGlobal, 21 December 2026",
-      "why": "All three report the Mechazilla catch of Booster 23 about 6.5 minutes after liftoff, the first V3 Super Heavy catch."
+      "source": "SpaceX, NASASpaceflight, FlightGlobal and The Space Road, 21-22 December 2026",
+      "why": "All confirm Booster 23 was caught ~6.5 minutes after liftoff (first V3 booster catch, 4th booster catch overall, first since Flight 8), all 24 Starlink V3 satellites deployed, and Ship 43 targets a Tuesday tower catch."
     },
     "learning": {
-      "test": "Open on the first V3 booster catch, then pay it off with the ship still overhead before Tuesday's catch."
+      "test": "Tight ~25s 5-beat smooth conversational script at Kokoro speed 1.0, opening on the dramatic vertical Flight 5 catch image with a double-catch payoff hook."
     },
     "signals": {
       "hook": "claim",
-      "note": "A first V3 booster catch, paid off by a ship that is still in orbit."
+      "note": "First V3 booster catch paired with today's Ship 43 catch attempt."
     },
-    "en": "SpaceX caught its first V3 booster. Here's why: about 6.5 minutes after liftoff, Mechazilla caught Booster 23. That means the first booster catch since Flight 8, and the fourth tower catch. Ship 43 then finished its burn and is orbiting Earth. Even so, flights 14 and 15 had already reached orbit. The plan still includes 24 Starlink satellites, and deployment is not confirmed. A tower catch for the ship is set for Tuesday. The booster is home, and the ship is still overhead.",
-    "nl": "SpaceX ving zijn eerste V3-booster. Daarom: ongeveer 6,5 minuten na de start ving Mechazilla booster 23. Dat betekent de eerste boostervangst sinds vlucht 8, en de vierde torenvangst. Schip 43 maakte daarna zijn baaninzet af en draait nu om de aarde. Toch hadden vlucht 14 en vlucht 15 die baan al gehaald. Het plan telt nog steeds 24 Starlink-satellieten, en de inzet is niet bevestigd. Een torenvangst voor het schip staat op dinsdag. De booster is thuis, en het schip hangt nog boven.",
+    "en": "SpaceX just caught its first V3 booster, and today the ship could follow. Six and a half minutes after Monday's liftoff from Starbase, Mechazilla grabbed Booster 23 right at Pad 2. That makes four booster catches overall, and the first one since Flight 8 back in March 2025. Meanwhile, Ship 43 reached orbit and deployed all 24 Starlink V3 satellites. Now healthy after roughly 21 hours overhead, Ship 43 heads back to the tower today to chase SpaceX's first full double catch.",
+    "nl": "SpaceX heeft zojuist zijn eerste V3-booster gevangen, en vandaag kan het schip volgen. Zes en een halve minuut na de lancering van maandag vanaf Starbase greep Mechazilla booster 23 bij Pad 2. Dat brengt het totaal op vier boostervangsten, en de eerste sinds vlucht 8 in maart 2025. Ondertussen bereikte schip 43 zijn baan en zette alle 24 Starlink V3-satellieten uit. Na ongeveer 21 uur boven de aarde keert het nu gezond terug voor SpaceX's eerste volledige dubbele vangst.",
     "story": [
       {
         "part": "hook",
-        "t": "0-2s",
-        "text": "SpaceX caught its first V3 booster.",
+        "t": "0-3s",
+        "text": "SpaceX just caught its first V3 booster, and today the ship could follow.",
         "overlay": "Caught its first V3 booster",
-        "visual": "A Super Heavy booster held by the tower arms after an earlier catch at Starbase.",
         "img": [
-          "news/starship-booster-reaches-its-florida-launch-pad-2.jpg"
+          "hubs/starship-5-catch.jpg"
         ],
-        "sfx": "the roar of rocket engines beside the tower",
-        "stock": false
+        "lock": true,
+        "stock": false,
+        "visual": "The Flight 5 Super Heavy booster surrounded by flames inside the tower arms during an earlier catch at Starbase. Not Booster 23."
       },
       {
         "part": "tension",
-        "t": "2-6s",
-        "text": "Here's why: about 6.5 minutes after liftoff, Mechazilla caught Booster 23.",
-        "overlay": "Mechazilla caught Booster 23",
-        "visual": "The Flight 5 booster beside the tower during that earlier catch, then the same kind of booster back in the arms.",
+        "t": "3-9s",
+        "text": "Six and a half minutes after Monday's liftoff from Starbase, Mechazilla grabbed Booster 23 right at Pad 2.",
+        "overlay": "Mechazilla grabbed Booster 23",
         "img": [
-          "hubs/starship-5-catch.jpg",
-          "news/starship-booster-reaches-its-florida-launch-pad-2.jpg"
+          "hubs/starship-5.jpg",
+          "hubs/starship-5-catch.jpg"
         ],
-        "stock": false
+        "stock": false,
+        "visual": "The full Flight 5 Starship stack climbing on liftoff, then an earlier booster catch inside the tower arms. Not Flight 16."
       },
       {
         "part": "tension",
-        "t": "6-11s",
-        "text": "That means the first booster catch since Flight 8, and the fourth tower catch.",
-        "overlay": "First catch since Flight 8",
-        "visual": "The Flight 5 booster during the catch, and the Flight 5 stack climbing. Earlier tower catches, not Flight 16.",
+        "t": "9-14s",
+        "text": "That makes four booster catches overall, and the first one since Flight 8 back in March 2025.",
+        "overlay": "First booster catch since Flight 8",
         "img": [
           "hubs/starship-5-catch.jpg",
           "hubs/starship-5.jpg"
         ],
-        "stock": false
+        "stock": false,
+        "visual": "Earlier Flight 5 booster catch and liftoff at Starbase. Not Flight 16."
       },
       {
         "part": "tension",
-        "t": "11-16s",
-        "text": "Ship 43 then finished its burn and is orbiting Earth.",
-        "overlay": "Ship 43 is orbiting Earth",
-        "visual": "Earth from orbit, and a Starship stack climbing on Flight 5. Not a photograph of Ship 43.",
+        "t": "14-19s",
+        "text": "Meanwhile, Ship 43 reached orbit and deployed all 24 Starlink V3 satellites.",
+        "overlay": "Deployed all 24 Starlink V3s",
         "img": [
           "news/starmind-earth-from-space.jpg",
-          "hubs/starship-5.jpg"
+          "news/starmind-starlink-train.jpg"
         ],
-        "stock": false
+        "stock": false,
+        "visual": "Earth from orbit by NASA, then Starlink satellites crossing the night sky. Not photographs of Ship 43 or Flight 16."
       },
       {
-        "part": "tension",
-        "t": "16-20s",
-        "text": "Even so, flights 14 and 15 had already reached orbit.",
-        "overlay": "Flights 14 and 15 reached orbit",
-        "visual": "Earth from orbit, and Ship 42 of Flight 15 beside the tower. That ship had already reached orbit.",
-        "img": [
-          "news/starmind-earth-from-space.jpg",
-          "hubs/starship-15.jpg"
-        ],
-        "stock": false
-      },
-      {
-        "part": "tension",
-        "t": "20-25s",
-        "text": "The plan still includes 24 Starlink satellites, and deployment is not confirmed.",
-        "overlay": "24 Starlink satellites planned",
-        "visual": "Starlink satellites crossing the sky, and Earth from orbit. Not the 24 satellites planned for this flight.",
-        "img": [
-          "news/starmind-starlink-train.jpg",
-          "news/starmind-earth-from-space.jpg"
-        ],
-        "stock": false
-      },
-      {
-        "part": "tension",
-        "t": "25-29s",
-        "text": "A tower catch for the ship is set for Tuesday.",
-        "overlay": "Ship catch is set for Tuesday",
-        "visual": "Ship 42 beside the tower arms on Flight 15, the kind of catch planned for Tuesday. Not Ship 43.",
+        "part": "payoff",
+        "t": "19-27s",
+        "text": "Now healthy after roughly 21 hours overhead, Ship 43 heads back to the tower today to chase SpaceX's first full double catch.",
+        "overlay": "Chasing a full double catch today",
         "img": [
           "hubs/starship-15.jpg",
           "hubs/starship-5-catch.jpg"
         ],
-        "stock": false
-      },
-      {
-        "part": "payoff",
-        "t": "29-33s",
-        "text": "The booster is home, and the ship is still overhead.",
-        "overlay": "Booster home and ship overhead",
-        "visual": "A Super Heavy booster in the tower arms, then Earth from orbit.",
-        "img": [
-          "news/starship-booster-reaches-its-florida-launch-pad-2.jpg",
-          "news/starmind-earth-from-space.jpg"
-        ],
-        "stock": false
+        "stock": false,
+        "visual": "Ship 42 of Flight 15 beside the tower arms during an earlier catch, then an earlier Super Heavy catch at Starbase. Not Ship 43."
       }
     ]
   }

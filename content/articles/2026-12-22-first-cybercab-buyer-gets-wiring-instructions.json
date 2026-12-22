@@ -99,112 +99,116 @@
     "yt_title_nl": "Eerste Cybercab-koper krijgt betalingsinstructies",
     "hooks": [
       {
-        "text": "A first Cybercab buyer got wiring instructions.",
+        "text": "Tesla's first Cybercab buyer says payment is next.",
         "type": "first"
       },
       {
-        "text": "Tesla sent a first Cybercab buyer wiring instructions.",
+        "text": "A first Cybercab buyer says payment is next.",
         "type": "first"
       },
       {
-        "text": "One of Tesla's first Cybercab buyers got wiring instructions.",
+        "text": "Tesla asked a first Cybercab buyer to pay.",
         "type": "claim"
       }
     ],
     "hook_pick": {
       "index": 0,
-      "why": "The first-buyer wiring claim is the sharpest opening, and the first frame is a gold Cybercab with both butterfly doors open."
+      "why": "The first-buyer payment claim is the sharpest opening, and the first frame is a gold Cybercab with both butterfly doors open."
     },
     "loop": {
-      "last": "Until Tesla confirms a handover, those wiring instructions remain a buyer's claim.",
-      "how": "A buyer's claim runs straight into a first Cybercab buyer getting wiring instructions when the Short restarts."
+      "last": "Still, Tesla has not confirmed a delivery date, leaving the handover unverified until a car actually changes hands.",
+      "how": "The unverified handover runs straight into Tesla's first Cybercab buyer saying payment is next when the Short restarts."
     },
     "proof": {
       "source": "Not a Tesla App, EVXL and GetTesla, 21 December 2026",
       "why": "All three report Matt Holm's 20 December 2026 post that Tesla sent him bank wiring instructions to pay for his Cybercab, while Tesla has not confirmed a private handover."
     },
     "learning": {
-      "test": "Open on a first Cybercab buyer getting wiring instructions, then pay it off with Tesla still not confirming a handover."
+      "test": "Open on a first Cybercab buyer saying payment is next, then pay it off with Tesla still not confirming a delivery date."
     },
     "signals": {
       "hook": "first",
-      "note": "A first invited Cybercab buyer and wiring instructions, paid off by an unconfirmed handover."
+      "note": "A first invited Cybercab buyer and a payment step, paid off by an unconfirmed handover."
     },
-    "en": "A first Cybercab buyer got wiring instructions. Here's why: Matt Holm posted that Tesla sent him bank wiring instructions to pay for the car. That means one of the first invited buyers is being asked to pay, with a caption that Santa just sent wiring instructions. Holm expects delivery in twenty-four to forty-eight hours, while cautioning that nothing is certain. Still, Tesla has not confirmed that date, and no private handover has been confirmed yet. Until Tesla confirms a handover, those wiring instructions remain a buyer's claim.",
-    "nl": "Een eerste Cybercab-koper kreeg betaalinstructies. Daarom: Matt Holm plaatste dat Tesla hem bankinstructies stuurde om de auto te betalen. Dat betekent dat een van de eerste uitgenodigde kopers wordt gevraagd te betalen, met het bijschrift dat de kerstman hem zojuist betaalinstructies stuurde. Holm verwacht levering binnen vierentwintig tot achtenveertig uur, terwijl hij waarschuwt dat niets zeker is. Toch heeft Tesla die datum niet bevestigd, en een particuliere overdracht is nog niet bevestigd. Tot Tesla een overdracht bevestigt, blijven die betaalinstructies de bewering van een koper.",
+    "en": "Tesla's first Cybercab buyer says payment is next. Austin buyer Matt Holm posted that Tesla sent bank wiring instructions for the car. He joked Santa sent the notice, putting him closer to Austin's first private handover. Holm expects delivery within twenty-four to forty-eight hours, though he warns nothing is guaranteed. Meanwhile, Tesla's main iPhone app just added Cybercab support ahead of customer deliveries. Still, Tesla has not confirmed a delivery date, leaving the handover unverified until a car actually changes hands.",
+    "nl": "Tesla's eerste Cybercab-koper zegt dat betalen de volgende stap is. Matt Holm uit Austin plaatste dat Tesla bankinstructies stuurde voor de auto. Hij grapte dat de kerstman het bericht stuurde, waardoor hij dichter bij de eerste particuliere overdracht in Austin komt. Holm verwacht levering binnen vierentwintig tot achtenveertig uur, al waarschuwt hij dat niets gegarandeerd is. Ondertussen heeft Tesla's belangrijkste iPhone-app zojuist Cybercab-ondersteuning gekregen, voor de leveringen aan klanten. Toch heeft Tesla geen leverdatum bevestigd, dus de overdracht blijft ongeverifieerd tot er echt een auto van eigenaar wisselt.",
     "story": [
       {
         "part": "hook",
-        "t": "0-2s",
-        "text": "A first Cybercab buyer got wiring instructions.",
-        "overlay": "First Cybercab buyer got wiring",
-        "visual": "The gold Tesla Cybercab with butterfly doors open on a city street at golden hour. An illustration of the car, not a photograph of Matt Holm or a handover.",
+        "t": "0-3s",
+        "text": "Tesla's first Cybercab buyer says payment is next.",
+        "overlay": "First Cybercab buyer asked to pay",
+        "visual": "The gold Tesla Cybercab with butterfly doors open on a city street at golden hour, then a gold Cybercab parked at dusk. Illustrations of the car, not a photograph of Matt Holm or a handover.",
         "lib": [
           "cybercab.jpg"
         ],
+        "img": [
+          "models/cybercab.jpg"
+        ],
         "sfx": "a butterfly door settling on a city street",
-        "stock": false,
-        "lock": true
+        "stock": false
       },
       {
         "part": "tension",
-        "t": "2-7s",
-        "text": "Here's why: Matt Holm posted that Tesla sent him bank wiring instructions to pay for the car.",
-        "overlay": "Tesla sent bank wiring instructions",
-        "visual": "The gold Cybercab driving on an Austin street in daylight, then the gold Cybercab with people boarding. Illustrations of the Austin car, not Holm's video.",
+        "t": "3-8s",
+        "text": "Austin buyer Matt Holm posted that Tesla sent bank wiring instructions for the car.",
+        "overlay": "Matt Holm got bank wiring details",
+        "visual": "The gold Cybercab driving on an Austin street in daylight, then a gold Cybercab in side profile on a highway at sunset. Clean full-car shots, not the warped boarding photo.",
         "lib": [
-          "cybercab-street-day.jpg"
-        ],
-        "img": [
-          "topics/cybercab.jpg"
+          "cybercab-street-day.jpg",
+          "cybercab-nap-highway.jpg"
         ],
         "stock": false
       },
       {
         "part": "tension",
-        "t": "7-13s",
-        "text": "That means one of the first invited buyers is being asked to pay, with a caption that Santa just sent wiring instructions.",
-        "overlay": "Santa just sent wiring instructions",
-        "visual": "The gold Cybercab at a wet riverside kerb at night with both butterfly doors open, then the two-seat cabin with no steering wheel.",
+        "t": "8-13s",
+        "text": "He joked Santa sent the notice, putting him closer to Austin's first private handover.",
+        "overlay": "Santa sent the payment notice",
+        "visual": "The gold Cybercab at a wet riverside kerb at night with both butterfly doors open, then a passenger asleep in a Cybercab cabin at night with the route on the screen.",
         "lib": [
           "cybercab-doors-open.jpg",
-          "cybercab-dash-install.jpg"
+          "cybercab-nap-night.jpg"
         ],
         "stock": false
       },
       {
         "part": "tension",
         "t": "13-18s",
-        "text": "Holm expects delivery in twenty-four to forty-eight hours, while cautioning that nothing is certain.",
-        "overlay": "Delivery in 24 to 48 hours",
-        "visual": "A gold Cybercab on a city street at dusk, then dozens of gold Cybercabs parked in rows. Illustrations of the car Holm expects, not a delivery photo.",
+        "text": "Holm expects delivery within twenty-four to forty-eight hours, though he warns nothing is guaranteed.",
+        "overlay": "Expected in 24 to 48 hours",
+        "visual": "Dozens of gold Cybercabs parked in rows at dusk, then two passengers asleep in a driverless cabin. Illustrations of the cars Holm expects, not a delivery photo.",
         "img": [
-          "models/cc-1.jpg",
           "topics/cybercab-fleet.jpg"
+        ],
+        "lib": [
+          "cybercab-nap-two.jpg"
         ],
         "stock": false
       },
       {
         "part": "tension",
-        "t": "18-24s",
-        "text": "Still, Tesla has not confirmed that date, and no private handover has been confirmed yet.",
-        "overlay": "Tesla has not confirmed delivery",
-        "visual": "The Cybercab from the rear with butterfly doors open at sunset, then the two-seat interior with the centre screen and no steering wheel.",
+        "t": "18-23s",
+        "text": "Meanwhile, Tesla's main iPhone app just added Cybercab support ahead of customer deliveries.",
+        "overlay": "Tesla app adds Cybercab support",
+        "visual": "The gold Cybercab arrived at a night kerb with both doors open and a checkmark on the cabin screen, then the two-seat cabin with the centre screen showing a Cybercab. Not a factory assembly dash.",
+        "lib": [
+          "cybercab-nap-arrival.jpg"
+        ],
         "img": [
-          "models/cc-3.jpg",
           "topics/cybercab-interior.jpg"
         ],
         "stock": false
       },
       {
         "part": "payoff",
-        "t": "24-29s",
-        "text": "Until Tesla confirms a handover, those wiring instructions remain a buyer's claim.",
-        "overlay": "Still only a buyer's claim",
-        "visual": "The gold Cybercab with butterfly doors open at golden hour, then the Austin street Cybercab. The car is still waiting on a confirmed handover.",
-        "lib": [
-          "cybercab.jpg",
-          "cybercab-street-day.jpg"
+        "t": "23-28s",
+        "text": "Still, Tesla has not confirmed a delivery date, leaving the handover unverified until a car actually changes hands.",
+        "overlay": "Tesla has not confirmed delivery",
+        "visual": "Gold Cybercabs on glowing blue wireless charging pads with the Austin skyline at sunset, then a gold Cybercab beside a silver Model Y at dusk. Distinct from the opening frame.",
+        "img": [
+          "topics/wireless-hub-1.jpg",
+          "topics/robotaxi-vs-cybercab-night.jpg"
         ],
         "stock": false
       }

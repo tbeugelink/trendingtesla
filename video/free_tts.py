@@ -62,6 +62,9 @@ PRONOUNCE = {
     "megachargers": "Mega chargers",
     "supercharger": "Super charger",
     "superchargers": "Super chargers",
+    # Kokoro clips the closed compound. The two-word form keeps both syllables.
+    "cybercab": "Cyber cab",
+    "cybercabs": "Cyber cabs",
 }
 
 

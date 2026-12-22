@@ -142,9 +142,6 @@
         "lib": [
           "cybercab.jpg"
         ],
-        "img": [
-          "models/cybercab.jpg"
-        ],
         "sfx": "a butterfly door settling on a city street",
         "stock": false
       },
@@ -155,8 +152,10 @@
         "overlay": "Matt Holm got bank wiring details",
         "visual": "The gold Cybercab driving on an Austin street in daylight, then a gold Cybercab in side profile on a highway at sunset. Clean full-car shots, not the warped boarding photo.",
         "lib": [
-          "cybercab-street-day.jpg",
-          "cybercab-nap-highway.jpg"
+          "cybercab-street-day.jpg"
+        ],
+        "img": [
+          "models/cybercab.jpg"
         ],
         "stock": false
       },
@@ -167,8 +166,10 @@
         "overlay": "Santa sent the payment notice",
         "visual": "The gold Cybercab at a wet riverside kerb at night with both butterfly doors open, then a passenger asleep in a Cybercab cabin at night with the route on the screen.",
         "lib": [
-          "cybercab-doors-open.jpg",
-          "cybercab-nap-night.jpg"
+          "cybercab-doors-open.jpg"
+        ],
+        "img": [
+          "topics/wireless-hub-2.jpg"
         ],
         "stock": false
       },
@@ -179,10 +180,8 @@
         "overlay": "Expected in 24 to 48 hours",
         "visual": "Dozens of gold Cybercabs parked in rows at dusk, then two passengers asleep in a driverless cabin. Illustrations of the cars Holm expects, not a delivery photo.",
         "img": [
-          "topics/cybercab-fleet.jpg"
-        ],
-        "lib": [
-          "cybercab-nap-two.jpg"
+          "topics/cybercab-fleet.jpg",
+          "models/cc-1.jpg"
         ],
         "stock": false
       },
@@ -192,11 +191,9 @@
         "text": "Meanwhile, Tesla's main iPhone app just added Cybercab support ahead of customer deliveries.",
         "overlay": "Tesla app adds Cybercab support",
         "visual": "The gold Cybercab arrived at a night kerb with both doors open and a checkmark on the cabin screen, then the two-seat cabin with the centre screen showing a Cybercab. Not a factory assembly dash.",
-        "lib": [
-          "cybercab-nap-arrival.jpg"
-        ],
         "img": [
-          "topics/cybercab-interior.jpg"
+          "topics/cybercab-interior.jpg",
+          "topics/wireless-hub-3.jpg"
         ],
         "stock": false
       },
@@ -208,7 +205,7 @@
         "visual": "Gold Cybercabs on glowing blue wireless charging pads with the Austin skyline at sunset, then a gold Cybercab beside a silver Model Y at dusk. Distinct from the opening frame.",
         "img": [
           "topics/wireless-hub-1.jpg",
-          "topics/robotaxi-vs-cybercab-night.jpg"
+          "models/cc-2.jpg"
         ],
         "stock": false
       }

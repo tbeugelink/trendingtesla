@@ -55,6 +55,16 @@
       "file": "news/starmind-starlink-train.jpg",
       "credit": "M. Lewinsky, CC BY 4.0, Wikimedia Commons. Starlink satellites passing overhead. Not the 24 satellites planned for Flight 16",
       "page": "https://commons.wikimedia.org/wiki/File:Starlink_Satellites_Overhead.jpg"
+    },
+    {
+      "file": "news/starship-booster-reaches-its-florida-launch-pad-5.jpg",
+      "credit": "Steve Jurvetson, CC BY 2.0, Wikimedia Commons. Starship stages standing at Starbase. Not a photograph of the 20 December 2026 scrub",
+      "page": "https://commons.wikimedia.org/wiki/File:Sunset_in_the_Rocket_Garden_at_SpaceX_Starbase.jpg"
+    },
+    {
+      "file": "news/starship-booster-reaches-its-florida-launch-pad-6.jpg",
+      "credit": "NASA, public domain, Wikimedia Commons. The engine section of a Super Heavy booster, plumbing and tanks. Not the ground-side pad leak of 20 December 2026",
+      "page": "https://commons.wikimedia.org/wiki/File:NASA_Marshall_visit_to_Super_Heavy_booster.jpg"
     }
   ],
   "real_photos": [
@@ -230,10 +240,10 @@
         "overlay": "Mechazilla grabbed Booster 23",
         "img": [
           "hubs/starship-5.jpg",
-          "hubs/starship-5-catch.jpg"
+          "news/starship-booster-reaches-its-florida-launch-pad-6.jpg"
         ],
         "stock": false,
-        "visual": "The full Flight 5 Starship stack climbing on liftoff, then an earlier booster catch inside the tower arms. Not Flight 16."
+        "visual": "The full Flight 5 Starship stack climbing on liftoff, then a NASA photo of a Super Heavy booster engine section. Not Flight 16."
       },
       {
         "part": "tension",
@@ -241,11 +251,10 @@
         "text": "It's the fourth booster catch overall, and the first since Flight 8.",
         "overlay": "First catch since Flight 8",
         "img": [
-          "hubs/starship-5-catch.jpg",
-          "hubs/starship-5.jpg"
+          "news/starship-booster-reaches-its-florida-launch-pad-5.jpg"
         ],
         "stock": false,
-        "visual": "Earlier Flight 5 booster catch and liftoff at Starbase. Not Flight 16."
+        "visual": "Starship stages standing in the Starbase rocket garden at sunset. Not Flight 16."
       },
       {
         "part": "tension",
@@ -253,11 +262,10 @@
         "text": "Meanwhile, Ship 43 reached orbit and deployed 24 Starlink V3 satellites.",
         "overlay": "Deployed 24 Starlink V3s",
         "img": [
-          "news/starmind-starlink-train.jpg",
-          "hubs/starship-15.jpg"
+          "news/starmind-starlink-train.jpg"
         ],
         "stock": false,
-        "visual": "Starlink satellites crossing the night sky, then Ship 42 of Flight 15 beside the tower arms. Not Flight 16."
+        "visual": "Starlink satellites crossing the night sky. Not photographs of Ship 43 or Flight 16."
       },
       {
         "part": "payoff",
@@ -265,11 +273,10 @@
         "text": "Now it targets a tower catch today for SpaceX's first double catch.",
         "overlay": "Chasing a full double catch",
         "img": [
-          "hubs/starship-15.jpg",
-          "hubs/starship-5-catch.jpg"
+          "hubs/starship-15.jpg"
         ],
         "stock": false,
-        "visual": "Ship 42 of Flight 15 beside the tower arms during an earlier catch, then an earlier Super Heavy catch at Starbase. Not Ship 43."
+        "visual": "Ship 42 of Flight 15 beside the tower arms with blue flame during an earlier catch. Not Ship 43 and not Flight 16."
       }
     ]
   }

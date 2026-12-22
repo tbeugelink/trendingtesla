@@ -250,11 +250,11 @@
         "t": "8-12.5s",
         "text": "It's the fourth booster catch overall, and the first since Flight 8.",
         "overlay": "First catch since Flight 8",
-        "img": [
-          "news/starship-booster-reaches-its-florida-launch-pad-5.jpg"
-        ],
         "stock": false,
-        "visual": "Starship stages standing in the Starbase rocket garden at sunset. Not Flight 16."
+        "visual": "Full Starship stack standing beside its launch tower at blue hour (library scene, not Flight 16).",
+        "lib": [
+          "starship-pad.jpg"
+        ]
       },
       {
         "part": "tension",

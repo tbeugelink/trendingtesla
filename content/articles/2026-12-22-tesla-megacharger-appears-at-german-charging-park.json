@@ -25,13 +25,13 @@
     "lib/semi-megacharger.jpg",
     "topics/megacharger.jpg",
     "lib/semi-highway.jpg",
-    "topics/supercharger.jpg",
-    "lib/supercharger-v3.jpg",
-    "topics/semi-2.jpg"
+    "lib/semi-cab-interior.jpg",
+    "lib/supercharger-v4.jpg",
+    "lib/supercharger-row-night.jpg"
   ],
   "credits": [
     {
-      "credit": "TrendingTesla library images of Tesla Semis at Megacharger posts, of a Tesla Semi plugged into a Megacharger, of a Tesla Semi on a highway, of a Supercharger site with a Semi behind, of a V3 Supercharger post, and of a Tesla Semi on a desert road. Not photographs of the Seed & Greet charging park in Hilden or of the Megacharger photographed there in December 2026",
+      "credit": "TrendingTesla library images of Tesla Semis at Megacharger posts, of a Tesla Semi plugged into a Megacharger, of a Tesla Semi on a highway, of a Tesla Semi cab, of a V4 Supercharger post, and of a row of Superchargers at night. Not photographs of the Seed & Greet charging park in Hilden or of the Megacharger photographed there in December 2026",
       "page": "https://trendingtesla.com/"
     }
   ],
@@ -109,7 +109,7 @@
     "yt_title_nl": "Tesla Megacharger duikt op bij Duits laadpark",
     "hooks": [
       {
-        "text": "A Megacharger just appeared in Germany.",
+        "text": "A Tesla Megacharger just appeared in Germany.",
         "type": "claim"
       },
       {
@@ -126,8 +126,8 @@
       "why": "The German Megacharger sighting is the claim, and the first frame is two Tesla Semis at Megacharger posts under a lit canopy."
     },
     "loop": {
-      "last": "This stall is still waiting behind that fence.",
-      "how": "Still waiting behind that fence runs straight into a Megacharger just appearing in Germany when the Short restarts."
+      "last": "For now, this stall still waits behind that fence.",
+      "how": "Still waits behind that fence runs straight into a Tesla Megacharger just appearing in Germany when the Short restarts."
     },
     "proof": {
       "source": "Eletric Vehicles, Drive Tesla and EVXL, 19 to 21 December 2026",
@@ -140,14 +140,14 @@
       "hook": "claim",
       "note": "A first German Megacharger sighting, paid off by a stall that is still padlocked."
     },
-    "en": "A Megacharger just appeared in Germany. Here's why: photos show a Tesla stall behind a wooden fence in Hilden. The cabinet is padlocked, and the handle is tied with string. So it is not running, and Tesla has not confirmed the site. The park already has forty Superchargers for other cars. Tesla planned twenty-one sites and over a hundred stalls. Each stall is rated up to one point two megawatts. Semi deliveries in Europe are targeted for 2027. This stall is still waiting behind that fence.",
-    "nl": "Er is zojuist een Megacharger in Duitsland opgedoken. Daarom: foto's tonen een Tesla-paal achter een houten hek in Hilden. De kast zit op slot, en de greep is met touw vastgebonden. Hij werkt dus nog niet, en Tesla heeft de locatie niet bevestigd. Het park heeft al veertig Superchargers voor andere auto's. Tesla plande eenentwintig locaties en meer dan honderd palen. Elke paal is tot 1,2 megawatt. Semi-leveringen in Europa mikken op 2027. Deze paal wacht nog achter dat hek.",
+    "en": "A Tesla Megacharger just appeared in Germany. Photos show it behind a wooden fence in Hilden. The cabinet is padlocked, with the handle tied with string. Tesla has not confirmed the site. The park already runs forty Superchargers. Tesla plans twenty-one sites with over a hundred stalls up to one point two megawatts. Tesla targets delivering the Semi in Europe in 2027. For now, this stall still waits behind that fence.",
+    "nl": "Er is zojuist een Tesla Megacharger in Duitsland opgedoken. Foto's tonen hem achter een houten hek in Hilden. De kast zit op slot, met de greep vastgebonden met touw. Tesla heeft de locatie niet bevestigd. Het park heeft al veertig Superchargers. Tesla plant eenentwintig locaties met meer dan honderd palen tot 1,2 megawatt. Tesla mikt erop de Semi in Europa in 2027 te leveren. Voorlopig wacht deze paal nog achter dat hek.",
     "story": [
       {
         "part": "hook",
         "t": "0-2s",
-        "text": "A Megacharger just appeared in Germany.",
-        "overlay": "A Megacharger appeared in Germany",
+        "text": "A Tesla Megacharger just appeared in Germany.",
+        "overlay": "Megacharger appeared in Germany",
         "visual": "Two white Tesla Semis at tall white Megacharger posts under a lit canopy at dusk. Not the Hilden stall.",
         "lib": [
           "semi-megacharger.jpg"
@@ -159,65 +159,58 @@
       {
         "part": "tension",
         "t": "2-6s",
-        "text": "Here's why: photos show a Tesla stall behind a wooden fence in Hilden.",
-        "overlay": "A Tesla stall behind a fence",
-        "visual": "A Tesla Semi plugged into a Megacharger cabinet, then two Semis at Megacharger posts. File photos, not the Hilden charger.",
+        "text": "Photos show it behind a wooden fence in Hilden.",
+        "overlay": "Behind a wooden fence in Hilden",
+        "visual": "A Tesla Semi plugged into a Megacharger cabinet, then a Tesla Semi on a highway. File photos, not the Hilden charger.",
         "img": [
           "topics/megacharger.jpg"
         ],
         "lib": [
-          "semi-megacharger.jpg"
+          "semi-highway.jpg"
         ],
         "stock": false
       },
       {
         "part": "tension",
         "t": "6-10s",
-        "text": "The cabinet is padlocked, and the handle is tied with string.",
-        "overlay": "Padlocked and tied with string",
-        "visual": "The Megacharger cabinet and cable beside a Tesla Semi, then the Megacharger posts under the canopy. Not the Hilden hardware.",
-        "img": [
-          "topics/megacharger.jpg"
-        ],
+        "text": "The cabinet is padlocked, with the handle tied with string.",
+        "overlay": "Padlocked, handle tied with string",
+        "visual": "Two Tesla Semis at Megacharger posts under the canopy, then the Semi cab. Not the Hilden hardware.",
         "lib": [
-          "semi-megacharger.jpg"
+          "semi-megacharger.jpg",
+          "semi-cab-interior.jpg"
         ],
         "stock": false
       },
       {
         "part": "tension",
-        "t": "10-14s",
-        "text": "So it is not running, and Tesla has not confirmed the site.",
+        "t": "10-13s",
+        "text": "Tesla has not confirmed the site.",
         "overlay": "Tesla has not confirmed the site",
-        "visual": "Two Tesla Semis sitting at Megacharger posts under the canopy at dusk. Not the Hilden site.",
+        "visual": "A white Tesla Semi with a trailer on a highway at sunset. Not the Hilden site.",
         "lib": [
-          "semi-megacharger.jpg"
-        ],
-        "img": [
-          "topics/megacharger.jpg"
+          "semi-highway.jpg"
         ],
         "stock": false
       },
       {
         "part": "tension",
-        "t": "14-18s",
-        "text": "The park already has forty Superchargers for other cars.",
-        "overlay": "40 Superchargers already there",
-        "visual": "A Supercharger site at sunset with cars charging and a Semi behind, then a V3 Supercharger post up close.",
-        "img": [
-          "topics/supercharger.jpg"
-        ],
+        "t": "13-16s",
+        "text": "The park already runs forty Superchargers.",
+        "overlay": "The park runs 40 Superchargers",
+        "visual": "A V4 Supercharger post up close, then a row of Supercharger posts under a canopy at night.",
         "lib": [
-          "supercharger-v3.jpg"
+          "supercharger-v4.jpg",
+          "supercharger-row-night.jpg"
         ],
         "stock": false
       },
       {
         "part": "tension",
-        "t": "18-22s",
-        "text": "Tesla planned twenty-one sites and over a hundred stalls.",
+        "t": "16-21s",
+        "text": "Tesla plans twenty-one sites with over a hundred stalls up to one point two megawatts.",
         "overlay": "21 sites and 100+ stalls",
-        "visual": "A Tesla Semi plugged into a Megacharger cabinet, then two Semis at Megacharger posts. File photos of Megacharger stalls, not a named European site.",
+        "visual": "A Tesla Semi plugged into a Megacharger cabinet, then two Semis at Megacharger posts. Not a named European site.",
         "img": [
           "topics/megacharger.jpg"
         ],
@@ -228,23 +221,9 @@
       },
       {
         "part": "tension",
-        "t": "22-26s",
-        "text": "Each stall is rated up to one point two megawatts.",
-        "overlay": "Each stall up to 1.2 MW",
-        "visual": "A Tesla Semi plugged into a Megacharger, then two Semis at Megacharger posts. Not the Hilden stall.",
-        "img": [
-          "topics/megacharger.jpg"
-        ],
-        "lib": [
-          "semi-megacharger.jpg"
-        ],
-        "stock": false
-      },
-      {
-        "part": "tension",
-        "t": "26-30s",
-        "text": "Semi deliveries in Europe are targeted for 2027.",
-        "overlay": "Semi deliveries in 2027",
+        "t": "21-25s",
+        "text": "Tesla targets delivering the Semi in Europe in 2027.",
+        "overlay": "Delivering the Semi in 2027",
         "visual": "A Tesla Semi on the highway at sunset, then the Semi cab with the centre seat and two screens.",
         "lib": [
           "semi-highway.jpg",
@@ -254,9 +233,9 @@
       },
       {
         "part": "payoff",
-        "t": "30-34s",
-        "text": "This stall is still waiting behind that fence.",
-        "overlay": "Still waiting behind that fence",
+        "t": "25-29s",
+        "text": "For now, this stall still waits behind that fence.",
+        "overlay": "Still waits behind that fence",
         "visual": "Two Tesla Semis at Megacharger posts under the canopy, then a Semi plugged into a Megacharger cabinet. Not the Hilden stall.",
         "lib": [
           "semi-megacharger.jpg"

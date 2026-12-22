@@ -24,14 +24,14 @@
   "images": [
     "lib/semi-megacharger.jpg",
     "topics/megacharger.jpg",
-    "lib/semi-highway.jpg",
-    "lib/semi-cab-interior.jpg",
+    "lib/supercharger-v3.jpg",
+    "topics/supercharger.jpg",
     "lib/supercharger-v4.jpg",
-    "lib/supercharger-row-night.jpg"
+    "topics/semi-3.jpg"
   ],
   "credits": [
     {
-      "credit": "TrendingTesla library images of Tesla Semis at Megacharger posts, of a Tesla Semi plugged into a Megacharger, of a Tesla Semi on a highway, of a Tesla Semi cab, of a V4 Supercharger post, and of a row of Superchargers at night. Not photographs of the Seed & Greet charging park in Hilden or of the Megacharger photographed there in December 2026",
+      "credit": "TrendingTesla library images of Tesla Semis at Megacharger posts, of a Tesla Semi plugged into a Megacharger, of a V3 Supercharger post and cable, of Superchargers with a Tesla Semi behind, of a V4 Supercharger post, of a row of Superchargers at night, and of a Tesla Semi at sunset. Not photographs of the Seed & Greet charging park in Hilden or of the Megacharger photographed there in December 2026",
       "page": "https://trendingtesla.com/"
     }
   ],
@@ -161,12 +161,9 @@
         "t": "2-6s",
         "text": "Photos show it behind a wooden fence in Hilden.",
         "overlay": "Behind a wooden fence in Hilden",
-        "visual": "A Tesla Semi plugged into a Megacharger cabinet, then a Tesla Semi on a highway. File photos, not the Hilden charger.",
+        "visual": "A Tesla Semi plugged into a Megacharger cabinet. File photo, not the Hilden charger.",
         "img": [
           "topics/megacharger.jpg"
-        ],
-        "lib": [
-          "semi-highway.jpg"
         ],
         "stock": false
       },
@@ -175,10 +172,9 @@
         "t": "6-10s",
         "text": "The cabinet is padlocked, with the handle tied with string.",
         "overlay": "Padlocked, handle tied with string",
-        "visual": "Two Tesla Semis at Megacharger posts under the canopy, then the Semi cab. Not the Hilden hardware.",
+        "visual": "Close-up of a V3 Supercharger post and cable handle. Not the Hilden hardware.",
         "lib": [
-          "semi-megacharger.jpg",
-          "semi-cab-interior.jpg"
+          "supercharger-v3.jpg"
         ],
         "stock": false
       },
@@ -187,9 +183,9 @@
         "t": "10-13s",
         "text": "Tesla has not confirmed the site.",
         "overlay": "Tesla has not confirmed the site",
-        "visual": "A white Tesla Semi with a trailer on a highway at sunset. Not the Hilden site.",
-        "lib": [
-          "semi-highway.jpg"
+        "visual": "Supercharger stalls at sunset with a Tesla Semi behind. Not the Hilden site.",
+        "img": [
+          "topics/supercharger.jpg"
         ],
         "stock": false
       },
@@ -198,10 +194,9 @@
         "t": "13-16s",
         "text": "The park already runs forty Superchargers.",
         "overlay": "The park runs 40 Superchargers",
-        "visual": "A V4 Supercharger post up close, then a row of Supercharger posts under a canopy at night.",
+        "visual": "A row of V4 Supercharger posts at blue hour.",
         "lib": [
-          "supercharger-v4.jpg",
-          "supercharger-row-night.jpg"
+          "supercharger-v4.jpg"
         ],
         "stock": false
       },
@@ -210,12 +205,10 @@
         "t": "16-21s",
         "text": "Tesla plans twenty-one sites with over a hundred stalls up to one point two megawatts.",
         "overlay": "21 sites and 100+ stalls",
-        "visual": "A Tesla Semi plugged into a Megacharger cabinet, then two Semis at Megacharger posts. Not a named European site.",
+        "visual": "A row of Supercharger posts under a canopy at night, then a Tesla Semi plugged into a Megacharger. Not a named European site.",
         "img": [
+          "lib/supercharger-row-night.jpg",
           "topics/megacharger.jpg"
-        ],
-        "lib": [
-          "semi-megacharger.jpg"
         ],
         "stock": false
       },
@@ -224,10 +217,9 @@
         "t": "21-25s",
         "text": "Tesla targets delivering the Semi in Europe in 2027.",
         "overlay": "Delivering the Semi in 2027",
-        "visual": "A Tesla Semi on the highway at sunset, then the Semi cab with the centre seat and two screens.",
-        "lib": [
-          "semi-highway.jpg",
-          "semi-cab-interior.jpg"
+        "visual": "A Tesla Semi on a desert road at sunset.",
+        "img": [
+          "topics/semi-3.jpg"
         ],
         "stock": false
       },
@@ -236,12 +228,9 @@
         "t": "25-29s",
         "text": "For now, this stall still waits behind that fence.",
         "overlay": "Still waits behind that fence",
-        "visual": "Two Tesla Semis at Megacharger posts under the canopy, then a Semi plugged into a Megacharger cabinet. Not the Hilden stall.",
+        "visual": "Two Tesla Semis at Megacharger posts under a lit canopy at dusk. Not the Hilden stall.",
         "lib": [
           "semi-megacharger.jpg"
-        ],
-        "img": [
-          "topics/megacharger.jpg"
         ],
         "stock": false
       }

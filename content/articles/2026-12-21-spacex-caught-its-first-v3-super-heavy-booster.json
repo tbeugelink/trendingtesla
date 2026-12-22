@@ -177,7 +177,7 @@
     "yt_title_nl": "SpaceX ving zijn eerste V3-booster",
     "hooks": [
       {
-        "text": "SpaceX just caught its first V3 booster, and today the ship could follow.",
+        "text": "SpaceX caught its first V3 booster, and the ship is next.",
         "type": "claim"
       },
       {
@@ -194,7 +194,7 @@
       "why": "First V3 booster catch plus the live today payoff for Ship 43 uses the proven double-catch curiosity arc."
     },
     "loop": {
-      "last": "Now healthy after roughly 21 hours overhead, Ship 43 heads back to the tower today to chase SpaceX's first full double catch.",
+      "last": "Now it targets a tower catch today for SpaceX's first double catch.",
       "how": "Today's double-catch attempt loops straight back into SpaceX catching its first V3 booster while the ship could follow."
     },
     "proof": {
@@ -208,13 +208,13 @@
       "hook": "claim",
       "note": "First V3 booster catch paired with today's Ship 43 catch attempt."
     },
-    "en": "SpaceX just caught its first V3 booster, and today the ship could follow. Six and a half minutes after Monday's liftoff from Starbase, Mechazilla grabbed Booster 23 right at Pad 2. That makes four booster catches overall, and the first one since Flight 8 back in March 2025. Meanwhile, Ship 43 reached orbit and deployed all 24 Starlink V3 satellites. Now healthy after roughly 21 hours overhead, Ship 43 heads back to the tower today to chase SpaceX's first full double catch.",
-    "nl": "SpaceX heeft zojuist zijn eerste V3-booster gevangen, en vandaag kan het schip volgen. Zes en een halve minuut na de lancering van maandag vanaf Starbase greep Mechazilla booster 23 bij Pad 2. Dat brengt het totaal op vier boostervangsten, en de eerste sinds vlucht 8 in maart 2025. Ondertussen bereikte schip 43 zijn baan en zette alle 24 Starlink V3-satellieten uit. Na ongeveer 21 uur boven de aarde keert het nu gezond terug voor SpaceX's eerste volledige dubbele vangst.",
+    "en": "SpaceX caught its first V3 booster, and the ship is next. Six and a half minutes after Monday's liftoff, Mechazilla grabbed Booster 23 at Pad 2. It's the fourth booster catch overall, and the first since Flight 8. Meanwhile, Ship 43 reached orbit and deployed 24 Starlink V3 satellites. Now it targets a tower catch today for SpaceX's first double catch.",
+    "nl": "SpaceX ving zijn eerste V3-booster, en nu volgt het schip. Zes en een halve minuut na de lancering van maandag greep Mechazilla booster 23 bij Pad 2. Het is de vierde boostervangst in totaal, en de eerste sinds vlucht 8. Ondertussen bereikte schip 43 zijn baan en zette 24 Starlink V3-satellieten uit. Nu mikt het vandaag op een torenvangst voor de eerste dubbele vangst.",
     "story": [
       {
         "part": "hook",
         "t": "0-3s",
-        "text": "SpaceX just caught its first V3 booster, and today the ship could follow.",
+        "text": "SpaceX caught its first V3 booster, and the ship is next.",
         "overlay": "Caught its first V3 booster",
         "img": [
           "hubs/starship-5-catch.jpg"
@@ -225,8 +225,8 @@
       },
       {
         "part": "tension",
-        "t": "3-9s",
-        "text": "Six and a half minutes after Monday's liftoff from Starbase, Mechazilla grabbed Booster 23 right at Pad 2.",
+        "t": "3-8s",
+        "text": "Six and a half minutes after Monday's liftoff, Mechazilla grabbed Booster 23 at Pad 2.",
         "overlay": "Mechazilla grabbed Booster 23",
         "img": [
           "hubs/starship-5.jpg",
@@ -237,9 +237,9 @@
       },
       {
         "part": "tension",
-        "t": "9-14s",
-        "text": "That makes four booster catches overall, and the first one since Flight 8 back in March 2025.",
-        "overlay": "First booster catch since Flight 8",
+        "t": "8-12.5s",
+        "text": "It's the fourth booster catch overall, and the first since Flight 8.",
+        "overlay": "First catch since Flight 8",
         "img": [
           "hubs/starship-5-catch.jpg",
           "hubs/starship-5.jpg"
@@ -249,21 +249,21 @@
       },
       {
         "part": "tension",
-        "t": "14-19s",
-        "text": "Meanwhile, Ship 43 reached orbit and deployed all 24 Starlink V3 satellites.",
-        "overlay": "Deployed all 24 Starlink V3s",
+        "t": "12.5-16.5s",
+        "text": "Meanwhile, Ship 43 reached orbit and deployed 24 Starlink V3 satellites.",
+        "overlay": "Deployed 24 Starlink V3s",
         "img": [
-          "news/starmind-earth-from-space.jpg",
-          "news/starmind-starlink-train.jpg"
+          "news/starmind-starlink-train.jpg",
+          "hubs/starship-15.jpg"
         ],
         "stock": false,
-        "visual": "Earth from orbit by NASA, then Starlink satellites crossing the night sky. Not photographs of Ship 43 or Flight 16."
+        "visual": "Starlink satellites crossing the night sky, then Ship 42 of Flight 15 beside the tower arms. Not Flight 16."
       },
       {
         "part": "payoff",
-        "t": "19-27s",
-        "text": "Now healthy after roughly 21 hours overhead, Ship 43 heads back to the tower today to chase SpaceX's first full double catch.",
-        "overlay": "Chasing a full double catch today",
+        "t": "16.5-22s",
+        "text": "Now it targets a tower catch today for SpaceX's first double catch.",
+        "overlay": "Chasing a full double catch",
         "img": [
           "hubs/starship-15.jpg",
           "hubs/starship-5-catch.jpg"

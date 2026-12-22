@@ -57,6 +57,11 @@ PRONOUNCE = {
     "mufasa": "Mufasa",
     # One token "SpaceX" comes out closer to "Base X". Two words stay "Space X".
     "spacex": "Space X",
+    # Kokoro says the closed compound with a hard g. The two-word form keeps the soft j.
+    "megacharger": "Mega charger",
+    "megachargers": "Mega chargers",
+    "supercharger": "Super charger",
+    "superchargers": "Super chargers",
 }
 
 
@@ -229,7 +234,7 @@ def tts_free(text, out_mp3, speed=None, voice=None, preset=None):
     out_mp3 = Path(out_mp3)
     words = text.split()
     # Each script word may become several spoken words (600,000 -> six hundred thousand).
-    groups = [[_say(x) for x in speak_token(w).split()] or [w] for w in words]
+    groups = [[p for x in speak_token(w).split() for p in _say(x).split()] or [w] for w in words]
     said = " ".join(x for g in groups for x in g)
     kokoro_voice = voice if (voice and voice.startswith(("am_", "af_", "bm_", "bf_"))) else VOICE
     audio, sr = _synthesize(said, kokoro_voice, SPEED)

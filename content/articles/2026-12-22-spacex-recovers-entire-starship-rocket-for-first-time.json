@@ -1,0 +1,249 @@
+{
+  "slug": "spacex-recovers-entire-starship-rocket-for-first-time",
+  "date": "2026-12-22",
+  "time": "21:37",
+  "category": "spacex",
+  "also": [
+    "starlink"
+  ],
+  "also_topics": [
+    "starlink"
+  ],
+  "layer": "spacex",
+  "topic": "starship",
+  "card": {
+    "en": "SpaceX recovers entire Starship rocket for first time",
+    "nl": "SpaceX bergt complete Starship voor het eerst"
+  },
+  "image": "hubs/starship-15.jpg",
+  "image_lock": true,
+  "images": [
+    "hubs/starship-15.jpg",
+    "hubs/starship-5-catch.jpg",
+    "lib/starship-booster-catch.jpg",
+    "lib/starship-launch.jpg",
+    "gen/how-spacex-catches-starship-ship-no-wings-no-legs-no-parachute.jpg",
+    "gen/how-spacex-catches-both-starship-stages-why-ship-takes-22-hours-booster-7-minutes.jpg"
+  ],
+  "credits": [
+    {
+      "file": "hubs/starship-15.jpg",
+      "credit": "SpaceX, CC BY 4.0, via Wikimedia Commons. Ship 42 of Flight 15 beside the tower during the catch on 14 November 2026. Not Ship 43 and not Flight 16",
+      "page": "https://commons.wikimedia.org/wiki/File:Starship_Flight_15.jpg"
+    },
+    {
+      "file": "hubs/starship-5-catch.jpg",
+      "credit": "Bech, Prospectprospekt and Steve Jurvetson, CC BY 2.0, via Wikimedia Commons. The Super Heavy booster of Flight 5 beside the tower during the catch on 13 October 2024. An earlier booster catch, not Booster 23",
+      "page": "https://commons.wikimedia.org/wiki/File:Starship_5_Booster_Landing_on_Mechzilla.jpg"
+    },
+    {
+      "credit": "TrendingTesla library illustrations of a Super Heavy booster beside the catch arms, a Starship liftoff, a Starship upper stage held by the tower arms, and a Starship upper stage in orbit. Not photographs of Ship 43 or Flight 16",
+      "page": "https://trendingtesla.com/"
+    }
+  ],
+  "real_photos": [
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Starship_Flight_15.jpg",
+      "describe": "Ship 42 of Flight 15 beside the tower arms during the catch, flame under the ship. Not Ship 43 and not the Tuesday catch",
+      "file": "hubs/starship-15.jpg",
+      "credit": "SpaceX, CC BY 4.0, via Wikimedia Commons"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Starship_5_Booster_Landing_on_Mechzilla.jpg",
+      "describe": "The Super Heavy booster of Flight 5 hovering beside the launch tower during the catch, engines lit under the stage. Not Booster 23",
+      "file": "hubs/starship-5-catch.jpg",
+      "credit": "Bech, Prospectprospekt and Steve Jurvetson, CC BY 2.0, via Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Scientific American — SpaceX catches the entire Starship on Flight 16",
+      "url": "https://www.scientificamerican.com/article/spacex-catches-the-entire-starship-on-flight-16-sparking-a-new-era-for-spaceflight/"
+    },
+    {
+      "title": "SpaceX on X — Mechazilla catches Starship",
+      "url": "https://x.com/SpaceX/status/2135462114399494413"
+    },
+    {
+      "title": "Reuters — SpaceX launches 16th Starship aiming for first tower catch of the entire vehicle",
+      "url": "https://www.reuters.com/business/media-telecom/spacex-launches-16th-starship-aiming-first-tower-catch-entire-vehicle-2026-12-21/"
+    },
+    {
+      "title": "Elon Musk on X — first recovery of an orbital rocket in its entirety",
+      "url": "https://x.com/elonmusk/status/2135465970013499459"
+    },
+    {
+      "title": "FlightGlobal — SpaceX captures the Starship booster and awaits the upper stage",
+      "url": "https://www.flightglobal.com/space/2026/12/one-down-spacex-captures-starship-booster-and-awaits-return-of-upper-stage/"
+    },
+    {
+      "title": "NASASpaceFlight — Starship Flight 16, the ship and the booster",
+      "url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/"
+    },
+    {
+      "title": "SpaceX on X — Starship reentry",
+      "url": "https://x.com/SpaceX/status/2135456917824696570"
+    }
+  ],
+  "label": {
+    "style": "a",
+    "en": {
+      "sub": "BOTH STAGES",
+      "text": "RECOVERED"
+    },
+    "nl": {
+      "sub": "BEIDE TRAPPEN",
+      "text": "GEBORGEN"
+    }
+  },
+  "gen_image": {
+    "prompt": "Editorial illustration of a stainless Starship upper stage held by the launch tower's catch arms at a coastal pad in late daylight, the same ship and arms as the reference, the ship large and sharp in the horizontal centre, calm ground in the lower-left third, no booster under the ship, no people, no faces, no text, no logos. An illustration of a ship in the arms, not a photograph of the 22 December 2026 catch.",
+    "subject": "a Starship upper stage held by the launch tower's catch arms",
+    "refs": [
+      {
+        "src": "lib/starship-pad.jpg"
+      }
+    ],
+    "profile": "editorial",
+    "category": "A",
+    "describe": "Illustration of a Starship upper stage held by the tower arms. Not a photograph of Ship 43 on 22 December 2026.",
+    "extra": [
+      {
+        "prompt": "Closer editorial illustration of the same Starship upper stage held in the same catch arms, the steel ship filling the horizontal centre, the arms against the ship, calm ground in the lower-left third, no booster, no people, no faces, no text, no logos",
+        "describe": "The same Starship upper stage and catch arms, closer on the steel"
+      },
+      {
+        "prompt": "The same Starship upper stage and catch arms seen from farther along the coastal pad in late daylight, the ship still large in the horizontal centre, calm foreground in the lower left, no booster, no people, no faces, no text, no logos",
+        "describe": "The same Starship upper stage and catch arms from farther along the pad"
+      }
+    ]
+  },
+  "en": {
+    "title": "SpaceX recovers entire Starship rocket for first time",
+    "description": "On Tuesday, 22 December 2026, SpaceX caught Starship upper stage Ship 43 at Starbase Pad 2 after Super Heavy Booster 23 had already been caught on Monday. Flight 16 is the first mission in which both stages of an orbital rocket were recovered intact.",
+    "body": "<p>SpaceX caught Starship upper stage Ship 43 with the launch tower's Mechazilla chopstick arms at Starbase Pad 2 in South Texas on Tuesday, 22 December 2026, at around 19:45–19:46 UTC. That is 2:45 p.m. EST and 20:45 CET. The ship came in after reentry, a flip and a landing burn. Super Heavy Booster 23 had already been caught at the same pad on Monday, 21 December, about 22.5 hours earlier. With both stages recovered intact on the same mission, Flight 16 is the first full recovery of an orbital rocket in history. Scientific American and SpaceX both report the Tuesday catch. Both halves of the rocket are back at the tower. No Starship upper stage has flown twice yet.</p>\n<h2>What did the tower catch on Tuesday?</h2>\n<p><strong>Starship upper stage Ship 43, in midair, after reentry, a flip and a landing burn.</strong> The catch happened at Starbase Pad 2 at around 19:45–19:46 UTC. SpaceX posted \"Mechazilla catches Starship!\" at 19:46 UTC. Scientific American reports the same catch of the upper stage. Those arms had already taken the booster. A ship in the arms ends the return of the upper stage. It does not show that the stage can fly again.</p>\n<h2>So why is this the first full recovery?</h2>\n<p><strong>Because Flight 16 is the first mission in which both stages of an orbital rocket were recovered intact.</strong> Super Heavy Booster 23 was caught on Monday, 21 December. Ship 43 was caught about 22.5 hours later, on Tuesday, 22 December. Scientific American, Reuters and Musk all describe that pair as the first recovery of an orbital rocket in its entirety. Earlier flights had brought back one half or the other. <a href=\"/spacex-caught-its-first-v3-super-heavy-booster/\">The Monday catch of Booster 23</a> left the ship still in orbit. Catching both halves is the recovery. Flying them again is a separate test.</p>\n<h2>What did Musk say about the two stages?</h2>\n<p><strong>Musk posted that this is the first time in history that an orbital rocket has been recovered in its entirety, and that both ship and booster are in good shape and will be reflown.</strong> He wrote that on X at 20:02 UTC on 22 December. The line about flying again is his statement, not a completed reflight. Scientific American notes that no Starship upper stage has flown twice yet. Proving rapid reuse is the next test. A rocket back on the arms still has to leave the pad a second time.</p>\n<h2>How did Flight 16 unfold from liftoff to the ship catch?</h2>\n<p><strong>The stack lifted off from Starbase Pad 2 on Monday, 21 December 2026, at 21:13–21:14 UTC, after a 24-hour scrub on Sunday, 20 December, caused by a ground propellant-loading leak.</strong> That is 4:13 p.m. EST and 22:13 CET. Scientific American, Reuters and FlightGlobal report the Monday liftoff and the Sunday scrub. <a href=\"/spacex-scrubbed-starship-flight-16/\">The Sunday scrub</a> stopped the first attempt on the pad. About 6.5 minutes later, around 21:20 UTC, the tower caught Booster 23: SpaceX's fourth Super Heavy catch, the first Version 3 catch, and the first booster catch since March 2025. One of the booster's three central engines failed to light on the landing burn, and the others compensated. Ship 43 reached orbit, deployed 24 Starlink V3 satellites, and flew more than 14 orbits, about 22.5 hours. The deorbit burn came around 18:49–18:50 UTC, and reentry around 19:24 UTC. Three of those satellites carried cameras to inspect Ship 43's heat shield. Scientific American and NASASpaceFlight report the orbital flight, the payload and the inspection. SpaceX posted the reentry. The ship still had to meet the arms.</p>\n<h2>So what had SpaceX already caught before this flight?</h2>\n<p><strong>SpaceX caught its first Super Heavy booster in October 2024, and its first Starship upper stage, Ship 42, in November 2026 on Flight 15.</strong> On that earlier flight the booster ditched in the Gulf of Mexico because it ran low on fuel. Scientific American, Reuters and NASASpaceFlight place those earlier catches on the record. <a href=\"/spacex-catches-starship-ship-42-first-ever-catch-from-orbit-flight-15/\">The catch of Ship 42</a> was the first time the tower took an upper stage. Flight 16 is the first mission to catch both halves. The recovered ship and booster are back. The next test is whether a Starship upper stage can fly twice.</p>"
+  },
+  "nl": {
+    "title": "SpaceX bergt complete Starship voor het eerst",
+    "description": "Op dinsdag 22 december 2026 ving SpaceX de bovenste trap van Starship, schip 43, bij Pad 2 op Starbase, nadat Super Heavy-booster 23 al op maandag was gevangen. Vlucht 16 is de eerste missie waarop beide trappen van een orbitale raket intact zijn teruggehaald.",
+    "body": "<p>SpaceX ving op dinsdag 22 december 2026 de bovenste trap van Starship, schip 43, met de Mechazilla-vangarmen van de lanceertoren op Pad 2 bij Starbase in Zuid-Texas, rond 19.45–19.46 UTC. Dat is 20.45 uur Nederlandse tijd. Het schip kwam binnen na de terugkeer in de atmosfeer, een draai en een landingsbrand. Super Heavy-booster 23 was al op maandag 21 december bij hetzelfde platform gevangen, ongeveer 22,5 uur eerder. Nu beide trappen van dezelfde missie intact terug zijn, is vlucht 16 de eerste volledige berging van een orbitale raket in de geschiedenis. Scientific American en SpaceX melden allebei de vangst van dinsdag. Beide helften van de raket zijn terug bij de toren. Nog geen enkele bovenste trap van Starship heeft twee keer gevlogen.</p>\n<h2>Wat ving de toren op dinsdag?</h2>\n<p><strong>De bovenste trap van Starship, schip 43, in de lucht, na de terugkeer, een draai en een landingsbrand.</strong> De vangst gebeurde bij Pad 2 op Starbase rond 19.45–19.46 UTC. SpaceX schreef om 19.46 UTC: \"Mechazilla catches Starship!\", Mechazilla vangt Starship. Scientific American meldt dezelfde vangst van de bovenste trap. De armen die het schip aannamen, zijn het torensysteem dat de booster al had binnengehaald. Een schip in de armen sluit de terugkeer van de bovenste trap af. Het laat op zichzelf niet zien dat die trap opnieuw kan vliegen.</p>\n<h2>Dus waarom is dit de eerste volledige berging?</h2>\n<p><strong>Omdat vlucht 16 de eerste missie is waarop beide trappen van een orbitale raket intact zijn teruggehaald.</strong> Super Heavy-booster 23 werd op maandag 21 december gevangen. Schip 43 volgde ongeveer 22,5 uur later, op dinsdag 22 december. Scientific American, Reuters en Musk beschrijven dat paar alle drie als de eerste berging van een orbitale raket in haar geheel. Eerdere vluchten hadden één helft teruggebracht, of de andere. <a href=\"/nl/spacex-caught-its-first-v3-super-heavy-booster/\">De vangst van booster 23 op maandag</a> liet het schip nog in een baan. Beide helften vangen is de berging. Ze opnieuw laten vliegen is een aparte test.</p>\n<h2>Wat zei Musk over de twee trappen?</h2>\n<p><strong>Musk schreef dat dit de eerste keer in de geschiedenis is dat een orbitale raket in haar geheel is geborgen, en dat schip en booster allebei in goede staat zijn en opnieuw zullen vliegen.</strong> Dat zette hij op X om 20.02 UTC op 22 december. De zin over opnieuw vliegen is zijn uitspraak, geen voltooide tweede vlucht. Scientific American merkt op dat nog geen bovenste trap van Starship twee keer heeft gevlogen. Snel hergebruik aantonen is de volgende test. Een raket die terug aan de armen hangt, moet het platform nog een tweede keer verlaten.</p>\n<h2>Hoe verliep vlucht 16 van de start tot de vangst van het schip?</h2>\n<p><strong>De stapel steeg op maandag 21 december 2026 op van Pad 2 bij Starbase, om 21.13–21.14 UTC, na een schrapping van 24 uur op zondag 20 december door een lek bij het laden van stuwstof aan de grond.</strong> Dat is 22.13 uur Nederlandse tijd. Scientific American, Reuters en FlightGlobal melden alle drie de start van maandag en de schrapping van zondag. <a href=\"/nl/spacex-scrubbed-starship-flight-16/\">Die schrapping van zondag</a> stopte de eerste poging voordat de raket het platform verliet. Ongeveer 6,5 minuut na de start van maandag, rond 21.20 UTC, ving de toren van Pad 2 booster 23. Het was de vierde Super Heavy-vangst van SpaceX in totaal, de eerste vangst van een Super Heavy van versie 3, en de eerste boostervangst sinds maart 2025. Een van de drie centrale motoren van de booster ontbrandde niet bij de landingsbrand, en de andere vingen dat op. Scientific American, Reuters en FlightGlobal melden die vangst en het uitblijven van die motor. Schip 43 kwam daarna in een baan, zette 24 Starlink V3-satellieten uit en voltooide meer dan 14 omlopen, ongeveer 22,5 uur in vlucht. De deorbit-burn kwam rond 18.49–18.50 UTC, en de terugkeer in de atmosfeer rond 19.24 UTC. Drie van de Starlink V3-satellieten droegen camera's om het hitteschild van schip 43 te inspecteren voor de terugkeer. Scientific American en NASASpaceFlight melden die vlucht in een baan, de lading en de camera-inspectie. SpaceX plaatste de terugkeer. Daarna moest het schip de armen nog halen.</p>\n<h2>Dus wat had SpaceX al gevangen voor deze vlucht?</h2>\n<p><strong>SpaceX ving zijn eerste Super Heavy-booster in oktober 2024, en zijn eerste bovenste trap van Starship, schip 42, in november 2026 op vlucht 15.</strong> Op die eerdere vlucht kwam de booster in de Golf van Mexico terecht omdat hij stuwstof tekortkwam. Scientific American, Reuters en NASASpaceFlight zetten die eerdere vangsten alle drie op een rij. <a href=\"/nl/spacex-catches-starship-ship-42-first-ever-catch-from-orbit-flight-15/\">De vangst van schip 42</a> was de eerste keer dat de toren een bovenste trap aannam. Vlucht 16 is de eerste missie die beide helften vangt. Het geborgen schip en de booster zijn terug. De volgende test is of een bovenste trap van Starship twee keer kan vliegen.</p>"
+  },
+  "short": {
+    "hook_clip": false,
+    "hook_motion": "The landing-burn flame under the ship shrinks as the stage meets the tower arms. The arms stay closed around the ship.",
+    "yt_title_en": "SpaceX Caught Both Starship Stages",
+    "yt_title_nl": "SpaceX ving beide Starship-trappen",
+    "hooks": [
+      {
+        "text": "SpaceX caught the whole Starship.",
+        "type": "claim"
+      },
+      {
+        "text": "Mechazilla grabbed Ship 43 at Pad 2.",
+        "type": "claim"
+      },
+      {
+        "text": "Both Starship stages came back intact.",
+        "type": "claim"
+      }
+    ],
+    "hook_pick": {
+      "index": 0,
+      "why": "The full recovery is the claim, and the first frame is a Starship upper stage in the tower arms."
+    },
+    "loop": {
+      "last": "The next test is flying a caught upper stage again.",
+      "how": "The unflown second flight of a caught ship runs straight into SpaceX catching the whole Starship when the Short restarts."
+    },
+    "proof": {
+      "source": "Scientific American, SpaceX, Reuters and NASASpaceFlight, 22 December 2026",
+      "why": "They confirm the Ship 43 tower catch, the earlier Booster 23 catch, and that Flight 16 recovered both stages of an orbital rocket for the first time."
+    },
+    "learning": {
+      "test": "Open on the full recovery claim with the ship-catch frame, then pay it off with reuse still unproven."
+    },
+    "signals": {
+      "hook": "claim",
+      "note": "First full orbital-rocket recovery, paid off by a caught upper stage that has not flown twice."
+    },
+    "en": "SpaceX caught the whole Starship. After reentry and a landing burn, Mechazilla grabbed Ship 43 at Pad 2. Here's why that matters: Booster 23 was already waiting on the arms from Monday. That means Flight 16 recovered both stages of an orbital rocket for the first time. The ship had flown more than 14 orbits and deployed 24 Starlink satellites. The next test is flying a caught upper stage again.",
+    "nl": "SpaceX ving de hele Starship. Na de terugkeer en een landingsbrand greep Mechazilla schip 43 bij Pad 2. Daarom doet dat ertoe: booster 23 hing sinds maandag al aan de armen. Dat betekent dat vlucht 16 voor het eerst beide trappen van een orbitale raket heeft geborgen. Het schip had meer dan 14 omlopen gevlogen en 24 Starlink-satellieten uitgezet. De volgende test is een gevangen bovenste trap opnieuw laten vliegen.",
+    "story": [
+      {
+        "part": "hook",
+        "t": "0-2s",
+        "text": "SpaceX caught the whole Starship.",
+        "overlay": "Caught the whole Starship",
+        "img": [
+          "hubs/starship-15.jpg"
+        ],
+        "lock": true,
+        "stock": false,
+        "sfx": "a landing burn hiss beside the tower",
+        "visual": "Ship 42 of Flight 15 beside the tower arms during an earlier catch. Not Ship 43 and not Flight 16."
+      },
+      {
+        "part": "tension",
+        "t": "2-7s",
+        "text": "After reentry and a landing burn, Mechazilla grabbed Ship 43 at Pad 2.",
+        "overlay": "Mechazilla grabbed Ship 43",
+        "img": [
+          "hubs/starship-15.jpg",
+          "gen/how-spacex-catches-starship-ship-no-wings-no-legs-no-parachute.jpg"
+        ],
+        "stock": false,
+        "visual": "An earlier ship catch at the tower, then an illustration of a Starship upper stage held by the catch arms. Not Ship 43."
+      },
+      {
+        "part": "tension",
+        "t": "7-12s",
+        "text": "Here's why that matters: Booster 23 was already waiting on the arms from Monday.",
+        "overlay": "Booster 23 already on the arms",
+        "img": [
+          "hubs/starship-5-catch.jpg"
+        ],
+        "lib": [
+          "starship-booster-catch.jpg"
+        ],
+        "stock": false,
+        "visual": "An earlier Super Heavy booster catch beside the tower, then a library illustration of a booster at the catch arms. Not Booster 23."
+      },
+      {
+        "part": "tension",
+        "t": "12-18s",
+        "text": "That means Flight 16 recovered both stages of an orbital rocket for the first time.",
+        "overlay": "Both stages recovered intact",
+        "img": [
+          "hubs/starship-15.jpg",
+          "hubs/starship-5-catch.jpg"
+        ],
+        "stock": false,
+        "visual": "An earlier ship catch, then an earlier booster catch. Together they stand for both halves, not photographs of Flight 16."
+      },
+      {
+        "part": "tension",
+        "t": "18-23s",
+        "text": "The ship had flown more than 14 orbits and deployed 24 Starlink satellites.",
+        "overlay": "Flew 14 orbits with Starlink",
+        "img": [
+          "gen/how-spacex-catches-both-starship-stages-why-ship-takes-22-hours-booster-7-minutes.jpg",
+          "news/starmind-starlink-train.jpg"
+        ],
+        "stock": false,
+        "visual": "An illustration of a Starship upper stage in orbit, then Starlink satellites crossing the night sky. Not photographs of Ship 43."
+      },
+      {
+        "part": "payoff",
+        "t": "23-28s",
+        "text": "The next test is flying a caught upper stage again.",
+        "overlay": "Next test is flying again",
+        "lib": [
+          "starship-launch.jpg",
+          "starship-pad.jpg"
+        ],
+        "stock": false,
+        "visual": "A Starship liftoff illustration, then the full stack on the pad. The reuse flight has not happened."
+      }
+    ]
+  }
+}

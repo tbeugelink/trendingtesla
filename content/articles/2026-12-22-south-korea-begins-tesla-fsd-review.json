@@ -17,15 +17,15 @@
   "image_lock": true,
   "images": [
     "lib/modely-front.jpg",
+    "lib/modely-drive-away.jpg",
+    "topics/fsd-night-rain.jpg",
     "lib/fsd-screen-highway.jpg",
     "lib/giga-shanghai-export.jpg",
-    "lib/fsd-screen-city.jpg",
-    "topics/fsd-3.jpg",
-    "lib/eu-brussels-tesla.jpg"
+    "models/m3h-5.jpg"
   ],
   "credits": [
     {
-      "credit": "TrendingTesla library images of a white Tesla Model Y on a wet city street, of a Tesla cabin with hands on the wheel and the driving screen on a highway, of rows of new Teslas at Giga Shanghai, of a Tesla cabin with the driving screen in city traffic, of a Tesla highway view with the driving visualisation, and of a white Model Y by EU flags in Brussels. Not photographs of the 18 December 2026 Seoul meeting, of KATRI, or of a Korean test track",
+      "credit": "TrendingTesla library images of a white Tesla Model Y on a wet city street, of a white Model Y driving away from a Supercharger, of a Tesla cabin at night in rain, of a Tesla cabin with hands on the wheel and the driving screen on a highway, of Giga Shanghai and rows of new Teslas there, of a desert highway from the driver's seat, of a Tesla cabin with the driving screen in city traffic, of a Tesla navigation screen, of a software-update screen, of a rainy driving visualisation, and of a white Model 3 on a coastal road. Not photographs of the 18 December 2026 Seoul meeting, of KATRI, or of a Korean test track",
       "page": "https://trendingtesla.com/"
     }
   ],
@@ -132,7 +132,7 @@
       "hook": "number",
       "note": "A locked-out fleet number, paid off by China-made cars still waiting with no decision date."
     },
-    "en": "Nearly one hundred eighty thousand Teslas cannot use FSD. South Korea's safety agency just opened its first review. Here's why: three in four Teslas there were built in China. U.S.-made cars can run FSD under the trade deal, while China-made cars need an exemption. Tesla applied on October twenty-second and sent more papers on December seventh. The agency still wants safety data, and those cars stay locked out.",
+    "en": "Nearly one hundred eighty thousand Teslas cannot use FSD. South Korea's safety agency just opened its first review. Here's why: three out of four Teslas in South Korea were built in China. American-made cars can run FSD under the trade deal, while China-made cars need an exemption. Tesla applied on October twenty-second and sent more papers on December seventh. The agency still wants safety data, and those cars stay locked out.",
     "nl": "Bijna honderdtachtigduizend Tesla's kunnen FSD niet gebruiken. De Zuid-Koreaanse veiligheidsdienst is zojuist begonnen aan de eerste beoordeling. Daarom: drie op de vier Tesla's daar zijn in China gebouwd. Auto's uit de VS kunnen FSD gebruiken dankzij het handelsverdrag, terwijl auto's uit China een ontheffing nodig hebben. Tesla vroeg die aan op tweeëntwintig oktober en stuurde extra stukken op zeven december. De dienst wil nog veiligheidsgegevens, en die auto's blijven buitengesloten.",
     "story": [
       {
@@ -140,12 +140,10 @@
         "t": "0-3s",
         "text": "Nearly one hundred eighty thousand Teslas cannot use FSD.",
         "overlay": "180,000 Teslas cannot use FSD",
-        "visual": "A white Tesla Model Y centred on a wet city street at sunset, then a white Model Y on a Dutch highway. Illustrations of the cars, not a photograph of the Seoul meeting.",
-        "lib": [
-          "modely-front.jpg"
-        ],
+        "visual": "A white Tesla Model Y centred on a wet city street at sunset, then a white Model Y driving away from a Supercharger. Illustrations of the cars, not a photograph of the Seoul meeting.",
         "img": [
-          "models/myj-9.jpg"
+          "lib/modely-front.jpg",
+          "lib/modely-drive-away.jpg"
         ],
         "sfx": "tyres on wet pavement",
         "stock": false
@@ -155,20 +153,18 @@
         "t": "3-7s",
         "text": "South Korea's safety agency just opened its first review.",
         "overlay": "First technical review opened",
-        "visual": "A Tesla cabin with hands on the wheel and the driving path on a highway screen, then a highway view from the driver's seat with the driving visualisation.",
-        "lib": [
-          "fsd-screen-highway.jpg"
-        ],
+        "visual": "A Tesla cabin at night in rain with the driving visualisation, then a cabin with hands on the wheel and the driving path on a highway screen.",
         "img": [
-          "topics/fsd-3.jpg"
+          "topics/fsd-night-rain.jpg",
+          "lib/fsd-screen-highway.jpg"
         ],
         "stock": false
       },
       {
         "part": "tension",
         "t": "7-13s",
-        "text": "Here's why: three in four Teslas there were built in China.",
-        "overlay": "Three in four were built in China",
+        "text": "Here's why: three out of four Teslas in South Korea were built in China.",
+        "overlay": "Three out of four built in China",
         "visual": "Rows of new Teslas at Giga Shanghai, then the Shanghai factory at dusk with car lots. Illustrations of China-made cars, not a Korean registration photo.",
         "lib": [
           "giga-shanghai-export.jpg"
@@ -181,7 +177,7 @@
       {
         "part": "tension",
         "t": "13-18s",
-        "text": "U.S.-made cars can run FSD under the trade deal, while China-made cars need an exemption.",
+        "text": "American-made cars can run FSD under the trade deal, while China-made cars need an exemption.",
         "overlay": "China-made cars need exemption",
         "visual": "A desert highway from the driver's seat with the lane visualisation, then a city cabin with the driving screen and hands in the lap.",
         "img": [
@@ -209,12 +205,10 @@
         "t": "23-28s",
         "text": "The agency still wants safety data, and those cars stay locked out.",
         "overlay": "Those cars stay locked out",
-        "visual": "A Tesla cabin at night in rain with the driving visualisation, then a white Model 3 on a coastal highway. Distinct from the opening frame.",
-        "lib": [
-          "fsd-screen-rain-night.jpg"
-        ],
+        "visual": "A Tesla cabin screen with the driving visualisation in rain, then a white Model 3 centred on a coastal road. Distinct from the opening frame.",
         "img": [
-          "models/m3h-4.jpg"
+          "lib/fsd-screen-rain-night.jpg",
+          "models/m3h-5.jpg"
         ],
         "stock": false
       }

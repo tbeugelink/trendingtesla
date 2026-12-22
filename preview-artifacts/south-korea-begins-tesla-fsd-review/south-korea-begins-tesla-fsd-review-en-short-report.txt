@@ -1,0 +1,9 @@
+real footage 0% of screen time (0.0s of 22.5s, 0 clips). Target is 70%. Stills fill the rest.
+beat 1: pinned still (modely-front.jpg, modely-drive-away.jpg) — Nearly one hundred eighty thousand Teslas cannot use FSD.
+beat 2: pinned still (fsd-night-rain.jpg, fsd-screen-highway.jpg) — South Korea's safety agency just opened its first review.
+beat 3: pinned still (gigafactory-shanghai.jpg, giga-shanghai-export.jpg) — Here's why: three out of four Teslas in South Korea were built in China.
+beat 4: pinned still (fsd-highway-sunset.jpg, fsd-screen-city.jpg) — American-made cars can run FSD under the trade deal, while China-made cars need an exemption.
+beat 5: pinned still (fsd.jpg, software-update-screen.jpg) — Tesla applied on October twenty-second and sent more papers on December seventh.
+beat 6: pinned still (fsd-screen-rain-night.jpg, m3h-5.jpg) — The agency still wants safety data, and those cars stay locked out.
+own-photo clip not used: switched off for this article (short.hook_clip = false)
+loop: "The agency still wants safety data, and those cars stay locked out." -> "Nearly one hundred eighty thousand Teslas cannot use FSD."

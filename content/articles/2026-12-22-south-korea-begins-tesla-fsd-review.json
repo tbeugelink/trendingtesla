@@ -1,0 +1,223 @@
+{
+  "slug": "south-korea-begins-tesla-fsd-review",
+  "date": "2026-12-22",
+  "time": "20:12",
+  "category": "fsd",
+  "models": [
+    "model-3",
+    "model-y"
+  ],
+  "layer": "tesla",
+  "topic": "fsd",
+  "card": {
+    "en": "South Korea begins Tesla FSD technical review",
+    "nl": "Zuid-Korea start technische beoordeling van Tesla FSD"
+  },
+  "image": "lib/modely-front.jpg",
+  "image_lock": true,
+  "images": [
+    "lib/modely-front.jpg",
+    "lib/fsd-screen-highway.jpg",
+    "lib/giga-shanghai-export.jpg",
+    "lib/fsd-screen-city.jpg",
+    "topics/fsd-3.jpg",
+    "lib/eu-brussels-tesla.jpg"
+  ],
+  "credits": [
+    {
+      "credit": "TrendingTesla library images of a white Tesla Model Y on a wet city street, of a Tesla cabin with hands on the wheel and the driving screen on a highway, of rows of new Teslas at Giga Shanghai, of a Tesla cabin with the driving screen in city traffic, of a Tesla highway view with the driving visualisation, and of a white Model Y by EU flags in Brussels. Not photographs of the 18 December 2026 Seoul meeting, of KATRI, or of a Korean test track",
+      "page": "https://trendingtesla.com/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "SBS News — Korea holds first technical review of Tesla FSD exemption request",
+      "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008903351"
+    },
+    {
+      "title": "Eletric-Vehicles — Tesla FSD gets first Korean technical review as agency awaits key data",
+      "url": "https://eletric-vehicles.com/tesla/tesla-fsd-gets-first-korean-technical-review-as-agency-awaits-key-data/"
+    },
+    {
+      "title": "EVwire — South Korea Tesla FSD exemption technical review for China-made Teslas",
+      "url": "https://evwire.com/p/south-korea-tesla-fsd-exemption-technical-review-china-made-teslas"
+    },
+    {
+      "title": "Drive Tesla — South Korea Tesla FSD review",
+      "url": "https://driveteslacanada.ca/news/south-korea-tesla-fsd-review/"
+    }
+  ],
+  "label": {
+    "style": "c",
+    "en": {
+      "sub": "SOUTH KOREA",
+      "text": "FSD REVIEW"
+    },
+    "nl": {
+      "sub": "ZUID-KOREA",
+      "text": "FSD-TOETS"
+    }
+  },
+  "gen_image": {
+    "prompt": "Editorial illustration of the same white Model Y as the reference, left-hand drive, parked on a wet city street at sunset, the car large and sharp in the horizontal centre, calm wet pavement in the lower-left third, no people, no faces, no readable signs, no logos other than the car's own mark, no text, no licence plate. An illustration of a Tesla in a city, not a photograph of the 18 December 2026 Seoul meeting or of any person.",
+    "subject": "white Model Y, left-hand drive, on a wet city street, as in the Model Y reference",
+    "refs": [
+      {
+        "src": "lib/modely-front.jpg"
+      },
+      {
+        "src": "lib/fsd-screen-highway.jpg"
+      }
+    ],
+    "profile": "editorial",
+    "category": "A",
+    "describe": "Illustration of a white Model Y on a wet city street. Not a photograph of the 18 December 2026 Seoul meeting.",
+    "extra": [
+      {
+        "prompt": "Inside the same white Model Y, left-hand drive, the driver's hands on the wheel, the centre screen showing a blue driving path on a highway, sunset light through the windscreen, no readable text on the screen, no faces, no logos other than the wheel mark",
+        "describe": "The same Model Y cabin, hands on the wheel, blue driving path on the screen, highway ahead"
+      },
+      {
+        "prompt": "The same white Model Y seen from the front three-quarter on a city street, left-hand drive, right side of the road, the car large in the horizontal centre, calm pavement in the lower-left third, no people, no faces, no readable signs, no text, no licence plate",
+        "describe": "The same white Model Y on a city street, front three-quarter view"
+      }
+    ]
+  },
+  "en": {
+    "title": "South Korea begins Tesla FSD technical review",
+    "description": "South Korea's vehicle-safety institute held its first technical review meeting with Tesla on 18 December 2026 over an FSD (Supervised) exemption. About 180,000 China-made Teslas in the country still cannot use the system, and no final decision date has been announced.",
+    "body": "<p>South Korea has begun a technical review of Tesla FSD (Supervised), and about 180,000 China-made Teslas registered in the country still cannot use the system. On 18 December 2026 the Korea Automobile Testing &amp; Research Institute, part of the Korea Transportation Safety Authority, held its first technical review meeting with Tesla on the company's regulatory exemption request. Three KATRI departments took part: international standards and harmonization, autonomous driving, and manufacturing defects. About 240,000 Tesla vehicles are registered in South Korea. Roughly 180,000 of them, about three in four and nearly 77 percent, were manufactured in China. SBS News, Eletric-Vehicles, EVwire and Drive Tesla all report that first meeting. The pictures on this page show a white Tesla Model Y, a cabin with the driver's hands on the wheel, rows of new cars at Giga Shanghai, a city driving screen, a highway driving screen and a Model Y beside EU flags. They illustrate the cars and the software this review is about. They are not photographs of the 18 December meeting in Seoul. The review has started, and no Tesla vehicle was brought in to test FSD at that first meeting.</p>\n<h2>What happened at the first technical review meeting?</h2>\n<p><strong>KATRI held its first technical review meeting with Tesla on 18 December 2026, and no Tesla vehicle was brought in to test FSD.</strong> SBS News, Eletric-Vehicles, EVwire and Drive Tesla all report that meeting and the exemption request behind it. The three departments that took part cover international standards and harmonization, autonomous driving, and manufacturing defects. A first meeting without a test car is still only the start of the technical work. The cars that cannot use FSD today remain the practical problem for owners.</p>\n<h2>How many Tesla cars in South Korea are affected?</h2>\n<p><strong>About 240,000 Tesla vehicles are registered in South Korea, and roughly 180,000 of them cannot currently use FSD (Supervised).</strong> SBS News, Drive Tesla and EVwire all report those two figures. The China-made share is about three in four, nearly 77 percent of the registered Teslas. That is the group locked out of the system for now. The exemption request covers the majority of Teslas on Korean roads. Those China-made cars still need a separate legal path from the U.S.-made cars that already run FSD.</p>\n<h2>Why can U.S.-made Teslas use FSD while China-made cars cannot?</h2>\n<p><strong>South Korea's vehicle safety standards require drivers to keep their hands on the wheel, which FSD (Supervised) does not satisfy, and China-made Teslas must obtain a special regulatory exemption.</strong> EVwire and Eletric-Vehicles both report that hands-on-wheel rule and the exemption requirement. U.S.-made Teslas can already run FSD (Supervised) in South Korea because the Korea–U.S. free trade agreement recognizes U.S. safety standards. China-made cars do not get that recognition, so they stay outside the system until an exemption is granted. That is why Tesla Korea filed for an exemption, and why the first filing itself became a problem.</p>\n<h2>So when did Tesla apply for the exemption?</h2>\n<p><strong>Tesla Korea originally applied for the exemption on 22 October 2026, and regulators found that the initial filing lacked sufficient information to evaluate safety.</strong> SBS News, Drive Tesla and Eletric-Vehicles all report that first application and the missing information. On 7 December 2026 Tesla Korea submitted supplemental documents, including the roughly 200-page technical report it submitted to Dutch vehicle regulators, along with a Korean translation. SBS News, Drive Tesla and Eletric-Vehicles all report that later filing and the Dutch report. After those extra papers, the agency still said requested technical data had not arrived.</p>\n<h2>What is still missing, and what comes next?</h2>\n<p><strong>KATRI officials said Tesla had still not handed over requested additional technical data, including details about its safe-driving logic.</strong> Drive Tesla, Eletric-Vehicles and SBS News all report that missing data. Once sufficient materials are submitted, the Ministry of Land, Infrastructure and Transport and KATRI plan to verify safety with real vehicles on test tracks and public roads. Drive Tesla and Eletric-Vehicles both report that next step. Officials flagged Korean-specific checks, including speed limits in school and child-protection zones, pedestrian safety during right turns, and driver monitoring. No timeline for a final decision has been announced. Drive Tesla, Eletric-Vehicles and SBS News all report that open end date. A review with no decision date leaves owners of China-made cars waiting, even as other markets have already moved further.</p>\n<h2>So how does this sit next to Europe and China?</h2>\n<p><strong>In Europe, EU member states voted on 15 December 2026 to back bloc-wide approval of Tesla Assisted Driving, Europe's name for FSD Supervised, and that vote still awaits final European Commission adoption.</strong> EVwire and Eletric-Vehicles both report that 15 December vote and the pending Commission step. Earlier in December, on 4 December, Tesla began rolling out FSD-based Tesla Assisted Driving in China. EVwire and Eletric-Vehicles both report that China rollout. Those two steps do not grant the Korean exemption. In South Korea, the first technical review has started, the China-made cars still cannot use FSD, and no final decision date has been announced.</p>"
+  },
+  "nl": {
+    "title": "Zuid-Korea start technische beoordeling van Tesla FSD",
+    "description": "Het Zuid-Koreaanse instituut voor voertuigveiligheid hield op 18 december 2026 het eerste technische overleg met Tesla over een ontheffing voor FSD (Supervised). Ongeveer 180.000 in China gebouwde Tesla's in het land kunnen het systeem nog niet gebruiken, en er is geen datum voor een eindbesluit genoemd.",
+    "body": "<p>Zuid-Korea is begonnen aan een technische beoordeling van Tesla FSD (Supervised), en ongeveer 180.000 in China gebouwde Tesla's in het land kunnen het systeem nog niet gebruiken. Op 18 december 2026 hield het Korea Automobile Testing &amp; Research Institute, onderdeel van de Korea Transportation Safety Authority, het eerste technische overleg met Tesla over de gevraagde ontheffing. Drie afdelingen van KATRI deden mee: internationale normen en harmonisatie, autonoom rijden, en fabricagefouten. In Zuid-Korea staan ongeveer 240.000 Tesla's ingeschreven. Zo'n 180.000 daarvan, ongeveer drie op de vier en bijna 77 procent, zijn in China gebouwd. SBS News, Eletric-Vehicles, EVwire en Drive Tesla melden dat eerste overleg alle vier. De foto's op deze pagina tonen een witte Tesla Model Y, een cabine met de handen aan het stuur, rijen nieuwe auto's bij Giga Shanghai, een rijscherm in de stad, een rijscherm op de snelweg en een Model Y bij EU-vlaggen. Ze illustreren de auto's en de software van deze beoordeling. Het zijn geen foto's van het overleg van 18 december in Seoul. De beoordeling is begonnen, en bij dat eerste overleg is geen Tesla-auto meegebracht om FSD te testen.</p>\n<h2>Wat gebeurde er bij het eerste technische overleg?</h2>\n<p><strong>KATRI hield op 18 december 2026 het eerste technische overleg met Tesla, zonder een Tesla-auto om FSD te testen.</strong> SBS News, Eletric-Vehicles, EVwire en Drive Tesla melden dat overleg en het ontheffingsverzoek alle vier. De drie afdelingen gaan over internationale normen en harmonisatie, autonoom rijden, en fabricagefouten. Een eerste overleg zonder testauto is nog maar het begin van het technische werk. De auto's die FSD vandaag niet kunnen gebruiken, blijven het probleem voor eigenaren.</p>\n<h2>Hoeveel Tesla's in Zuid-Korea zijn getroffen?</h2>\n<p><strong>In Zuid-Korea staan ongeveer 240.000 Tesla's ingeschreven, en zo'n 180.000 daarvan kunnen FSD (Supervised) nu niet gebruiken.</strong> SBS News, Drive Tesla en EVwire noemen die twee cijfers alle drie. Het aandeel uit China is ongeveer drie op de vier, bijna 77 procent van de ingeschreven Tesla's. Dat is de groep die het systeem voorlopig niet krijgt. Het verzoek gaat over de meerderheid van de Tesla's op de Koreaanse weg. Die auto's uit China hebben nog een ander juridisch pad nodig dan de auto's uit de VS die FSD al kunnen gebruiken.</p>\n<h2>Waarom kunnen Tesla's uit de VS FSD gebruiken en auto's uit China niet?</h2>\n<p><strong>De Zuid-Koreaanse veiligheidsnormen eisen dat bestuurders hun handen aan het stuur houden, en daar voldoet FSD (Supervised) niet aan, terwijl Tesla's uit China een speciale wettelijke ontheffing nodig hebben.</strong> EVwire en Eletric-Vehicles melden die regel over handen aan het stuur en die ontheffingsplicht allebei. Tesla's uit de VS kunnen FSD (Supervised) in Zuid-Korea al gebruiken, omdat het vrijhandelsakkoord tussen Korea en de VS Amerikaanse veiligheidsnormen erkent. Auto's uit China krijgen die erkenning niet, dus blijven ze buiten het systeem tot er een ontheffing komt. Daarom vroeg Tesla Korea een ontheffing aan, en de eerste aanvraag zelf werd een probleem.</p>\n<h2>Dus wanneer vroeg Tesla de ontheffing aan?</h2>\n<p><strong>Tesla Korea vroeg de ontheffing aan op 22 oktober 2026, en de toezichthouders vonden dat de eerste aanvraag te weinig informatie bevatte om de veiligheid te beoordelen.</strong> SBS News, Drive Tesla en Eletric-Vehicles melden die eerste aanvraag en de ontbrekende informatie alle drie. Op 7 december 2026 diende Tesla Korea aanvullende stukken in, waaronder het technische rapport van ongeveer 200 pagina's voor de Nederlandse voertuigtoezichthouder, plus een Koreaanse vertaling. SBS News, Drive Tesla en Eletric-Vehicles melden die latere indiening en het Nederlandse rapport alle drie. Na die extra stukken zei het instituut nog steeds dat gevraagde technische gegevens ontbraken.</p>\n<h2>Wat ontbreekt er nog, en wat komt hierna?</h2>\n<p><strong>Functionarissen van KATRI zeiden dat Tesla extra technische gegevens nog niet had overhandigd, waaronder details over de logica voor veilig rijden.</strong> Drive Tesla, Eletric-Vehicles en SBS News melden die ontbrekende gegevens alle drie. Zodra er voldoende materiaal is, willen het ministerie van Land, Infrastructuur en Transport en KATRI de veiligheid toetsen met echte auto's op testbanen en openbare wegen. Drive Tesla en Eletric-Vehicles melden die volgende stap allebei. Functionarissen noemden Koreaanse controles, waaronder snelheidslimieten in schoolzones en zones ter bescherming van kinderen, de veiligheid van voetgangers bij rechts afslaan, en toezicht op de bestuurder. Er is geen termijn genoemd voor een eindbesluit. Drive Tesla, Eletric-Vehicles en SBS News melden die open einddatum alle drie. Zonder besluitdatum wachten eigenaren van auto's uit China, terwijl andere markten al verder zijn.</p>\n<h2>Dus hoe verhoudt dit zich tot Europa en China?</h2>\n<p><strong>In Europa stemden de EU-lidstaten op 15 december 2026 voor goedkeuring van Tesla Assisted Driving in de hele unie, de Europese naam voor FSD Supervised, en die stemming wacht nog op aanname door de Europese Commissie.</strong> EVwire en Eletric-Vehicles melden die stemming van 15 december en de nog open stap van de Commissie allebei. Eerder in december, op 4 december, begon Tesla in China met de uitrol van Tesla Assisted Driving op basis van FSD. EVwire en Eletric-Vehicles melden die Chinese uitrol allebei. Die twee stappen geven de Koreaanse ontheffing niet. In Zuid-Korea is de eerste technische beoordeling begonnen, kunnen de auto's uit China FSD nog niet gebruiken, en is er geen datum voor een eindbesluit genoemd.</p>"
+  },
+  "short": {
+    "hook": "number",
+    "hook_clip": false,
+    "hook_motion": "The white Model Y stays centred on the wet street while sunset light shifts across the body. The camera holds steady.",
+    "yt_title_en": "South Korea Reviews FSD for China Teslas",
+    "yt_title_nl": "Zuid-Korea beoordeelt FSD voor Chinese Tesla's",
+    "hooks": [
+      {
+        "text": "Nearly one hundred eighty thousand Teslas cannot use FSD.",
+        "type": "number"
+      },
+      {
+        "text": "Most Teslas in Korea cannot use FSD.",
+        "type": "claim"
+      },
+      {
+        "text": "China-made Teslas in Korea still lack FSD.",
+        "type": "contrast"
+      }
+    ],
+    "hook_pick": {
+      "index": 0,
+      "why": "The one hundred eighty thousand locked-out cars are the sharpest opening, and the first frame is a white Model Y centred on a wet street."
+    },
+    "loop": {
+      "last": "The agency still wants safety data, and those cars stay locked out.",
+      "how": "The locked-out cars run straight into nearly one hundred eighty thousand Teslas that cannot use FSD when the Short restarts."
+    },
+    "proof": {
+      "source": "SBS News, Drive Tesla and EVwire, 21-22 December 2026",
+      "why": "All three report about 240,000 Teslas registered in South Korea, roughly 180,000 of them China-made and unable to use FSD (Supervised), while the first technical review has started and no final decision date has been announced."
+    },
+    "learning": {
+      "test": "Open on nearly 180,000 Teslas that cannot use FSD, then pay it off with China-made cars still locked out and no decision date."
+    },
+    "signals": {
+      "hook": "number",
+      "note": "A locked-out fleet number, paid off by China-made cars still waiting with no decision date."
+    },
+    "en": "Nearly one hundred eighty thousand Teslas cannot use FSD. South Korea's safety agency just opened its first review. Here's why: three in four Teslas there were built in China. U.S.-made cars can run FSD under the trade deal, while China-made cars need an exemption. Tesla applied on October twenty-second and sent more papers on December seventh. The agency still wants safety data, and those cars stay locked out.",
+    "nl": "Bijna honderdtachtigduizend Tesla's kunnen FSD niet gebruiken. De Zuid-Koreaanse veiligheidsdienst is zojuist begonnen aan de eerste beoordeling. Daarom: drie op de vier Tesla's daar zijn in China gebouwd. Auto's uit de VS kunnen FSD gebruiken dankzij het handelsverdrag, terwijl auto's uit China een ontheffing nodig hebben. Tesla vroeg die aan op tweeëntwintig oktober en stuurde extra stukken op zeven december. De dienst wil nog veiligheidsgegevens, en die auto's blijven buitengesloten.",
+    "story": [
+      {
+        "part": "hook",
+        "t": "0-3s",
+        "text": "Nearly one hundred eighty thousand Teslas cannot use FSD.",
+        "overlay": "180,000 Teslas cannot use FSD",
+        "visual": "A white Tesla Model Y centred on a wet city street at sunset, then a white Model Y on a Dutch highway. Illustrations of the cars, not a photograph of the Seoul meeting.",
+        "lib": [
+          "modely-front.jpg"
+        ],
+        "img": [
+          "models/myj-9.jpg"
+        ],
+        "sfx": "tyres on wet pavement",
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "3-7s",
+        "text": "South Korea's safety agency just opened its first review.",
+        "overlay": "First technical review opened",
+        "visual": "A Tesla cabin with hands on the wheel and the driving path on a highway screen, then a highway view from the driver's seat with the driving visualisation.",
+        "lib": [
+          "fsd-screen-highway.jpg"
+        ],
+        "img": [
+          "topics/fsd-3.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "7-13s",
+        "text": "Here's why: three in four Teslas there were built in China.",
+        "overlay": "Three in four were built in China",
+        "visual": "Rows of new Teslas at Giga Shanghai, then the Shanghai factory at dusk with car lots. Illustrations of China-made cars, not a Korean registration photo.",
+        "lib": [
+          "giga-shanghai-export.jpg"
+        ],
+        "img": [
+          "topics/gigafactory-shanghai.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "13-18s",
+        "text": "U.S.-made cars can run FSD under the trade deal, while China-made cars need an exemption.",
+        "overlay": "China-made cars need exemption",
+        "visual": "A desert highway from the driver's seat with the lane visualisation, then a city cabin with the driving screen and hands in the lap.",
+        "img": [
+          "topics/fsd-highway-sunset.jpg",
+          "lib/fsd-screen-city.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "18-23s",
+        "text": "Tesla applied on October twenty-second and sent more papers on December seventh.",
+        "overlay": "Applied Oct 22, papers Dec 7",
+        "visual": "A Tesla software-update screen in a garage at night, then a driver's hand on a Tesla navigation screen on a city street.",
+        "lib": [
+          "software-update-screen.jpg"
+        ],
+        "img": [
+          "topics/fsd.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "payoff",
+        "t": "23-28s",
+        "text": "The agency still wants safety data, and those cars stay locked out.",
+        "overlay": "Those cars stay locked out",
+        "visual": "A Tesla cabin at night in rain with the driving visualisation, then a white Model 3 on a coastal highway. Distinct from the opening frame.",
+        "lib": [
+          "fsd-screen-rain-night.jpg"
+        ],
+        "img": [
+          "models/m3h-4.jpg"
+        ],
+        "stock": false
+      }
+    ]
+  }
+}

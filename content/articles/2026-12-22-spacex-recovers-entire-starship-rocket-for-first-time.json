@@ -19,40 +19,63 @@
   "image_lock": true,
   "images": [
     "hubs/starship-15.jpg",
+    "news/starmind-starlink-train.jpg",
     "hubs/starship-5-catch.jpg",
-    "lib/starship-booster-catch.jpg",
+    "news/starship-booster-reaches-its-florida-launch-pad-2.jpg",
+    "lib/starship-pad.jpg",
     "lib/starship-launch.jpg",
-    "gen/how-spacex-catches-starship-ship-no-wings-no-legs-no-parachute.jpg",
-    "gen/how-spacex-catches-both-starship-stages-why-ship-takes-22-hours-booster-7-minutes.jpg"
+    "gen/how-spacex-catches-starship-ship-no-wings-no-legs-no-parachute.jpg"
   ],
   "credits": [
     {
       "file": "hubs/starship-15.jpg",
-      "credit": "SpaceX, CC BY 4.0, via Wikimedia Commons. Ship 42 of Flight 15 beside the tower during the catch on 14 November 2026. Not Ship 43 and not Flight 16",
+      "credit": "SpaceX, CC BY 4.0, via Wikimedia Commons. Ship 42 of Flight 15 beside the tower during the catch on 14 November 2026. An earlier ship catch stands in for Flight 16. Not Ship 43 and not the Tuesday catch",
       "page": "https://commons.wikimedia.org/wiki/File:Starship_Flight_15.jpg"
     },
     {
+      "file": "news/starmind-starlink-train.jpg",
+      "credit": "M. Lewinsky, CC BY 4.0, Wikimedia Commons. Starlink satellites passing overhead. Not the 24 Starlink V3 satellites deployed by Ship 43",
+      "page": "https://commons.wikimedia.org/wiki/File:Starlink_Satellites_Overhead.jpg"
+    },
+    {
       "file": "hubs/starship-5-catch.jpg",
-      "credit": "Bech, Prospectprospekt and Steve Jurvetson, CC BY 2.0, via Wikimedia Commons. The Super Heavy booster of Flight 5 beside the tower during the catch on 13 October 2024. An earlier booster catch, not Booster 23",
+      "credit": "Bech, Prospectprospekt and Steve Jurvetson, CC BY 2.0, via Wikimedia Commons. The Super Heavy booster of Flight 5 beside the tower during the catch on 13 October 2024. An earlier booster catch stands in for Booster 23. Not Booster 23 and not Flight 16",
       "page": "https://commons.wikimedia.org/wiki/File:Starship_5_Booster_Landing_on_Mechzilla.jpg"
     },
     {
-      "credit": "TrendingTesla library illustrations of a Super Heavy booster beside the catch arms, a Starship liftoff, a Starship upper stage held by the tower arms, and a Starship upper stage in orbit. Not photographs of Ship 43 or Flight 16",
+      "file": "news/starship-booster-reaches-its-florida-launch-pad-2.jpg",
+      "credit": "Steve Jurvetson, CC BY 2.0, Wikimedia Commons. A Super Heavy booster held by the tower arms after the Flight 5 catch at Starbase. An earlier catch stands in for Flight 16. Not Booster 23 and not Ship 43",
+      "page": "https://commons.wikimedia.org/wiki/File:SpaceX_Starship_Booster_Back_at_its_Perch_IFT-5.jpg"
+    },
+    {
+      "credit": "TrendingTesla library illustrations of a full Starship stack on the pad, a Starship liftoff, and a Starship upper stage held by the tower arms. Earlier catch photos and these illustrations stand in for Flight 16. Not photographs of Ship 43 or Booster 23",
       "page": "https://trendingtesla.com/"
     }
   ],
   "real_photos": [
     {
       "page": "https://commons.wikimedia.org/wiki/File:Starship_Flight_15.jpg",
-      "describe": "Ship 42 of Flight 15 beside the tower arms during the catch, flame under the ship. Not Ship 43 and not the Tuesday catch",
+      "describe": "Ship 42 of Flight 15 beside the tower arms during the catch, flame under the ship. An earlier ship catch stands in for Flight 16. Not Ship 43 and not the Tuesday catch",
       "file": "hubs/starship-15.jpg",
       "credit": "SpaceX, CC BY 4.0, via Wikimedia Commons"
     },
     {
       "page": "https://commons.wikimedia.org/wiki/File:Starship_5_Booster_Landing_on_Mechzilla.jpg",
-      "describe": "The Super Heavy booster of Flight 5 hovering beside the launch tower during the catch, engines lit under the stage. Not Booster 23",
+      "describe": "The Super Heavy booster of Flight 5 hovering beside the launch tower during the catch, engines lit under the stage. An earlier booster catch stands in for Booster 23. Not Booster 23",
       "file": "hubs/starship-5-catch.jpg",
       "credit": "Bech, Prospectprospekt and Steve Jurvetson, CC BY 2.0, via Wikimedia Commons"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Starlink_Satellites_Overhead.jpg",
+      "describe": "Starlink satellites passing overhead. Not the 24 satellites deployed by Ship 43",
+      "file": "news/starmind-starlink-train.jpg",
+      "credit": "M. Lewinsky, CC BY 4.0, Wikimedia Commons"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:SpaceX_Starship_Booster_Back_at_its_Perch_IFT-5.jpg",
+      "describe": "A Super Heavy booster held by the launch tower's chopstick arms after the Flight 5 catch. An earlier catch stands in for Flight 16. Not Booster 23",
+      "file": "news/starship-booster-reaches-its-florida-launch-pad-2.jpg",
+      "credit": "Steve Jurvetson, CC BY 2.0, Wikimedia Commons"
     }
   ],
   "sources": [
@@ -152,8 +175,8 @@
       "why": "The full recovery is the claim, and the first frame is a Starship upper stage in the tower arms."
     },
     "loop": {
-      "last": "The next test is flying a caught upper stage again.",
-      "how": "The unflown second flight of a caught ship runs straight into SpaceX catching the whole Starship when the Short restarts."
+      "last": "Flight 16 marks humanity's first full orbital rocket recovery, and now only one test remains, flying a caught ship again.",
+      "how": "The unflown second flight of a caught ship runs straight into SpaceX catching the entire Starship when the Short restarts."
     },
     "proof": {
       "source": "Scientific American, SpaceX, Reuters and NASASpaceFlight, 22 December 2026",
@@ -166,83 +189,60 @@
       "hook": "claim",
       "note": "First full orbital-rocket recovery, paid off by a caught upper stage that has not flown twice."
     },
-    "en": "SpaceX caught the whole Starship. After reentry and a landing burn, Mechazilla grabbed Ship 43 at Pad 2. Here's why that matters: Booster 23 was already waiting on the arms from Monday. That means Flight 16 recovered both stages of an orbital rocket for the first time. The ship had flown more than 14 orbits and deployed 24 Starlink satellites. The next test is flying a caught upper stage again.",
-    "nl": "SpaceX ving de hele Starship. Na de terugkeer en een landingsbrand greep Mechazilla schip 43 bij Pad 2. Daarom doet dat ertoe: booster 23 hing sinds maandag al aan de armen. Dat betekent dat vlucht 16 voor het eerst beide trappen van een orbitale raket heeft geborgen. Het schip had meer dan 14 omlopen gevlogen en 24 Starlink-satellieten uitgezet. De volgende test is een gevangen bovenste trap opnieuw laten vliegen.",
+    "en": "SpaceX just caught the entire Starship for the first time ever. After deploying twenty-four Starlink satellites, Ship 43 returned Tuesday and landed in Mechazilla's arms at Starbase. That only worked because crews cleared Booster 23 off the pad overnight after catching it Monday. Flight 16 marks humanity's first full orbital rocket recovery, and now only one test remains, flying a caught ship again.",
+    "nl": "SpaceX ving voor het eerst de hele Starship. Na het uitzetten van vierentwintig Starlink-satellieten keerde schip 43 dinsdag terug en landde in de armen van Mechazilla bij Starbase. Dat lukte alleen doordat teams booster 23 's nachts van het platform rolden na de vangst op maandag. Vlucht 16 is de eerste volledige berging van een orbitale raket, en nu blijft er maar één test over: een gevangen schip opnieuw laten vliegen.",
     "story": [
       {
         "part": "hook",
-        "t": "0-2s",
-        "text": "SpaceX caught the whole Starship.",
-        "overlay": "Caught the whole Starship",
+        "t": "0-3s",
+        "text": "SpaceX just caught the entire Starship for the first time ever.",
+        "overlay": "Caught the entire Starship",
         "img": [
           "hubs/starship-15.jpg"
         ],
         "lock": true,
         "stock": false,
-        "sfx": "a landing burn hiss beside the tower",
-        "visual": "Ship 42 of Flight 15 beside the tower arms during an earlier catch. Not Ship 43 and not Flight 16."
+        "visual": "Ship 42 of Flight 15 beside the tower arms during an earlier catch. An earlier ship catch stands in for Flight 16. Not Ship 43."
       },
       {
         "part": "tension",
-        "t": "2-7s",
-        "text": "After reentry and a landing burn, Mechazilla grabbed Ship 43 at Pad 2.",
-        "overlay": "Mechazilla grabbed Ship 43",
+        "t": "3-10s",
+        "text": "After deploying twenty-four Starlink satellites, Ship 43 returned Tuesday and landed in Mechazilla's arms at Starbase.",
+        "overlay": "Ship 43 caught at Starbase",
         "img": [
-          "hubs/starship-15.jpg",
+          "news/starmind-starlink-train.jpg",
           "gen/how-spacex-catches-starship-ship-no-wings-no-legs-no-parachute.jpg"
         ],
         "stock": false,
-        "visual": "An earlier ship catch at the tower, then an illustration of a Starship upper stage held by the catch arms. Not Ship 43."
+        "visual": "Starlink satellites crossing the night sky, then an illustration of a Starship upper stage held by the catch arms. Not photographs of Ship 43 or Flight 16."
       },
       {
         "part": "tension",
-        "t": "7-12s",
-        "text": "Here's why that matters: Booster 23 was already waiting on the arms from Monday.",
-        "overlay": "Booster 23 already on the arms",
+        "t": "10-17s",
+        "text": "That only worked because crews cleared Booster 23 off the pad overnight after catching it Monday.",
+        "overlay": "Booster 23 cleared overnight",
         "img": [
           "hubs/starship-5-catch.jpg"
         ],
         "lib": [
-          "starship-booster-catch.jpg"
-        ],
-        "stock": false,
-        "visual": "An earlier Super Heavy booster catch beside the tower, then a library illustration of a booster at the catch arms. Not Booster 23."
-      },
-      {
-        "part": "tension",
-        "t": "12-18s",
-        "text": "That means Flight 16 recovered both stages of an orbital rocket for the first time.",
-        "overlay": "Both stages recovered intact",
-        "img": [
-          "hubs/starship-15.jpg",
-          "hubs/starship-5-catch.jpg"
-        ],
-        "stock": false,
-        "visual": "An earlier ship catch, then an earlier booster catch. Together they stand for both halves, not photographs of Flight 16."
-      },
-      {
-        "part": "tension",
-        "t": "18-23s",
-        "text": "The ship had flown more than 14 orbits and deployed 24 Starlink satellites.",
-        "overlay": "Flew 14 orbits with Starlink",
-        "img": [
-          "gen/how-spacex-catches-both-starship-stages-why-ship-takes-22-hours-booster-7-minutes.jpg",
-          "news/starmind-starlink-train.jpg"
-        ],
-        "stock": false,
-        "visual": "An illustration of a Starship upper stage in orbit, then Starlink satellites crossing the night sky. Not photographs of Ship 43."
-      },
-      {
-        "part": "payoff",
-        "t": "23-28s",
-        "text": "The next test is flying a caught upper stage again.",
-        "overlay": "Next test is flying again",
-        "lib": [
-          "starship-launch.jpg",
           "starship-pad.jpg"
         ],
         "stock": false,
-        "visual": "A Starship liftoff illustration, then the full stack on the pad. The reuse flight has not happened."
+        "visual": "An earlier Super Heavy booster catch beside the tower, then the full stack on the pad that crews had to clear. Not Booster 23."
+      },
+      {
+        "part": "payoff",
+        "t": "17-25s",
+        "text": "Flight 16 marks humanity's first full orbital rocket recovery, and now only one test remains, flying a caught ship again.",
+        "overlay": "One test remains: fly again",
+        "img": [
+          "news/starship-booster-reaches-its-florida-launch-pad-2.jpg"
+        ],
+        "lib": [
+          "starship-launch.jpg"
+        ],
+        "stock": false,
+        "visual": "A Super Heavy booster held by the tower arms after an earlier catch, then a Starship liftoff. Earlier catch photos stand in for Flight 16. The reuse flight has not happened."
       }
     ]
   }

@@ -1,12 +1,18 @@
 ---
 title_en: Phone mounts for Model 3 and Y
 title_nl: Telefoonhouders voor Model 3 en Y
-description_en: Phone mounts on Amazon.nl that name a Model 3 or a Model Y. Read where each one attaches.
-description_nl: Telefoonhouders op Amazon.nl die een Model 3 of een Model Y noemen. Lees waar elk bevestigt.
+description_en: A vent clip, a Highland and Juniper magnetic mount, and a screen-edge clip are three different fittings. The phone key still has to work.
+description_nl: Een roosterklem, een magnetische houder voor Highland en Juniper, en een klem op de schermrand zijn drie verschillende bevestigingen. De telefoonsleutel moet blijven werken.
 ---
 
-en: A mount for the vent is not a clip for the screen. Read where the listing says it attaches, and check the current price.
-nl: Een houder voor het ventilatierooster is geen klem voor het scherm. Lees waar hij vastzit, en kijk de actuele prijs na.
+en: A Tesla already has a phone dock and, on current cars, a wireless charger in the console. A mount is for the times you want the phone in view: a passenger navigating, a cable that the pad does not like, or a phone without wireless charging. The [Model 3 owner's manual](https://www.tesla.com/ownersmanual/model3/en_eu/Owners_Manual.pdf) treats the phone as a key. A mount that hides the phone in a metal case, or that sits on the wireless pad, can get in the way of that key. Keep the phone where the car can still see it when you need to drive.
+nl: Een Tesla heeft al een plek voor de telefoon en, bij huidige auto's, een draadloze lader in de console. Een houder is voor de momenten dat je de telefoon in zicht wilt: een passagier die navigeert, een telefoon die je via een kabel wilt laden, of een telefoon zonder draadloos laden. De [handleiding van de Model 3](https://www.tesla.com/ownersmanual/model3/en_eu/Owners_Manual.pdf) behandelt de telefoon als sleutel. Een houder die de telefoon in een metalen hoes verstopt, of die op het draadloze vlak zit, kan die sleutel in de weg zitten. Houd de telefoon waar de auto hem nog ziet als je moet rijden.
+
+en: ## Three ways to hold the phone
+nl: ## Drie manieren om de telefoon vast te zetten
+
+en: Three fittings appear below. A vent clip uses the dashboard groove. A magnetic vent mount is cut for Highland and Juniper vents, and not for Performance. A screen-edge clip grips a thin display. Tesla's manual warns against a screen protector because extra layers can cause false touches. A clip that pinches the display edge is a similar risk if it presses the glass. Prefer a vent mount when the car's vent matches. Use a screen clip only if you accept contact with the display edge.
+nl: Hieronder staan drie bevestigingen. Een roosterklem gebruikt de groef in het dashboard. Een magnetische roosterhouder is gemaakt voor de roosters van Highland en Juniper, en niet voor Performance. Een klem op de schermrand grijpt een dun display. De handleiding van Tesla waarschuwt tegen een schermbeschermer, omdat extra lagen valse aanrakingen kunnen geven. Een klem die de schermrand knijpt, geeft een vergelijkbaar risico als hij op het glas drukt. Kies een roosterhouder als het rooster van de auto past. Gebruik een schermklem alleen als je contact met de schermrand accepteert.
 
 :::product
 name_en: elago mount for Model 3 and Y
@@ -18,6 +24,9 @@ button_en: Compare on Amazon
 button_nl: Vergelijk op Amazon
 :::
 
+en: elago is a vent and groove clip for Model 3 and Model Y, with a 17 mm ball, and it only works with the separate elago magnetic charger. This is the clip, not the phone grip. If you do not already own that elago charger, the clip alone will not hold a phone. It does not split Highland from the older dash, so check the vent against your car before you order. No tape on the dash is the point of a groove clip.
+nl: elago is een rooster- en groefklem voor Model 3 en Model Y, met een kogel van 17 mm, en hij werkt alleen met de losse magnetische elago-lader. Dit is de klem, niet de telefoongreep. Heb je die elago-lader nog niet, dan houdt de klem alleen geen telefoon vast. Highland wordt niet gescheiden van het oudere dashboard, dus vergelijk het rooster met je auto voordat je bestelt. Geen tape op het dashboard is het punt van een groefklem.
+
 :::product
 name_en: Spigen mount for Model 3 and Y
 name_nl: Spigen-houder voor Model 3 en Y
@@ -27,6 +36,9 @@ url: https://www.amazon.nl/dp/B0FLRDQYV3
 button_en: Compare on Amazon
 button_nl: Vergelijk op Amazon
 :::
+
+en: Spigen is the complete magnetic mount for a Highland or a Juniper vent, with twenty magnets for a MagSafe iPhone or a Pixel 10 with Pixelsnap. It excludes Performance on both cars. A phone without MagSafe or Pixelsnap needs a magnetic case or a ring, which this page does not add as a product. No tools and no glue. Slide and rotate to set the angle so the phone does not cover the driver's view of the road or the instrument area.
+nl: Spigen is de complete magnetische houder voor een rooster van Highland of Juniper, met twintig magneten voor een MagSafe-iPhone of een Pixel 10 met Pixelsnap. Performance valt bij beide auto's af. Een telefoon zonder MagSafe of Pixelsnap heeft een magnetische hoes of een ring nodig, en die wordt niet meegeleverd. Geen gereedschap en geen lijm. Schuif en draai om de hoek te zetten, zodat de telefoon het zicht van de bestuurder op de weg of het instrumentenpaneel niet bedekt.
 
 :::product
 name_en: Elecphbo clip for a thin screen
@@ -38,13 +50,35 @@ button_en: Compare on Amazon
 button_nl: Vergelijk op Amazon
 :::
 
-:::compare
-caption_en: Where it attaches
-caption_nl: Waar hij vastzit
-columns_en: elago | Spigen | Elecphbo
-columns_nl: elago | Spigen | Elecphbo
-row_en: Vent and dashboard groove | Magnetic holder | Clip on the screen
-row_nl: Rooster en dashboardgleuf | Magnetische houder | Klem op het scherm
-row_en: Years in the description | Highland and Juniper, not Performance | 2.5 cm or thinner
-row_nl: Jaren in de beschrijving | Highland en Juniper, niet Performance | 2,5 cm of dunner
-:::
+en: Elecphbo grips the side of a thin display, with rubber on the contact faces, a single locking knob, and jaws that hold the phone without a metal ring. It fits screens 2.5 cm thick or thinner. A Tesla centre display is a touchscreen Tesla asks you not to cover. If you use this clip, keep the rubber on the bezel, keep the jaws off the active glass, and swing the phone out of the driver's sight line. A Highland or Juniper owner with a matching vent is better served by the Spigen mount.
+nl: Elecphbo grijpt de zijkant van een dun display, met rubber op de contactvlakken, één vergrendelknop, en klemmen die de telefoon vasthouden zonder metalen ring. Hij past op schermen van 2,5 cm dik of dunner. Een Tesla-middendisplay is een touchscreen dat Tesla vraagt niet te bedekken. Gebruik je deze klem, houd het rubber dan op de rand, houd de klemmen van het actieve glas, en draai de telefoon uit de zichtlijn van de bestuurder. Een Highland- of Juniper-rijder met een passend rooster is beter geholpen met de Spigen-houder.
+
+en: ## Fitting a mount
+nl: ## Een houder monteren
+
+en: Fit a vent mount with the car parked. Clip it, tug it, and drive only after it stays put over a bump in the driveway. Aim the phone so you can glance, not so you have to lean. Remove a mount before a screen clean if it sits near the glass. Do not stick adhesive pads on the vegan-leather dash. Tesla's cleaning notes already warn against harsh products on interior surfaces.
+nl: Monteer een roosterhouder terwijl de auto stilstaat. Klem hem vast, trek eraan, en rijd pas als hij blijft zitten over een hobbel op de oprit. Richt de telefoon zodat je kunt kijken zonder te leunen. Haal een houder weg vóór een schermreiniging als hij bij het glas zit. Plak geen lijmpads op het dashboard van veganistisch leer. Tesla waarschuwt al tegen agressieve middelen op interieurvlakken.
+
+en: ## Questions
+nl: ## Vragen
+
+en: ### Does the elago clip include the phone holder?
+nl: ### Zit de telefoonhouder bij de elago-klem?
+
+en: No. It only works with the separate elago magnetic charger mount.
+nl: Nee. Hij werkt alleen met de losse magnetische elago-laderhouder.
+
+en: ### Will the Spigen mount fit a Performance Highland?
+nl: ### Past de Spigen-houder op een Performance Highland?
+
+en: No. It is not for Performance on Model 3 or Model Y.
+nl: Nee. Hij is niet voor de Performance van Model 3 of Model Y.
+
+en: ### Can I leave the phone on the console charger and skip a mount?
+nl: ### Kan ik de telefoon op de consolelader laten en een houder overslaan?
+
+en: Yes. The console pad is the factory place for the phone. A mount is optional.
+nl: Ja. Het vlak in de console is de fabrieksplek voor de telefoon. Een houder is optioneel.
+
+en: Sources: [Model 3 owner's manual](https://www.tesla.com/ownersmanual/model3/en_eu/Owners_Manual.pdf), including the screen-protector caution.
+nl: Bronnen: [handleiding Model 3](https://www.tesla.com/ownersmanual/model3/en_eu/Owners_Manual.pdf), inclusief de waarschuwing over schermbeschermers.

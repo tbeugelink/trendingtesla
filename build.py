@@ -460,11 +460,15 @@ PAGES = {
                '<p>Hier lees je welke persoonsgegevens trendingtesla.com verwerkt, waarom, en welke rechten je hebt. We houden het zo klein mogelijk: je kunt de hele site lezen zonder account. Advertenties via Google AdSense, en de cookies die daarbij kunnen worden geplaatst, staan hieronder.</p><h2>Wie is verantwoordelijk?</h2><p>Verantwoordelijk voor deze site is trendingtesla.com. Je bereikt ons via het <a href="/nl/contact/">contactformulier</a>.</p><h2>Contactformulier</h2><p>Gebruik je het contactformulier, dan worden je naam, e-mailadres en bericht per e-mail doorgestuurd naar onze mailbox (via Cloudflare Email Routing en onze e-mailprovider). We gebruiken ze alleen om je te antwoorden; de grondslag is ons gerechtvaardigd belang om vragen te beantwoorden, of stappen die je ons zelf vraagt te zetten. Het formulier wordt afgehandeld door de Cloudflare-worker van deze site: die controleert het bericht, past de spamlimiet hieronder toe en mailt het door. Het bericht wordt niet op de website bewaard. We verwijderen je bericht zodra het is afgehandeld, en in elk geval binnen 12 maanden.</p><p>Om spam en misbruik te voorkomen, bewaart het formulier hoogstens twee uur een onherkenbaar gemaakte (gehashte) versie van je IP-adres om te tellen hoeveel berichten er worden verstuurd. Het echte IP-adres wordt niet opgeslagen.</p><h2>Hosting en statistieken</h2><p>De site wordt geleverd via Cloudflare, dat technische gegevens zoals IP-adressen verwerkt om de site te leveren en te beveiligen. Cloudflare kan gegevens buiten de EU verwerken; het gebruikt daarvoor de EU-modelcontractbepalingen en is gecertificeerd onder het EU-VS Data Privacy Framework. Totalen van paginaweergaven lopen via Cloudflare Web Analytics. Dat is zonder cookies, slaat geen persoonsgegevens op, volgt je niet over andere sites en geeft ons alleen totalen. Het script draait voor elke bezoeker zodra de pagina laadt. Toestemming is niet nodig. Lettertypen komen van ons eigen domein, niet van derden.</p><h2>YouTube</h2><p>We publiceren korte video\'s op ons YouTube-kanaal @TrendingTesla. Om onze eigen video\'s te uploaden gebruiken we YouTube API Services; daarbij worden geen gegevens van jou gebruikt. Op video\'s op YouTube zijn de <a href="https://www.youtube.com/t/terms" rel="nofollow noopener" target="_blank">Servicevoorwaarden van YouTube</a> van toepassing, en YouTube verwerkt gegevens volgens het <a href="https://policies.google.com/privacy" rel="nofollow noopener" target="_blank">Privacybeleid van Google</a>.</p><p>Bij een artikel met een video, en op de <a href="/nl/shorts/">Shorts</a>-pagina, kun je die video hier afspelen. Er wordt niets van YouTube geladen als de pagina opent: je ziet de artikelfoto of een miniatuur. Pas als je klikt, of op Enter drukt, laden we een speler van youtube-nocookie.com, het privacyvriendelijkere domein van YouTube. Tot die klik neemt je browser geen contact op met YouTube. Daarna kan YouTube technische gegevens ontvangen, zoals je IP-adres, en zodra het afspelen start cookies plaatsen en gegevens verwerken zoals beschreven in het privacybeleid van Google. We laden geen YouTube-speler op de achtergrond.</p><h2>Je browser</h2><p>Bewaarde artikelen, en de lijst van artikelen die je leuk vond, staan alleen in je eigen browser (local storage), niet op onze servers. Je verwijdert ze door je browsergegevens te wissen.</p><h2>Vind-ik-leuks</h2><p>De vind-ik-leukknop praat met een klein programma op onze host (een Cloudflare-worker). Die krijgt alleen het artikel-id en of je een like toevoegt of weghaalt. De worker bewaart één totaal per artikel en verder niets: geen account, geen cookie en geen IP-adres. Hij kan niet zien wie een artikel leuk vond.</p><h2>Je rechten</h2><p>Je hebt het recht om je persoonsgegevens in te zien, te laten corrigeren of verwijderen, bezwaar te maken tegen het gebruik ervan, en te vragen het gebruik te beperken of de gegevens over te dragen. Stuur je verzoek via het contactformulier; we antwoorden binnen een maand. Je kunt ook een klacht indienen bij de Autoriteit Persoonsgegevens.</p><h2>Cookies en toestemming</h2><p>Het <a href="/nl/cookies/">cookiebeleid</a> noemt elke opslag. Bezoekcijfers hangen niet af van deze banner. Ze zijn anoniem en zonder cookies, gaan over totalen van paginaweergaven, gelden voor elke bezoeker en hebben geen toestemming nodig. De banner is alleen voor advertenties. Je keuze wordt in deze browser bewaard (local storage), zodat we die kunnen onthouden. Dat is geen trackingcookie. Bewaarde artikelen, en de artikelen die je leuk vindt, gebruiken dezelfde opslag in de browser en blijven op dit apparaat. Je wijzigt de keuze wanneer je wilt via Cookie-instellingen in de voettekst. Weigeren laat elk artikel leesbaar. YouTube laadt pas als je op afspelen drukt. Voor advertenties is nog wel toestemming nodig, zoals in het volgende onderdeel staat.</p><h2>Advertenties</h2><p>Op elke pagina staat het script van Google AdSense, zodat Google advertenties kan tonen. Het script laadt mee met de pagina. Het kan cookies plaatsen, ook advertentiecookies, en technische gegevens ontvangen, zoals je IP-adres, browser en globale locatie, zoals beschreven in het <a href="https://policies.google.com/privacy" rel="nofollow noopener" target="_blank">privacybeleid van Google</a> en in <a href="https://policies.google.com/technologies/ads" rel="nofollow noopener" target="_blank">hoe Google gegevens gebruikt van sites of apps die zijn diensten gebruiken</a>. Google kan die gegevens gebruiken om advertenties te leveren en te meten en, waar de wet dat toestaat, om ze te personaliseren. We plaatsen zelf geen advertentieblokken in de pagina, dus er wordt geen lege advertentieruimte gereserveerd en de indeling verspringt daar niet door. Staan automatische advertenties aan in het AdSense-account, dan bepaalt Google waar een advertentie komt.</p><p>In de Europese Economische Ruimte, het Verenigd Koninkrijk en Zwitserland is voor gepersonaliseerde advertenties toestemming nodig via een door Google gecertificeerde toestemmingstool. Deze site toont zelf geen toestemmingsvenster voor advertenties. In die regio\'s verzamelt Google die toestemming met het eigen Europese-regelgevingbericht onder Privacy en berichten, dat in AdSense zit. Als dat bericht verschijnt, kun je gepersonaliseerde advertenties accepteren, weigeren of beheren voordat Google ze gebruikt. Die keuze bewaart Google, niet de banner op deze site. Je kunt advertentiepersonalisatie ook nakijken in <a href="https://adssettings.google.com/" rel="nofollow noopener" target="_blank">de advertentie-instellingen van Google</a>. Accepteren of weigeren op onze banner verandert die bezoekcijfers niet. Voor advertenties blijft toestemming nodig waar de wet dat vraagt, en die keuze verzamelt Google zoals hierboven beschreven.</p><h2>Nieuwsbrief</h2><p>Meld je je aan voor de <a href="/nl/nieuwsbrief/">nieuwsbrief</a>, dan verwerkt MailerLite (MailerLite UAB, EU) je e-mailadres alleen om de nieuwsbrief te versturen. Aanmelden gaat met dubbele bevestiging. Je kunt je op elk moment afmelden via de link in elke e-mail. We delen je e-mailadres niet met anderen. Deze site bewaart het adres zelf niet.</p><h2>Affiliate-links</h2><p>Sommige artikelen kunnen een productblok tonen. Koop je via die link, dan kunnen wij een commissie ontvangen, zonder extra kosten voor jou. De link is gemarkeerd als gesponsord. In het blok staat geen prijs.</p><h2>Wijzigingen</h2><p>Verandert de manier waarop deze site met gegevens omgaat, dan werken we deze pagina eerst bij.</p><p><em>Laatst bijgewerkt: 16 november 2026.</em></p>'),
     },
     "contact": {
-        "en": ("Contact", "Get in touch with TrendingTesla: tips, corrections and questions.",
-               "<p>Spotted a mistake, have a tip or a question? Send us a message.</p>"
+        "en": ("Contact", "Write to TrendingTesla about a correction, a tip, advertising or a privacy request.",
+               "<p>Use this form for a correction, a news tip, an advertising question, or a privacy request. Say which article or page you mean, and what you want changed or checked.</p>"
+               "<p>How we research and correct articles is on the <a href=\"/editorial/\">editorial policy</a>. What we store, and how to ask for access or deletion, is in the <a href=\"/privacy/\">privacy policy</a>. Paid placements are described on the <a href=\"/advertise/\">advertise</a> page.</p>"
+               "<p>The form needs a name, an email address and a message. We use those details only to handle your message, and all enquiries go through this form.</p>"
                '<form class="cform" data-ok="Thanks! Your message has been sent. We will reply as soon as we can." data-err="Sending failed. Please try again later."><label>Name<input name="name" maxlength="100" required autocomplete="name"></label><label>Email<input name="email" type="email" maxlength="200" required autocomplete="email"></label><label class="hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label><label>Message<textarea name="message" rows="7" maxlength="5000" required></textarea></label><button type="submit">Send message</button><p class="cstatus" role="status"></p></form>'),
-        "nl": ("Contact", "Neem contact op met TrendingTesla: tips, correcties en vragen.",
-               "<p>Een fout gezien, een tip of een vraag? Stuur ons een bericht.</p>"
+        "nl": ("Contact", "Neem contact op met TrendingTesla voor een correctie, nieuwstip, advertentievraag of privacyverzoek.",
+               "<p>Gebruik dit formulier voor een correctie, een nieuwstip, een vraag over adverteren of een privacyverzoek. Vermeld welk artikel of welke pagina je bedoelt, en wat je wilt laten aanpassen of nakijken.</p>"
+               "<p>Hoe we artikelen onderzoeken en verbeteren, staat in het <a href=\"/nl/editorial/\">redactiebeleid</a>. Wat we bewaren, en hoe je inzage of verwijdering aanvraagt, staat in het <a href=\"/nl/privacy/\">privacybeleid</a>. Betaalde plaatsingen staan op de pagina <a href=\"/nl/adverteren/\">adverteren</a>.</p>"
+               "<p>Het formulier vraagt een naam, een e-mailadres en een bericht. Die gegevens gebruiken we alleen om op je bericht te reageren; alle berichten lopen via dit formulier.</p>"
                '<form class="cform" data-ok="Bedankt! Je bericht is verstuurd. We reageren zo snel mogelijk." data-err="Versturen is mislukt. Probeer het later nog eens."><label>Naam<input name="name" maxlength="100" required autocomplete="name"></label><label>E-mail<input name="email" type="email" maxlength="200" required autocomplete="email"></label><label class="hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label><label>Bericht<textarea name="message" rows="7" maxlength="5000" required></textarea></label><button type="submit">Verstuur bericht</button><p class="cstatus" role="status"></p></form>'),
     },
     "cookies": {
@@ -7161,8 +7165,19 @@ def hub_guide_html(key, lang, title):
             "name": question,
             "acceptedAnswer": {"@type": "Answer", "text": answer},
         })
+    def _hub_href(href):
+        if lang == "nl" and href.startswith("guides/"):
+            href = "gidsen/" + href[len("guides/"):]
+        tool_nl = {
+            "tools/charging-cost-calculator/": "tools/laadkosten-calculator/",
+            "tools/ev-vs-petrol-calculator/": "tools/elektrisch-vs-benzine-calculator/",
+            "tools/winter-range-calculator/": "tools/winterbereik-calculator/",
+        }
+        if lang == "nl":
+            href = tool_nl.get(href, href)
+        return href
     links = "".join(
-        f'<li><a href="{url(lang, item["href"])}">{esc(item[lang])}</a></li>'
+        f'<li><a href="{url(lang, _hub_href(item["href"]))}">{esc(item[lang])}</a></li>'
         for item in guide["links"])
     faq_ld = {
         "@context": "https://schema.org",
@@ -8916,11 +8931,11 @@ def guide_structured_data(doc, lang, title, desc):
     return ld_script(article) + ld_script(listing) + ld_script(crumb)
 
 
-_GUIDE_LINK = re.compile(r"\[([^\]\n]+)\]\((/[^)\s]+)\)")
+_GUIDE_LINK = re.compile(r"\[([^\]\n]+)\]\(((?:/|https://)[^)\s]+)\)")
 
 
 def _guide_text(text):
-    """Escape guide prose, and turn [label](/path) into an internal link."""
+    """Escape guide prose, and turn [label](/path) or [label](https://...) into a link."""
     parts = []
     pos = 0
     for match in _GUIDE_LINK.finditer(text):
@@ -8928,6 +8943,9 @@ def _guide_text(text):
         label, href = match.group(1), match.group(2)
         if href.startswith("/") and not href.startswith("//") and "\\" not in href:
             parts.append(f'<a href="{esc(href)}">{esc(label)}</a>')
+        elif href.startswith("https://") and "\\" not in href:
+            parts.append(
+                f'<a href="{esc(href)}" rel="noopener noreferrer" target="_blank">{esc(label)}</a>')
         else:
             parts.append(esc(match.group(0)))
         pos = match.end()
@@ -8947,9 +8965,13 @@ def guide_body(doc, lang):
     introduced = False
     for kind, fields in doc["pieces"]:
         if kind == "prose":
-            text = fields.get(lang) or fields.get("en") or ""
-            if str(text).strip():
-                parts.append(f"<p>{_guide_text(str(text))}</p>")
+            text = str(fields.get(lang) or fields.get("en") or "").strip()
+            if text.startswith("### "):
+                parts.append(f"<h3>{_guide_text(text[4:].strip())}</h3>")
+            elif text.startswith("## "):
+                parts.append(f"<h2>{_guide_text(text[3:].strip())}</h2>")
+            elif text:
+                parts.append(f"<p>{_guide_text(text)}</p>")
             if not introduced:
                 parts.append(guide_quick_picks(doc, lang))
                 introduced = True
@@ -9274,6 +9296,99 @@ root.querySelector('[data-out="keep"]').textContent=Math.round(keep*100)+'%';}
     )
 
 
+def _calc_extra(key, lang):
+    """Worked example, which inputs matter, and questions. Numbers follow the calculator formula."""
+    if key == "charging":
+        if lang == "en":
+            return (
+                "<h2>A worked example from the opening values</h2>"
+                "<p>Leave the form on its opening values: 16 kWh per 100 km, 15,000 km a year, a 75 kWh battery, 90% charging efficiency, and the three prices 0.30, 0.45 and 0.40 euro per kWh. Those prices are starting values to replace with your own contract. They are not a published tariff.</p>"
+                "<p>The calculator divides consumption by efficiency, so 16 kWh from the battery needs 16 × 100 / 90 = 17.78 kWh from the supply. At 0.30 euro, 100 km costs 5.33 euro at home. A full 75 kWh charge costs 25.00 euro. A year of 15,000 km costs 800.00 euro. The same kilometres at 0.45 euro on a Supercharger cost 8.00 euro per 100 km, 37.50 euro for a full charge, and 1,200.00 euro a year. Public AC at 0.40 euro costs 7.11 euro per 100 km, 33.33 euro for a full charge, and 1,066.67 euro a year.</p>"
+                "<h2>Which inputs move the result</h2>"
+                "<p>The price per kWh and the kilometres a year move the yearly total the most. Consumption matters next, because every extra kWh per 100 km is multiplied by the year. Efficiency matters because a lower percentage means the meter sees more energy than the battery stores. Battery size changes only the full-charge line. It does not change the cost per 100 km.</p>"
+                "<h2>Questions</h2>"
+                "<h3>Why is the home year exactly 800 euro in the example?</h3>"
+                "<p>15,000 km is 150 blocks of 100 km. Each block needs 17.78 kWh at 0.30 euro, which is 5.333... euro, shown as 5.33. 150 × 5.333... is 800.</p>"
+                "<h3>Should I type the WLTP consumption?</h3>"
+                "<p>Type the consumption you actually see, or a figure you can source. The 16 kWh opening value is a round starting point, not a Tesla specification.</p>"
+                "<h3>Does a faster charger change the yearly cost?</h3>"
+                "<p>Not in this calculator. The yearly line uses kilometres, consumption, efficiency and price. Speed is not an input.</p>"
+            )
+        return (
+            "<h2>Een rekenvoorbeeld met de startwaarden</h2>"
+            "<p>Laat het formulier op de startwaarden staan: 16 kWh per 100 km, 15.000 km per jaar, een accu van 75 kWh, 90 procent laadrendement, en de drie prijzen 0,30, 0,45 en 0,40 euro per kWh. Die prijzen vervang je door het tarief van je eigen contract. Het zijn geen gepubliceerde tarieven.</p>"
+            "<p>De calculator deelt het verbruik door het rendement. Voor 16 kWh uit de accu is dus 16 × 100 / 90 = 17,78 kWh uit het net nodig. Bij 0,30 euro kost 100 km thuis 5,33 euro. Een volle lading van 75 kWh kost 25,00 euro. Een jaar van 15.000 km kost 800,00 euro. Dezelfde kilometers aan een Supercharger van 0,45 euro kosten 8,00 euro per 100 km, 37,50 euro voor een volle lading en 1.200,00 euro per jaar. Openbaar laden op wisselstroom bij 0,40 euro kost 7,11 euro per 100 km, 33,33 euro voor een volle lading en 1.066,67 euro per jaar.</p>"
+            "<h2>Welke invoer de uitkomst het meest verandert</h2>"
+            "<p>De prijs per kWh en het aantal kilometers per jaar wegen het zwaarst in het jaartotaal. Daarna komt het verbruik, omdat elke extra kWh per 100 km over het hele jaar meetelt. Het rendement telt mee omdat een lager percentage betekent dat de meter meer energie ziet dan de accu opslaat. De accugrootte verandert alleen de regel voor een volle lading, niet de kosten per 100 km.</p>"
+            "<h2>Vragen</h2>"
+            "<h3>Waarom komen de jaarkosten thuis precies uit op 800 euro?</h3>"
+            "<p>15.000 km is 150 keer 100 km. Elke 100 km vraagt 17,78 kWh bij 0,30 euro. Dat is 5,333... euro, afgerond 5,33. 150 × 5,333... is 800.</p>"
+            "<h3>Moet ik het WLTP-verbruik invullen?</h3>"
+            "<p>Vul het verbruik in dat je zelf ziet, of een cijfer uit een betrouwbare bron. De startwaarde van 16 kWh is een rond beginpunt, geen specificatie van Tesla.</p>"
+            "<h3>Verandert een snellere lader de jaarlijkse kosten?</h3>"
+            "<p>Niet in deze calculator. De jaarberekening kijkt alleen naar kilometers, verbruik, rendement en stroomprijs, niet naar het laadvermogen.</p>"
+        )
+    if key == "petrol":
+        if lang == "en":
+            return (
+                "<h2>A worked example from the opening values</h2>"
+                "<p>Leave the form on 15,000 km a year, 16 kWh per 100 km, 0.30 euro per kWh, 90% efficiency, 7 litres per 100 km and 1.90 euro per litre. The electricity and petrol prices are starting values to replace. They are not a dated pump price or a household tariff.</p>"
+                "<p>Electricity for the year is 15,000 / 100 × 16 × 100 / 90 × 0.30 = 800.00 euro. Petrol for the year is 15,000 / 100 × 7 × 1.90 = 1,995.00 euro. The difference is 1,195.00 euro for one year. Five years at the same prices is 5,975.00 euro. The five-year line does not add inflation, maintenance or purchase price.</p>"
+                "<h2>Which inputs move the result</h2>"
+                "<p>Kilometres scale both sides. The gap grows when you drive more, as long as petrol stays dearer per kilometre. Petrol price and litres per 100 km set the fuel side. Electricity price, consumption and charging efficiency set the electric side. At 15,000 km a year, each 0.10 euro change in the petrol price moves the yearly gap by 105 euro, while each 0.10 euro change per kWh moves it by about 267 euro.</p>"
+                "<h2>Questions</h2>"
+                "<h3>Why is the electric year the same 800 euro as the charging calculator?</h3>"
+                "<p>Both use the same opening kilometres, consumption, efficiency and home price. This page compares that electricity total with petrol.</p>"
+                "<h3>Does the five-year line assume prices stay still?</h3>"
+                "<p>Yes. It multiplies the yearly difference by five. Type new prices if you want a different assumption.</p>"
+                "<h3>Are insurance, tax and servicing included?</h3>"
+                "<p>No. The calculator compares energy only: electricity against petrol.</p>"
+            )
+        return (
+            "<h2>Een rekenvoorbeeld met de startwaarden</h2>"
+            "<p>Laat het formulier staan op 15.000 km per jaar, 16 kWh per 100 km, 0,30 euro per kWh, 90 procent rendement, 7 liter per 100 km en 1,90 euro per liter. De stroomprijs en de benzineprijs zijn startwaarden die je zelf vervangt. Het zijn geen gedateerde pomp- of huishoudtarieven.</p>"
+            "<p>De stroom voor een jaar is 15.000 / 100 × 16 × 100 / 90 × 0,30 = 800,00 euro. De benzine voor een jaar is 15.000 / 100 × 7 × 1,90 = 1.995,00 euro. Het verschil is 1.195,00 euro in één jaar. Vijf jaar bij dezelfde prijzen is 5.975,00 euro. In het vijfjaarstotaal zitten geen inflatie, onderhoud of aanschafprijs.</p>"
+            "<h2>Welke invoer de uitkomst het meest verandert</h2>"
+            "<p>Het aantal kilometers werkt aan beide kanten door. Het verschil groeit als je meer rijdt, zolang benzine per kilometer duurder blijft. De benzineprijs en het verbruik in liters per 100 km bepalen de brandstofkant. De stroomprijs, het verbruik en het laadrendement bepalen de elektrische kant. Bij 15.000 km per jaar verschuift elke 0,10 euro op de benzineprijs het jaarverschil met 105 euro. Elke 0,10 euro per kWh verschuift het met ongeveer 267 euro.</p>"
+            "<h2>Vragen</h2>"
+            "<h3>Waarom komt elektrisch rijden op dezelfde 800 euro per jaar als in de laadkosten-calculator?</h3>"
+            "<p>Beide rekenen met dezelfde startkilometers, hetzelfde verbruik, hetzelfde rendement en dezelfde thuisprijs. Deze pagina zet dat stroomtotaal naast de benzinekosten.</p>"
+            "<h3>Gaat het vijfjaarstotaal ervan uit dat de prijzen gelijk blijven?</h3>"
+            "<p>Ja. Hij vermenigvuldigt het jaarverschil met vijf. Vul nieuwe prijzen in als je van een andere aanname wilt uitgaan.</p>"
+            "<h3>Zitten verzekering, belasting en onderhoud erin?</h3>"
+            "<p>Nee. De calculator vergelijkt alleen de energiekosten: stroom tegenover benzine.</p>"
+        )
+    if lang == "en":
+        return (
+            "<h2>A worked example from the opening values</h2>"
+            "<p>Leave the form on 500 km WLTP, 0 °C, 120 km/h, heat pump on, and preconditioning off. At 0 °C the temperature table takes off 18%. A heat pump trims that temperature loss to 62% of the original, leaving 11.16%. Speed above 110 km/h takes another 0.5% per km/h, so 120 km/h takes 5%. The remaining share is 0.8884 × 0.95 = 0.844, shown as 84%. The estimated range is 422 km.</p>"
+            "<p>Turn preconditioning on and leave the other opening values. Preconditioning trims the remaining temperature loss after the heat pump to 72%. The share becomes 87%, and the estimated range becomes 437 km. The result is a formula-based estimate from the numbers you enter.</p>"
+            "<h2>Which inputs move the result</h2>"
+            "<p>The WLTP figure scales the whole result. Temperature matters most below freezing, because the table rises from 18% at 0 °C to 30% at −10 °C and 42% at −20 °C. Highway speed matters only above 110 km/h. The heat pump and preconditioning each trim part of the cold loss. The model name on the form does not change the formula. Type the WLTP range of your own car.</p>"
+            "<h2>Questions</h2>"
+            "<h3>Why does 20 °C leave the WLTP figure unchanged?</h3>"
+            "<p>The temperature table starts at 0% loss at 20 °C. Below that, the calculator interpolates between the listed points.</p>"
+            "<h3>Does the heat pump remove the cold loss?</h3>"
+            "<p>No. A heat pump trims the temperature loss to 62%, so some cold loss still remains.</p>"
+            "<h3>Where can I find winter driving tips?</h3>"
+            "<p>In the winter range article linked below. This calculator only applies the formula to the numbers you type.</p>"
+        )
+    return (
+        "<h2>Een rekenvoorbeeld met de startwaarden</h2>"
+        "<p>Laat het formulier staan op 500 km WLTP, 0 °C, 120 km/u, warmtepomp aan en voorverwarmen uit. Bij 0 °C haalt de temperatuurtabel er 18 procent af. Een warmtepomp beperkt dat verlies tot 62 procent, zodat 11,16 procent overblijft. Boven 110 km/u gaat er nog 0,5 procent per km/u af, dus bij 120 km/u is dat 5 procent. Het resterende deel is 0,8884 × 0,95 = 0,844, getoond als 84 procent. Het geschatte bereik is 422 km.</p>"
+        "<p>Zet voorverwarmen aan en laat de andere startwaarden staan. Voorverwarmen beperkt het resterende temperatuurverlies na de warmtepomp tot 72 procent. Het aandeel wordt 87 procent, en het geschatte bereik 437 km. De uitkomst blijft een schatting op basis van de ingevulde waarden.</p>"
+        "<h2>Welke invoer de uitkomst het meest verandert</h2>"
+        "<p>Het WLTP-cijfer schaalt de hele uitkomst. De temperatuur weegt het zwaarst onder nul, omdat de tabel oploopt van 18 procent bij 0 °C naar 30 procent bij −10 °C en 42 procent bij −20 °C. De snelheid op de snelweg telt alleen boven 110 km/u. De warmtepomp en het voorverwarmen beperken elk een deel van het koudeverlies. De modelnaam op het formulier verandert de formule niet. Vul het WLTP-bereik van je eigen auto in.</p>"
+        "<h2>Vragen</h2>"
+        "<h3>Waarom blijft het WLTP-cijfer bij 20 °C gelijk?</h3>"
+        "<p>De temperatuurtabel begint bij 0 procent verlies bij 20 °C. Daaronder rekent de calculator tussen de genoemde punten.</p>"
+        "<h3>Haalt de warmtepomp het koudeverlies weg?</h3>"
+        "<p>Nee. Een warmtepomp beperkt het temperatuurverlies tot 62 procent, dus een deel van het koudeverlies blijft over.</p>"
+        "<h3>Waar staan tips voor rijden in de winter?</h3>"
+        "<p>In het artikel over winterbereik, hieronder gelinkt. Deze calculator past alleen de formule toe op de getallen die je invult.</p>"
+    )
+
+
 def tool_page(spec, lang):
     key = spec["key"]
     title = spec["title"][lang]
@@ -9302,8 +9417,8 @@ def tool_page(spec, lang):
             heads = ("", "Per 100 km", "Volle lading", "Per jaar")
             rows = (("Thuis", "home"), ("Supercharger", "super"), ("Publiek AC", "ac"))
             method = ("Deel de energie die de auto verbruikt door het rendement, en vermenigvuldig met de prijs per kWh. "
-                      "Per 100 km gebruikt het verbruik. Een volle lading gebruikt de accugrootte. "
-                      "Een jaar gebruikt de kilometers. De drie prijzen, en de 16 kWh, 15.000 km, 75 kWh en 90% waarmee de pagina opent, zijn waarden om te vervangen.")
+                      "De regel per 100 km gebruikt het verbruik. Een volle lading gebruikt de accugrootte. "
+                      "Een jaar gebruikt het aantal kilometers. De drie prijzen, en de 16 kWh, 15.000 km, 75 kWh en 90 procent waarmee de pagina opent, vervang je door je eigen cijfers.")
             links = (("Thuisladers", "gidsen/europe-home-chargers/"), ("Type 2-kabels", "gidsen/type-2-cables/"))
             method_h = "Hoe de getallen ontstaan"
         body_rows = "".join(
@@ -9332,10 +9447,10 @@ def tool_page(spec, lang):
         else:
             rows = (("Stroom, één jaar", "ev"), ("Benzine, één jaar", "ice"),
                     ("Verschil, één jaar", "year"), ("Verschil, vijf jaar", "five"))
-            method = ("De stroom van een jaar is de kilometers, maal kWh per 100 km, gedeeld door het laadrendement, maal de stroomprijs. "
-                      "De benzine van een jaar is de kilometers, maal liter per 100 km, maal de brandstofprijs. "
-                      "De vijfjaarsregel is het jaarverschil maal vijf, zonder prijsstijging. "
-                      "De openingscijfers zijn ronde startwaarden.")
+            method = ("De stroomkosten van een jaar zijn het aantal kilometers, maal kWh per 100 km, gedeeld door het laadrendement, maal de stroomprijs. "
+                      "De benzinekosten van een jaar zijn het aantal kilometers, maal liter per 100 km, maal de brandstofprijs. "
+                      "De vijfjaarregel is het jaarverschil maal vijf, zonder prijsstijging. "
+                      "De startcijfers zijn ronde beginwaarden.")
             links = (("Thuisladers", "gidsen/europe-home-chargers/"),
                      ("Laadkosten-calculator", "tools/laadkosten-calculator/"))
             method_h = "Hoe de getallen ontstaan"
@@ -9367,9 +9482,9 @@ def tool_page(spec, lang):
             fields += ('<label class="calc-check"><input type="checkbox" name="heat" checked> Warmtepomp</label>'
                        '<label class="calc-check"><input type="checkbox" name="pre"> Voorverwarmen aan de lader</label>')
             rows = (("Geschat bereik", "range"), ("Deel van het WLTP-cijfer", "keep"))
-            method = ("Begin bij de WLTP-kilometers die je invult. Onder 20 °C haalt een rechte lijn tussen 20 °C, 10 °C, 0 °C, −10 °C en −20 °C er 0%, 8%, 18%, 30% en 42% af. "
-                      "Een warmtepomp houdt 62% van dat temperatuurverlies over. Voorverwarmen aan de lader houdt 72% over van wat dan nog rest. "
-                      "Elke km/u boven 110 haalt er nog 0,5% af. De 500 km, 0 °C en 120 km/u aan het begin staan er zodat de pagina getallen heeft. Vul het WLTP-cijfer van je auto in.")
+            method = ("Begin bij de WLTP-kilometers die je invult. Onder 20 °C haalt een rechte lijn tussen 20 °C, 10 °C, 0 °C, −10 °C en −20 °C er 0, 8, 18, 30 en 42 procent af. "
+                      "Een warmtepomp beperkt dat temperatuurverlies tot 62 procent. Voorverwarmen aan de lader beperkt het resterende temperatuurverlies daarna tot 72 procent. "
+                      "Elke km/u boven 110 haalt er nog 0,5 procent af. De 500 km, 0 °C en 120 km/u aan het begin staan er zodat de pagina meteen getallen toont. Vul het WLTP-cijfer van je eigen auto in.")
             links = (("Wintermatten", "gidsen/winter-mats-model-3-y/"),
                      ("Wintertips voor het bereik", "tesla-winter-range-tips-cold-weather/"))
             method_h = "Hoe de getallen ontstaan"
@@ -9383,10 +9498,11 @@ def tool_page(spec, lang):
     form = (f'<form class="calc" data-calc="{esc(key)}" action="{url(lang, "tools/" + spec[lang] + "/")}" method="get">'
             f'<div class="calc-grid">{fields}</div>'
             f'<table class="calc-out">{head}<tbody>{body_rows}</tbody></table></form>')
+    extra = _calc_extra(key, lang)
     body = (f'{nav}<article class="narrow"><h1>{esc(title)}</h1>'
             f'<div class="prose"><p>{esc(desc)}</p></div>{form}'
             f'<div class="prose"><h2>{esc(method_h)}</h2><p>{esc(method)}</p>'
-            f'{_calc_links(links, lang)}</div></article>{_tool_script(key)}')
+            f'{extra}{_calc_links(links, lang)}</div></article>{_tool_script(key)}')
     app = {
         "@context": "https://schema.org", "@type": "WebApplication",
         "name": title, "description": desc, "applicationCategory": "UtilitiesApplication",

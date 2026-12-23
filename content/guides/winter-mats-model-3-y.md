@@ -6,7 +6,7 @@ description_nl: Vloermatten volgen het bouwjaar van het interieur. Juniper, High
 ---
 
 en: Winter slush lands on the floor first. The mat that holds it is the one cut for that cabin, not a universal tray. A Model Y Juniper from 2025 has a different floor from a Model Y of 2020 to 2024. A Model 3 Highland from 2024 has a different floor from a Model 3 of 2017 to 2023. The [Juniper and Highland essentials guide](/guides/juniper-highland-essentials/) covers the rest of the new cabin. This page is only the floor. Match the year and the model before you look at the material.
-nl: Winterse drab komt eerst op de vloer terecht. De mat die het tegenhoudt, is de mat die voor dat interieur is gesneden, geen universele bak. Een Model Y Juniper uit 2025 heeft een andere vloer dan een Model Y van 2020 tot 2024. Een Model 3 Highland uit 2024 heeft een andere vloer dan een Model 3 van 2017 tot 2023. De [gids voor Juniper- en Highland-accessoires](/nl/gidsen/juniper-highland-essentials/) behandelt de rest van het nieuwe interieur. Deze pagina gaat alleen over de vloer. Stem jaar en model af voordat je naar het materiaal kijkt.
+nl: Winterse drab komt eerst op de vloer terecht. De mat die het tegenhoudt, is de mat die voor dat interieur is gesneden, geen universele bak. Een Model Y Juniper uit 2025 heeft een andere vloer dan een Model Y van 2020 tot 2024. Een Model 3 Highland uit 2024 heeft een andere vloer dan een Model 3 van 2017 tot 2023. De [gids voor Juniper- en Highland-accessoires](/nl/gidsen/juniper-highland-essentials/) behandelt de rest van het nieuwe interieur. Hieronder staan alleen vloermatten voor het interieur. Stem jaar en model af voordat je naar het materiaal kijkt.
 
 en: ## Why raised edges matter in winter
 nl: ## Waarom opstaande randen in de winter tellen
@@ -38,7 +38,7 @@ button_nl: Vergelijk op Amazon
 :::
 
 en: 3W is the Highland set, for a Model 3 of 2024 to 2025, four mats covering floor and trunk. It uses Thorex, a double non-slip base, and a water-repellent face. A Highland floor is not a Juniper floor, so this set does not move across to a Model Y. The trunk piece in this pack is a bonus for a Highland owner. A Model Y owner still needs a Model Y trunk mat from the other guide.
-nl: 3W is de Highland-set, voor een Model 3 van 2024 tot 2025, vier matten voor vloer en kofferbak. De set gebruikt Thorex, een dubbele antislipbodem en een waterafstotende bovenkant. Een Highland-vloer is geen Juniper-vloer, dus deze set past niet in een Model Y. Het kofferbakstuk in dit pak is een extra voor een Highland-rijder. Een Model Y-rijder heeft nog steeds een Model Y-kofferbakmat uit de andere gids nodig.
+nl: 3W is de Highland-set, voor een Model 3 van 2024 tot 2025, vier matten voor vloer en kofferbak. De set gebruikt Thorex, een dubbele antislipbodem en een waterafstotende bovenkant. Een Highland-vloer is geen Juniper-vloer, dus deze set past niet in een Model Y. De kofferbakmat in deze set is een handige extra voor een Highland-rijder. Een Model Y-rijder heeft nog steeds een Model Y-kofferbakmat uit de andere gids nodig.
 
 :::product
 name_en: MOTOS mats for Model S
@@ -84,8 +84,8 @@ nl: Nee. De vloer van de Juniper veranderde. Koop de mat voor het bouwjaar van d
 en: ### Are floor mats and trunk mats the same set?
 nl: ### Zijn vloermatten en kofferbakmatten dezelfde set?
 
-en: Only when the set includes both. The 3W Highland pack includes a trunk mat. The GAFAT Juniper pack on this page is the floor.
-nl: Alleen als de set beide bevat. Het 3W-pak voor Highland bevat een kofferbakmat. Het GAFAT-pak voor Juniper op deze pagina is de vloer.
+en: Only when the set includes both. The 3W Highland pack includes a trunk mat. The GAFAT set for the Juniper covers the cabin floor only.
+nl: Alleen als de set beide bevat. De 3W-set voor de Highland bevat wel een kofferbakmat; de GAFAT-set voor de Juniper dekt alleen de interieurvloer.
 
 en: ### Can I hose a carpet mat?
 nl: ### Kan ik een tapijtmat afspuiten?

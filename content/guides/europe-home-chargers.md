@@ -6,7 +6,7 @@ description_nl: Stem de wallbox af op het huis. Europese Model 3 en Model Y lade
 ---
 
 en: A home charger for a European Tesla is a Type 2 unit on its own circuit. The useful number is what the house can give for hours, not the largest figure on the box. Our [home charging guide](/tesla-home-charging-guide-11-kw-wall-connector/) sets out the same split: a household socket for a pinch, 3.7 to 7.4 kW on one phase, and 11 kW on three phases as the charging speed that fills a typical pack overnight. Current European Model 3 and Model Y cars take a maximum of 11 kW on AC. A 22 kW wallbox does not make those cars charge faster at home. On a household Schuko socket, keep the current within the limit in the [portable charger guide](/guides/portable-chargers-adapters/), and stop if the plug or socket gets hot. Slight warmth is normal.
-nl: Een thuislader voor een Europese Tesla is een Type 2-toestel op een eigen groep. Het nuttige getal is wat het huis urenlang kan leveren, niet het grootste cijfer op de doos. Onze [gids voor thuis laden](/nl/tesla-home-charging-guide-11-kw-wall-connector/) maakt dezelfde splitsing: een gewoon stopcontact voor een noodgeval, 3,7 tot 7,4 kW op één fase, en 11 kW op drie fasen als laadsnelheid waarmee een gewone accu in één nacht vol zit. Huidige Europese Model 3 en Model Y nemen op wisselstroom maximaal 11 kW. Een wallbox van 22 kW laadt die auto's thuis niet sneller. Houd op een gewoon Schuko-stopcontact de stroom binnen de grens in de [gids voor mobiele laders](/nl/gidsen/portable-chargers-adapters/), en stop als de stekker of het stopcontact heet wordt. Lichte warmte is normaal.
+nl: Een thuislader voor een Europese Tesla is een Type 2-toestel op een eigen groep. Het nuttige getal is wat het huis urenlang kan leveren, niet het grootste cijfer op de doos. Onze [gids voor thuis laden](/nl/tesla-home-charging-guide-11-kw-wall-connector/) maakt dezelfde splitsing: een gewoon stopcontact voor een noodgeval, 3,7 tot 7,4 kW op één fase, en 11 kW op drie fasen als laadsnelheid waarmee een gewone accu in één nacht vol zit. Huidige Europese Model 3- en Model Y-modellen laden op wisselstroom met maximaal 11 kW. Een wallbox van 22 kW laadt die auto's thuis niet sneller. Houd op een gewoon Schuko-stopcontact de stroom binnen de grens in de [gids voor mobiele laders](/nl/gidsen/portable-chargers-adapters/), en stop als de stekker of het stopcontact heet wordt. Lichte warmte is normaal.
 
 en: ## What Tesla's Wall Connector can deliver
 nl: ## Wat de Wall Connector van Tesla kan leveren
@@ -25,7 +25,7 @@ button_nl: Vergelijk op Amazon
 :::
 
 en: The Wall Connector is the fixed unit. It talks to the Tesla app, updates over Wi-Fi, and can share power if a second unit is on the same supply. The 7.3 m cable is the reach from the wall to the charge port, so measure the parking spot before you pick the mounting side. On a Model 3 or Model Y the car still stops at 11 kW on AC, even if the box can offer 22 kW to a car that accepts it. Buy this unit if you want a permanent cable on the wall and Tesla's own app control.
-nl: De Wall Connector is het vaste toestel. Hij praat met de Tesla-app, krijgt updates via wifi en kan vermogen delen als er een tweede unit op dezelfde aansluiting zit. De kabel van 7,3 m is het bereik van de muur naar de laadpoort, dus meet de parkeerplek voordat je de montagekant kiest. Bij een Model 3 of Model Y stopt de auto op wisselstroom nog steeds bij 11 kW, ook als de kast 22 kW kan bieden aan een auto die dat aankan. Koop dit toestel als je een vaste kabel aan de muur wilt en bediening in Tesla's eigen app.
+nl: De Wall Connector is het vaste toestel. Hij praat met de Tesla-app, krijgt updates via wifi en kan vermogen delen als er een tweede unit op dezelfde aansluiting zit. Met de kabel van 7,3 m overbrug je de afstand van de muur tot de laadpoort, dus meet de parkeerplek voordat je de montagekant kiest. Bij een Model 3 of Model Y stopt de auto op wisselstroom nog steeds bij 11 kW, ook als de kast 22 kW kan bieden aan een auto die dat aankan. Koop dit toestel als je een vaste kabel aan de muur wilt en bediening in Tesla's eigen app.
 
 :::product
 name_en: dé EV Charger Type 2 22 kW
@@ -38,7 +38,7 @@ button_nl: Vergelijk op Amazon
 :::
 
 en: The dé EV Charger is a mobile kit, not a wallbox. It needs no wall install. It has a 7 m Type 2 cable, 6 A to 32 A, a CEE 32 A plug, and a Schuko adapter in the box. On a red industrial socket it can approach the rate on the box, still capped by the car. On a household Schuko socket it is a slow top-up, and the household current limit still applies. Tesla stopped including a Mobile Connector with new orders after 17 April 2022, which is why a portable kit is now a separate purchase. The [portable charger guide](/guides/portable-chargers-adapters/) compares two travel kits. This page is the home decision: fixed Wall Connector, or a mobile unit you can also take away.
-nl: De dé EV Charger is een mobiele set, geen wallbox. Hij vraagt geen montage aan de muur. Hij heeft een Type 2-kabel van 7 m, 6 A tot 32 A, een CEE 32A-stekker en een Schuko-adapter in de doos. Op een rood krachtstroomcontact kan hij in de buurt komen van het getal op de doos, nog steeds begrensd door de auto. Op een gewoon Schuko-stopcontact is het een trage bijlading, en de grens voor een gewoon stopcontact blijft gelden. Tesla stopte na 17 april 2022 met het meeleveren van een Mobile Connector bij nieuwe bestellingen, daarom is een mobiele set nu een aparte aankoop. De [gids voor mobiele laders](/nl/gidsen/portable-chargers-adapters/) vergelijkt twee reissets. Deze pagina is de thuiskeuze: een vaste Wall Connector, of een mobiel toestel dat je ook meeneemt.
+nl: De dé EV Charger is een mobiele set, geen wallbox. Hij vraagt geen montage aan de muur. Hij heeft een Type 2-kabel van 7 m, 6 A tot 32 A, een CEE 32A-stekker en een Schuko-adapter in de doos. Op een rood krachtstroomcontact kan hij in de buurt komen van het getal op de doos, nog steeds begrensd door de auto. Op een gewoon Schuko-stopcontact is het een trage bijlading, en de grens voor een gewoon stopcontact blijft gelden. Tesla stopte na 17 april 2022 met het meeleveren van een Mobile Connector bij nieuwe bestellingen, daarom is een mobiele set nu een aparte aankoop. De [gids voor mobiele laders](/nl/gidsen/portable-chargers-adapters/) vergelijkt twee reissets. Hieronder vergelijken we de vaste Wall Connector met een mobiele lader die je ook onderweg kunt meenemen.
 
 en: ## Before anyone drills
 nl: ## Voordat er geboord wordt
@@ -53,19 +53,19 @@ en: ### Does a 22 kW wallbox charge a Model Y faster at home?
 nl: ### Laadt een wallbox van 22 kW een Model Y thuis sneller?
 
 en: No. Current European Model 3 and Model Y cars take up to 11 kW on AC. The extra headroom stays unused.
-nl: Nee. Huidige Europese Model 3 en Model Y nemen op wisselstroom tot 11 kW. De extra ruimte blijft ongebruikt.
+nl: Nee. Huidige Europese Model 3- en Model Y-modellen laden op wisselstroom met maximaal 11 kW, dus de extra capaciteit blijft onbenut.
 
 en: ### Is a mobile 22 kW kit a substitute for a wallbox?
 nl: ### Vervangt een mobiele set van 22 kW een wallbox?
 
 en: Only if you have the matching socket and you accept a cable that lives in the boot. A wallbox is the overnight habit. A mobile kit is the spare and the travel tool. On a household socket it stays a slow top-up.
-nl: Alleen als je het passende stopcontact hebt en een kabel in de kofferbak accepteert. Een wallbox is de gewoonte voor de nacht. Een mobiele set is de reserve en het reisgereedschap. Op een gewoon stopcontact blijft het een trage bijlading.
+nl: Alleen als je het passende stopcontact hebt en een kabel in de kofferbak accepteert. Een wallbox is bedoeld voor dagelijks nachtelijk laden. Een mobiele set is de reserve en het reisgereedschap. Op een gewoon stopcontact blijft het een trage bijlading.
 
 en: ### Where do I put my own electricity price?
 nl: ### Waar vul ik mijn eigen stroomprijs in?
 
-en: In the [charging cost calculator](/tools/charging-cost-calculator/). Type the rate on your contract. This page does not quote a tariff.
-nl: In de [laadkosten-calculator](/nl/tools/laadkosten-calculator/). Vul het tarief van je contract in. Deze pagina noemt geen tarief.
+en: In the [charging cost calculator](/tools/charging-cost-calculator/). Enter the rate from your own electricity contract.
+nl: In de [laadkosten-calculator](/nl/tools/laadkosten-calculator/). Vul het tarief van je eigen stroomcontract in.
 
 en: Sources: [Tesla Wall Connector support](https://www.tesla.com/en_gb/support/charging/wall-connector), our [11 kW home charging guide](/tesla-home-charging-guide-11-kw-wall-connector/), and [Tesla stopped including the mobile charger](/new-teslas-stopped-including-the-mobile-charger/). Household current limits are in the portable charger guide.
 nl: Bronnen: [Tesla-support Wall Connector](https://www.tesla.com/en_gb/support/charging/wall-connector), onze [gids voor thuis laden met 11 kW](/nl/tesla-home-charging-guide-11-kw-wall-connector/) en [Tesla leverde de mobiele lader niet meer mee](/nl/new-teslas-stopped-including-the-mobile-charger/). De stroomgrens voor een gewoon stopcontact staat in de gids voor mobiele laders.

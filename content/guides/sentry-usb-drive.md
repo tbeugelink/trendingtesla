@@ -24,8 +24,8 @@ button_en: Compare on Amazon
 button_nl: Vergelijk op Amazon
 :::
 
-en: The Samsung BAR Plus is the larger stick: 256 GB, metal body, USB 3.1 that also works on USB 2.0, model MUF-256BE4. The 400 MB/s figure is a read speed. Tesla cares about sustained write speed, and this page does not invent a write figure that is not given. 256 GB sits well above Tesla's 64 GB floor, so the loop holds more hours before old clips disappear. The metal body is useful in a glovebox that heats up in summer. Format it in the car before the first night of Sentry.
-nl: De Samsung BAR Plus is de grotere stick: 256 GB, metalen behuizing, USB 3.1 die ook op USB 2.0 werkt, model MUF-256BE4. Het getal van 400 MB/s is een leessnelheid. Tesla let op de aanhoudende schrijfsnelheid, en deze pagina verzint geen schrijfcijfer dat niet is gegeven. 256 GB zit ruim boven Tesla's ondergrens van 64 GB, dus de lus houdt meer uren vast voordat oude clips verdwijnen. De metalen behuizing is handig in een dashboardkastje dat in de zomer opwarmt. Formatteer hem in de auto vóór de eerste nacht met Sentry.
+en: The Samsung BAR Plus is the larger stick: 256 GB, metal body, USB 3.1 that also works on USB 2.0, model MUF-256BE4. The 400 MB/s figure is a read speed. Tesla cares about sustained write speed, which Samsung does not publish for this model. 256 GB sits well above Tesla's 64 GB floor, so the loop holds more hours before old clips disappear. The metal body is useful in a glovebox that heats up in summer. Format it in the car before the first night of Sentry.
+nl: De Samsung BAR Plus is de grotere stick: 256 GB, metalen behuizing, USB 3.1 die ook op USB 2.0 werkt, model MUF-256BE4. Het getal van 400 MB/s is een leessnelheid. Tesla let op de aanhoudende schrijfsnelheid, en dat cijfer geeft Samsung voor dit model niet op. 256 GB zit ruim boven Tesla's ondergrens van 64 GB, dus de lus houdt meer uren vast voordat oude clips verdwijnen. De metalen behuizing is handig in een dashboardkastje dat in de zomer opwarmt. Formatteer hem in de auto vóór de eerste nacht met Sentry.
 
 :::product
 name_en: SanDisk Ultra 128 GB USB stick
@@ -56,7 +56,7 @@ en: ### Is 128 GB enough for Sentry Mode?
 nl: ### Is 128 GB genoeg voor Sentry Mode?
 
 en: Tesla's minimum is 64 GB. 128 GB meets that floor and holds more loop time than a smaller stick. 256 GB holds more again.
-nl: Tesla's minimum is 64 GB. 128 GB haalt die ondergrens en houdt meer lustijd vast dan een kleinere stick. 256 GB houdt nog meer vast.
+nl: Tesla's minimum is 64 GB. 128 GB voldoet ruim aan die ondergrens en bewaart meer uren aan opnames dan een kleinere stick. 256 GB houdt nog meer vast.
 
 en: ### Why will the car not format the stick?
 nl: ### Waarom formatteert de auto de stick niet?

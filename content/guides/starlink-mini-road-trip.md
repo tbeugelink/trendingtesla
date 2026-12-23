@@ -11,8 +11,8 @@ nl: Een Starlink Mini is een kleine schotel met de router erin. Starlink's [spec
 en: ## Hardware is not the subscription
 nl: ## De hardware is niet het abonnement
 
-en: The hardware is not the subscription. A kit in the boot does nothing until a service plan is active. This page does not quote a monthly price, because plans differ by country. Tesla does not sell or support the Mini. The car's own connection is mobile data. The Mini is a separate radio that you power, aim and pack away. Do not drive with a loose dish on the roof. A mount that is fine in a car park can move at motorway speed.
-nl: De hardware is niet het abonnement. Een set in de kofferbak doet niets tot er een abonnement actief is. Deze pagina noemt geen maandprijs, omdat abonnementen per land verschillen. Tesla verkoopt of ondersteunt de Mini niet. De eigen verbinding van de auto is mobiele data. De Mini is een aparte radio die je van stroom voorziet, richt en weer inpakt. Rijd niet met een losse schotel op het dak. Een klem die op een parkeerplaats prima zit, kan op snelwegsnelheid verschuiven.
+en: The hardware is not the subscription. A kit in the boot does nothing until a service plan is active. Monthly plan prices vary by country and change over time. Tesla does not sell or support the Mini. The car's own connection is mobile data. The Mini is a separate radio that you power, aim and pack away. Do not drive with a loose dish on the roof. A mount that is fine in a car park can move at motorway speed.
+nl: De hardware is niet het abonnement. Een set in de kofferbak doet niets tot er een abonnement actief is. Maandtarieven verschillen per land en wijzigen regelmatig. Tesla verkoopt of ondersteunt de Mini niet. De eigen verbinding van de auto is mobiele data. De Mini is een aparte radio die je van stroom voorziet, richt en weer inpakt. Rijd niet met een losse schotel op het dak. Een klem die op een parkeerplaats prima zit, kan op snelwegsnelheid verschuiven.
 
 :::product
 name_en: Starlink Mini kit
@@ -51,7 +51,7 @@ button_nl: Vergelijk op Amazon
 :::
 
 en: WEWOGA is a clamp for a 2025 Mini, model SPX-04176000-501, and for the pipe adapter SPX-04171000-515. It rotates 360 degrees and tilts 180 degrees, and it clamps to a ladder, a roof rack or a pole. Check the model number on your dish before you order. A 2025 mount on an older Mini is a guess. If the car already has Tesla's roof rack, the [roof rack guide](/guides/roof-racks-boxes-model-3-y/) is the load limit. A dish plus a mount counts toward that roof figure if you clamp it to the bars. Take the dish down before a car wash and before a low garage.
-nl: WEWOGA is een klem voor een Mini van 2025, model SPX-04176000-501, en voor de pijpadapter SPX-04171000-515. Hij draait 360 graden en kantelt 180 graden, en klemt op een ladder, een dakdrager of een paal. Controleer het modelnummer op je schotel voordat je bestelt. Een houder voor 2025 op een oudere Mini is een gok. Heeft de auto al de dakdrager van Tesla, dan is de [gids voor dakdragers](/nl/gidsen/roof-racks-boxes-model-3-y/) de lastgrens. Een schotel plus een klem telt mee voor dat dakcijfer als je hem op de dragers klemt. Haal de schotel eraf vóór een wasstraat en vóór een lage garage.
+nl: WEWOGA is een klem voor een Mini van 2025, model SPX-04176000-501, en voor de pijpadapter SPX-04171000-515. Hij draait 360 graden en kantelt 180 graden, en klemt op een ladder, een dakdrager of een paal. Controleer het modelnummer op je schotel voordat je bestelt. Een houder voor 2025 op een oudere Mini is een gok. Heeft de auto al de dakdrager van Tesla, dan is de [gids voor dakdragers](/nl/gidsen/roof-racks-boxes-model-3-y/) de lastgrens. De schotel en de klem tellen mee voor de maximale dakbelasting als je ze op de dragers klemt. Haal de schotel eraf vóór een wasstraat en vóór een lage garage.
 
 en: ## Power from the car
 nl: ## Stroom uit de auto
@@ -65,8 +65,8 @@ nl: ## Vragen
 en: ### Does the Mini kit include a monthly plan?
 nl: ### Zit er een maandabonnement bij de Mini-set?
 
-en: No. Hardware and service are separate. This page does not quote a plan price.
-nl: Nee. Hardware en dienst zijn gescheiden. Deze pagina noemt geen abonnementsprijs.
+en: No. Hardware and service are separate.
+nl: Nee. Hardware en abonnement zijn gescheiden; je sluit het abonnement apart bij Starlink af.
 
 en: ### Can a phone USB-C charger run the Mini?
 nl: ### Kan een USB-C-telefoonlader de Mini voeden?

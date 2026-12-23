@@ -6,7 +6,7 @@ description_nl: Een reislader wordt begrensd door het stopcontact. CEE 32 A kan 
 ---
 
 en: A portable charger is a cable with a control box, not a wallbox. The car still decides the AC maximum. Current European Model 3 and Model Y cars take up to 11 kW on AC, as our [home charging guide](/tesla-home-charging-guide-11-kw-wall-connector/) sets out. A kit rated at 22 kW cannot push those cars past 11 kW. The socket decides the rest. A household Schuko outlet is a slow overnight top-up. A CEE industrial socket is the one that can feed a higher current. Tesla stopped including a Mobile Connector with new orders after 17 April 2022, so a travel kit is now a separate buy. See [that change](/new-teslas-stopped-including-the-mobile-charger/).
-nl: Een mobiele lader is een kabel met een regelkast, geen wallbox. De auto bepaalt nog steeds het maximum op wisselstroom. Huidige Europese Model 3 en Model Y nemen tot 11 kW, zoals onze [gids voor thuis laden](/nl/tesla-home-charging-guide-11-kw-wall-connector/) uitlegt. Een set met 22 kW op de doos kan die auto's niet voorbij 11 kW brengen. Het stopcontact bepaalt de rest. Een gewoon Schuko-stopcontact is een trage nachtelijke bijlading. Een CEE-krachtstroomaansluiting is de aansluiting die een hogere stroom kan leveren. Tesla stopte na 17 april 2022 met het meeleveren van een Mobile Connector bij nieuwe bestellingen, dus een reisset is nu een aparte aankoop. Zie [die wijziging](/nl/new-teslas-stopped-including-the-mobile-charger/).
+nl: Een mobiele lader is een kabel met een regelkast, geen wallbox. De auto bepaalt nog steeds het maximum op wisselstroom. Huidige Europese Model 3- en Model Y-modellen laden met maximaal 11 kW, zoals onze [gids voor thuis laden](/nl/tesla-home-charging-guide-11-kw-wall-connector/) uitlegt. Een set met 22 kW op de doos kan die auto's niet voorbij 11 kW brengen. Het stopcontact bepaalt de rest. Een gewoon Schuko-stopcontact is een trage nachtelijke bijlading. Een CEE-krachtstroomaansluiting is de aansluiting die een hogere stroom kan leveren. Tesla stopte na 17 april 2022 met het meeleveren van een Mobile Connector bij nieuwe bestellingen, dus een reisset is nu een aparte aankoop. Zie [die wijziging](/nl/new-teslas-stopped-including-the-mobile-charger/).
 
 en: ## What a household socket can carry
 nl: ## Wat een gewoon stopcontact aankan
@@ -53,7 +53,7 @@ en: ### Will a 22 kW portable charger fill a Model 3 at 22 kW?
 nl: ### Laadt een mobiele lader van 22 kW een Model 3 met 22 kW?
 
 en: No. Current European Model 3 and Model Y cars take up to 11 kW on AC. The socket may limit it further.
-nl: Nee. Huidige Europese Model 3 en Model Y nemen op wisselstroom tot 11 kW. Het stopcontact kan het verder begrenzen.
+nl: Nee. Huidige Europese Model 3- en Model Y-modellen laden op wisselstroom met maximaal 11 kW. Het stopcontact kan het verder begrenzen.
 
 en: ### Can I use a household socket every night?
 nl: ### Kan ik elke nacht een gewoon stopcontact gebruiken?

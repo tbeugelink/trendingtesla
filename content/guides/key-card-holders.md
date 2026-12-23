@@ -25,7 +25,7 @@ button_nl: Vergelijk op Amazon
 :::
 
 en: SkyArmor is the holder for someone who wants the card and a tracker in one piece. It covers Model 3, Y, S and X, and the round cutout takes a first- or second-generation AirTag. The card and the tracker are not included. The extra thickness of an AirTag is the trade. A wallet that already struggles with a bare card will struggle more with a tracker on top. Use this sleeve if you lose keys often and you accept a bulkier card in the pocket.
-nl: SkyArmor is de houder voor wie de kaart en een tracker in één stuk wil. Hij is bedoeld voor Model 3, Y, S en X, en de ronde uitsparing neemt een AirTag van de eerste of tweede generatie. Kaart en tracker zitten er niet bij. De extra dikte van een AirTag is de prijs. Een portemonnee die al moeite heeft met een kale kaart, heeft het nog lastiger met een tracker erbovenop. Gebruik deze hoes als je vaak sleutels kwijt bent en een dikkere kaart in de zak accepteert.
+nl: SkyArmor is de houder voor wie de kaart en een tracker in één stuk wil. Hij is bedoeld voor Model 3, Y, S en X, en in de ronde uitsparing past een AirTag van de eerste of tweede generatie. Kaart en tracker zitten er niet bij. De extra dikte van een AirTag is de prijs. Een portemonnee die al moeite heeft met een kale kaart, heeft het nog lastiger met een tracker erbovenop. Gebruik deze hoes als je vaak sleutels kwijt bent en een dikkere kaart in de zak accepteert.
 
 :::product
 name_en: RYHX holder for Model S, 3, X and Y
@@ -38,7 +38,7 @@ button_nl: Vergelijk op Amazon
 :::
 
 en: RYHX is a single silicone sleeve with a keyring and a snap band. It names Model S, 3, X and Y, and it gives years for a Model 3 from 2017 to 2024 and a Model Y from 2020 to 2025. The card itself is the same Tesla card across those cars, so the year line is about the sleeve, not about a different chip. A keyring helps if the card lives on a hook at home. It is less useful if the card has to stay flat in a wallet, because the ring adds a lump.
-nl: RYHX is één siliconen hoes met een sleutelring en een klikband. Hij noemt Model S, 3, X en Y, en geeft jaren voor een Model 3 van 2017 tot 2024 en een Model Y van 2020 tot 2025. De kaart zelf is bij die auto's dezelfde Tesla-kaart, dus de jaarregel gaat over de hoes, niet over een andere chip. Een sleutelring helpt als de kaart thuis aan een haak hangt. Hij is minder handig als de kaart plat in een portemonnee moet, want de ring maakt een bobbel.
+nl: RYHX is één siliconen hoes met een sleutelring en een klikband. Hij past op de kaarten van Model S, 3, X en Y (aangegeven voor Model 3 van 2017 tot 2024 en Model Y van 2020 tot 2025). De kaart zelf is bij die auto's identiek, dus de opgegeven bouwjaren slaan op de hoes en niet op een andere chip. Een sleutelring helpt als de kaart thuis aan een haak hangt. Hij is minder handig als de kaart plat in een portemonnee moet, want de ring maakt een bobbel.
 
 :::product
 name_en: Aicharynic two-pack for Model 3 and Y

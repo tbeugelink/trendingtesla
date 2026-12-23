@@ -2,11 +2,11 @@
 title_en: Console trays for Model 3 and Y
 title_nl: Consolebakjes voor Model 3 en Y
 description_en: Highland and Juniper Premium share one console family. Juniper Standard takes a different tray. Match the version before the colour.
-description_nl: Highland en Juniper Premium delen één consolefamilie. Juniper Standard neemt een ander bakje. Stem de uitvoering af vóór de kleur.
+description_nl: Highland en Juniper Premium delen dezelfde middenconsole. Voor een Juniper Standard heb je een ander bakje nodig. Controleer eerst de uitvoering, daarna de kleur.
 ---
 
-en: The centre console changed with Highland and again with Juniper, and Juniper then split by version. A tray cut for a Model Y of 2021 to 2024 will not sit in a 2025 Juniper. A tray cut for Juniper Premium or Performance will not sit in a Juniper Standard. The [essentials guide](/guides/juniper-highland-essentials/) covers the screen and the door bin. This page is only the console. Read the version line first. Colour comes after.
-nl: De middenconsole veranderde met Highland en opnieuw met Juniper, en Juniper splitste daarna per uitvoering. Een bakje voor een Model Y van 2021 tot 2024 ligt niet in een Juniper uit 2025. Een bakje voor Juniper Premium of Performance ligt niet in een Juniper Standard. De [gids met essentiële accessoires](/nl/gidsen/juniper-highland-essentials/) behandelt het scherm en het portiervak. Deze pagina gaat alleen over de console. Lees eerst de uitvoering. De kleur komt daarna.
+en: The centre console changed with Highland and again with Juniper, and Juniper then split by version. A tray cut for a Model Y of 2021 to 2024 will not sit in a 2025 Juniper. A tray cut for Juniper Premium or Performance will not sit in a Juniper Standard. The [essentials guide](/guides/juniper-highland-essentials/) covers the screen and the door bin. Below are trays for the centre console only, so match your trim first and pick the colour second.
+nl: De middenconsole veranderde met Highland en opnieuw met Juniper, en Juniper splitste daarna per uitvoering. Een bakje voor een Model Y uit 2021 tot 2024 past niet in een Juniper uit 2025, en een bakje voor de Juniper Premium of Performance past niet in een Juniper Standard. De [gids met essentiële accessoires](/nl/gidsen/juniper-highland-essentials/) behandelt het scherm en het portiervak; hieronder staan alleen bakjes voor de middenconsole. Controleer eerst welke uitvoering je hebt en kies daarna pas de kleur.
 
 en: ## What a tray must leave free
 nl: ## Wat een bakje vrij moet laten

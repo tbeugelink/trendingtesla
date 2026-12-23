@@ -6,7 +6,7 @@ description_nl: Een voorruitscherm beperkt de hitte in het interieur terwijl de 
 ---
 
 en: A parked Tesla with a glass roof and a large windscreen heats up quickly. A windscreen shade sits on the inside of the front glass and throws some of that sun back out. It is not the glass-roof shade. Roof panels for a Model Y live on the [roof shade guide](/guides/roof-shades-model-y/). This page is the front glass only. Take the shade down before you drive. A panel left on the windscreen blocks the view.
-nl: Een geparkeerde Tesla met een glazen dak en een grote voorruit warmt snel op. Een voorruitscherm zit aan de binnenkant van het voorglas en kaatst een deel van die zon terug. Het is niet het scherm voor het glazen dak. Dakpanelen voor een Model Y staan in de [gids voor dakschermen](/nl/gidsen/roof-shades-model-y/). Deze pagina gaat alleen over het voorglas. Haal het scherm weg voordat je gaat rijden. Een paneel dat op de voorruit blijft, belemmert het zicht.
+nl: Een geparkeerde Tesla met een glazen dak en een grote voorruit warmt snel op. Een voorruitscherm zit aan de binnenkant van het voorglas en kaatst een deel van die zon terug. Het is niet het scherm voor het glazen dak. Dakpanelen voor een Model Y staan in de [gids voor dakschermen](/nl/gidsen/roof-shades-model-y/). Hieronder staan alleen schermen voor de voorruit. Haal het scherm weg voordat je gaat rijden. Een paneel dat op de voorruit blijft, belemmert het zicht.
 
 en: ## The glass decides the cut
 nl: ## Het glas bepaalt de snit
@@ -38,7 +38,7 @@ button_nl: Bekijk prijs op Amazon.nl
 :::
 
 en: LANTU is a Model Y shade for 2021 through 2026, nylon on a steel frame, aluminium-covered ring, tucked behind the visor, folding small enough for a door pocket. The year line includes Juniper years. It is not for a Model 3. Choose LANTU if the car is a Model Y and you want a framed shade that packs small. Choose ZATOOTO if you want one shade that covers both Model 3 and Model Y.
-nl: LANTU is een Model Y-scherm voor 2021 tot en met 2026, nylon op een stalen frame, ring bekleed met aluminium, achter de zonneklep geklemd, klein genoeg voor een deurvak. De jaarregel neemt Juniper-jaren mee. Hij is niet voor een Model 3. Kies LANTU als de auto een Model Y is en je een scherm met frame wilt dat klein opvouwt. Kies ZATOOTO als je één scherm wilt voor zowel Model 3 als Model Y.
+nl: LANTU is een Model Y-scherm voor 2021 tot en met 2026, nylon op een stalen frame, ring bekleed met aluminium, achter de zonneklep geklemd, klein genoeg voor een deurvak. De opgegeven bouwjaren omvatten ook de Juniper. Hij is niet voor een Model 3. Kies LANTU als de auto een Model Y is en je een scherm met frame wilt dat klein opvouwt. Kies ZATOOTO als je één scherm wilt voor zowel Model 3 als Model Y.
 
 :::product
 name_en: Spigen shade for the Model S
@@ -71,8 +71,8 @@ nl: Nee. Het belemmert het zicht door de voorruit. Haal het weg en berg het op.
 en: ### Does a Model Y roof shade cover the windscreen?
 nl: ### Dekt een dakscherm van de Model Y de voorruit?
 
-en: No. Roof panels sit under the glass roof. This page is the front glass.
-nl: Nee. Dakpanelen zitten onder het glazen dak. Deze pagina gaat over het voorglas.
+en: No. Roof panels sit under the glass roof. The shades in this guide go behind the windscreen.
+nl: Nee. Dakpanelen zitten onder het glazen dak. De schermen hierboven zijn bedoeld voor de voorruit.
 
 en: ### Will a Model 3 shade fit a Model S?
 nl: ### Past een Model 3-scherm op een Model S?

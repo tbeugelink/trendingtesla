@@ -5,8 +5,8 @@ description_en: A film and a hard strip protect the sill in different ways. Mode
 description_nl: Een folie en een harde strip beschermen de dorpel op een andere manier. Model Y, Model 3 en Juniper hebben elk hun eigen snit, en een Juniper met zeven zitplaatsen valt bij één set af.
 ---
 
-en: The door sill is the painted or trimmed edge you step over. Shoes, grit and a wet dog scrape it. A protector is either a thin film that sits on the paint, or a hard strip that covers the sill. Film is almost invisible and needs a clean, dry surface. A hard strip is thicker, easier to see, and usually clips or hooks without glue. [Mud flaps](/guides/mud-flaps-model-y/) cut spray from the tyre. They do not cover the sill you step on. This page is the sill.
-nl: De dorpel is de gelakte of beklede rand waar je overheen stapt. Schoenen, grit en een natte hond schuren erover. Een beschermer is of een dunne folie op de lak, of een harde strip die de dorpel dekt. Folie is bijna onzichtbaar en vraagt een schoon, droog oppervlak. Een harde strip is dikker, beter zichtbaar, en klemt of haakt meestal zonder lijm. [Spatlappen](/nl/gidsen/mud-flaps-model-y/) beperken spatwater van de band. Ze dekken de dorpel waar je op stapt niet. Deze pagina gaat over de dorpel.
+en: The door sill is the painted or trimmed edge you step over. Shoes, grit and a wet dog scrape it. A protector is either a thin film that sits on the paint, or a hard strip that covers the sill. Film is almost invisible and needs a clean, dry surface. A hard strip is thicker, easier to see, and usually clips or hooks without glue. [Mud flaps](/guides/mud-flaps-model-y/) cut spray from the tyre. They do not cover the sill you step on. The sets below protect the door sills themselves.
+nl: De dorpel is de gelakte of beklede rand waar je overheen stapt. Schoenen, grit en een natte hond schuren erover. Een beschermer is of een dunne folie op de lak, of een harde strip die de dorpel dekt. Folie is bijna onzichtbaar en vraagt een schoon, droog oppervlak. Een harde strip is dikker, beter zichtbaar, en klemt of haakt meestal zonder lijm. [Spatlappen](/nl/gidsen/mud-flaps-model-y/) beperken spatwater van de band. Ze dekken de dorpel waar je op stapt niet. Hieronder staan alleen beschermers voor de dorpels zelf.
 
 en: ## Year and model decide the cut
 nl: ## Bouwjaar en model bepalen de snit
@@ -25,7 +25,7 @@ button_nl: Bekijk prijs op Amazon.nl
 :::
 
 en: Luxshield Model Y is a four-piece film, 0.15 mm, for 2020 through 2026, with cloth, paint cleaner, mounting fluid and a squeegee. Heat lifts it off without residue. The year line includes Juniper years. Film this thin follows the paint. It will not hide a deep gouge that is already there. Fit it on clean paint, squeegee from the centre out, and wait before you wash the car.
-nl: Luxshield Model Y is een folie van vier stukken, 0,15 mm, voor 2020 tot en met 2026, met doek, lakreiniger, montagevloeistof en een rakel. Warmte haalt hem eraf zonder resten. De jaarregel neemt Juniper-jaren mee. Folie van deze dikte volgt de lak. Hij verbergt geen diepe kras die er al zit. Plaats hem op schone lak, rakel vanuit het midden naar buiten, en wacht voordat je de auto wast.
+nl: Luxshield Model Y is een folie van vier stukken, 0,15 mm, voor 2020 tot en met 2026, met doek, lakreiniger, montagevloeistof en een rakel. Warmte haalt hem eraf zonder resten. De opgegeven bouwjaren omvatten ook de Juniper. Folie van deze dikte volgt de lak. Hij verbergt geen diepe kras die er al zit. Plaats hem op schone lak, rakel vanuit het midden naar buiten, en wacht voordat je de auto wast.
 
 :::product
 name_en: uProtect film for Model Y
@@ -38,7 +38,7 @@ button_nl: Bekijk prijs op Amazon.nl
 :::
 
 en: uProtect is the other Model Y film: four pieces, 2020 through 2026, 0.15 mm, flexible squeegee, heat removal, made in Germany. The pack is thinner on extras than Luxshield, which includes cleaner and mounting fluid. Choose Luxshield if you want those fluids in the box. Choose uProtect if you already have a paint cleaner and a squeegee. Both are films, not hard strips.
-nl: uProtect is de andere Model Y-folie: vier stukken, 2020 tot en met 2026, 0,15 mm, flexibele rakel, verwijderen met warmte, gemaakt in Duitsland. Het pak heeft minder extra's dan Luxshield, dat reiniger en montagevloeistof meelevert. Kies Luxshield als je die vloeistoffen in de doos wilt. Kies uProtect als je al een lakreiniger en een rakel hebt. Beide zijn folies, geen harde strips.
+nl: uProtect is de andere Model Y-folie: vier stukken, 2020 tot en met 2026, 0,15 mm, flexibele rakel, verwijderen met warmte, gemaakt in Duitsland. Deze set heeft minder extra's dan Luxshield, dat reiniger en montagevloeistof meelevert. Kies Luxshield als je die vloeistoffen in de doos wilt. Kies uProtect als je al een lakreiniger en een rakel hebt. Beide zijn folies, geen harde strips.
 
 :::product
 name_en: Luxshield film for Model 3
@@ -77,13 +77,13 @@ button_nl: Bekijk prijs op Amazon.nl
 :::
 
 en: TOPABYTE is a hook-on ABS guard for a five-seat Juniper of 2025 and 2026, front and rear, no glue, no trim removal. It excludes the seven-seat car. The hook is the fit method. If the hook does not catch, the sill shape is not the one this kit was cut for. Choose TOPABYTE if you want a clip-on guard and the car has five seats. Choose Ywooon if you want the carbon-look strip.
-nl: TOPABYTE is een ABS-beschermer met haak voor een Juniper met vijf zitplaatsen van 2025 en 2026, voor en achter, geen lijm, bekleding blijft zitten. De auto met zeven zitplaatsen valt erbuiten. De haak is de montagemethode. Haakt hij niet, dan is de dorpelvorm niet die waarvoor deze set is gemaakt. Kies TOPABYTE als je een opklikbare beschermer wilt en de auto vijf zitplaatsen heeft. Kies Ywooon als je de strip met carbon-look wilt.
+nl: TOPABYTE is een ABS-beschermer met haak voor een Juniper met vijf zitplaatsen van 2025 en 2026, voor en achter, geen lijm, bekleding blijft zitten. De auto met zeven zitplaatsen valt erbuiten. De haak is de montagemethode. Klikt hij niet vast, dan heeft je auto een andere dorpelvorm dan waarvoor deze set is gemaakt. Kies TOPABYTE als je een opklikbare beschermer wilt en de auto vijf zitplaatsen heeft. Kies Ywooon als je de strip met carbon-look wilt.
 
 en: ## After the sill is covered
 nl: ## Als de dorpel bedekt is
 
 en: After fitting film, wait before a car wash so the edges can settle. After fitting a hard strip, tug each piece. A strip that lifts at the corner will catch a shoe. Replace film that has lifted edges, because grit walks under a lifted edge and marks the paint. Warm the film to remove it, as both film sets describe.
-nl: Wacht na het plaatsen van folie met wassen, zodat de randen kunnen zetten. Trek na het plaatsen van een harde strip aan elk stuk. Een strip die bij de hoek loskomt, blijft aan een schoen haken. Vervang folie met losse randen, want grit kruipt onder een losse rand en tekent de lak. Verwarm de folie om hem te verwijderen, zoals beide foliesets beschrijven.
+nl: Wacht na het plaatsen van folie met wassen, zodat de randen kunnen zetten. Trek na het plaatsen van een harde strip aan elk stuk. Een strip die bij de hoek loskomt, blijft aan een schoen haken. Vervang folie met losse randen, want grit kruipt onder een losse rand en krast de lak. Verwarm de folie om hem te verwijderen, zoals beide foliesets beschrijven.
 
 en: ## Questions
 nl: ## Vragen

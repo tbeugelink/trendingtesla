@@ -2,7 +2,7 @@
 title_en: Trunk and frunk organizers
 title_nl: Organizers voor kofferbak en frunk
 description_en: Side boxes use the wells beside the boot floor. A Juniper frunk divider is a different part, and a Standard frunk does not take the Premium box.
-description_nl: Zijbakken gebruiken de bakken naast de koffervloer. Een frunkverdeler voor Juniper is een ander onderdeel, en een Standard-frunk neemt de Premium-bak niet.
+description_nl: Zijbakken benutten de uitsparingen naast de koffervloer. Een frunkverdeler voor de Juniper is een apart onderdeel en de Premium-variant past niet in een Standard-frunk.
 ---
 
 en: An organizer is a box. A trunk mat is the liner under it. Buy the mat first if the boot floor is bare, from the [trunk mats guide](/guides/model-y-trunk-floor-mats/). Then add boxes for the side wells. Highland and Juniper boots have openings beside the load floor that swallow a charging cable, a first-aid kit or a cloth. A box that is cut for those openings stays put. A crate that slides across the floor does not. The front trunk is a third space, and on a Juniper the Standard frunk is not the Premium frunk.
@@ -57,7 +57,7 @@ en: ## What belongs in the side wells
 nl: ## Wat in de zijvakken hoort
 
 en: Keep heavy tools low in a side box, not loose on the floor. A cable belongs coiled, not stretched across the boot where the tailgate can pinch it. The USB drive for Sentry lives in the glovebox, not in these boxes. See the [Sentry USB guide](/guides/sentry-usb-drive/). After a wet shop, empty the boxes and let them dry. TPE can be rinsed. A flocked lid wants a wipe, not a soak. A Highland owner who also wants the cabin sorted can read the [console tray guide](/guides/console-trays-model-3-y/).
-nl: Houd zwaar gereedschap laag in een zijbak, niet los op de vloer. Een kabel hoort opgerold, niet dwars door de kofferbak waar de achterklep hem kan knellen. De USB-stick voor Sentry zit in het dashboardkastje, niet in deze bakken. Zie de [gids voor de Sentry-USB](/nl/gidsen/sentry-usb-drive/). Maak de bakken leeg na een natte boodschap en laat ze drogen. TPE kun je afspoelen. Een bevlokt deksel wil een veeg, geen weekbeurt. Een Highland-rijder die ook het interieur wil opruimen, kan de [gids voor consolebakjes](/nl/gidsen/console-trays-model-3-y/) lezen. Een natte paraplu hoort in een zijbak, niet los op de laadvloer. Haal hem eruit als de kofferbak een dag dicht blijft, anders blijft het vocht in de bak staan.
+nl: Houd zwaar gereedschap laag in een zijbak, niet los op de vloer. Een kabel hoort opgerold, niet dwars door de kofferbak waar de achterklep hem kan knellen. De USB-stick voor Sentry zit in het dashboardkastje, niet in deze bakken. Zie de [gids voor de Sentry-USB](/nl/gidsen/sentry-usb-drive/). Maak de bakken leeg na natte boodschappen en laat ze drogen. TPE kun je afspoelen. Een bevlokt deksel wil een veeg, geen weekbeurt. Een Highland-rijder die ook het interieur wil opruimen, kan de [gids voor consolebakjes](/nl/gidsen/console-trays-model-3-y/) lezen. Een natte paraplu hoort in een zijbak, niet los op de laadvloer. Haal hem eruit als de kofferbak een dag dicht blijft, anders blijft het vocht in de bak staan.
 
 en: ## Questions
 nl: ## Vragen

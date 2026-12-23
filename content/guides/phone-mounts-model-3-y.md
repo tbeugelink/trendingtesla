@@ -6,7 +6,7 @@ description_nl: Een roosterklem, een magnetische houder voor Highland en Juniper
 ---
 
 en: A Tesla already has a phone dock and, on current cars, a wireless charger in the console. A mount is for the times you want the phone in view: a passenger navigating, a cable that the pad does not like, or a phone without wireless charging. The [Model 3 owner's manual](https://www.tesla.com/ownersmanual/model3/en_eu/Owners_Manual.pdf) treats the phone as a key. A mount that hides the phone in a metal case, or that sits on the wireless pad, can get in the way of that key. Keep the phone where the car can still see it when you need to drive.
-nl: Een Tesla heeft al een plek voor de telefoon en, bij huidige auto's, een draadloze lader in de console. Een houder is voor de momenten dat je de telefoon in zicht wilt: een passagier die navigeert, een kabel die het laadvlak niet lust, of een telefoon zonder draadloos laden. De [handleiding van de Model 3](https://www.tesla.com/ownersmanual/model3/en_eu/Owners_Manual.pdf) behandelt de telefoon als sleutel. Een houder die de telefoon in een metalen hoes verstopt, of die op het draadloze vlak zit, kan die sleutel in de weg zitten. Houd de telefoon waar de auto hem nog ziet als je moet rijden.
+nl: Een Tesla heeft al een plek voor de telefoon en, bij huidige auto's, een draadloze lader in de console. Een houder is voor de momenten dat je de telefoon in zicht wilt: een passagier die navigeert, een telefoon die je via een kabel wilt laden, of een telefoon zonder draadloos laden. De [handleiding van de Model 3](https://www.tesla.com/ownersmanual/model3/en_eu/Owners_Manual.pdf) behandelt de telefoon als sleutel. Een houder die de telefoon in een metalen hoes verstopt, of die op het draadloze vlak zit, kan die sleutel in de weg zitten. Houd de telefoon waar de auto hem nog ziet als je moet rijden.
 
 en: ## Three ways to hold the phone
 nl: ## Drie manieren om de telefoon vast te zetten
@@ -38,7 +38,7 @@ button_nl: Vergelijk op Amazon
 :::
 
 en: Spigen is the complete magnetic mount for a Highland or a Juniper vent, with twenty magnets for a MagSafe iPhone or a Pixel 10 with Pixelsnap. It excludes Performance on both cars. A phone without MagSafe or Pixelsnap needs a magnetic case or a ring, which this page does not add as a product. No tools and no glue. Slide and rotate to set the angle so the phone does not cover the driver's view of the road or the instrument area.
-nl: Spigen is de complete magnetische houder voor een rooster van Highland of Juniper, met twintig magneten voor een MagSafe-iPhone of een Pixel 10 met Pixelsnap. Performance valt bij beide auto's af. Een telefoon zonder MagSafe of Pixelsnap heeft een magnetische hoes of een ring nodig, en die staat niet als product op deze pagina. Geen gereedschap en geen lijm. Schuif en draai om de hoek te zetten, zodat de telefoon het zicht van de bestuurder op de weg of het instrumentenpaneel niet bedekt.
+nl: Spigen is de complete magnetische houder voor een rooster van Highland of Juniper, met twintig magneten voor een MagSafe-iPhone of een Pixel 10 met Pixelsnap. Performance valt bij beide auto's af. Een telefoon zonder MagSafe of Pixelsnap heeft een magnetische hoes of een ring nodig, en die wordt niet meegeleverd. Geen gereedschap en geen lijm. Schuif en draai om de hoek te zetten, zodat de telefoon het zicht van de bestuurder op de weg of het instrumentenpaneel niet bedekt.
 
 :::product
 name_en: Elecphbo clip for a thin screen

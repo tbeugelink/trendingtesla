@@ -6,7 +6,7 @@ description_nl: De handleiding van Tesla zegt geen schermbeschermer te plaatsen.
 ---
 
 en: Tesla's [Model 3 owner's manual](https://www.tesla.com/ownersmanual/model3/en_eu/Owners_Manual.pdf) says not to apply a screen protector. The manual lists unintended inputs, delayed touch, and electrostatic damage, and it says damage from a protector is outside the warranty. Clean the glass with a lint-free monitor cloth and Screen Clean Mode instead. That is the factory advice. The products below exist for owners who still want a sheet on the glass. If you fit one, the size has to match the car, because a 15 inch sheet, a 15.4 inch sheet and a 16 inch sheet are different parts.
-nl: De [handleiding van de Model 3](https://www.tesla.com/ownersmanual/model3/en_eu/Owners_Manual.pdf) zegt geen schermbeschermer te plaatsen. De handleiding noemt onbedoelde invoer, vertraagde aanraking en schade door elektrostatische ontlading, en zegt dat schade door een beschermer buiten de garantie valt. Reinig het glas in plaats daarvan met een pluisvrije monitordoek en de schermreinigingsmodus. Dat is het fabrieksadvies. De producten hieronder zijn er voor eigenaren die toch een vel op het glas willen. Plaats je er een, dan moet de maat bij de auto passen, want een vel van 15 inch, 15,4 inch en 16 inch zijn verschillende onderdelen.
+nl: De [handleiding van de Model 3](https://www.tesla.com/ownersmanual/model3/en_eu/Owners_Manual.pdf) zegt geen schermbeschermer te plaatsen. De handleiding noemt onbedoelde invoer, vertraagde aanraking en schade door elektrostatische ontlading, en zegt dat schade door een beschermer buiten de garantie valt. Reinig het glas in plaats daarvan met een pluisvrije monitordoek en de schermreinigingsmodus. Dat is het fabrieksadvies. De producten hieronder zijn er voor eigenaren die toch een beschermlaag op het glas willen. Plaats je er een, dan moet de maat bij de auto passen, want een vel van 15 inch, 15,4 inch en 16 inch zijn verschillende onderdelen.
 
 en: ## Which screen size the car has
 nl: ## Welke schermmaat de auto heeft
@@ -64,7 +64,7 @@ button_nl: Vergelijk op Amazon
 :::
 
 en: GAFAT covers the 16 inch front screen and the 8 inch rear screen, for Juniper Standard, Premium or Performance from 2026 to 2028, matte, 9H, with an alignment frame. It is the pack if the car has both screens and you want both covered. Confirm the front screen is 16 inches. A 2025 Juniper with a 15.4 inch screen is outside this set.
-nl: GAFAT dekt het voorscherm van 16 inch en het achterscherm van 8 inch, voor Juniper Standard, Premium of Performance van 2026 tot 2028, mat, 9H, met een uitlijnframe. Het is het pak als de auto beide schermen heeft en je beide wilt bedekken. Bevestig dat het voorscherm 16 inch is. Een Juniper uit 2025 met een scherm van 15,4 inch valt buiten deze set.
+nl: GAFAT dekt het voorscherm van 16 inch en het achterscherm van 8 inch, voor Juniper Standard, Premium of Performance van 2026 tot 2028, mat, 9H, met een uitlijnframe. Dit is de juiste set als je auto beide schermen heeft en je ze allebei wilt beschermen. Bevestig dat het voorscherm 16 inch is. Een Juniper uit 2025 met een scherm van 15,4 inch valt buiten deze set.
 
 :::product
 name_en: Screen cover for a Cybertruck

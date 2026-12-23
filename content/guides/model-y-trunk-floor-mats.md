@@ -6,7 +6,7 @@ description_nl: Een kofferbakmat en een vloerset zijn verschillende snitten. Mod
 ---
 
 en: The boot floor and the cabin floor are two purchases. A trunk mat catches shopping, a wet dog towel and grit from the tailgate. A floor mat catches what comes in on shoes. This page mixes both, so read the product name before the material. The [winter mats guide](/guides/winter-mats-model-3-y/) is the cabin-only page. The [trunk organizer guide](/guides/trunk-organizers/) is the box that sits on top of a liner, not instead of it.
-nl: De kofferbakvloer en de interieurvloer zijn twee aankopen. Een kofferbakmat vangt boodschappen, een natte hondenhanddoek en grit van de achterklep. Een vloermat vangt wat op schoenen binnenkomt. Deze pagina behandelt beide, dus lees de productnaam vóór het materiaal. De [gids voor wintermatten](/nl/gidsen/winter-mats-model-3-y/) gaat alleen over het interieur. De [gids voor kofferbakorganizers](/nl/gidsen/trunk-organizers/) gaat over de bak die op een mat ligt, niet in plaats ervan.
+nl: Een kofferbakmat en een vloermattenset voor het interieur zijn twee aparte aankopen. Een kofferbakmat vangt boodschappen, een natte hondenhanddoek en grit van de achterklep. Een vloermat vangt wat op schoenen binnenkomt. Deze pagina behandelt beide, dus lees de productnaam vóór het materiaal. De [gids voor wintermatten](/nl/gidsen/winter-mats-model-3-y/) gaat alleen over het interieur. De [gids voor kofferbakorganizers](/nl/gidsen/trunk-organizers/) gaat over de bak die op een mat ligt, niet in plaats ervan.
 
 en: ## Seat count and the Model Y boot
 nl: ## Aantal zitplaatsen en de kofferbak van de Model Y
@@ -70,7 +70,7 @@ en: ## Laying a trunk mat
 nl: ## Een kofferbakmat leggen
 
 en: Lay a trunk mat on a clean, dry floor. Tuck the edges into the corners. Put heavy bags on the mat, not beside it, or grit walks under the lip. Rinse TPE. Vacuum carpet. A liner that slides needs the textured underside facing down, and a boot that is free of the old mat underneath.
-nl: Leg een kofferbakmat op een schone, droge vloer. Stop de randen in de hoeken. Zet zware tassen op de mat, niet ernaast, anders loopt grit onder de rand. Spoel TPE af. Stofzuig tapijt. Een mat die schuift, moet met de geruwde onderkant naar beneden liggen, en de oude mat mag er niet onder blijven liggen.
+nl: Leg een kofferbakmat op een schone, droge vloer. Stop de randen in de hoeken. Zet zware tassen op de mat, niet ernaast, anders schuift er grit onder de rand. Spoel TPE af. Stofzuig tapijt. Een mat die schuift, moet met de geruwde onderkant naar beneden liggen, en de oude mat mag er niet onder blijven liggen.
 
 en: ## Questions
 nl: ## Vragen
@@ -79,7 +79,7 @@ en: ### Does the Model Y trunk mat fit a seven-seat car?
 nl: ### Past de kofferbakmat van de Model Y op een auto met zeven zitplaatsen?
 
 en: No. CYBERBEANS is for five seats. The seven-seat boot is a different cut.
-nl: Nee. CYBERBEANS is voor vijf zitplaatsen. De kofferbak met zeven zitplaatsen is een andere snit.
+nl: Nee. CYBERBEANS is voor vijf zitplaatsen. De kofferbak van een zevenzitter heeft een andere vorm.
 
 en: ### Can I use a Juniper floor set in a 2021 Model Y?
 nl: ### Kan ik een Juniper-vloerset in een Model Y uit 2021 leggen?

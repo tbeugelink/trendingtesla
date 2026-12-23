@@ -12,7 +12,7 @@ en: ## Power, current and cable length
 nl: ## Vermogen, stroom en kabellengte
 
 en: The car and the post set the power. Current European Model 3 and Model Y cars take up to 11 kW on AC, which is 16 A on three phases. A cable rated at 32 A and 22 kW can still feed those cars, because the car draws only what it can take. A cable rated only at 16 A can also feed an 11 kW session on three phases. On a single-phase post that same 16 A cable caps the session at 3.7 kW, even if the post can offer 7.4 kW. A single-phase post at 7.4 kW will not become 11 kW because the cable says 22 kW. Length is the practical choice. Every Tesla Model 3, Model Y, Model S and Model X has the charge port on the rear left. Five metres is plenty when you reverse in and the post sits behind the rear-left charge port. Seven or ten metres helps when you have to park nose-in or the post sits on the opposite side of the bay.
-nl: De auto en de laadpaal bepalen het vermogen. Huidige Europese Model 3 en Model Y nemen op wisselstroom tot 11 kW, dat is 16 A op drie fasen. Een kabel voor 32 A en 22 kW kan die auto's nog steeds voeden, omdat de auto alleen neemt wat hij aankan. Een kabel die alleen geschikt is voor 16 A, kan op drie fasen ook een sessie van 11 kW voeden. Op een eenfasepaal begrenst diezelfde kabel van 16 A de sessie tot 3,7 kW, ook als de paal 7,4 kW kan leveren. Een eenfasepaal van 7,4 kW wordt geen 11 kW omdat op de kabel 22 kW staat. De lengte is de praktische keuze. Elke Tesla Model 3, Model Y, Model S en Model X heeft de laadpoort linksachter. Vijf meter is ruim genoeg als je achteruit inparkeert en de paal achter de laadpoort linksachter staat. Zeven of tien meter helpt als je vooruit moet inparkeren of als de paal aan de andere kant van het vak staat.
+nl: De auto en de laadpaal bepalen het vermogen. Huidige Europese Model 3- en Model Y-modellen laden op wisselstroom met maximaal 11 kW, oftewel 16 A op drie fasen. Een kabel voor 32 A en 22 kW kan die auto's nog steeds voeden, omdat de auto alleen neemt wat hij aankan. Een kabel die alleen geschikt is voor 16 A, kan op drie fasen ook een sessie van 11 kW voeden. Op een eenfasepaal begrenst diezelfde kabel van 16 A de sessie tot 3,7 kW, ook als de paal 7,4 kW kan leveren. Een eenfasepaal van 7,4 kW wordt geen 11 kW omdat op de kabel 22 kW staat. De lengte is de praktische keuze. Elke Tesla Model 3, Model Y, Model S en Model X heeft de laadpoort linksachter. Vijf meter is ruim genoeg als je achteruit inparkeert en de paal achter de laadpoort linksachter staat. Zeven of tien meter helpt als je vooruit moet inparkeren of als de paal aan de andere kant van het vak staat.
 
 :::product
 name_en: Voldt Type 2 to Type 2 cable
@@ -51,7 +51,7 @@ button_nl: Vergelijk op Amazon
 :::
 
 en: LAPP is the short cable: 5 m, 32 A, 22 kW, IP55, double seal in the plugs, made in Germany. Five metres is enough when you reverse in near the post. It is tight if you park nose-in, because the rear-left port then sits a car length from a post in front. Choose LAPP if you want the shorter coil and the German build, and you usually reverse in close to the post.
-nl: LAPP is de korte kabel: 5 m, 32 A, 22 kW, IP55, dubbele afdichting in de stekkers, gemaakt in Duitsland. Vijf meter is genoeg als je achteruit dicht bij de paal kunt parkeren. Parkeer je vooruit, dan is het krap, omdat de laadpoort linksachter dan een autolengte van een paal vóór de auto ligt. Kies LAPP als je de kortere rol en de Duitse bouw wilt, en je meestal achteruit dicht bij de paal staat.
+nl: LAPP is de korte kabel: 5 m, 32 A, 22 kW, IP55, dubbele afdichting in de stekkers, gemaakt in Duitsland. Vijf meter is genoeg als je achteruit dicht bij de paal kunt parkeren. Parkeer je vooruit, dan is het krap, omdat de laadpoort linksachter dan een autolengte van een paal vóór de auto ligt. Kies LAPP als je een compacte kabel van Duitse makelij wilt en meestal achteruit dicht bij de paal parkeert.
 
 :::product
 name_en: ELEGRP Type 2 cable for S 3 X Y
@@ -63,8 +63,8 @@ button_en: Compare on Amazon
 button_nl: Vergelijk op Amazon
 :::
 
-en: ELEGRP on this page is 5 m, with 7 m and 10 m versions available, 32 A, 22 kW, also usable at 11 kW and 16 A, TÜV, IP55, two-year warranty. Check the length in the basket. A 5 m ELEGRP is the same reach as LAPP. A 10 m ELEGRP is the cable if you often park nose-in or the post sits on the far side of the car. The 16 A line matches the 11 kW draw of a current Model 3 or Model Y on three phases. On a single-phase post, 16 A is 3.7 kW.
-nl: ELEGRP op deze pagina is 5 m, met versies van 7 m en 10 m, 32 A, 22 kW, ook bruikbaar op 11 kW en 16 A, TÜV, IP55, twee jaar garantie. Controleer de lengte in de winkelwagen. Een ELEGRP van 5 m heeft hetzelfde bereik als LAPP. Een ELEGRP van 10 m is de kabel als je vaak vooruit parkeert of als de paal aan de overkant van de auto staat. De regel van 16 A past bij de 11 kW die een huidige Model 3 of Model Y op drie fasen vraagt. Op een eenfasepaal is 16 A gelijk aan 3,7 kW.
+en: ELEGRP on this page is 5 m, with 7 m and 10 m versions available, 32 A, 22 kW, also usable at 11 kW and 16 A, TÜV, IP55, two-year warranty. Check the length in the basket. A 5 m ELEGRP has the same cable length as the LAPP. A 10 m ELEGRP is the cable if you often park nose-in or the post sits on the far side of the car. The 16 A line matches the 11 kW draw of a current Model 3 or Model Y on three phases. On a single-phase post, 16 A is 3.7 kW.
+nl: ELEGRP op deze pagina is 5 m, met versies van 7 m en 10 m, 32 A, 22 kW, ook bruikbaar op 11 kW en 16 A, TÜV, IP55, twee jaar garantie. Controleer de lengte in de winkelwagen. Een ELEGRP van 5 m heeft dezelfde kabellengte als de LAPP. Een ELEGRP van 10 m is de kabel als je vaak vooruit parkeert of als de paal aan de overkant van de auto staat. De waarde van 16 A past bij de 11 kW die een huidige Model 3 of Model Y op drie fasen laadt. Op een eenfasepaal is 16 A gelijk aan 3,7 kW.
 
 en: ## Plugging in and coiling the cable
 nl: ## Aansluiten en oprollen
@@ -79,7 +79,7 @@ en: ### Do I need a 22 kW cable for a Model Y?
 nl: ### Heb ik een kabel van 22 kW nodig voor een Model Y?
 
 en: A 22 kW cable can feed the car. The car still takes up to 11 kW on AC. A 16 A cable can also run an 11 kW session on three phases. On a single-phase post, that 16 A cable stops at 3.7 kW.
-nl: Een kabel van 22 kW kan de auto voeden. De auto neemt op wisselstroom nog steeds tot 11 kW. Een kabel van 16 A kan op drie fasen ook een sessie van 11 kW draaien. Op een eenfasepaal stopt die kabel van 16 A bij 3,7 kW.
+nl: Een kabel van 22 kW kan de auto voeden. De auto laadt op wisselstroom nog steeds met maximaal 11 kW. Een kabel van 16 A kan op drie fasen ook een sessie van 11 kW draaien. Op een eenfasepaal stopt die kabel van 16 A bij 3,7 kW.
 
 en: ### Is 5 m enough?
 nl: ### Is 5 m genoeg?

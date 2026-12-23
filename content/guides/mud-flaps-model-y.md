@@ -12,7 +12,7 @@ en: ## Fitting without drilling
 nl: ## Monteren zonder boren
 
 en: The better Juniper sets use holes already in the arch, so you do not drill the body. A screwdriver and the supplied screws are the tools. Park on level ground, turn the wheel if you need room, and match each flap to the corner it came from. Front and rear are not the same shape. After fitting, turn the steering lock to lock and check that the tyre does not touch the flap. A flap that rubs will wear through.
-nl: De betere Juniper-sets gebruiken gaten die al in de wielkast zitten, dus je boort niet in de carrosserie. Een schroevendraaier en de meegeleverde schroeven zijn genoeg. Parkeer op vlakke grond, draai het wiel als je ruimte nodig hebt, en leg elke flap bij de hoek waar hij vandaan komt. Voor en achter hebben niet dezelfde vorm. Draai na montage het stuur van aanslag tot aanslag en kijk of de band de flap niet raakt. Een flap die schuurt, slijt door.
+nl: De betere Juniper-sets gebruiken gaten die al in de wielkast zitten, dus je boort niet in de carrosserie. Een schroevendraaier en de meegeleverde schroeven zijn genoeg. Parkeer op vlakke grond, draai het wiel als je ruimte nodig hebt, en leg elke spatlap bij het juiste wiel. Voor en achter hebben niet dezelfde vorm. Draai na montage het stuur van aanslag tot aanslag en kijk of de band de flap niet raakt. Een flap die schuurt, slijt door.
 
 :::product
 name_en: Ollanoos flaps for Model Y 2021 to 2024
@@ -25,7 +25,7 @@ button_nl: Vergelijk op Amazon
 :::
 
 en: Ollanoos is the pre-refresh set: four flaps, Model Y from 2021 through 2024, thermoplastic ABS, smooth face that rinses with water. It does not name a Juniper. Do not buy it for a 2025 or 2026 car. ABS is stiffer than soft PP or TPE, so it holds a shape and can tick against a stone. Rinse it after a gritted road. Check the screws after the first week, because a flap that loosens will flap against the arch.
-nl: Ollanoos is de set van vóór de vernieuwing: vier flappen, Model Y van 2021 tot en met 2024, thermoplastisch ABS, glad oppervlak dat je met water afspoelt. De set noemt geen Juniper. Koop hem niet voor een auto uit 2025 of 2026. ABS is stijver dan zacht PP of TPE, dus hij houdt een vorm en kan tegen een steen tikken. Spoel hem af na een gestrooide weg. Controleer de schroeven na de eerste week, want een flap die losraakt, klappert tegen de wielkast.
+nl: Ollanoos is de set van vóór de vernieuwing: vier flappen, Model Y van 2021 tot en met 2024, thermoplastisch ABS, glad oppervlak dat je met water afspoelt. De set is niet bedoeld voor de Juniper; koop hem dus niet voor een auto uit 2025 of 2026. ABS is stijver dan zacht PP of TPE, dus hij houdt een vorm en kan tegen een steen tikken. Spoel hem af na een gestrooide weg. Controleer de schroeven na de eerste week, want een flap die losraakt, klappert tegen de wielkast.
 
 :::product
 name_en: SincigAG flaps for a Model Y

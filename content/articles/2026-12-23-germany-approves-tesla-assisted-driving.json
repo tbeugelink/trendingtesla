@@ -21,12 +21,12 @@
     "lib/eu-oldtown-fsd.jpg",
     "lib/fsd-screen-city.jpg",
     "lib/software-update-screen.jpg",
-    "lib/fsd-screen-highway.jpg",
-    "models/myj-3.jpg"
+    "lib/fsd-highway-hands-left.jpg",
+    "lib/modely-drive-away.jpg"
   ],
   "credits": [
     {
-      "credit": "TrendingTesla library images of a white Model Y by EU flags, of a European old town with the 3D driving visualisation, of a city driving screen with the 3D visualisation, of a software-update screen, of a highway driving screen with a hand on the wheel, and of a grey Model Y. Not photographs of the 22 December 2026 German approval or of the Berlin rollout",
+      "credit": "TrendingTesla library images of a white Model Y by EU flags, of a European old town with the 3D driving visualisation, of a city driving screen with the 3D visualisation, of a software-update screen, of both hands on the Tesla wheel on a motorway, and of a white Model Y driving away. Not photographs of the 22 December 2026 German approval or of the Berlin rollout",
       "page": "https://trendingtesla.com/"
     }
   ],
@@ -133,8 +133,8 @@
       "hook": "claim",
       "note": "A national approval claim, paid off by fourteen EU countries still waiting on January."
     },
-    "en": "Germany just cleared Tesla Assisted Driving. One day after Switzerland, Tesla Europe started the rollout ahead of January. That makes Germany the thirteenth EU country, covering forty-seven percent of people. Owners pay ninety-nine euros a month, and only AI4 cars qualify. Drivers stay responsible, and above one hundred thirty kilometers per hour, hands stay on the wheel. Fourteen EU countries still wait on January.",
-    "nl": "Duitsland heeft Tesla Assisted Driving zojuist toegelaten. Eén dag na Zwitserland begon Tesla Europe de uitrol, eerder dan januari. Daarmee is Duitsland het dertiende EU-land, goed voor zevenenveertig procent van de mensen. Eigenaren betalen negenennegentig euro per maand, en alleen AI4-auto's komen in aanmerking. Bestuurders blijven verantwoordelijk, en boven honderddertig kilometer per uur blijven de handen aan het stuur. Veertien EU-landen wachten nog op januari.",
+    "en": "Germany just cleared Tesla Assisted Driving. One day after Switzerland, Tesla Europe started the rollout ahead of January. That makes Germany the thirteenth EU country, covering roughly forty-seven percent of the EU population. Owners pay ninety-nine euros a month, and only AI4 cars qualify. Drivers stay responsible, and above one hundred thirty kilometers per hour, hands stay on the wheel. Fourteen EU countries still wait on January.",
+    "nl": "Duitsland heeft Tesla Assisted Driving zojuist toegelaten. Eén dag na Zwitserland begon Tesla Europe de uitrol, eerder dan januari. Daarmee is Duitsland het dertiende EU-land, goed voor ongeveer zevenenveertig procent van de EU-bevolking. Eigenaren betalen negenennegentig euro per maand, en alleen AI4-auto's komen in aanmerking. Bestuurders blijven verantwoordelijk, en boven honderddertig kilometer per uur blijven de handen aan het stuur. Veertien EU-landen wachten nog op januari.",
     "story": [
       {
         "part": "hook",
@@ -164,12 +164,12 @@
       {
         "part": "tension",
         "t": "7-12s",
-        "text": "That makes Germany the thirteenth EU country, covering forty-seven percent of people.",
-        "overlay": "13th EU country, 47%",
-        "visual": "A Tesla city cabin at dusk with the 3D driving visualisation, then a grey Model Y on the road.",
+        "text": "That makes Germany the thirteenth EU country, covering roughly forty-seven percent of the EU population.",
+        "overlay": "13th EU country, ~47%",
+        "visual": "A Tesla city cabin at dusk with the 3D driving visualisation, then a white Model Y driving away.",
         "img": [
           "lib/fsd-screen-city.jpg",
-          "models/myj-3.jpg"
+          "lib/modely-drive-away.jpg"
         ],
         "stock": true
       },
@@ -178,10 +178,10 @@
         "t": "12-16s",
         "text": "Owners pay ninety-nine euros a month, and only AI4 cars qualify.",
         "overlay": "€99/mo, AI4 only",
-        "visual": "The Tesla software-update screen in the cabin, then a silver Model Y at night.",
+        "visual": "The Tesla software-update screen in the cabin, then a white Model Y outside a Tesla service centre.",
         "img": [
           "lib/software-update-screen.jpg",
-          "models/myj-1.jpg"
+          "lib/service-center.jpg"
         ],
         "stock": false
       },
@@ -190,10 +190,10 @@
         "t": "16-22s",
         "text": "Drivers stay responsible, and above one hundred thirty kilometers per hour, hands stay on the wheel.",
         "overlay": "Hands on wheel above 130 km/h",
-        "visual": "A hand on the Tesla steering wheel on the highway screen, then a hand on the Tesla wheel in the cabin.",
+        "visual": "Both hands on the Tesla steering wheel on a motorway, then a closer crop of the same cabin that still shows a hand on the wheel.",
         "img": [
-          "lib/fsd-screen-highway.jpg",
-          "lib/grok-screen-drive.jpg"
+          "lib/fsd-highway-hands-left.jpg",
+          "lib/fsd-highway-hands-mid.jpg"
         ],
         "stock": false
       },

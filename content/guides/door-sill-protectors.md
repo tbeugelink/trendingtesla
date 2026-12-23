@@ -1,9 +1,15 @@
 ---
 title_en: Door sill protectors for a Tesla
 title_nl: Instaplijsten voor een Tesla
-description_en: Five door-sill guards on Amazon.nl for a Model Y, a Model 3 and a Juniper. A film and a hard strip are different parts.
-description_nl: Vijf instapbeschermers op Amazon.nl voor een Model Y, een Model 3 en een Juniper. Een folie en een harde strip zijn verschillende onderdelen.
+description_en: A film and a hard strip protect the sill in different ways. Model Y, Model 3 and Juniper each take their own cut, and a seven-seat Juniper is excluded from one kit.
+description_nl: Een folie en een harde strip beschermen de dorpel op een andere manier. Model Y, Model 3 en Juniper hebben elk hun eigen snit, en een Juniper met zeven zitplaatsen valt bij één set af.
 ---
+
+en: The door sill is the painted or trimmed edge you step over. Shoes, grit and a wet dog scrape it. A protector is either a thin film that sits on the paint, or a hard strip that covers the sill. Film is almost invisible and needs a clean, dry surface. A hard strip is thicker, easier to see, and usually clips or hooks without glue. [Mud flaps](/guides/mud-flaps-model-y/) cut spray from the tyre. They do not cover the sill you step on. This page is the sill.
+nl: De dorpel is de gelakte of beklede rand waar je overheen stapt. Schoenen, grit en een natte hond schuren erover. Een beschermer is of een dunne folie op de lak, of een harde strip die de dorpel dekt. Folie is bijna onzichtbaar en vraagt een schoon, droog oppervlak. Een harde strip is dikker, beter zichtbaar, en klemt of haakt meestal zonder lijm. [Spatlappen](/nl/gidsen/mud-flaps-model-y/) beperken spatwater van de band. Ze dekken de dorpel waar je op stapt niet. Deze pagina is de dorpel.
+
+en: Year and model decide the cut. A Model Y film listed for 2020 through 2026 is not a Model 3 film. A Juniper hard strip is not a film for the older Model Y. One Juniper kit on this page is for the five-seat car only. Clean the sill, dry it, and fit in a warm garage if you can. Cold film is stiff. Warm film follows a curve.
+nl: Jaar en model bepalen de snit. Een Model Y-folie voor 2020 tot en met 2026 is geen Model 3-folie. Een harde Juniper-strip is geen folie voor de oudere Model Y. Eén Juniper-set op deze pagina is alleen voor de auto met vijf zitplaatsen. Maak de dorpel schoon, droog hem, en monteer als het kan in een warme garage. Koude folie is stijf. Warme folie volgt een ronding.
 
 :::product
 name_en: Luxshield film for Model Y
@@ -15,6 +21,9 @@ button_en: Check price on Amazon.nl
 button_nl: Bekijk prijs op Amazon.nl
 :::
 
+en: Luxshield Model Y is a four-piece film, 0.15 mm, listed for 2020 through 2026, with cloth, paint cleaner, mounting fluid and a squeegee. Heat lifts it off without residue, according to the listing. The year line includes Juniper years. Film this thin follows the paint. It will not hide a deep gouge that is already there. Fit it on clean paint, squeegee from the centre out, and wait before you wash the car.
+nl: Luxshield Model Y is een folie van vier stukken, 0,15 mm, aangeboden voor 2020 tot en met 2026, met doek, lakreiniger, montagevloeistof en een rakel. Warmte haalt hem eraf zonder resten, volgens het aanbod. De jaarregel neemt Juniper-jaren mee. Folie van deze dikte volgt de lak. Hij verbergt geen diepe kras die er al zit. Plaats hem op schone lak, rakel vanuit het midden naar buiten, en wacht voordat je de auto wast.
+
 :::product
 name_en: uProtect film for Model Y
 name_nl: uProtect-folie voor Model Y
@@ -24,6 +33,9 @@ url: https://www.amazon.nl/dp/B0GKHNS82Q
 button_en: Check price on Amazon.nl
 button_nl: Bekijk prijs op Amazon.nl
 :::
+
+en: uProtect is the other Model Y film: four pieces, 2020 through 2026, 0.15 mm, flexible squeegee, heat removal, made in Germany. The pack is thinner on extras than Luxshield, which includes cleaner and mounting fluid. Choose Luxshield if you want those fluids in the box. Choose uProtect if you already have a paint cleaner and a squeegee. Both are films, not hard strips.
+nl: uProtect is de andere Model Y-folie: vier stukken, 2020 tot en met 2026, 0,15 mm, flexibele rakel, verwijderen met warmte, gemaakt in Duitsland. Het pak is kariger met extra's dan Luxshield, dat reiniger en montagevloeistof meelevert. Kies Luxshield als je die vloeistoffen in de doos wilt. Kies uProtect als je al een lakreiniger en een rakel hebt. Beide zijn folies, geen harde strips.
 
 :::product
 name_en: Luxshield film for Model 3
@@ -35,6 +47,9 @@ button_en: Check price on Amazon.nl
 button_nl: Bekijk prijs op Amazon.nl
 :::
 
+en: Luxshield Model 3 is the same film idea cut for a Model 3 from 2017 through 2023. Highland starts in 2024, so this listing stops before the refresh. A Highland owner needs a film that names Highland, which this page does not include. Do not stretch a 2017 to 2023 film onto a Highland sill.
+nl: Luxshield Model 3 is hetzelfde folie-idee, gesneden voor een Model 3 van 2017 tot en met 2023. Highland begint in 2024, dus dit aanbod stopt vóór de vernieuwing. Een Highland-rijder heeft een folie nodig die Highland noemt, en die zit niet op deze pagina. Rek een folie voor 2017 tot 2023 niet over een Highland-dorpel.
+
 :::product
 name_en: Ywooon strips for a Juniper
 name_nl: Ywooon-strips voor een Juniper
@@ -45,6 +60,9 @@ button_en: Check price on Amazon.nl
 button_nl: Bekijk prijs op Amazon.nl
 :::
 
+en: Ywooon is a hard ABS strip for a Juniper of 2025 to 2026, carbon-look face, wipe clean. The listing says to clean the sill and line the piece up with the corner. A hard strip covers more of the step than a film and changes the look of the sill. Choose it if you want a visible guard. Choose film if you want the paint to stay visible.
+nl: Ywooon is een harde ABS-strip voor een Juniper van 2025 tot 2026, carbon-look, afneembaar. Het aanbod zegt de dorpel schoon te maken en het stuk langs de hoek te leggen. Een harde strip dekt meer van de instap dan een folie en verandert het aanzicht van de dorpel. Kies hem als je een zichtbare beschermer wilt. Kies folie als je de lak zichtbaar wilt houden.
+
 :::product
 name_en: TOPABYTE guards for a Juniper
 name_nl: TOPABYTE-beschermers voor een Juniper
@@ -54,3 +72,21 @@ url: https://www.amazon.nl/dp/B0FX4MMD6V
 button_en: Check price on Amazon.nl
 button_nl: Bekijk prijs op Amazon.nl
 :::
+
+en: TOPABYTE is a hook-on ABS guard for a five-seat Juniper of 2025 and 2026, front and rear, no glue, no trim removal. The listing excludes the seven-seat car. The hook is the fit method. If the hook does not catch, the sill shape is not the one this kit was cut for. Choose TOPABYTE if you want a clip-on guard and the car has five seats. Choose Ywooon if you want the carbon-look strip.
+nl: TOPABYTE is een ABS-beschermer met haak voor een Juniper met vijf zitplaatsen van 2025 en 2026, voor en achter, geen lijm, bekleding blijft zitten. Het aanbod sluit de auto met zeven zitplaatsen uit. De haak is de montagemethode. Haakt hij niet, dan is de dorpelvorm niet die waarvoor deze set is gesneden. Kies TOPABYTE als je een opklikbare beschermer wilt en de auto vijf zitplaatsen heeft. Kies Ywooon als je de strip met carbon-look wilt.
+
+en: After fitting film, wait before a car wash so the edges can settle. After fitting a hard strip, tug each piece. A strip that lifts at the corner will catch a shoe. Replace film that has lifted edges, because grit walks under a lifted edge and marks the paint. Warm the film to remove it, as both film listings say.
+nl: Wacht na het plaatsen van folie met wassen, zodat de randen kunnen zetten. Trek na het plaatsen van een harde strip aan elk stuk. Een strip die bij de hoek loskomt, blijft aan een schoen haken. Vervang folie met losse randen, want grit kruipt onder een losse rand en tekent de lak. Verwarm de folie om hem te verwijderen, zoals beide folie-aanbiedingen zeggen.
+
+en: Is film enough for muddy boots? Film takes the scrape. A hard strip covers more of the step. Mud flaps still help with spray from the tyre.
+nl: Is folie genoeg voor modderige schoenen? Folie vangt de schuur. Een harde strip dekt meer van de instap. Spatlappen helpen nog steeds tegen spatwater van de band.
+
+en: Does the Model 3 film fit a Highland? The listing stops at 2023. Highland is a later car.
+nl: Past de Model 3-folie op een Highland? Het aanbod stopt bij 2023. Highland is een latere auto.
+
+en: Will the TOPABYTE guards fit a seven-seat Juniper? The listing says no. It is for the five-seat car.
+nl: Passen de TOPABYTE-beschermers op een Juniper met zeven zitplaatsen? Het aanbod zegt nee. Hij is voor de auto met vijf zitplaatsen.
+
+en: Sources: sill fit lines on the Amazon.nl pages linked above, and the [Juniper versus older Model Y guide](/model-y-juniper-vs-old-model-y-differences-guide/).
+nl: Bronnen: de dorpelpasregels op de Amazon.nl-pagina's hierboven, en de [gids Juniper versus oudere Model Y](/nl/model-y-juniper-vs-old-model-y-differences-guide/).

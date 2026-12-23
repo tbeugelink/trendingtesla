@@ -1,12 +1,15 @@
 ---
 title_en: A pump for the tyres
 title_nl: Een pomp voor de banden
-description_en: Three 12 volt tyre pumps on Amazon.nl. None is a Tesla part. Check that the car has a matching socket.
-description_nl: Drie bandenpompen van 12 volt op Amazon.nl. Geen ervan is een Tesla-onderdeel. Controleer of de auto een passend stopcontact heeft.
+description_en: Tesla wants the cold pressure on the door label. Three 12 volt pumps, where the car socket sits, and how to set the target.
+description_nl: Tesla wil de koude druk van het deursticker. Drie pompen van 12 volt, waar het stopcontact zit, en hoe je het doel instelt.
 ---
 
-en: These pumps are for a 12 volt socket of the cigarette-lighter type. The listings do not say they were made for a Tesla. Confirm the socket in your car, and check the current price.
-nl: Deze pompen zijn voor een 12-voltstopcontact van het type sigarettenaansteker. Ze zijn geen Tesla-onderdeel. Bevestig het stopcontact in je auto, en kijk de actuele prijs na.
+en: The pressure that matters is the cold figure on the Tire and Loading label, not the maximum printed on the tyre. The [Model Y owner's manual](https://www.tesla.com/ownersmanual/modely/en_ie/Owners_Manual.pdf) says to keep the tyres at the label pressure even when the sidewall shows a higher number. Tesla Support puts most cars between 40 and 45 psi, and the door label is the figure for your car. Pressure drops in the cold, about 1 psi for every 6 °C fall. Check when the tyres are cold, before a long drive, and top up before you leave if the car warns that a tyre is low.
+nl: De druk die telt is het koude cijfer op het banden- en beladingslabel, niet het maximum op de wang. De [handleiding van de Model Y](https://www.tesla.com/ownersmanual/modely/en_ie/Owners_Manual.pdf) zegt dat je de banden op de labeldruk houdt, ook als de wang een hoger getal toont. Tesla Support zet de meeste auto's tussen 40 en 45 psi, en het deursticker is het cijfer voor jouw auto. De druk zakt in de kou, ongeveer 1 psi per 6 °C daling. Controleer als de banden koud zijn, vóór een lange rit, en vul bij voordat je vertrekt als de auto waarschuwt dat een band te zacht is.
+
+en: A Model 3 has a low-voltage socket in the centre console. A Model Y has that socket and a second one on the left of the rear boot. The [Model Y interior electronics page](https://www.tesla.com/ownersmanual/modely/en_us/GUID-A1DF67DE-94B4-4859-98B4-B0A5D342FAB3.html) rates the outlet at 12 A continuous and 16 A peak. Power is there when someone is in the car or the car is in Camp Mode. Keep Accessory Power On, under Controls and Charging, holds the socket live when you step away. Tesla recommends against non-Tesla accessories in that socket, and it asks you to unplug anything that throws a warning, a light or excess heat. A 12 volt pump is a short job. Watch the plug, and unplug it when the tyre is done.
+nl: Een Model 3 heeft een laagspanningsstopcontact in de middenconsole. Een Model Y heeft dat stopcontact en een tweede links in de achterbak. De [pagina over interieurelektronica van de Model Y](https://www.tesla.com/ownersmanual/modely/en_us/GUID-A1DF67DE-94B4-4859-98B4-B0A5D342FAB3.html) waardeert het contact op 12 A continu en 16 A piek. Er staat stroom op als er iemand in de auto zit of de auto in Kampeermodus staat. Accessoirevoeding aanhouden, onder Bediening en Laden, houdt het contact onder spanning als je wegloopt. Tesla raadt accessoires van andere merken in dat contact af, en vraagt je iets los te koppelen dat een waarschuwing, een lampje of te veel warmte geeft. Een pomp van 12 volt is een korte klus. Let op de stekker, en haal hem eruit als de band klaar is.
 
 :::product
 name_en: FORTEM 12 volt tyre pump
@@ -18,6 +21,9 @@ button_en: Compare on Amazon
 button_nl: Vergelijk op Amazon
 :::
 
+en: FORTEM is the simple 12 volt pump. It plugs into a cigarette-lighter socket, shows the pressure on a digital gauge, and stops when the target is reached. An LED helps at night. Extra nozzles cover balls and inflatables. It has no battery, so the car socket has to be live. That suits a driveway top-up with the car awake. It is the wrong pump if you need to fill a tyre with the car locked and asleep, unless you first switch Keep Accessory Power On.
+nl: FORTEM is de eenvoudige pomp van 12 volt. Hij gaat in een sigarettenaansteker, toont de druk op een digitale meter, en stopt als het doel bereikt is. Een led helpt 's nachts. Extra mondstukken dekken ballen en opblaasbare dingen. Hij heeft geen accu, dus het stopcontact van de auto moet onder spanning staan. Dat past bij bijvullen op de oprit terwijl de auto wakker is. Het is de verkeerde pomp als je een band wilt vullen terwijl de auto op slot en in slaap is, tenzij je eerst Accessoirevoeding aanhouden aanzet.
+
 :::product
 name_en: UGREEN 12 volt tyre pump
 name_nl: UGREEN-bandenpomp van 12 volt
@@ -27,6 +33,9 @@ url: https://www.amazon.nl/dp/B0D1Y832ZK
 button_en: Compare on Amazon
 button_nl: Vergelijk op Amazon
 :::
+
+en: UGREEN is still a 12 volt pump with no battery, and the listing gives more of the numbers: a 3 m lead, a 17 cm hose, psi, bar and kPa, up to 150 psi and 30 litres a minute, a 120 W motor, and a cut-out on heat, voltage or current. The 3 m lead is the practical difference. From the Model Y boot socket it can reach a rear tyre. From the console socket it has to run out of a door. Set the unit to bar or psi to match the door label. Tesla cars in Europe often show bar on the screen.
+nl: UGREEN is nog steeds een pomp van 12 volt zonder accu, en het aanbod geeft meer cijfers: een snoer van 3 m, een slang van 17 cm, psi, bar en kPa, tot 150 psi en 30 liter per minuut, een motor van 120 W, en een uitschakeling bij hitte, spanning of stroom. Het snoer van 3 m is het praktische verschil. Vanaf het koffercontact van de Model Y haalt hij een achterband. Vanaf het consolecontact moet hij een portier uit. Zet de eenheid op bar of psi zodat die bij het deursticker past. Tesla's in Europa tonen op het scherm vaak bar.
 
 :::product
 name_en: Oasser pump with a battery
@@ -38,13 +47,20 @@ button_en: Compare on Amazon
 button_nl: Vergelijk op Amazon
 :::
 
-:::compare
-caption_en: How it is powered
-caption_nl: Hoe hij stroom krijgt
-columns_en: FORTEM | UGREEN | Oasser
-columns_nl: FORTEM | UGREEN | Oasser
-row_en: 12 volt socket only | 12 volt socket only | Battery or 12 volt lead
-row_nl: Alleen 12-voltstopcontact | Alleen 12-voltstopcontact | Accu of 12-voltsnoer
-row_en: Auto shut-off | Auto shut-off | Auto shut-off
-row_nl: Stopt vanzelf | Stopt vanzelf | Stopt vanzelf
-:::
+en: Oasser is the pump that can run without the car socket. The listing gives a 6000 mAh battery, a 3 m 12 volt lead as backup, two readouts, four units, and a weight of 810 g. Charge the battery at home. If it is empty on the road, the lead still uses the car socket. That is the pump for a locked car, a bike with a Presta valve if you add the right nozzle, or a second vehicle that has no 12 volt outlet. It is heavier than a corded pump, so it earns its place in the boot rather than the door pocket.
+nl: Oasser is de pomp die zonder het stopcontact van de auto kan draaien. Het aanbod geeft een accu van 6000 mAh, een 12V-snoer van 3 m als reserve, twee uitlezingen, vier eenheden, en een gewicht van 810 g. Laad de accu thuis. Is hij onderweg leeg, dan gebruikt het snoer nog steeds het stopcontact. Dat is de pomp voor een afgesloten auto, een fiets met een Frans ventiel als je het juiste mondstuk erbij neemt, of een tweede voertuig zonder 12V-contact. Hij is zwaarder dan een pomp met snoer, dus hij verdient een plek in de kofferbak en niet in het deurvak.
+
+en: Screw the hose on until it seals, set the target from the door label, and start. Stop and reseat the hose if air hisses at the valve. Check the pressure again after a short drive, because a warm tyre reads higher than a cold one. Do not inflate to the maximum on the sidewall. Do not jump-start the car from the low-voltage socket. Tesla forbids that. If a tyre keeps losing pressure, the pump is a top-up, not a repair.
+nl: Draai de slang vast tot hij afdicht, stel het doel in vanaf het deursticker, en start. Stop en zet de slang opnieuw als er lucht bij het ventiel sist. Controleer de druk opnieuw na een korte rit, want een warme band leest hoger dan een koude. Pomp niet tot het maximum op de wang. Start de auto niet bij via het laagspanningscontact. Tesla verbiedt dat. Blijft een band druk verliezen, dan is de pomp een bijvulling, geen reparatie.
+
+en: What pressure should I set? The cold pressure on the door label of your car. Tesla Support says most cars sit between 40 and 45 psi. The label wins.
+nl: Welke druk moet ik instellen? De koude druk op het deursticker van jouw auto. Tesla Support zegt dat de meeste auto's tussen 40 en 45 psi zitten. Het label wint.
+
+en: Will a 12 volt pump run when the car is locked? Only if the socket is live. Keep Accessory Power On holds it on. The Oasser battery does not need the socket.
+nl: Draait een pomp van 12 volt als de auto op slot zit? Alleen als het contact onder spanning staat. Accessoirevoeding aanhouden houdt hem aan. De accu van de Oasser heeft het contact niet nodig.
+
+en: Why does the pressure look high after I drive? Tyres warm up and the reading rises. Tesla wants the cold pressure, checked before the trip or after the car has stood.
+nl: Waarom lijkt de druk hoog nadat ik heb gereden? Banden worden warm en de uitlezing stijgt. Tesla wil de koude druk, gemeten vóór de rit of nadat de auto heeft stilgestaan.
+
+en: Sources: [Model Y owner's manual](https://www.tesla.com/ownersmanual/modely/en_ie/Owners_Manual.pdf), [Model Y low voltage outlet](https://www.tesla.com/ownersmanual/modely/en_us/GUID-A1DF67DE-94B4-4859-98B4-B0A5D342FAB3.html) and [Tesla tyre support](https://www.tesla.com/support/tire-repair-and-maintenance). Pump details come from the Amazon.nl pages linked above.
+nl: Bronnen: [handleiding Model Y](https://www.tesla.com/ownersmanual/modely/en_ie/Owners_Manual.pdf), [laagspanningscontact Model Y](https://www.tesla.com/ownersmanual/modely/en_us/GUID-A1DF67DE-94B4-4859-98B4-B0A5D342FAB3.html) en [Tesla-bandenhulp](https://www.tesla.com/support/tire-repair-and-maintenance). Gegevens van de pompen komen van de Amazon.nl-pagina's hierboven.

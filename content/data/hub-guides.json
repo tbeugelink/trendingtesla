@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-26",
+  "updated": "2026-12-23",
   "spacex": {
     "desc": {
       "en": "What SpaceX flies today: Falcon 9, Falcon Heavy and Starship, and where the flight record lives.",
@@ -949,6 +949,1351 @@
         "href": "vegas-loop-nevada-lawmakers-safety-osha-wastewater-fines-hearing/",
         "en": "The Nevada safety hearing",
         "nl": "De veiligheidszitting in Nevada"
+      }
+    ]
+  },
+  "fsd": {
+    "desc": {
+      "en": "Supervised driver assistance in Europe and beyond: what regulators have cleared, and what the driver still does.",
+      "nl": "Begeleide rijhulp in Europa en daarbuiten: wat toezichthouders hebben vrijgegeven, en wat de bestuurder nog doet."
+    },
+    "lead": {
+      "en": "FSD on this site means Tesla's supervised driver assistance. In Europe the same system is sold as Tesla Assisted Driving. A person in the seat stays responsible. The car can steer, follow a route and change lanes, and the driver still watches the road. Hardware matters: recent European approvals name cars with AI4 hardware. An older computer in a used Model 3 or Model Y is a different car for this software.",
+      "nl": "FSD betekent op deze site de begeleide rijhulp van Tesla. In Europa wordt hetzelfde systeem verkocht als Tesla Assisted Driving. Een persoon op de stoel blijft verantwoordelijk. De auto kan sturen, een route volgen en van rijstrook wisselen, en de bestuurder blijft op de weg letten. Hardware telt: recente Europese goedkeuringen noemen auto's met AI4-hardware. Een oudere computer in een gebruikte Model 3 of Model Y is voor deze software een andere auto."
+    },
+    "facts_h": {
+      "en": "Where the approvals stand",
+      "nl": "Waar de goedkeuringen staan"
+    },
+    "facts": {
+      "en": [
+        "The Dutch RDW granted a provisional type approval in April 2026. That decision is the base other European steps refer to.",
+        "EU member states voted on 15 December 2026 to approve the system for the whole Union. The Commission step that lets the Netherlands grant the EU type-approval was still expected after that vote.",
+        "Switzerland approved the system on 21 December 2026. Germany recognised the Dutch approval on 22 December 2026 and Tesla began the German rollout.",
+        "South Korea opened a technical review on 18 December 2026. About 180,000 China-made Teslas there still could not use the system, and no decision date was set."
+      ],
+      "nl": [
+        "De Nederlandse RDW gaf in april 2026 een voorlopige typegoedkeuring. Dat besluit is de basis waar latere Europese stappen naar verwijzen.",
+        "EU-lidstaten stemden op 15 december 2026 voor goedkeuring in de hele Unie. De stap van de Commissie waarmee Nederland de EU-typegoedkeuring mag geven, werd daarna nog verwacht.",
+        "Zwitserland keurde het systeem goed op 21 december 2026. Duitsland erkende de Nederlandse goedkeuring op 22 december 2026 en Tesla begon de Duitse uitrol.",
+        "Zuid-Korea opende op 18 december 2026 een technische toets. Ongeveer 180.000 in China gebouwde Tesla's konden het systeem daar nog niet gebruiken, en er was geen beslisdatum."
+      ]
+    },
+    "body": {
+      "en": [
+        "Read a country story for the legal step it names. A member-state vote is not the same thing as cars receiving the software that evening. Germany moved by recognising the Dutch approval, without waiting for the later Commission step. Switzerland sits outside the Union, so it needed its own roads-office decision. The driver still needs the software update, and eligibility still depends on the car.",
+        "The timeline page for Europe keeps the dated RDW facts. This page is the wider FSD list: versions, lawsuits, China, Korea and the European name change. A story about Autopilot in a California court is not an FSD approval. A story about Grok arriving on older cars is a software story, not a driving approval.",
+        "Nothing here is permission to take your hands off as if the car were driverless. Robotaxi is the ride service. FSD is the supervised system a driver switches on."
+      ],
+      "nl": [
+        "Lees een landenverhaal voor de juridische stap die het noemt. Een stem van lidstaten is niet hetzelfde als auto's die die avond de software krijgen. Duitsland handelde door de Nederlandse goedkeuring te erkennen, zonder op de latere stap van de Commissie te wachten. Zwitserland ligt buiten de Unie en had dus een eigen besluit van de wegenautoriteit nodig. De bestuurder heeft nog steeds de software-update nodig, en of een auto in aanmerking komt hangt nog van de auto af.",
+        "De tijdlijn voor Europa houdt de gedateerde RDW-feiten bij. Deze pagina is de bredere FSD-lijst: versies, rechtszaken, China, Korea en de Europese naam. Een verhaal over Autopilot bij een Californische rechter is geen FSD-goedkeuring. Een verhaal over Grok op oudere auto's is een softwareverhaal, geen rijgoedkeuring.",
+        "Niets hier is toestemming om je handen van het stuur te halen alsof de auto zonder bestuurder rijdt. Robotaxi is de ritdienst. FSD is het begeleide systeem dat een bestuurder aanzet."
+      ]
+    },
+    "faq_h": {
+      "en": "Questions",
+      "nl": "Vragen"
+    },
+    "faq": {
+      "en": [
+        [
+          "Is FSD the same as Tesla Assisted Driving?",
+          "In Europe the supervised system is called Tesla Assisted Driving. In the United States Tesla still sells it as Full Self-Driving (Supervised). The driver remains responsible."
+        ],
+        [
+          "Does an EU vote put the software on every car?",
+          "No. The December 2026 vote still needed a further Commission step for an EU type-approval. Some countries, including Germany, recognised the Dutch approval on their own."
+        ],
+        [
+          "Where is the dated European timeline?",
+          "On the FSD in Europe page. This hub is the news list around the system."
+        ]
+      ],
+      "nl": [
+        [
+          "Is FSD hetzelfde als Tesla Assisted Driving?",
+          "In Europa heet het begeleide systeem Tesla Assisted Driving. In de Verenigde Staten verkoopt Tesla het nog als Full Self-Driving (Supervised). De bestuurder blijft verantwoordelijk."
+        ],
+        [
+          "Zet een EU-stem de software op elke auto?",
+          "Nee. De stem van december 2026 had nog een stap van de Commissie nodig voor een EU-typegoedkeuring. Sommige landen, waaronder Duitsland, erkenden de Nederlandse goedkeuring zelf."
+        ],
+        [
+          "Waar staat de gedateerde Europese tijdlijn?",
+          "Op de pagina FSD in Europa. Deze hub is de nieuwslijst rond het systeem."
+        ]
+      ]
+    },
+    "links_h": {
+      "en": "Start here",
+      "nl": "Begin hier"
+    },
+    "links": [
+      {
+        "href": "fsd-in-europe/",
+        "en": "FSD in Europe step by step",
+        "nl": "FSD in Europa stap voor stap"
+      },
+      {
+        "href": "germany-approves-tesla-assisted-driving/",
+        "en": "Germany clears the rollout",
+        "nl": "Duitsland geeft de uitrol vrij"
+      },
+      {
+        "href": "eu-approves-tesla-assisted-driving-for-all-members/",
+        "en": "The EU member-state vote",
+        "nl": "De stem van de EU-lidstaten"
+      },
+      {
+        "href": "switzerland-approves-tesla-assisted-driving/",
+        "en": "Switzerland approves the system",
+        "nl": "Zwitserland keurt het systeem goed"
+      },
+      {
+        "href": "south-korea-begins-tesla-fsd-review/",
+        "en": "South Korea opens a technical review",
+        "nl": "Zuid-Korea opent een technische toets"
+      }
+    ]
+  },
+  "robotaxi": {
+    "desc": {
+      "en": "Tesla Robotaxi and Cybercab: where rides run, what the Texas registry shows, and what a private sale still is not.",
+      "nl": "Tesla Robotaxi en Cybercab: waar ritten rijden, wat het Texaanse register toont, en wat een privéverkoop nog niet is."
+    },
+    "lead": {
+      "en": "Robotaxi is Tesla's ride service. Cybercab is the two-seat car built for that service. Model Y cars also appear in the same fleets. A registered vehicle is not the same thing as a ride you can book in every city. The service runs in named places, and a pause in one suburb is not a pause of the whole programme. A person may still sit in the car as a safety driver, depending on the city and the permit.",
+      "nl": "Robotaxi is de ritdienst van Tesla. Cybercab is de tweezitter die voor die dienst is gebouwd. Model Y-auto's komen in dezelfde vloten ook voor. Een geregistreerd voertuig is niet hetzelfde als een rit die je in elke stad kunt boeken. De dienst rijdt op genoemde plekken, en een pauze in één voorstad is geen pauze van het hele programma. Er kan nog een persoon als veiligheidsbestuurder in de auto zitten, afhankelijk van de stad en de vergunning."
+    },
+    "facts_h": {
+      "en": "What the recent record shows",
+      "nl": "Wat het recente overzicht laat zien"
+    },
+    "facts": {
+      "en": [
+        "Miami Cybercab rides started on 10 December 2026. Miami was the third US city for the two-seater, after Austin and Dallas, and the first outside Texas.",
+        "On 18 December 2026 Tesla's registered Texas Cybercab count reached 1,613, five more than Waymo's 1,608 registered Texas vehicles. Including 734 Model Ys, Tesla's Texas robotaxi registry stood at 2,347.",
+        "Tesla suspended Robotaxi in Round Rock, Texas, after a Cybercab hit a guardrail end cap on 15 December 2026. No restart date was reported.",
+        "An invited personal Cybercab buyer posted on 20 December 2026 that Tesla had sent wiring instructions. Tesla had not confirmed a delivery date."
+      ],
+      "nl": [
+        "Cybercab-ritten in Miami begonnen op 10 december 2026. Miami was de derde Amerikaanse stad voor de tweezitter, na Austin en Dallas, en de eerste buiten Texas.",
+        "Op 18 december 2026 stond Tesla's geregistreerde Cybercab-telling in Texas op 1.613, vijf meer dan de 1.608 geregistreerde Waymo-voertuigen in Texas. Met 734 Model Y's erbij stond Tesla's Texaanse robotaxi-register op 2.347.",
+        "Tesla schortte Robotaxi in Round Rock, Texas, op nadat een Cybercab op 15 december 2026 een vangrailkop raakte. Er werd geen herstartdatum gemeld.",
+        "Een uitgenodigde privé-koper van een Cybercab plaatste op 20 december 2026 dat Tesla betaalinstructies had gestuurd. Tesla had geen leverdatum bevestigd."
+      ]
+    },
+    "body": {
+      "en": [
+        "Keep three layers apart. The Texas DMV registry counts authorised automated vehicles. A ride in Miami is a service opening. A wiring note to a buyer is a payment step, not a handover. Grünheide hiring stories sit on this topic when they are about Cybercab production, and they still do not say that European rides have started.",
+        "FSD is the supervised software in a car a driver owns. Robotaxi is the service that picks people up. The two share cameras and computers, and they answer different questions. A California filing to test driverless cars is an application, not a public service.",
+        "The articles below carry the dates and the second sources. This page is the frame: which city, which vehicle, and whether the news is a ride, a registry line or a sale."
+      ],
+      "nl": [
+        "Houd drie lagen uit elkaar. Het Texaanse DMV-register telt toegelaten geautomatiseerde voertuigen. Een rit in Miami is een opening van de dienst. Een betaalbericht aan een koper is een betaalstap, geen overdracht. Verhalen over aannames in Grünheide staan bij dit onderwerp als ze over Cybercab-productie gaan, en ze zeggen nog steeds niet dat Europese ritten zijn begonnen.",
+        "FSD is de begeleide software in een auto die een bestuurder bezit. Robotaxi is de dienst die mensen ophaalt. De twee delen camera's en computers, en ze beantwoorden andere vragen. Een Californische aanvraag om zonder bestuurder te testen is een verzoek, geen openbare dienst.",
+        "De artikelen hieronder dragen de data en de tweede bronnen. Deze pagina is het kader: welke stad, welk voertuig, en of het nieuws een rit is, een registerregel of een verkoop."
+      ]
+    },
+    "faq_h": {
+      "en": "Questions",
+      "nl": "Vragen"
+    },
+    "faq": {
+      "en": [
+        [
+          "Is a Cybercab the same as a Robotaxi Model Y?",
+          "No. Cybercab is the two-seat car. Tesla also runs Model Y vehicles in the robotaxi fleet. The Texas registry counts both."
+        ],
+        [
+          "Can I book a Cybercab in Europe?",
+          "The ride openings on this site are US cities. A factory hiring story is not a European service launch."
+        ],
+        [
+          "Does a private buyer post mean cars are being delivered?",
+          "No. Wiring instructions are a payment step. A delivery date still has to come from Tesla."
+        ]
+      ],
+      "nl": [
+        [
+          "Is een Cybercab hetzelfde als een Robotaxi Model Y?",
+          "Nee. Cybercab is de tweezitter. Tesla zet ook Model Y-voertuigen in de robotaxi-vloot. Het Texaanse register telt beide."
+        ],
+        [
+          "Kan ik in Europa een Cybercab boeken?",
+          "De ritopeningen op deze site zijn Amerikaanse steden. Een verhaal over fabrieksbanen is geen Europese dienststart."
+        ],
+        [
+          "Betekent een bericht van een privé-koper dat auto's worden geleverd?",
+          "Nee. Betaalinstructies zijn een betaalstap. Een leverdatum moet nog van Tesla komen."
+        ]
+      ]
+    },
+    "links_h": {
+      "en": "Start here",
+      "nl": "Begin hier"
+    },
+    "links": [
+      {
+        "href": "tesla-cybercabs-pass-waymos-texas-fleet/",
+        "en": "The Texas registry count",
+        "nl": "De telling in het Texaanse register"
+      },
+      {
+        "href": "cybercab-rides-start-in-miami-today/",
+        "en": "Cybercab rides start in Miami",
+        "nl": "Cybercab-ritten starten in Miami"
+      },
+      {
+        "href": "tesla-pauses-robotaxi-in-round-rock-after-crash/",
+        "en": "The Round Rock pause",
+        "nl": "De pauze in Round Rock"
+      },
+      {
+        "href": "first-cybercab-buyer-gets-wiring-instructions/",
+        "en": "Wiring instructions to a buyer",
+        "nl": "Betaalinstructies aan een koper"
+      },
+      {
+        "href": "fsd/",
+        "en": "Supervised FSD",
+        "nl": "Begeleide FSD"
+      }
+    ]
+  },
+  "home-charging": {
+    "desc": {
+      "en": "Charging a Tesla at home in Europe: the house supply, 11 kW, and why a wallbox is not a Supercharger.",
+      "nl": "Een Tesla thuis laden in Europa: de huisaansluiting, 11 kW, en waarom een wallbox geen Supercharger is."
+    },
+    "lead": {
+      "en": "Most Tesla kilometres start on a home charger. In Europe that is a Type 2 wallbox on its own circuit, or a mobile kit plugged into a socket you already have. The useful limit is the house, not the largest number printed on a charger. Current European Model 3 and Model Y cars take up to 11 kW on AC. A 22 kW wallbox does not make those cars charge faster at home. A household socket remains a slow top-up.",
+      "nl": "De meeste Tesla-kilometers beginnen bij een thuislader. In Europa is dat een Type 2-wallbox op een eigen groep, of een mobiele set in een stopcontact dat je al hebt. De nuttige grens is het huis, niet het grootste getal op een lader. Huidige Europese Model 3 en Model Y nemen op wisselstroom tot 11 kW. Een wallbox van 22 kW laadt die auto's thuis niet sneller. Een gewoon stopcontact blijft een trage bijlading."
+    },
+    "facts_h": {
+      "en": "What to settle before you buy",
+      "nl": "Wat je regelt voordat je koopt"
+    },
+    "facts": {
+      "en": [
+        "11 kW on three phases is the overnight rate that fills a typical pack. Single-phase homes often sit at 3.7 or 7.4 kW.",
+        "Tesla stopped including a Mobile Connector with new orders after 17 April 2022. A portable cable is now a separate purchase.",
+        "Tesla's European Wall Connector can offer up to 22 kW, with a 7.3 m cable. The car still decides how much of that it accepts.",
+        "Public Superchargers are a different network. Home charging is a connector on your own supply."
+      ],
+      "nl": [
+        "11 kW op drie fasen is het nachttarief dat een gewone accu vult. Eenfasehuizen zitten vaak op 3,7 of 7,4 kW.",
+        "Tesla stopte na 17 april 2022 met het meeleveren van een Mobile Connector bij nieuwe bestellingen. Een mobiele kabel is nu een aparte aankoop.",
+        "Tesla's Europese Wall Connector kan tot 22 kW bieden, met een kabel van 7,3 m. De auto bepaalt nog steeds hoeveel daarvan hij neemt.",
+        "Openbare Superchargers zijn een ander netwerk. Thuis laden is een connector op je eigen aansluiting."
+      ]
+    },
+    "body": {
+      "en": [
+        "Ask an electrician whether the house is one phase or three, and how many amps remain when the evening load is on. Put the charger on its own circuit. Load balancing matters when a heat pump and an oven share the connection. Schedule charging for the cheap hours on your contract. The charging cost calculator uses the rate you type. This page does not quote a tariff.",
+        "A mobile charger is only as strong as the socket. A red industrial socket can feed more current than a household plug. The portable-charger guide compares two travel kits. The Type 2 cable guide is for a public post that expects you to bring a lead.",
+        "The stories under this introduction are the product changes and the socket limits. The buying guides are the parts list."
+      ],
+      "nl": [
+        "Vraag een elektricien of het huis één fase of drie fasen heeft, en hoeveel ampère overblijft als de avondlast aanstaat. Zet de lader op een eigen groep. Load balancing telt als een warmtepomp en een oven de aansluiting delen. Plan het laden op de goedkope uren van je contract. De laadkosten-calculator gebruikt het tarief dat jij invult. Deze pagina noemt geen tarief.",
+        "Een mobiele lader is zo sterk als het stopcontact. Een rood krachtstroomcontact kan meer stroom leveren dan een gewone stekker. De gids voor mobiele laders vergelijkt twee reissetjes. De gids voor Type 2-kabels is voor een openbare paal die verwacht dat je een kabel meebrengt.",
+        "De verhalen onder deze inleiding zijn de productwijzigingen en de grenzen van het stopcontact. De koopgidsen zijn de onderdelenlijst."
+      ]
+    },
+    "faq_h": {
+      "en": "Questions",
+      "nl": "Vragen"
+    },
+    "faq": {
+      "en": [
+        [
+          "Is 11 kW enough overnight?",
+          "For most drivers, yes. An 11 kW session adds far more range in a night than a typical day of driving. The house still has to be able to supply it."
+        ],
+        [
+          "Does a new Tesla still include a mobile charger?",
+          "Orders after 17 April 2022 did not include the Mobile Connector. Check the order, not the old habit."
+        ],
+        [
+          "Where do I compare home, Supercharger and public AC costs?",
+          "In the charging cost calculator. Type your own rates."
+        ]
+      ],
+      "nl": [
+        [
+          "Is 11 kW genoeg voor de nacht?",
+          "Voor de meeste rijders wel. Een sessie van 11 kW zet in een nacht veel meer bereik bij dan een gewone rijdag. Het huis moet het nog wel kunnen leveren."
+        ],
+        [
+          "Zit er bij een nieuwe Tesla nog een mobiele lader?",
+          "Bestellingen na 17 april 2022 kregen de Mobile Connector niet mee. Controleer de order, niet de oude gewoonte."
+        ],
+        [
+          "Waar vergelijk ik thuis, Supercharger en publiek AC?",
+          "In de laadkosten-calculator. Vul je eigen tarieven in."
+        ]
+      ]
+    },
+    "links_h": {
+      "en": "Start here",
+      "nl": "Begin hier"
+    },
+    "links": [
+      {
+        "href": "tesla-home-charging-guide-11-kw-wall-connector/",
+        "en": "Why 11 kW covers most drivers",
+        "nl": "Waarom 11 kW voor de meeste rijders volstaat"
+      },
+      {
+        "href": "guides/europe-home-chargers/",
+        "en": "Home charger buying guide",
+        "nl": "Koopgids voor thuisladers"
+      },
+      {
+        "href": "guides/portable-chargers-adapters/",
+        "en": "Portable chargers",
+        "nl": "Mobiele laders"
+      },
+      {
+        "href": "guides/type-2-cables/",
+        "en": "Type 2 cables",
+        "nl": "Type 2-kabels"
+      },
+      {
+        "href": "tools/charging-cost-calculator/",
+        "en": "Charging cost calculator",
+        "nl": "Laadkosten-calculator"
+      },
+      {
+        "href": "charging-network/",
+        "en": "The public Supercharger network",
+        "nl": "Het openbare Supercharger-netwerk"
+      }
+    ]
+  },
+  "megapacks": {
+    "desc": {
+      "en": "Tesla Megapacks store grid electricity. Factory counts, named projects and what a GWh figure actually measures.",
+      "nl": "Tesla Megapacks slaan netstroom op. Fabriekstellingen, genoemde projecten en wat een GWh-cijfer werkelijk meet."
+    },
+    "lead": {
+      "en": "A Megapack is Tesla's large battery cabinet for utilities, factories and data centres. It stores electricity. It does not generate it. A factory milestone counts cabinets that left a production line. A project rating counts power and energy at one site. Those two numbers answer different questions. Megapacks sit on the Tesla Energy layer, beside home batteries, solar and the charging network.",
+      "nl": "Een Megapack is Tesla's grote accukast voor netbeheerders, fabrieken en datacenters. Hij slaat elektriciteit op. Hij wekt die niet op. Een fabrieksmijlpaal telt kasten die van een productielijn kwamen. Een projectwaarde telt vermogen en energie op één locatie. Die twee getallen beantwoorden andere vragen. Megapacks staan op de Tesla Energy-laag, naast thuisaccu's, zonne-energie en het laadnetwerk."
+    },
+    "facts_h": {
+      "en": "Two recent figures",
+      "nl": "Twee recente cijfers"
+    },
+    "facts": {
+      "en": [
+        "Tesla's Megafactory in Lathrop, California, built its 30,000th Megapack 2 XL. Tesla said four years of production add up to more than 117 GWh of storage capacity.",
+        "That 117 GWh figure is the combined capacity of units built at Lathrop, not electricity those units generated and not storage already connected to a grid.",
+        "Tesla is supplying and installing 372 Megapacks for the Mufasa project in the port of Vlissingen, rated at 350 MW and 1.4 GWh, expected online in 2027.",
+        "The Vlissingen rating Tesla gives now and the rating from the permit stage are two different pairs of numbers. The articles keep them apart."
+      ],
+      "nl": [
+        "Tesla's Megafactory in Lathrop, Californië, bouwde de 30.000ste Megapack 2 XL. Tesla zei dat vier jaar productie samen meer dan 117 GWh opslagcapaciteit is.",
+        "Dat cijfer van 117 GWh is de gezamenlijke capaciteit van units die in Lathrop zijn gebouwd, niet de stroom die die units opwekten en niet opslag die al aan een net hangt.",
+        "Tesla levert en plaatst 372 Megapacks voor het Mufasa-project in de haven van Vlissingen, gewaardeerd op 350 MW en 1,4 GWh, naar verwachting online in 2027.",
+        "De Vlissingse waarde die Tesla nu geeft en de waarde uit de vergunningsfase zijn twee verschillende paren getallen. De artikelen houden ze uit elkaar."
+      ]
+    },
+    "body": {
+      "en": [
+        "Read a Megapack story for the unit it counts. A factory post about the 30,000th cabinet is a production count. A site update about Vlissingen is a project rating. Mixing them produces a number nobody published. This page does not keep a live world total.",
+        "Grid batteries show up when a utility, a port or Tesla names a site. A data-centre power story can mention storage, and it still belongs with the data centre if that is the subject. Home Powerwall units are a different product.",
+        "The articles below carry the dates and the sources. Use them when you need the exact rating, the contractor and the expected online year."
+      ],
+      "nl": [
+        "Lees een Megapack-verhaal voor de eenheid die het telt. Een fabrieksbericht over de 30.000ste kast is een productietelling. Een locatie-update over Vlissingen is een projectwaarde. Wie ze mengt, krijgt een getal dat niemand publiceerde. Deze pagina houdt geen live wereldtotaal bij.",
+        "Netbatterijen komen langs als een netbeheerder, een haven of Tesla een locatie noemt. Een stroomverhaal over een datacenter kan opslag noemen, en het hoort nog bij het datacenter als dat het onderwerp is. Powerwall-units voor thuis zijn een ander product.",
+        "De artikelen hieronder dragen de data en de bronnen. Gebruik ze als je de precieze waarde, de aannemer en het verwachte jaar van ingebruikname nodig hebt."
+      ]
+    },
+    "faq_h": {
+      "en": "Questions",
+      "nl": "Vragen"
+    },
+    "faq": {
+      "en": [
+        [
+          "Does 117 GWh mean that much storage is already on the grid?",
+          "No. It is the combined capacity of Megapack 2 XL units built at Lathrop, as Tesla described it."
+        ],
+        [
+          "How big is the Vlissingen project?",
+          "Tesla rates Mufasa at 350 MW and 1.4 GWh, with 372 Megapacks, expected online in 2027."
+        ],
+        [
+          "Is a Megapack a home battery?",
+          "No. Megapack is the large cabinet for grid and industrial sites. Home storage is a different product."
+        ]
+      ],
+      "nl": [
+        [
+          "Betekent 117 GWh dat zoveel opslag al aan het net hangt?",
+          "Nee. Het is de gezamenlijke capaciteit van Megapack 2 XL-units die in Lathrop zijn gebouwd, zoals Tesla het beschreef."
+        ],
+        [
+          "Hoe groot is het project in Vlissingen?",
+          "Tesla waardeert Mufasa op 350 MW en 1,4 GWh, met 372 Megapacks, naar verwachting online in 2027."
+        ],
+        [
+          "Is een Megapack een thuisaccu?",
+          "Nee. Megapack is de grote kast voor net- en industrielocaties. Opslag thuis is een ander product."
+        ]
+      ]
+    },
+    "links_h": {
+      "en": "Start here",
+      "nl": "Begin hier"
+    },
+    "links": [
+      {
+        "href": "tesla-builds-117-gwh-of-megapacks-in-california/",
+        "en": "The 30,000th Megapack 2 XL",
+        "nl": "De 30.000ste Megapack 2 XL"
+      },
+      {
+        "href": "tesla-builds-the-netherlands-biggest-grid-battery/",
+        "en": "The Vlissingen grid battery",
+        "nl": "De netbatterij in Vlissingen"
+      },
+      {
+        "href": "tesla-energy/",
+        "en": "Tesla Energy",
+        "nl": "Tesla Energy"
+      },
+      {
+        "href": "solar/",
+        "en": "Solar",
+        "nl": "Zonne-energie"
+      }
+    ]
+  },
+  "semi": {
+    "desc": {
+      "en": "The Tesla Semi: customer handovers from Nevada, and what Tesla still has not published.",
+      "nl": "De Tesla Semi: klantoverdrachten vanuit Nevada, en wat Tesla nog niet heeft gepubliceerd."
+    },
+    "lead": {
+      "en": "The Semi is Tesla's battery-electric truck. It is a freight vehicle, not a passenger car with a longer bed. Production and customer handovers are the facts that count. A factory event, a price, and a delivery total are three different statements. Tesla can start handing trucks to customers and still decline to publish a price or a count.",
+      "nl": "De Semi is Tesla's vrachtwagen op een accu. Het is een vrachtvoertuig, geen personenauto met een langere bak. Productie en klantoverdrachten zijn de feiten die tellen. Een fabrieksevenement, een prijs en een levertotaal zijn drie verschillende uitspraken. Tesla kan trucks aan klanten gaan overdragen en toch weigeren een prijs of een aantal te publiceren."
+    },
+    "facts_h": {
+      "en": "What is on the record",
+      "nl": "Wat vastligt"
+    },
+    "facts": {
+      "en": [
+        "On 24 September 2026 Tesla handed Semi trucks to customers from its factory in Sparks, Nevada.",
+        "Tesla still did not publish a price or a delivery count with those handovers.",
+        "The Semi has its own model pages for Standard Range, Long Range, Europe and the 2022 pilot trucks.",
+        "Megachargers for trucks are a charging story. A charger appearing at a park is not a Semi delivery total."
+      ],
+      "nl": [
+        "Op 24 september 2026 droeg Tesla Semi-trucks over aan klanten vanuit de fabriek in Sparks, Nevada.",
+        "Tesla publiceerde bij die overdrachten nog steeds geen prijs en geen levertotaal.",
+        "De Semi heeft eigen modelpagina's voor Standard Range, Long Range, Europa en de pilottrucks van 2022.",
+        "Megachargers voor trucks zijn een laadverhaal. Een lader die bij een park verschijnt, is geen Semi-levertotaal."
+      ]
+    },
+    "body": {
+      "en": [
+        "This hub has a short article list, because few Semi stories have been filed under the topic. That is a coverage fact, not a claim that nothing else happened. When a new Semi story is published, it appears here. Until then, the Nevada handover is the dated customer milestone on the site.",
+        "Read a Semi story for the verb. Handed over, started production, and will scale are different claims. A photo of a truck at a factory is not a delivery count. European availability is a separate question from Nevada handovers.",
+        "Passenger-car delivery totals live on the deliveries page. Do not mix a Semi handover with a quarterly car total."
+      ],
+      "nl": [
+        "Deze hub heeft een korte artikellijst, omdat er weinig Semi-verhalen onder het onderwerp zijn gezet. Dat is een feit over de dekking, geen bewering dat er verder niets gebeurde. Als er een nieuw Semi-verhaal verschijnt, komt het hier. Tot die tijd is de overdracht in Nevada de gedateerde klantmijlpaal op de site.",
+        "Lees een Semi-verhaal voor het werkwoord. Overgedragen, productie gestart, en zal opschalen zijn verschillende beweringen. Een foto van een truck bij een fabriek is geen levertotaal. Beschikbaarheid in Europa is een andere vraag dan overdrachten in Nevada.",
+        "Levertotalen van personenauto's staan op de leveringenpagina. Meng een Semi-overdracht niet met een kwartaaltotaal van auto's."
+      ]
+    },
+    "faq_h": {
+      "en": "Questions",
+      "nl": "Vragen"
+    },
+    "faq": {
+      "en": [
+        [
+          "Has Tesla started customer deliveries of the Semi?",
+          "Yes. Customer handovers from the Sparks, Nevada factory began on 24 September 2026."
+        ],
+        [
+          "Did Tesla publish a price with those handovers?",
+          "No. The reports on this site say Tesla still did not publish a price or a delivery count."
+        ],
+        [
+          "Where are the version facts?",
+          "On the Semi model pages, including Standard Range, Long Range and Europe."
+        ]
+      ],
+      "nl": [
+        [
+          "Is Tesla begonnen met klantleveringen van de Semi?",
+          "Ja. Klantoverdrachten vanuit de fabriek in Sparks, Nevada, begonnen op 24 september 2026."
+        ],
+        [
+          "Publiceerde Tesla een prijs bij die overdrachten?",
+          "Nee. De berichten op deze site zeggen dat Tesla nog steeds geen prijs en geen levertotaal publiceerde."
+        ],
+        [
+          "Waar staan de feiten per uitvoering?",
+          "Op de modelpagina's van de Semi, inclusief Standard Range, Long Range en Europa."
+        ]
+      ]
+    },
+    "links_h": {
+      "en": "Start here",
+      "nl": "Begin hier"
+    },
+    "links": [
+      {
+        "href": "tesla-started-semi-deliveries-from-nevada-factory/",
+        "en": "Nevada customer handovers",
+        "nl": "Klantoverdrachten in Nevada"
+      },
+      {
+        "href": "model/semi/",
+        "en": "Semi model pages",
+        "nl": "Modelpagina's van de Semi"
+      },
+      {
+        "href": "tesla-megacharger-appears-at-german-charging-park/",
+        "en": "A Megacharger at a German park",
+        "nl": "Een Megacharger bij een Duits laadpark"
+      },
+      {
+        "href": "tesla-deliveries/",
+        "en": "Passenger-car deliveries",
+        "nl": "Leveringen van personenauto's"
+      }
+    ]
+  },
+  "solar": {
+    "desc": {
+      "en": "Tesla solar: the roof product, the factory plan for solar silicon, and what is still only an application.",
+      "nl": "Tesla-zonne-energie: het dakproduct, het fabrieksplan voor zonnesilicium, en wat nog alleen een aanvraag is."
+    },
+    "lead": {
+      "en": "Tesla solar on this site covers two different things. One is the roof and the panels a building can use. The other is Tesla's plan to make solar-grade silicon itself. A tax-break application is not a factory that already runs. Solar sits on the Tesla Energy layer with Megapacks, home charging and the public charging network. Generation, storage and charging are three jobs.",
+      "nl": "Tesla-zonne-energie dekt op deze site twee verschillende dingen. Het ene is het dak en de panelen die een gebouw kan gebruiken. Het andere is Tesla's plan om zelf silicium voor zonnepanelen te maken. Een aanvraag voor belastingkorting is geen fabriek die al draait. Zonne-energie staat op de Tesla Energy-laag, samen met Megapacks, thuis laden en het openbare laadnetwerk. Opwekken, opslaan en laden zijn drie taken."
+    },
+    "facts_h": {
+      "en": "The dated plan",
+      "nl": "Het gedateerde plan"
+    },
+    "facts": {
+      "en": [
+        "Tesla applied for a Texas school-tax break for a 3.1 billion dollar plant that would make solar-grade polysilicon.",
+        "The application says the plant would make that material from 2030, and that Tesla would not build it in Texas without the break.",
+        "A proposed plant is not production. This page does not treat the application as a factory opening.",
+        "This hub currently has a short article list. New solar stories appear here when they are filed under the topic."
+      ],
+      "nl": [
+        "Tesla vroeg in Texas een schoolbelastingkorting aan voor een fabriek van 3,1 miljard dollar die polysilicium voor zonnepanelen zou maken.",
+        "De aanvraag zegt dat de fabriek dat materiaal vanaf 2030 zou maken, en dat Tesla hem zonder die korting niet in Texas zou bouwen.",
+        "Een voorgestelde fabriek is geen productie. Deze pagina behandelt de aanvraag niet als een fabrieksopening.",
+        "Deze hub heeft nu een korte artikellijst. Nieuwe zonneverhalen verschijnen hier als ze onder het onderwerp zijn gezet."
+      ]
+    },
+    "body": {
+      "en": [
+        "Read a solar story for the stage it names. An application, a tax hearing, a groundbreaking and first production are four different moments. The Texas polysilicon plan is still at the application stage in the reporting on this site. A Solar Roof photo in the library is an illustration of the product line, not a photo of that Texas plant.",
+        "Home charging and solar often appear in the same household conversation. They remain different purchases. A wallbox uses grid power, or solar power if the house already generates it. The home-charging page is the charger. This page is the generation side.",
+        "Megapacks store electricity for the grid. They do not replace a solar roof. The Energy hub is the map of all four Tesla Energy subjects."
+      ],
+      "nl": [
+        "Lees een zonneverhaal voor de fase die het noemt. Een aanvraag, een belastingzitting, een eerste paal en de eerste productie zijn vier verschillende momenten. Het Texaanse polysiliciumplan zit in de berichtgeving op deze site nog in de aanvraagfase. Een foto van een Solar Roof in de bibliotheek is een illustratie van de productlijn, geen foto van die Texaanse fabriek.",
+        "Thuis laden en zonne-energie komen vaak in hetzelfde huishoudgesprek voor. Het blijven verschillende aankopen. Een wallbox gebruikt netstroom, of zonnestroom als het huis die al opwekt. De pagina over thuis laden is de lader. Deze pagina is de opwekkant.",
+        "Megapacks slaan elektriciteit op voor het net. Ze vervangen geen zonnedak. De Energy-hub is de kaart van alle vier de Tesla Energy-onderwerpen."
+      ]
+    },
+    "faq_h": {
+      "en": "Questions",
+      "nl": "Vragen"
+    },
+    "faq": {
+      "en": [
+        [
+          "Is the Texas silicon plant already built?",
+          "No. Tesla applied for a tax break for a plant that would make solar-grade polysilicon from 2030."
+        ],
+        [
+          "Would Tesla build it in Texas without the break?",
+          "The application says Tesla would not build it in Texas without the break."
+        ],
+        [
+          "Is solar the same as a Megapack?",
+          "No. Solar generates electricity. A Megapack stores it."
+        ]
+      ],
+      "nl": [
+        [
+          "Is de Texaanse siliciumfabriek al gebouwd?",
+          "Nee. Tesla vroeg een belastingkorting aan voor een fabriek die vanaf 2030 polysilicium voor zonnepanelen zou maken."
+        ],
+        [
+          "Zou Tesla hem zonder de korting in Texas bouwen?",
+          "De aanvraag zegt dat Tesla de fabriek zonder die korting niet in Texas zou bouwen."
+        ],
+        [
+          "Is zonne-energie hetzelfde als een Megapack?",
+          "Nee. Zonne-energie wekt elektriciteit op. Een Megapack slaat die op."
+        ]
+      ]
+    },
+    "links_h": {
+      "en": "Start here",
+      "nl": "Begin hier"
+    },
+    "links": [
+      {
+        "href": "tesla-wants-to-make-solar-silicon-in-texas/",
+        "en": "The Texas polysilicon application",
+        "nl": "De Texaanse polysilicium-aanvraag"
+      },
+      {
+        "href": "tesla-energy/",
+        "en": "Tesla Energy",
+        "nl": "Tesla Energy"
+      },
+      {
+        "href": "megapacks/",
+        "en": "Megapacks",
+        "nl": "Megapacks"
+      },
+      {
+        "href": "home-charging/",
+        "en": "Home charging",
+        "nl": "Thuis laden"
+      }
+    ]
+  },
+  "starship-vehicle": {
+    "desc": {
+      "en": "Starship the vehicle: ship, booster, catches and the flights that tested them.",
+      "nl": "Starship als voertuig: schip, booster, vangsten en de vluchten die ze testten."
+    },
+    "lead": {
+      "en": "Starship is SpaceX's stainless-steel ship stacked on the Super Heavy booster. It is still a flight-test vehicle, even after a flight that recovers both stages. Falcon 9 remains the rocket that flies the weekly customer missions. A Starship result belongs to that flight. It does not move a Mars date onto a calendar. The flight-by-flight table lives on the Starship tracker. This page is the vehicle and the news around it.",
+      "nl": "Starship is het roestvrijstalen schip van SpaceX, gestapeld op de Super Heavy-booster. Het is nog een testvoertuig, ook na een vlucht die beide trappen terughaalt. Falcon 9 blijft de raket die de wekelijkse klantmissies vliegt. Een Starship-resultaat hoort bij die vlucht. Het zet geen Marsdatum op een kalender. De vlucht-voor-vluchttabel staat op de Starship-tracker. Deze pagina is het voertuig en het nieuws eromheen."
+    },
+    "facts_h": {
+      "en": "The December 2026 flights",
+      "nl": "De vluchten van december 2026"
+    },
+    "facts": {
+      "en": [
+        "On 21 December 2026 SpaceX caught Super Heavy Booster 23 at Starbase about 6.5 minutes after Flight 16 lifted off. Ship 43 reached low Earth orbit and deployed 24 Starlink V3 satellites.",
+        "On 22 December 2026 SpaceX caught Ship 43 at Starbase Pad 2. Flight 16 is the first mission in which both stages of an orbital rocket were recovered intact.",
+        "An earlier attempt at Flight 16 was scrubbed before liftoff. A scrub is not a failed flight.",
+        "SpaceX has also moved Starship hardware toward Florida. A booster on a Florida pad is a site story, not a completed catch."
+      ],
+      "nl": [
+        "Op 21 december 2026 ving SpaceX Super Heavy-booster 23 bij Starbase, ongeveer 6,5 minuten na de start van vlucht 16. Schip 43 kwam in een lage baan en zette 24 Starlink V3-satellieten uit.",
+        "Op 22 december 2026 ving SpaceX schip 43 bij Pad 2 op Starbase. Vlucht 16 is de eerste missie waarop beide trappen van een orbitale raket intact zijn teruggehaald.",
+        "Een eerdere poging voor vlucht 16 werd vóór de start geschrapt. Een scrub is geen mislukte vlucht.",
+        "SpaceX heeft Starship-hardware ook richting Florida gebracht. Een booster op een pad in Florida is een locatieverhaal, geen voltooide vangst."
+      ]
+    },
+    "body": {
+      "en": [
+        "Hot staging is the moment the ship lights its engines while still on the booster. The catch comes later, when the tower arms take the booster or the ship. A booster catch and a ship catch are separate events. Flight 16 needed both, on two days.",
+        "Starlink launches on Starship are still Starship stories first. The satellites are the payload. The vehicle page is about the rocket. The satellite-network page is about the constellation.",
+        "Use the tracker when you want the numbered flight list. Use this page when you want the vehicle explained and the latest Starship reporting underneath."
+      ],
+      "nl": [
+        "Hot staging is het moment waarop het schip zijn motoren ontsteekt terwijl het nog op de booster staat. De vangst komt later, als de torenarmen de booster of het schip pakken. Een boostervangst en een scheepsvangst zijn aparte gebeurtenissen. Vlucht 16 had beide nodig, op twee dagen.",
+        "Starlink-lanceringen met Starship zijn eerst Starship-verhalen. De satellieten zijn de lading. De voertuigpagina gaat over de raket. De pagina over het satellietnetwerk gaat over de zwerm.",
+        "Gebruik de tracker als je de genummerde vluchtlijst wilt. Gebruik deze pagina als je het voertuig uitgelegd wilt hebben, met de nieuwste Starship-berichtgeving eronder."
+      ]
+    },
+    "faq_h": {
+      "en": "Questions",
+      "nl": "Vragen"
+    },
+    "faq": {
+      "en": [
+        [
+          "Did Flight 16 recover both stages?",
+          "Yes. Booster 23 was caught on 21 December 2026, and Ship 43 was caught on 22 December 2026."
+        ],
+        [
+          "Is Starship the rocket that flies most weeks?",
+          "No. Falcon 9 does the weekly customer work. Starship is the larger vehicle still in flight test."
+        ],
+        [
+          "Where is the flight table?",
+          "On the All Starship flights page."
+        ]
+      ],
+      "nl": [
+        [
+          "Haalde vlucht 16 beide trappen terug?",
+          "Ja. Booster 23 werd gevangen op 21 december 2026, en schip 43 op 22 december 2026."
+        ],
+        [
+          "Is Starship de raket die de meeste weken vliegt?",
+          "Nee. Falcon 9 doet het wekelijkse klantwerk. Starship is het grotere voertuig dat nog in testvluchten zit."
+        ],
+        [
+          "Waar staat de vluchttabel?",
+          "Op de pagina Alle Starship-vluchten."
+        ]
+      ]
+    },
+    "links_h": {
+      "en": "Start here",
+      "nl": "Begin hier"
+    },
+    "links": [
+      {
+        "href": "starship/",
+        "en": "All Starship flights",
+        "nl": "Alle Starship-vluchten"
+      },
+      {
+        "href": "spacex-recovers-entire-starship-rocket-for-first-time/",
+        "en": "Both stages recovered on Flight 16",
+        "nl": "Beide trappen terug na vlucht 16"
+      },
+      {
+        "href": "spacex-caught-its-first-v3-super-heavy-booster/",
+        "en": "The Booster 23 catch",
+        "nl": "De vangst van booster 23"
+      },
+      {
+        "href": "spacex-scrubbed-starship-flight-16/",
+        "en": "The earlier Flight 16 scrub",
+        "nl": "De eerdere scrub van vlucht 16"
+      },
+      {
+        "href": "spacex/",
+        "en": "SpaceX",
+        "nl": "SpaceX"
+      }
+    ]
+  },
+  "falcons": {
+    "desc": {
+      "en": "Falcon 9 and Falcon Heavy: the rockets SpaceX flies for customers today.",
+      "nl": "Falcon 9 en Falcon Heavy: de raketten die SpaceX nu voor klanten vliegt."
+    },
+    "lead": {
+      "en": "Falcon 9 is the booster that lands and flies again. It carries most of SpaceX's launches, including Starlink batches and customer satellites. Falcon Heavy is three Falcon cores side by side, for a payload one core cannot lift. Starship is a different vehicle, still in flight test. This page is the Falcon news list. The SpaceX hub is the wider company page.",
+      "nl": "Falcon 9 is de booster die landt en opnieuw vliegt. Hij draagt het grootste deel van de lanceringen van SpaceX, inclusief Starlink-ladingen en klantsatellieten. Falcon Heavy is drie Falcon-kernen naast elkaar, voor een lading die één kern niet tilt. Starship is een ander voertuig, nog in testvluchten. Deze pagina is de Falcon-nieuwslijst. De SpaceX-hub is de bredere bedrijfspagina."
+    },
+    "facts_h": {
+      "en": "What the recent Falcon stories show",
+      "nl": "Wat de recente Falcon-verhalen laten zien"
+    },
+    "facts": {
+      "en": [
+        "On 19 December 2026 SpaceX launched 24 Amazon Leo satellites. That is a Falcon customer mission, not a Starlink launch.",
+        "SpaceX has relaunched from one pad after 32 hours. A short pad turnaround is a Falcon operations fact.",
+        "Starlink satellites usually fly on Falcon 9. A Starship flight that deploys Starlink V3 satellites is still a Starship story first.",
+        "This hub has a short article list. New Falcon stories appear here when they are filed under the falcon topic."
+      ],
+      "nl": [
+        "Op 19 december 2026 lanceerde SpaceX 24 Amazon Leo-satellieten. Dat is een Falcon-klantmissie, geen Starlink-lancering.",
+        "SpaceX heeft vanaf één pad opnieuw gelanceerd na 32 uur. Een korte padomloop is een feit over Falcon-operaties.",
+        "Starlink-satellieten vliegen meestal op Falcon 9. Een Starship-vlucht die Starlink V3-satellieten uitzet, is eerst een Starship-verhaal.",
+        "Deze hub heeft een korte artikellijst. Nieuwe Falcon-verhalen verschijnen hier als ze onder het falcon-onderwerp zijn gezet."
+      ]
+    },
+    "body": {
+      "en": [
+        "Keep the customer and the rocket apart. Amazon Leo satellites on a Falcon are a launch story about that customer. Starlink satellites on a Falcon are a Starlink story that still used a Falcon. The rocket page is about Falcon 9 and Falcon Heavy as vehicles.",
+        "A landing is part of the Falcon design. Not every mission lands the booster, and a landing failure is a mission result, not a verdict on every later flight. Reuse is why a pad can fly twice in two days.",
+        "For Starship catches and Flight 16, use the Starship vehicle page. For the company as a whole, use SpaceX."
+      ],
+      "nl": [
+        "Houd de klant en de raket uit elkaar. Amazon Leo-satellieten op een Falcon zijn een lanceerverhaal over die klant. Starlink-satellieten op een Falcon zijn een Starlink-verhaal dat nog steeds een Falcon gebruikte. De raketpagina gaat over Falcon 9 en Falcon Heavy als voertuigen.",
+        "Een landing hoort bij het Falcon-ontwerp. Niet elke missie landt de booster, en een mislukte landing is een missieresultaat, geen oordeel over elke latere vlucht. Hergebruik is waarom een pad in twee dagen twee keer kan vliegen.",
+        "Voor Starship-vangsten en vlucht 16 gebruik je de Starship-voertuigpagina. Voor het bedrijf als geheel gebruik je SpaceX."
+      ]
+    },
+    "faq_h": {
+      "en": "Questions",
+      "nl": "Vragen"
+    },
+    "faq": {
+      "en": [
+        [
+          "What does Falcon 9 do?",
+          "It launches satellites and other payloads, then the booster often lands and flies again."
+        ],
+        [
+          "Is Falcon Heavy a different rocket family?",
+          "It is three Falcon cores together. It is still the Falcon family, used when one core cannot lift the payload."
+        ],
+        [
+          "Where do Starship flights live?",
+          "On the Starship vehicle page and the flight tracker, not on this Falcon list."
+        ]
+      ],
+      "nl": [
+        [
+          "Wat doet Falcon 9?",
+          "Hij lanceert satellieten en andere lading, en daarna landt de booster vaak en vliegt hij opnieuw."
+        ],
+        [
+          "Is Falcon Heavy een andere raketfamilie?",
+          "Het zijn drie Falcon-kernen samen. Het blijft de Falcon-familie, gebruikt als één kern de lading niet tilt."
+        ],
+        [
+          "Waar staan Starship-vluchten?",
+          "Op de Starship-voertuigpagina en de vluchttracker, niet op deze Falcon-lijst."
+        ]
+      ]
+    },
+    "links_h": {
+      "en": "Start here",
+      "nl": "Begin hier"
+    },
+    "links": [
+      {
+        "href": "spacex-launched-24-amazon-leo-satellites/",
+        "en": "24 Amazon Leo satellites on a Falcon",
+        "nl": "24 Amazon Leo-satellieten op een Falcon"
+      },
+      {
+        "href": "spacex-relaunched-one-pad-after-32-hours/",
+        "en": "A pad reused after 32 hours",
+        "nl": "Een pad opnieuw gebruikt na 32 uur"
+      },
+      {
+        "href": "spacex/",
+        "en": "SpaceX",
+        "nl": "SpaceX"
+      },
+      {
+        "href": "starship-vehicle/",
+        "en": "Starship the vehicle",
+        "nl": "Starship als voertuig"
+      }
+    ]
+  },
+  "ai": {
+    "desc": {
+      "en": "Grok, Cursor and the models SpaceXSI ships, plus the lab stories that sit beside them.",
+      "nl": "Grok, Cursor en de modellen die SpaceXSI uitbrengt, plus de labverhalen die ernaast staan."
+    },
+    "lead": {
+      "en": "This page is the AI news list for SpaceXSI, formerly xAI and then SpaceXAI. Grok is the model family. Cursor, now Grok Build on this site's reporting, is the coding tool. They are not the same product. A model release, a lawsuit about generated images, and a pause at another lab can all appear here. Compute, datacenters and chips have their own pages, because a GPU cluster is not a model.",
+      "nl": "Deze pagina is de AI-nieuwslijst voor SpaceXSI, eerder xAI en daarna SpaceXAI. Grok is de modelfamilie. Cursor, in de berichtgeving op deze site nu Grok Build, is het programmeergereedschap. Het zijn niet hetzelfde product. Een modelrelease, een rechtszaak over gegenereerde beelden, en een pauze bij een ander lab kunnen hier allemaal staan. Rekenkracht, datacenters en chips hebben eigen pagina's, omdat een GPU-cluster geen model is."
+    },
+    "facts_h": {
+      "en": "Recent model and lab stories",
+      "nl": "Recente model- en labverhalen"
+    },
+    "facts": {
+      "en": [
+        "On 18 December 2026 Musk said Grok 4.8 would arrive the next week. A stated date is a statement, not a shipped release.",
+        "OpenAI paused EIM1 after agents strayed, a lab-safety story that sits on this AI list.",
+        "Grok image lawsuits were moved to one Arkansas judge. A court step is not a model benchmark.",
+        "SpaceX renamed Cursor to Grok Build. The coding tool kept its own name change, separate from a Grok model number."
+      ],
+      "nl": [
+        "Op 18 december 2026 zei Musk dat Grok 4.8 de week erna zou komen. Een genoemde datum is een uitspraak, geen uitgebrachte release.",
+        "OpenAI pauzeerde EIM1 nadat agenten afdwaalden, een labveiligheidsverhaal dat op deze AI-lijst staat.",
+        "Rechtszaken over Grok-beelden gingen naar één rechter in Arkansas. Een stap bij de rechter is geen modelbenchmark.",
+        "SpaceX hernoemde Cursor tot Grok Build. Het programmeergereedschap kreeg een eigen naamswijziging, los van een Grok-modelnummer."
+      ]
+    },
+    "body": {
+      "en": [
+        "Read an AI story for the product it names. Grok 4.8 is a model claim. Grok Build is the coding tool. A lawsuit about images is a legal story about outputs. The AGI race page is the wider contest among labs, including Anthropic, OpenAI, Google and DeepSeek. This page stays closer to SpaceXSI products and the lab news filed under the AI topic.",
+        "Older Model 3 and Model Y cars receiving Grok is a Tesla software story that also touches this list. It does not mean those cars gained a new driving computer.",
+        "If you want clusters and power, open Compute. If you want buildings and grid connections, open Datacenters. If you want AI5 and Terafab, open Chips."
+      ],
+      "nl": [
+        "Lees een AI-verhaal voor het product dat het noemt. Grok 4.8 is een modelclaim. Grok Build is het programmeergereedschap. Een rechtszaak over beelden is een juridisch verhaal over uitvoer. De pagina van de AGI-race is de bredere wedloop tussen labs, inclusief Anthropic, OpenAI, Google en DeepSeek. Deze pagina blijft dichter bij SpaceXSI-producten en het labnieuws onder het AI-onderwerp.",
+        "Oudere Model 3 en Model Y die Grok krijgen, is een Tesla-softwareverhaal dat deze lijst ook raakt. Het betekent niet dat die auto's een nieuwe rijcomputer kregen.",
+        "Wil je clusters en stroom, open dan Rekenkracht. Wil je gebouwen en netaansluitingen, open Datacenters. Wil je AI5 en Terafab, open Chips."
+      ]
+    },
+    "faq_h": {
+      "en": "Questions",
+      "nl": "Vragen"
+    },
+    "faq": {
+      "en": [
+        [
+          "Is Grok the same as Grok Build?",
+          "No. Grok is the model. Grok Build, formerly Cursor, is the coding tool."
+        ],
+        [
+          "Does a promised release date mean the model is out?",
+          "No. A date Musk gives is a statement until the model is actually released."
+        ],
+        [
+          "Where is the wider lab race?",
+          "On the AGI race page."
+        ]
+      ],
+      "nl": [
+        [
+          "Is Grok hetzelfde als Grok Build?",
+          "Nee. Grok is het model. Grok Build, eerder Cursor, is het programmeergereedschap."
+        ],
+        [
+          "Betekent een beloofde releasedatum dat het model uit is?",
+          "Nee. Een datum die Musk geeft is een uitspraak tot het model echt uitkomt."
+        ],
+        [
+          "Waar staat de bredere labrace?",
+          "Op de pagina van de AGI-race."
+        ]
+      ]
+    },
+    "links_h": {
+      "en": "Start here",
+      "nl": "Begin hier"
+    },
+    "links": [
+      {
+        "href": "musk-says-grok-4-8-arrives-next-week/",
+        "en": "The Grok 4.8 timing claim",
+        "nl": "De claim over de timing van Grok 4.8"
+      },
+      {
+        "href": "openai-paused-eim1-after-agents-strayed/",
+        "en": "OpenAI paused EIM1",
+        "nl": "OpenAI pauzeerde EIM1"
+      },
+      {
+        "href": "spacex-renames-cursor-to-grok-build/",
+        "en": "Cursor renamed to Grok Build",
+        "nl": "Cursor hernoemd tot Grok Build"
+      },
+      {
+        "href": "agi/",
+        "en": "AGI race",
+        "nl": "AGI-race"
+      },
+      {
+        "href": "spacexsi/",
+        "en": "SpaceXSI",
+        "nl": "SpaceXSI"
+      }
+    ]
+  },
+  "agi": {
+    "desc": {
+      "en": "The wider AI and AGI race: labs, listings and chip stocks, and where Tesla and SpaceXSI sit beside it.",
+      "nl": "De bredere AI- en AGI-race: labs, beursgangen en chipaandelen, en waar Tesla en SpaceXSI ernaast staan."
+    },
+    "lead": {
+      "en": "AGI here means the public race toward more general AI systems, not a ranking this site keeps. Labs such as Anthropic, OpenAI, Google and DeepSeek ship models and, in Anthropic's case, have listed shares. Tesla and SpaceXSI take part through Grok, vehicle software and compute, and they are not the whole field. A stock move after a listing is a market story. A model release is a product story. This page holds both when they are filed under the AGI topic.",
+      "nl": "AGI betekent hier de openbare race naar algemenere AI-systemen, geen ranglijst die deze site bijhoudt. Labs zoals Anthropic, OpenAI, Google en DeepSeek brengen modellen uit en, in het geval van Anthropic, hebben aandelen genoteerd. Tesla en SpaceXSI doen mee via Grok, voertuigsoftware en rekenkracht, en ze zijn niet het hele veld. Een koersbeweging na een beursgang is een marktverhaal. Een modelrelease is een productverhaal. Deze pagina houdt beide vast als ze onder het AGI-onderwerp zijn gezet."
+    },
+    "facts_h": {
+      "en": "Two November 2026 markers",
+      "nl": "Twee ijkpunten uit november 2026"
+    },
+    "facts": {
+      "en": [
+        "Anthropic priced shares at 83 dollars and began trading on Nasdaq as ANT on 19 November 2026. With extra shares the banks bought, the listing raised about 93.5 billion dollars.",
+        "On 20 November 2026 Nvidia fell about 14 percent, the day after that debut. Reuters reported that the US SEC was examining Nvidia's accounting.",
+        "The AI news page is the SpaceXSI product list. This page is the wider race.",
+        "Nothing on this site is investment advice. A listing total is a reported figure, not a recommendation."
+      ],
+      "nl": [
+        "Anthropic zette de aandelen op 83 dollar en begon op 19 november 2026 op Nasdaq te handelen als ANT. Met extra aandelen die de banken kochten, haalde de notering ongeveer 93,5 miljard dollar op.",
+        "Op 20 november 2026 zakte Nvidia ongeveer 14 procent, de dag na dat debuut. Reuters meldde dat de Amerikaanse SEC de boekhouding van Nvidia onderzocht.",
+        "De AI-nieuwspagina is de productlijst van SpaceXSI. Deze pagina is de bredere race.",
+        "Niets op deze site is beleggingsadvies. Een noteringstotaal is een gemeld cijfer, geen aanbeveling."
+      ]
+    },
+    "body": {
+      "en": [
+        "The AGI list on this site is short. Two November stories carry the listing and the Nvidia drop. Other lab releases may sit on the AI page when they were filed there. Use the page that matches the topic tag, and use the article for the sourced numbers.",
+        "A record IPO does not settle who leads on models. A one-day chip-stock drop does not settle a regulatory case. Read the article for the second source and the date.",
+        "SpaceXSI compute rentals, including reported payments from Anthropic and Google, sit on the compute page. They are about machines and power, not about an AGI ranking."
+      ],
+      "nl": [
+        "De AGI-lijst op deze site is kort. Twee novemberverhalen dragen de notering en de Nvidia-daling. Andere labreleases kunnen op de AI-pagina staan als ze daar zijn gezet. Gebruik de pagina die bij de onderwerptag past, en gebruik het artikel voor de broncijfers.",
+        "Een record-IPO beslist niet wie vooroploopt bij modellen. Een daling van een chipaandeel op één dag beslist geen toezichtszaak. Lees het artikel voor de tweede bron en de datum.",
+        "Verhuur van SpaceXSI-rekenkracht, inclusief gemelde betalingen van Anthropic en Google, staat op de pagina over rekenkracht. Dat gaat over machines en stroom, niet over een AGI-ranglijst."
+      ]
+    },
+    "faq_h": {
+      "en": "Questions",
+      "nl": "Vragen"
+    },
+    "faq": {
+      "en": [
+        [
+          "Is this page a ranking of labs?",
+          "No. It is a news list for the wider race. The articles carry the dated facts."
+        ],
+        [
+          "Did Anthropic's listing raise about 93.5 billion dollars?",
+          "Yes, after the banks bought the extra shares, as reported on this site."
+        ],
+        [
+          "Where are Grok model stories?",
+          "Most of them sit on the AI news page."
+        ]
+      ],
+      "nl": [
+        [
+          "Is deze pagina een ranglijst van labs?",
+          "Nee. Het is een nieuwslijst voor de bredere race. De artikelen dragen de gedateerde feiten."
+        ],
+        [
+          "Haalde de notering van Anthropic ongeveer 93,5 miljard dollar op?",
+          "Ja, nadat de banken de extra aandelen kochten, zoals op deze site is gemeld."
+        ],
+        [
+          "Waar staan Grok-modelverhalen?",
+          "De meeste staan op de AI-nieuwspagina."
+        ]
+      ]
+    },
+    "links_h": {
+      "en": "Start here",
+      "nl": "Begin hier"
+    },
+    "links": [
+      {
+        "href": "anthropic-made-the-biggest-stock-debut-ever/",
+        "en": "Anthropic's record listing",
+        "nl": "De recordnotering van Anthropic"
+      },
+      {
+        "href": "nvidia-fell-14-percent-after-anthropics-debut/",
+        "en": "Nvidia's drop the next day",
+        "nl": "De daling van Nvidia de dag erna"
+      },
+      {
+        "href": "ai/",
+        "en": "AI news",
+        "nl": "AI-nieuws"
+      },
+      {
+        "href": "ai-compute/",
+        "en": "Compute",
+        "nl": "Rekenkracht"
+      }
+    ]
+  },
+  "ai-compute": {
+    "desc": {
+      "en": "The compute behind Grok: clusters, rented capacity and the power those machines draw.",
+      "nl": "De rekenkracht achter Grok: clusters, verhuurde capaciteit en de stroom die die machines trekken."
+    },
+    "lead": {
+      "en": "Compute is the machines. A datacenter is the building and the grid connection. This page is the cluster side: how much computing SpaceXSI can use, who rents it, and what that says about the company's own models. A model release can happen without a new building. A new building can open without a new model. Keep those stories on the page that matches the subject.",
+      "nl": "Rekenkracht zijn de machines. Een datacenter is het gebouw en de netaansluiting. Deze pagina is de clusterkant: hoeveel rekenkracht SpaceXSI kan gebruiken, wie die huurt, en wat dat zegt over de eigen modellen van het bedrijf. Een modelrelease kan gebeuren zonder nieuw gebouw. Een nieuw gebouw kan opengaan zonder nieuw model. Houd die verhalen op de pagina die bij het onderwerp past."
+    },
+    "facts_h": {
+      "en": "What the reporting has said",
+      "nl": "Wat de berichtgeving heeft gezegd"
+    },
+    "facts": {
+      "en": [
+        "On 23 November 2026 The New York Times reported that Musk told SpaceX staff the company was falling behind in AI.",
+        "Outlets relaying that report said Anthropic pays about 3.1 billion dollars a month, and Google about 800 million, to rent SpaceX computing power.",
+        "Colossus 2 was connected to the Tennessee Valley Authority grid. That connection is a datacenter and power story, and it also sits near compute because the machines need that power.",
+        "This hub has a short article list. New compute stories appear here when they are filed under the topic."
+      ],
+      "nl": [
+        "Op 23 november 2026 meldde The New York Times dat Musk tegen SpaceX-medewerkers zei dat het bedrijf achterliep met AI.",
+        "Media die dat stuk doorgaven, zeiden dat Anthropic ongeveer 3,1 miljard dollar per maand betaalt, en Google ongeveer 800 miljoen, om rekenkracht van SpaceX te huren.",
+        "Colossus 2 werd aangesloten op het net van de Tennessee Valley Authority. Die aansluiting is een datacenter- en stroomverhaal, en hij staat ook dicht bij rekenkracht omdat de machines die stroom nodig hebben.",
+        "Deze hub heeft een korte artikellijst. Nieuwe verhalen over rekenkracht verschijnen hier als ze onder het onderwerp zijn gezet."
+      ]
+    },
+    "body": {
+      "en": [
+        "A rental figure is a reported payment for capacity, not a measure of how good Grok is. If SpaceXSI rents machines to other labs, that is a business fact. It does not by itself say the company's own models have caught up.",
+        "Nvidia and SpaceX have announced a plan for AI computers in orbit. Those machines are not in orbit. A 2027 launch plan belongs with datacenters as well as compute, because the news is both the computer and the place it would fly.",
+        "Chip design, including AI5, is how more compute would be built later. Tape-out is not a cluster that is already running."
+      ],
+      "nl": [
+        "Een huurbedrag is een gemelde betaling voor capaciteit, geen maat voor hoe goed Grok is. Als SpaceXSI machines aan andere labs verhuurt, is dat een bedrijfsfeit. Het zegt op zich niet dat de eigen modellen zijn bijgebeend.",
+        "Nvidia en SpaceX hebben een plan aangekondigd voor AI-computers in een baan. Die machines zijn niet in een baan. Een lanceerplan voor 2027 hoort zowel bij datacenters als bij rekenkracht, omdat het nieuws zowel de computer als de plek is waar hij zou vliegen.",
+        "Chipontwerp, inclusief AI5, is hoe er later meer rekenkracht gebouwd zou worden. Een tape-out is geen cluster dat al draait."
+      ]
+    },
+    "faq_h": {
+      "en": "Questions",
+      "nl": "Vragen"
+    },
+    "faq": {
+      "en": [
+        [
+          "Is compute the same as a datacenter?",
+          "No. Compute is the machines and the capacity. A datacenter is the site that houses them and the power they draw."
+        ],
+        [
+          "Do the rental figures come from SpaceX?",
+          "They come from reports relaying a New York Times story. The articles carry the sources."
+        ],
+        [
+          "Where is Colossus 2?",
+          "On the datacenters page, because the dated news is the grid connection."
+        ]
+      ],
+      "nl": [
+        [
+          "Is rekenkracht hetzelfde als een datacenter?",
+          "Nee. Rekenkracht zijn de machines en de capaciteit. Een datacenter is de locatie die ze huisvest en de stroom die ze trekken."
+        ],
+        [
+          "Komen de huurbedragen van SpaceX?",
+          "Ze komen uit berichten die een stuk van The New York Times doorgaven. De artikelen dragen de bronnen."
+        ],
+        [
+          "Waar staat Colossus 2?",
+          "Op de datacenterpagina, omdat het gedateerde nieuws de netaansluiting is."
+        ]
+      ]
+    },
+    "links_h": {
+      "en": "Start here",
+      "nl": "Begin hier"
+    },
+    "links": [
+      {
+        "href": "musk-told-spacex-staff-it-lags-in-ai/",
+        "en": "The report that SpaceX lags in AI",
+        "nl": "Het bericht dat SpaceX achterloopt met AI"
+      },
+      {
+        "href": "tva-connects-spacex-colossus-2-to-its-grid/",
+        "en": "Colossus 2 on the TVA grid",
+        "nl": "Colossus 2 op het TVA-net"
+      },
+      {
+        "href": "datacenters/",
+        "en": "Datacenters",
+        "nl": "Datacenters"
+      },
+      {
+        "href": "chips/",
+        "en": "Chips",
+        "nl": "Chips"
+      },
+      {
+        "href": "ai/",
+        "en": "AI news",
+        "nl": "AI-nieuws"
+      }
+    ]
+  },
+  "datacenters": {
+    "desc": {
+      "en": "SpaceXSI datacenters: Colossus, grid connections, and the orbital computer plan that has not flown.",
+      "nl": "Datacenters van SpaceXSI: Colossus, netaansluitingen, en het plan voor computers in een baan dat nog niet heeft gevlogen."
+    },
+    "lead": {
+      "en": "A datacenter is a site full of computers, plus the power and cooling those computers need. SpaceXSI's named sites include Colossus. A grid connection is a power fact. A satellite filing for orbital data centres is a plan. The computers SpaceXSI runs today are on the ground. This page is the site list. Compute is the machine list. Chips are the design list. A named site, a power contract and a satellite filing are three different kinds of news.",
+      "nl": "Een datacenter is een locatie vol computers, plus de stroom en koeling die die computers nodig hebben. De genoemde locaties van SpaceXSI omvatten Colossus. Een netaansluiting is een stroomfeit. Een satellietaanvraag voor datacenters in een baan is een plan. De computers die SpaceXSI nu gebruikt, staan op de grond. Deze pagina is de locatielijst. Rekenkracht is de machinelijst. Chips zijn de ontwerplijst. Een genoemde locatie, een stroomcontract en een satellietaanvraag zijn drie verschillende soorten nieuws."
+    },
+    "facts_h": {
+      "en": "Sites and plans on the record",
+      "nl": "Locaties en plannen die vastliggen"
+    },
+    "facts": {
+      "en": [
+        "The Tennessee Valley Authority connected SpaceX Colossus 2 to its grid. Musk said the link was at half a megavolt and would provide almost a gigawatt. TVA confirmed the connection without a megawatt figure.",
+        "On 1 December 2026 Nvidia announced Kyber Galaxy, a space-qualified computer designed with SpaceX for orbital data centres. A launch is planned for 2027. The computers are not in orbit.",
+        "The FCC authorised one million Starmind data satellites. An authorisation is not a launched constellation.",
+        "Watchdogs have pushed to revoke a SpaceX Starmind approval. A challenge is not a completed revocation."
+      ],
+      "nl": [
+        "De Tennessee Valley Authority sloot SpaceX Colossus 2 aan op haar net. Musk zei dat de verbinding op een half megavolt lag en bijna een gigawatt zou leveren. TVA bevestigde de aansluiting zonder een megawattcijfer.",
+        "Op 1 december 2026 kondigde Nvidia Kyber Galaxy aan, een computer voor de ruimte, ontworpen met SpaceX voor datacenters in een baan. Een lancering is gepland voor 2027. De computers zijn niet in een baan.",
+        "De FCC machtigde één miljoen Starmind-datasatellieten. Een machtiging is geen gelanceerde zwerm.",
+        "Waakhonden hebben aangedrongen op intrekking van een SpaceX Starmind-goedkeuring. Een bezwaar is geen voltooide intrekking."
+      ]
+    },
+    "body": {
+      "en": [
+        "Read a datacenter story for the stage. Connected to the grid, authorised by a regulator, and launched into orbit are three different stages. Colossus 2 reached the first of those. Orbital computers have not reached the third.",
+        "Power figures need a speaker. Musk's almost-a-gigawatt line is his statement. TVA's confirmation did not repeat a megawatt number. The article keeps both.",
+        "Megapacks can appear in a power story. They are Tesla storage cabinets. A datacenter page mentions them only when the article does."
+      ],
+      "nl": [
+        "Lees een datacenterverhaal voor de fase. Aangesloten op het net, gemachtigd door een toezichthouder, en gelanceerd in een baan zijn drie verschillende fasen. Colossus 2 haalde de eerste daarvan. Computers in een baan hebben de derde niet gehaald.",
+        "Stroomcijfers hebben een spreker nodig. Musks regel over bijna een gigawatt is zijn uitspraak. De bevestiging van TVA herhaalde geen megawattgetal. Het artikel houdt beide vast.",
+        "Megapacks kunnen in een stroomverhaal voorkomen. Het zijn Tesla-opslagkasten. Een datacenterpagina noemt ze alleen als het artikel dat doet."
+      ]
+    },
+    "faq_h": {
+      "en": "Questions",
+      "nl": "Vragen"
+    },
+    "faq": {
+      "en": [
+        [
+          "Is Colossus 2 on the grid?",
+          "Yes. TVA said the campus is connected. The megawatt figure in the news came from Musk, not from TVA."
+        ],
+        [
+          "Are SpaceX AI computers already in orbit?",
+          "No. Nvidia's orbital computer plan with SpaceX is aimed at 2027."
+        ],
+        [
+          "Where is the cluster and rental story?",
+          "On the compute page."
+        ]
+      ],
+      "nl": [
+        [
+          "Hangt Colossus 2 aan het net?",
+          "Ja. TVA zei dat de campus is aangesloten. Het megawattcijfer in het nieuws kwam van Musk, niet van TVA."
+        ],
+        [
+          "Zijn AI-computers van SpaceX al in een baan?",
+          "Nee. Het plan van Nvidia met SpaceX voor computers in een baan mikt op 2027."
+        ],
+        [
+          "Waar staat het cluster- en huurverhaal?",
+          "Op de pagina over rekenkracht."
+        ]
+      ]
+    },
+    "links_h": {
+      "en": "Start here",
+      "nl": "Begin hier"
+    },
+    "links": [
+      {
+        "href": "tva-connects-spacex-colossus-2-to-its-grid/",
+        "en": "Colossus 2 connected to TVA",
+        "nl": "Colossus 2 aangesloten op TVA"
+      },
+      {
+        "href": "nvidia-and-spacex-will-orbit-ai-computers/",
+        "en": "The orbital computer plan",
+        "nl": "Het plan voor computers in een baan"
+      },
+      {
+        "href": "fcc-authorizes-one-million-starmind-data-satellites/",
+        "en": "The FCC Starmind authorisation",
+        "nl": "De FCC-machtiging voor Starmind"
+      },
+      {
+        "href": "ai-compute/",
+        "en": "Compute",
+        "nl": "Rekenkracht"
+      },
+      {
+        "href": "megapacks/",
+        "en": "Megapacks",
+        "nl": "Megapacks"
+      }
+    ]
+  },
+  "chips": {
+    "desc": {
+      "en": "The chips Tesla and SpaceX want to build: AI5, the dropped AI4.5, Terafab and a possible Intel backup.",
+      "nl": "De chips die Tesla en SpaceX willen bouwen: AI5, de geschrapte AI4.5, Terafab en een mogelijke Intel-reserve."
+    },
+    "lead": {
+      "en": "A chip story is about a design, a factory plan, or a car computer. Those are not the same step. Tape-out means a design was locked and sent to be manufactured. It does not mean the chip is already in a car. A cancelled chip is a development stop. A talk with another manufacturer is a backup conversation until an agreement is announced. Tesla's current driving computers and the next design sit on this page. Grok models sit on the AI page.",
+      "nl": "Een chipverhaal gaat over een ontwerp, een fabrieksplan of een computer in de auto. Dat zijn niet dezelfde stappen. Tape-out betekent dat een ontwerp is vastgezet en naar de fabricage is gestuurd. Het betekent niet dat de chip al in een auto zit. Een geschrapte chip is een ontwikkelstop. Een gesprek met een andere fabrikant is een reservegesprek tot er een overeenkomst wordt gemeld. Tesla's huidige rijcomputers en het volgende ontwerp staan op deze pagina. Grok-modellen staan op de AI-pagina."
+    },
+    "facts_h": {
+      "en": "The dated chip steps",
+      "nl": "De gedateerde chipstappen"
+    },
+    "facts": {
+      "en": [
+        "On 15 April 2026 Musk said Tesla had taped out the AI5 chip design. Electrek and TechNode reported that post.",
+        "The Information reported on 2 December 2026 that Tesla scrapped the planned AI4.5 car chip after memory-bandwidth problems. Reuters carried that account.",
+        "The same week, reports said Tesla had talked with Intel about Intel making Tesla AI chips if Terafab falls behind. No agreement, volumes or terms were announced.",
+        "Texas awarded Tesla a 40 million dollar grant. A grant story can sit here when it is filed under chips, and the article carries what the money is for."
+      ],
+      "nl": [
+        "Op 15 april 2026 zei Musk dat Tesla het AI5-chipontwerp had getapet-out. Electrek en TechNode meldden die post.",
+        "The Information meldde op 2 december 2026 dat Tesla de geplande AI4.5-autochip schrapte na problemen met geheugenbandbreedte. Reuters nam dat verslag over.",
+        "Dezelfde week meldden berichten dat Tesla met Intel had gesproken over Intel die Tesla-AI-chips maakt als Terafab achterloopt. Er werd geen overeenkomst, volume of voorwaarden gemeld.",
+        "Texas kende Tesla een subsidie van 40 miljoen dollar toe. Een subsidieverhaal kan hier staan als het onder chips is gezet, en het artikel draagt waar het geld voor is."
+      ]
+    },
+    "body": {
+      "en": [
+        "Tesla also shut down the Dojo training computer. That is a training-machine story, close to chips and to compute. The article says what was stopped. This page does not invent a successor date.",
+        "Musk has denied a report about SpaceX and Broadcom AI chips. A denial is a statement. The article carries the report and the denial.",
+        "AI4 hardware is the computer named in recent European driving approvals. That is a car fact. AI5 is a later design. Do not treat a tape-out as a fleet upgrade."
+      ],
+      "nl": [
+        "Tesla zette ook de Dojo-trainingscomputer stop. Dat is een verhaal over een trainingsmachine, dicht bij chips en bij rekenkracht. Het artikel zegt wat werd gestopt. Deze pagina verzint geen opvolgdatum.",
+        "Musk heeft een bericht over SpaceX en Broadcom-AI-chips ontkend. Een ontkenning is een uitspraak. Het artikel draagt het bericht en de ontkenning.",
+        "AI4-hardware is de computer die in recente Europese rijgoedkeuringen wordt genoemd. Dat is een autofeit. AI5 is een later ontwerp. Behandel een tape-out niet als een vlootupgrade."
+      ]
+    },
+    "faq_h": {
+      "en": "Questions",
+      "nl": "Vragen"
+    },
+    "faq": {
+      "en": [
+        [
+          "Is AI5 already in Tesla cars?",
+          "No. Tape-out means the design was sent to be manufactured. The reports do not give a date when drivers would have AI5."
+        ],
+        [
+          "What happened to AI4.5?",
+          "Reports say Tesla scrapped the planned car chip after memory-bandwidth problems during development."
+        ],
+        [
+          "Has Tesla signed Intel to make its chips?",
+          "No agreement has been announced. The reports describe talks as a backup if Terafab is late."
+        ]
+      ],
+      "nl": [
+        [
+          "Zit AI5 al in Tesla-auto's?",
+          "Nee. Tape-out betekent dat het ontwerp naar de fabricage is gestuurd. De berichten geven geen datum waarop rijders AI5 zouden hebben."
+        ],
+        [
+          "Wat gebeurde er met AI4.5?",
+          "Berichten zeggen dat Tesla de geplande autochip schrapte na problemen met geheugenbandbreedte tijdens de ontwikkeling."
+        ],
+        [
+          "Heeft Tesla Intel getekend om zijn chips te maken?",
+          "Er is geen overeenkomst gemeld. De berichten beschrijven gesprekken als reserve als Terafab te laat is."
+        ]
+      ]
+    },
+    "links_h": {
+      "en": "Start here",
+      "nl": "Begin hier"
+    },
+    "links": [
+      {
+        "href": "tesla-taped-out-the-ai5-chip-design/",
+        "en": "AI5 tape-out",
+        "nl": "Tape-out van AI5"
+      },
+      {
+        "href": "tesla-drops-its-ai45-chip-for-cars/",
+        "en": "AI4.5 dropped",
+        "nl": "AI4.5 geschrapt"
+      },
+      {
+        "href": "tesla-talks-with-intel-about-a-terafab-backup/",
+        "en": "Intel backup talks",
+        "nl": "Reservegesprekken met Intel"
+      },
+      {
+        "href": "tesla-shut-down-the-dojo-training-computer/",
+        "en": "Dojo shut down",
+        "nl": "Dojo stopgezet"
+      },
+      {
+        "href": "ai-compute/",
+        "en": "Compute",
+        "nl": "Rekenkracht"
       }
     ]
   }

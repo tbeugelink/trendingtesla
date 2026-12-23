@@ -1,12 +1,15 @@
 ---
 title_en: Console trays for Model 3 and Y
 title_nl: Consolebakjes voor Model 3 en Y
-description_en: Four centre-console trays on Amazon.nl. A Juniper Standard does not take the tray made for Premium.
-description_nl: Vier bakjes voor de middenconsole op Amazon.nl. Een Juniper Standard past niet op het bakje voor Premium.
+description_en: Highland and Juniper Premium share one console family. Juniper Standard takes a different tray. Match the version before the colour.
+description_nl: Highland en Juniper Premium delen één consolefamilie. Juniper Standard neemt een ander bakje. Stem de uitvoering af vóór de kleur.
 ---
 
-en: The console changed with Highland and Juniper, and the Standard Juniper is not the same tray as Premium. Read the version line on the product page and check the current price.
-nl: De console veranderde met Highland en Juniper, en de Juniper Standard is niet hetzelfde bakje als Premium. Lees de uitvoeringsregel op de productpagina en kijk de actuele prijs na.
+en: The centre console changed with Highland and again with Juniper, and Juniper then split by version. A tray cut for a Model Y of 2021 to 2024 will not sit in a 2025 Juniper. A tray cut for Juniper Premium or Performance will not sit in a Juniper Standard. The [essentials guide](/guides/juniper-highland-essentials/) covers the screen and the door bin. This page is only the console. Read the version line first. Colour comes after.
+nl: De middenconsole veranderde met Highland en opnieuw met Juniper, en Juniper splitste daarna per uitvoering. Een bakje voor een Model Y van 2021 tot 2024 ligt niet in een Juniper uit 2025. Een bakje voor Juniper Premium of Performance ligt niet in een Juniper Standard. De [gids met essentiële accessoires](/nl/gidsen/juniper-highland-essentials/) dekt het scherm en de portierbak. Deze pagina gaat alleen over de console. Lees eerst de uitvoeringsregel. Kleur komt daarna.
+
+en: A useful tray does three jobs. It stops coins and keys rattling. It keeps the cup holders usable. It leaves the wireless phone charger clear, because the key card reader sits in that charger on current Model 3 and Model Y cars. A liner that covers the charger pad can block a phone and a key card. Drop the tray in with the console empty, then put a cup in the holder and a phone on the pad. If either one no longer fits, the tray is the wrong shape.
+nl: Een bruikbaar bakje doet drie dingen. Het stopt het rammelen van munten en sleutels. Het houdt de bekerhouders bruikbaar. Het laat de draadloze telefoonlader vrij, want de keycardlezer zit bij huidige Model 3 en Model Y in die lader. Een voering die het laadvlak bedekt, kan een telefoon en een keycard blokkeren. Leg het bakje erin als de console leeg is, zet daarna een beker in de houder en een telefoon op het vlak. Past een van beide niet meer, dan heeft het bakje de verkeerde vorm.
 
 :::product
 name_en: CYBERBEANS trays for Highland and Juniper
@@ -18,6 +21,9 @@ button_en: Compare on Amazon
 button_nl: Vergelijk op Amazon
 :::
 
+en: CYBERBEANS is a four-piece ABS set with a liquid-silicone lining and a magnetic cup-holder compartment. The listing covers every Model 3 Highland from 2024 to 2026, and a Juniper Premium or Performance of 2025 and 2026. It excludes a Model Y of 2021 to 2024 and a Juniper Standard. That exclusion is the whole buying decision. If the car is a Standard Juniper, skip this set even if the photos look right.
+nl: CYBERBEANS is een vierdelige ABS-set met een bekleding van vloeibaar silicone en een magnetisch vak in de bekerhouder. Het aanbod dekt elke Model 3 Highland van 2024 tot 2026, en een Juniper Premium of Performance van 2025 en 2026. Het sluit een Model Y van 2021 tot 2024 en een Juniper Standard uit. Die uitsluiting is de hele koopbeslissing. Is de auto een Standard Juniper, sla deze set dan over, ook als de foto's kloppen.
+
 :::product
 name_en: Wigoo trays for Highland and Juniper
 name_nl: Wigoo-bakjes voor Highland en Juniper
@@ -27,6 +33,9 @@ url: https://www.amazon.nl/dp/B0FKG2Q2MX
 button_en: Compare on Amazon
 button_nl: Vergelijk op Amazon
 :::
+
+en: Wigoo covers the same cars as CYBERBEANS: Highland of 2024 to 2026, and Juniper Premium or Performance of 2025 and 2026. The listing adds a second layer under the armrest, white trays, and a cup holder that stays open for a large cup. Choose Wigoo if you want the under-armrest depth and the lighter colour. Choose CYBERBEANS if you want the black set. Neither one is the Standard tray.
+nl: Wigoo dekt dezelfde auto's als CYBERBEANS: Highland van 2024 tot 2026, en Juniper Premium of Performance van 2025 en 2026. Het aanbod voegt een tweede laag onder de armsteun toe, witte bakjes, en een bekerhouder die open blijft voor een grote beker. Kies Wigoo als je de diepte onder de armsteun en de lichtere kleur wilt. Kies CYBERBEANS als je de zwarte set wilt. Geen van beide is het Standard-bakje.
 
 :::product
 name_en: TOPABYTE tray for Juniper Standard
@@ -38,6 +47,9 @@ button_en: Compare on Amazon
 button_nl: Vergelijk op Amazon
 :::
 
+en: TOPABYTE is a three-piece TPE set for a Juniper Standard of 2025 or 2026, and the listing says it is not for Premium or Performance. It includes a lower box, a silicone mat for the wireless charger that is meant to keep charging working, and a cup-holder insert. That charger mat is the piece to check on day one. Put a phone on it. If the car does not start charging, lift the mat and try the bare pad.
+nl: TOPABYTE is een driedelige TPE-set voor een Juniper Standard van 2025 of 2026, en het aanbod zegt dat hij niet voor Premium of Performance is. Er zit een onderbak bij, een siliconen mat voor de draadloze lader die het laden moet laten werken, en een inzet voor de bekerhouder. Die laadmat is het stuk dat je op dag één controleert. Leg er een telefoon op. Begint de auto niet met laden, til de mat op en probeer het kale vlak.
+
 :::product
 name_en: LUWU tray for Juniper Standard
 name_nl: LUWU-bakje voor Juniper Standard
@@ -48,13 +60,20 @@ button_en: Compare on Amazon
 button_nl: Vergelijk op Amazon
 :::
 
-:::compare
-caption_en: Match the console
-caption_nl: Stem de console af
-columns_en: Highland and Juniper Premium | Juniper Standard
-columns_nl: Highland en Juniper Premium | Juniper Standard
-row_en: CYBERBEANS and Wigoo | TOPABYTE and LUWU
-row_nl: CYBERBEANS en Wigoo | TOPABYTE en LUWU
-row_en: Not a Juniper Standard | Not Premium or Performance
-row_nl: Geen Juniper Standard | Geen Premium of Performance
-:::
+en: LUWU is the simpler Standard tray: a lower console box in matte TPE, listed for 2025, 2026 or 2027, and not for Premium. Compartments take a phone, cards, a wallet, glasses or keys. There is no separate charger mat in the listing. Choose TOPABYTE if you want the charger mat and the cup insert. Choose LUWU if you want one lower tray and fewer pieces. Both stay off a Premium or Performance console.
+nl: LUWU is het eenvoudigere Standard-bakje: een onderbak van mat TPE, aangeboden voor 2025, 2026 of 2027, en niet voor Premium. Vakken nemen een telefoon, kaarten, een portemonnee, een bril of sleutels. Het aanbod noemt geen aparte laadmat. Kies TOPABYTE als je de laadmat en de bekerinzet wilt. Kies LUWU als je één onderbak en minder delen wilt. Beide blijven van een Premium- of Performance-console af.
+
+en: Wipe TPE and silicone with a damp cloth. Tesla's interior notes ask for mild soap and water on general surfaces, and they keep alcohol off the touchscreen. Do not spray a solvent into the console. Lift the tray to clean crumbs from the well underneath. A tray that rocks is not fully seated, or it belongs to the other Juniper version.
+nl: Neem TPE en silicone af met een vochtige doek. Tesla's interieurnotities vragen milde zeep en water op gewone vlakken, en houden alcohol van het touchscreen. Spray geen oplosmiddel in de console. Til het bakje op om kruimels uit de bak eronder te halen. Een bakje dat wiebelt zit niet goed, of hoort bij de andere Juniper-uitvoering.
+
+en: How do I know if my Juniper is Standard or Premium? The order page and the car's own specification name the version. The console tray follows that name, not the year alone.
+nl: Hoe weet ik of mijn Juniper Standard of Premium is? De bestelpagina en de specificatie van de auto noemen de uitvoering. Het consolebakje volgt die naam, niet alleen het jaar.
+
+en: Does a Highland tray fit a Juniper Standard? The CYBERBEANS and Wigoo listings say no. Standard has its own trays.
+nl: Past een Highland-bakje in een Juniper Standard? De aanbiedingen van CYBERBEANS en Wigoo zeggen nee. Standard heeft eigen bakjes.
+
+en: Can a tray cover the phone charger? It should not. Current cars also read the key card on that pad. If charging or the card fails, remove the liner and try again.
+nl: Mag een bakje de telefoonlader bedekken? Dat hoort niet. Huidige auto's lezen de keycard ook op dat vlak. Mislukt het laden of de kaart, haal de voering weg en probeer opnieuw.
+
+en: Sources: fit lines on the Amazon.nl pages linked above, [Model 3 owner's manual, keys](https://www.tesla.com/ownersmanual/model3/en_eu/Owners_Manual.pdf), and the [Juniper versus older Model Y guide](/model-y-juniper-vs-old-model-y-differences-guide/).
+nl: Bronnen: de pasregels op de Amazon.nl-pagina's hierboven, [handleiding Model 3, sleutels](https://www.tesla.com/ownersmanual/model3/en_eu/Owners_Manual.pdf), en de [gids Juniper versus oudere Model Y](/nl/model-y-juniper-vs-old-model-y-differences-guide/).

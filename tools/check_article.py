@@ -142,7 +142,8 @@ def check(path):
             if not photo_ok("lib", p):
                 err.append(f"beat {i}: lib photo not found: {p}")
         for p in other:
-            if not photo_ok("img", p):
+            name = p.get("src") if isinstance(p, dict) else p
+            if not name or not photo_ok("img", name):
                 warn.append(f"beat {i}: img photo not found: {p}")
         if not pics and not other and not b.get("photo"):
             err.append(f"beat {i}: no picture (lib, img or photo)")

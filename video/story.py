@@ -262,6 +262,30 @@ def resolve(x):
     return q if q.exists() else None
 
 
+def resolve_picture(x):
+    """A beat picture: a path, or {"src", "x", "w"} for a full-height 9:16 crop of that file."""
+    if isinstance(x, str):
+        return resolve(x)
+    if not isinstance(x, dict) or not x.get("src"):
+        return None
+    src = resolve(x["src"])
+    if not src:
+        return None
+    if "x" not in x and "w" not in x:
+        return src
+    im = Image.open(src)
+    width, height = im.size
+    crop_w = int(x["w"]) if x.get("w") else round(height * 9 / 16)
+    crop_w = max(1, min(crop_w, width))
+    left = int(x["x"]) if x.get("x") is not None else (width - crop_w) // 2
+    left = max(0, min(left, width - crop_w))
+    dest = OUT / "story-crops" / f"{src.stem}-x{left}-w{crop_w}.jpg"
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    if not dest.exists():
+        im.convert("RGB").crop((left, 0, left + crop_w, height)).save(dest, quality=95)
+    return dest
+
+
 TESLA_FACTS = (
     "Facts Tesla owners know (must be right): Model 3 and Model Y have the charge port behind a small flap in the "
     "LEFT (driver's side) REAR tail light, nowhere else, and only one port; at a Supercharger cars usually back in, "
@@ -687,12 +711,12 @@ def assign_images(a, beats):
         listed = []
         if isinstance(raw, list):
             for x in raw:
-                q = resolve(x) if isinstance(x, str) else None
+                q = resolve_picture(x)
                 if q and q not in listed:
                     listed.append(q)
             p = listed[0] if listed else None
         else:
-            p = resolve(raw) if isinstance(raw, str) else None
+            p = resolve_picture(raw) if raw else None
             if p:
                 listed = [p]
         if not p:
@@ -744,6 +768,15 @@ def load_src(p):
     return im.resize((round(im.width * s), round(im.height * s)), Image.LANCZOS)
 
 
+def load_src_whole(p):
+    """Scale a whole-car picture to cover the frame. No extra punch-in room, no padding, no stretch."""
+    from PIL import ImageEnhance
+    im = Image.open(p).convert("RGB")
+    im = ImageEnhance.Contrast(ImageEnhance.Color(im).enhance(1.2)).enhance(1.08)
+    s = max(H / im.height, W / im.width)
+    return im.resize((round(im.width * s), round(im.height * s)), Image.LANCZOS)
+
+
 def ease(x):
     return 0.5 - 0.5 * math.cos(math.pi * max(0.0, min(1.0, x)))
 
@@ -771,6 +804,16 @@ def make_shots(beats, pool, rnd):
     k, shots, last = 0, [], None
     for bi, b in enumerate(beats):
         own = b.get("_imgs") or []
+        # whole: each named picture once, full car in frame, gentle centred zoom only.
+        # No close-up, no sideways pan, no second framing of the same file. Other Shorts leave whole unset.
+        if b.get("whole") and own:
+            n = len(own)
+            for j, img0 in enumerate(own):
+                shots.append({"img": img0, "f": 0, "move": "in", "shake": False, "whole": True,
+                              "fx": 0.5, "t0": b["_t0"] + j * b["_dur"] / n,
+                              "dur": b["_dur"] / n, "beat": bi})
+            last = own[-1]
+            continue
         # hold: keep the named picture whole and centred, with a gentle zoom only.
         # No close-up, no sideways pan. Other Shorts leave hold unset.
         if b.get("hold") and own:
@@ -853,7 +896,9 @@ def frame(src, sh_, t, pop_t):
     mv = sh_["move"]
     z, ox, oy = z0, fx, fy
     u = t / (sh_["dur"] + XFADE)  # even, steady motion that keeps going through the crossfade (no stop-start)
-    if mv in ("in", "punch", "zoom"):
+    if sh_.get("whole"):
+        z, ox, oy = 1.0 + 0.10 * u, 0.0, 0.0  # centred zoom, at most 1.10
+    elif mv in ("in", "punch", "zoom"):
         z = z0 * (1.0 + 0.07 * u)
     elif mv == "out":
         z = z0 * (1.07 - 0.07 * u)
@@ -1370,7 +1415,7 @@ def main():
             si += 1
         shot = shots[si]
         if shot["img"] not in srcs:
-            srcs[shot["img"]] = load_src(shot["img"])
+            srcs[shot["img"]] = load_src_whole(shot["img"]) if shot.get("whole") else load_src(shot["img"])
         src = srcs[shot["img"]]
         st = tt - shot["t0"]
         pg = next((p for p in pops if p[0] <= tt < p[1]), None)
@@ -1385,7 +1430,7 @@ def main():
         if xf > 0.01 and st < xf:  # smooth crossfade from the previous shot, which keeps moving meanwhile
             pv = shots[si - 1]
             if pv["img"] not in srcs:
-                srcs[pv["img"]] = load_src(pv["img"])
+                srcs[pv["img"]] = load_src_whole(pv["img"]) if pv.get("whole") else load_src(pv["img"])
             pbox = frame(srcs[pv["img"]], {**pv, "dur": pv["dur"] + XFADE}, tt - pv["t0"], None)
             prev = srcs[pv["img"]].resize((W, H), Image.BILINEAR, box=pbox)
             fr = Image.blend(prev, fr, ease(st / xf))

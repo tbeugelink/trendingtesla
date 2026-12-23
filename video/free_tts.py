@@ -65,6 +65,9 @@ PRONOUNCE = {
     # Kokoro clips the closed compound. The two-word form keeps both syllables.
     "cybercab": "Cyber cab",
     "cybercabs": "Cyber cabs",
+    # kokoro-onnx phonemizes with espeak, which has no misaki [word](/ipa/) override.
+    # Espeak reads "Dacia" as dˈæʃə (DASH-uh). "Dahcha" is dˈɑːtʃə (DAH-chuh).
+    "dacia": "Dahcha",
 }
 
 
@@ -183,6 +186,10 @@ def _synthesize(said, voice, speed, lang="en-us"):
         print(f"::notice::Kokoro one pass: {n} phonemes (limit {limit})")
     else:
         print(f"::notice::Kokoro {len(pieces)} passes: {n} phonemes exceeds the {limit} limit")
+    # Isolated brand phrase, after the spoken-respelling map. Logged on every Short.
+    brand = " ".join(_say(w) for w in "Dacia Sandero".split())
+    brand_phonemes = kokoro.tokenizer.phonemize(brand, lang)
+    print(f"::notice::Kokoro phonemes for Dacia Sandero: {brand_phonemes}")
     chunks, sr = [], 24000
     for piece in pieces:
         audio, sr = _create_audio(kokoro, piece, voice, speed, lang)

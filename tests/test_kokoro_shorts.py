@@ -34,6 +34,18 @@ class PronunciationTests(unittest.TestCase):
         said = [free_tts._say(w) for w in words]
         self.assertEqual(len(said), len(words))
 
+    def test_dacia_is_spoken_dahcha(self):
+        self.assertEqual(free_tts._say("Dacia"), "Dahcha")
+        self.assertEqual(free_tts._say("Dacia."), "Dahcha.")
+        script = "ahead of the Dacia Sandero for the year."
+        said = " ".join(free_tts._say(w) for w in script.split())
+        self.assertEqual(said, "ahead of the Dahcha Sandero for the year.")
+        self.assertIn("Dacia", script)
+        self.assertNotIn("Dahcha", script)
+        words = script.split()
+        spoken = [free_tts._say(w) for w in words]
+        self.assertEqual(len(spoken), len(words))
+
 
 class GateTests(unittest.TestCase):
     def setUp(self):

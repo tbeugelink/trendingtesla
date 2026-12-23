@@ -1087,11 +1087,11 @@
     "body": {
       "en": [
         "Registration totals show how fast Tesla is adding vehicles in Texas, where commercial driverless operators must list every authorized car with the Texas DMV. They do not reveal how many cars are actively carrying paying passengers at any hour, or how Waymo's 934 Jaguar I-Paces and 674 Zeekr-built cars compare on daily trip volume.",
-        "Alongside ride-hailing, Tesla opened invited personal Cybercab orders in Austin on 13 November 2026 and added Cybercab support to iPhone app version 4.64.0 on 20 December. Austin buyer Matt Holm posted on 20 December that Tesla had sent bank wiring instructions for his car, though Tesla had not confirmed a private handover yet. European readers have no launch timeline, as driverless commercial fleets remain US-only while Europe is still rolling out supervised Tesla Assisted Driving."
+        "Alongside ride-hailing, Tesla opened invited personal Cybercab orders in Austin on 13 November 2026 and added Cybercab support to iPhone app version 4.64.0 on 20 December. On 23 December 2026 Tesla delivered the first Cybercab to an external private customer in Austin, and the car drove itself to his home. Private owners may only use the car in Tesla's released Robotaxi areas in Austin, Dallas and Miami. Tesla has announced no date for Europe, as driverless commercial fleets remain US-only while Europe is still rolling out supervised Tesla Assisted Driving."
       ],
       "nl": [
         "De cijfers van de Texas DMV laten zien hoe snel Tesla voertuigen registreert in een staat waar commerciële aanbieders elke zelfrijdende auto moeten aanmelden. Ze zeggen echter niet hoeveel auto's op een gemiddeld uur betalende passagiers vervoeren, noch hoe de dagelijkse ritaantallen zich verhouden tot Waymo's 934 Jaguar I-Paces en 674 Zeekr-voertuigen.",
-        "Naast de taxidienst opende Tesla op 13 november 2026 op uitnodiging particuliere Cybercab-bestellingen in Austin en voegde het op 20 december Cybercab-ondersteuning toe aan iPhone-appversie 4.64.0. Koper Matt Holm meldde op 20 december dat hij betaalinstructies had ontvangen, al bevestigde Tesla nog geen particuliere aflevering. Voor Europa bestaat geen planning, omdat Europese landen nu eerst het begeleide Tesla Assisted Driving uitrollen."
+        "Naast de taxidienst opende Tesla op 13 november 2026 op uitnodiging particuliere Cybercab-bestellingen in Austin, en op 20 december kwam daar Cybercab-ondersteuning in iPhone-appversie 4.64.0 bij. Op 23 december 2026 leverde Tesla de eerste Cybercab af bij een externe particuliere klant in Austin, en de auto reed zelf naar zijn huis. Eigenaren mogen de auto alleen gebruiken in de Robotaxi-gebieden die Tesla heeft vrijgegeven in Austin, Dallas en Miami. Voor Europa heeft Tesla nog geen datum genoemd, omdat zelfrijdende taxivloten voorlopig alleen in de VS rijden en Europa nog bezig is met de uitrol van Tesla Assisted Driving."
       ]
     },
     "faq_h": {
@@ -1110,7 +1110,7 @@
         ],
         [
           "Can private buyers drive a Cybercab anywhere they want?",
-          "No. Because the Cybercab has no steering wheel or pedals, private owners can only operate it inside approved autonomous zones."
+          "No. Private owners may only use the car in Tesla's released Robotaxi areas in Austin, Dallas and Miami."
         ]
       ],
       "nl": [
@@ -1124,7 +1124,7 @@
         ],
         [
           "Mogen particuliere kopers overal met een Cybercab rijden?",
-          "Nee. Omdat de Cybercab geen stuur of pedalen heeft, mag de auto alleen rijden in gebieden waar volledig autonoom verkeer is goedgekeurd."
+          "Nee. Eigenaren mogen de auto alleen gebruiken in de Robotaxi-gebieden die Tesla heeft vrijgegeven in Austin, Dallas en Miami."
         ]
       ]
     },
@@ -1149,9 +1149,9 @@
         "nl": "Dienst in Round Rock stilgelegd na botsing"
       },
       {
-        "href": "first-cybercab-buyer-gets-wiring-instructions/",
-        "en": "First private buyer gets payment instructions",
-        "nl": "Eerste particuliere koper krijgt betaalinstructies"
+        "href": "tesla-delivered-its-first-cybercab-in-austin/",
+        "en": "First private Cybercab delivered in Austin",
+        "nl": "Eerste particuliere Cybercab afgeleverd in Austin"
       },
       {
         "href": "fsd/",

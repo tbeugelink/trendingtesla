@@ -22,11 +22,11 @@
     "lib/fsd-screen-city.jpg",
     "lib/software-update-screen.jpg",
     "lib/fsd-highway-hands-left.jpg",
-    "lib/modely-drive-away.jpg"
+    "lib/service-center.jpg"
   ],
   "credits": [
     {
-      "credit": "TrendingTesla library images of a white Model Y by EU flags, of a European old town with the 3D driving visualisation, of a city driving screen with the 3D visualisation, of a software-update screen, of both hands on the Tesla wheel on a motorway, and of a white Model Y driving away. Not photographs of the 22 December 2026 German approval or of the Berlin rollout",
+      "credit": "TrendingTesla library images of a white Model Y by EU flags, of a European old town with the 3D driving visualisation, of a city driving screen with the 3D visualisation, of a software-update screen, of both hands on the Tesla wheel on a motorway, and of a white Model Y outside a Tesla service centre. Not photographs of the 22 December 2026 German approval or of the Berlin rollout",
       "page": "https://trendingtesla.com/"
     }
   ],
@@ -166,10 +166,11 @@
         "t": "7-12s",
         "text": "That makes Germany the thirteenth EU country, covering roughly forty-seven percent of the EU population.",
         "overlay": "13th EU country, ~47%",
-        "visual": "A Tesla city cabin at dusk with the 3D driving visualisation, then a white Model Y driving away.",
+        "visual": "A Tesla city cabin at dusk with the 3D driving visualisation, then a whole white Model Y outside a Tesla service centre, then the Model Y cabin from the rear seat.",
         "img": [
           "lib/fsd-screen-city.jpg",
-          "lib/modely-drive-away.jpg"
+          "lib/service-center.jpg",
+          "lib/screen-modely.jpg"
         ],
         "stock": true
       },

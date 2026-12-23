@@ -771,6 +771,17 @@ def make_shots(beats, pool, rnd):
     k, shots, last = 0, [], None
     for bi, b in enumerate(beats):
         own = b.get("_imgs") or []
+        # hold: keep the named picture whole and centred, with a gentle zoom only.
+        # No close-up, no sideways pan. Other Shorts leave hold unset.
+        if b.get("hold") and own:
+            img0 = own[0]
+            n = max(1, math.ceil(b["_dur"] / SHOT_MAX - 0.15))
+            for j in range(n):
+                shots.append({"img": img0, "f": 0, "move": "in", "shake": False,
+                              "fx": 0.5, "t0": b["_t0"] + j * b["_dur"] / n,
+                              "dur": b["_dur"] / n, "beat": bi})
+            last = img0
+            continue
         # lock: this beat named its pictures. Extra time reframes that photo.
         # The pool and a second file must not appear mid-sentence. Other Shorts leave lock unset.
         if b.get("lock") and own:

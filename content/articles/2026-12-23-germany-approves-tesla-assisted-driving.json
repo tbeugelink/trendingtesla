@@ -191,11 +191,11 @@
         "t": "16-22s",
         "text": "Drivers stay responsible, and above one hundred thirty kilometers per hour, hands stay on the wheel.",
         "overlay": "Hands on wheel above 130 km/h",
-        "visual": "Both hands on the Tesla steering wheel on a motorway, then a closer crop of the same cabin that still shows a hand on the wheel.",
+        "visual": "Both hands on the Tesla steering wheel on a motorway.",
         "img": [
-          "lib/fsd-highway-hands-left.jpg",
-          "lib/fsd-highway-hands-mid.jpg"
+          "lib/fsd-highway-hands-left.jpg"
         ],
+        "hold": true,
         "stock": false
       },
       {

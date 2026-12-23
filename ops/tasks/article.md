@@ -38,6 +38,7 @@ English leads. Dutch is natural and fluent, not word for word, with Dutch number
 
 - Title: specific, still readable in a year. No "today" or "this week". Description: 1–2 sentences.
 - Body: simple HTML (`<p>`, `<h2>`, `<ul>/<li>`, `<strong>`, `<em>`). Weekdays and Sunday: about 600–900 words. Saturday: about 1,200–1,800 words.
+- Do not describe the photos on the page, or say that they are library photos, in the title, description or body. Credits go only in `credits`.
 - The intro opens on the strongest claim and ends on a problem stated as a plain sentence, never a question. Then 4–6 `<h2>` headings (Saturday may need a few more) phrased as the question that problem raises. One or two may start with "So". Each section starts with the direct answer in bold and ends on the next problem as a statement. Never a question immediately before a heading.
 - `sources`: the sources you actually used (outlet prefixed to the title, and the URL). Two to four is normal.
 - `category` from `CATEGORIES` in `build.py`. `models` from `MODELS` when the piece is mainly about specific vehicles.

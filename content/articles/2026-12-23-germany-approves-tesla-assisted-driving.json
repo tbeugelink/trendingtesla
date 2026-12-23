@@ -2,6 +2,7 @@
   "slug": "germany-approves-tesla-assisted-driving",
   "date": "2026-12-23",
   "time": "08:59",
+  "updated": "2026-12-23T09:15:15+01:00",
   "category": "fsd",
   "models": [
     "model-3",
@@ -13,19 +14,19 @@
     "en": "Germany clears Tesla Assisted Driving for rollout",
     "nl": "Duitsland laat Tesla Assisted Driving al toe"
   },
-  "image": "topics/fsd-3.jpg",
+  "image": "lib/eu-brussels-tesla.jpg",
   "image_lock": true,
   "images": [
-    "topics/fsd-3.jpg",
-    "lib/fsd-screen-highway.jpg",
-    "topics/fsd-roundabout-eu.jpg",
+    "lib/eu-brussels-tesla.jpg",
     "lib/eu-oldtown-fsd.jpg",
+    "topics/fsd-roundabout-eu.jpg",
     "lib/fsd-screen-rain-night.jpg",
-    "lib/software-update-screen.jpg"
+    "lib/software-update-screen.jpg",
+    "lib/fsd-screen-highway.jpg"
   ],
   "credits": [
     {
-      "credit": "TrendingTesla library images of a Tesla cabin on a German motorway, of a highway driving screen with hands on the wheel, of a European roundabout, of a European old town, of a rainy night driving screen, and of a software-update screen. Not photographs of the 22 December 2026 German approval or of the Berlin rollout",
+      "credit": "TrendingTesla library images of a white Model Y by EU flags, of a European old town, of a European roundabout, of a rainy night driving screen, of a software-update screen, and of a highway driving screen with hands on the wheel. Not photographs of the 22 December 2026 German approval or of the Berlin rollout",
       "page": "https://trendingtesla.com/"
     }
   ],
@@ -86,17 +87,17 @@
   "en": {
     "title": "Germany clears Tesla Assisted Driving for rollout",
     "description": "On 22 December 2026 Germany's Federal Ministry of Transport approved Tesla Assisted Driving with immediate effect, and Tesla began the rollout. Drivers still need the software update, and only cars with AI4 hardware are eligible.",
-    "body": "<p>Germany has cleared Tesla Assisted Driving for immediate rollout, and Tesla started putting the system on the road on 22 December 2026. The Federal Ministry of Transport approved it by nationally recognizing the provisional type approval that the Dutch vehicle authority RDW granted in April 2026, under Article 39(4) and 39(5) of EU Regulation 2018/858. Tesla Europe posted on X the same day that the rollout starts now, with a video of a Tesla driving through Berlin, one day after Switzerland launched the system on 21 December 2026. Germany is Europe's largest market, and it chose not to wait for the Commission step expected in January 2027. The pictures here show a Tesla cabin on a German motorway, a highway screen with hands on the wheel, a European roundabout, a European old town, a rainy night driving screen and a software-update screen. None of them is a photograph of the 22 December approval or of the Berlin rollout video. The approval is in force, and German drivers still cannot switch the system on until Tesla delivers the required software update.</p>\n<h2>What did Germany approve?</h2>\n<p><strong>Tesla Assisted Driving, with immediate effect, by nationally recognizing the Dutch RDW approval from April 2026.</strong> The ministry set that out in press release 118/2026, and Drive Tesla Canada reports the same decision. The legal basis is Article 39(4) and 39(5) of EU Regulation 2018/858. The Dutch RDW granted the provisional type approval in April 2026, and Germany recognized it for German roads at once. That national yes still leaves a practical gap, because approval on paper is not the same as software in the car.</p>\n<h2>When can German drivers actually use the system?</h2>\n<p><strong>Once Tesla delivers the required software update, and activation happens in stages.</strong> The ministry said drivers can use Tesla Assisted Driving only after that update arrives. Drive Tesla Canada, Not a Tesla App and teslamag.de all report that condition. Tesla Europe said on 22 December 2026 that the rollout starts now, and the video showed a Tesla driving through Berlin. teslamag.de reported that customers still need the software update. A staged activation means not every eligible car gets the feature at the same moment. Owners still have to wait for their car to receive it, and Germany also moved before the rest of the Union.</p>\n<h2>So why did Germany move ahead of the EU timeline?</h2>\n<p><strong>Because the member states had already voted to back EU-wide recognition, while the European Commission still has to adopt that decision.</strong> On 15 December 2026 the Technical Committee on Motor Vehicles voted to back EU-wide recognition of the Dutch RDW approval. The ministry's press release reports that vote. The Commission still has to formally adopt the decision, expected in January 2027, before the rest of the EU follows. <a href=\"/eu-approves-tesla-assisted-driving-for-all-members/\">An earlier report covered that member-state vote</a>. Germany chose not to wait for January and used the national recognition route. <a href=\"/switzerland-approves-tesla-assisted-driving/\">Switzerland launched the system on 21 December 2026</a>, and Germany followed one day later. Moving early still leaves the Commission decision unwritten for the remaining member states.</p>\n<h2>How far does Tesla Assisted Driving now reach in Europe?</h2>\n<p><strong>Germany is the 13th EU member state and the 14th European country to approve it, counting non-EU Switzerland.</strong> Not a Tesla App reports that count. The other 13 countries are the Netherlands, Lithuania, Estonia, Denmark, Belgium, Slovenia, Czechia, Croatia, Slovakia, Latvia, Finland, Italy and Switzerland. The 13 EU countries now cover roughly 47 percent of the EU population, up from 28.7 percent before Germany joined. A larger map still leaves much of the Union outside the national list until the Commission acts. For a German owner, price and hardware are still unsettled until the subscription terms are clear.</p>\n<h2>What does it cost, and which cars can use it?</h2>\n<p><strong>The German subscription costs €99 a month including VAT, and only cars with fourth-generation AI4 hardware are eligible.</strong> Drive Tesla Canada and teslamag.de both give that monthly price, matching other EU markets. Owners order it through the Upgrades section of the Tesla app. Before Tesla switched Europe to subscriptions in May 2026, the option sold for €7,500. Older HW3 vehicles are excluded for now, and no EU date has been announced for a Lite version. Eligible cars still do not become driverless, because the legal job stays with the person in the seat.</p>\n<h2>What must the driver still do, including on the Autobahn?</h2>\n<p><strong>The driver must monitor traffic at all times and bear full responsibility, because Tesla Assisted Driving remains a Level 2 driver-assistance system.</strong> Under the compromise Germany negotiated for EU approval, Tesla renamed Full Self-Driving (Supervised) to Tesla Assisted Driving, capped the adjustable speed offset at a maximum of 10 percent above the speed limit with driver confirmation before each drive, tightened Contextual Max Speed confirmation and notifications, and added driver monitoring measures. The ministry's press release reports those conditions. Drivers must also keep their hands on the steering wheel above 130 km/h, under the updated European RDW rules. Not a Tesla App reports that hands-on rule, which matters on Germany's unrestricted Autobahn stretches. Germany has cleared the rollout, the software still arrives in stages, and older HW3 cars remain excluded for now.</p>"
+    "body": "<p>Germany has cleared Tesla Assisted Driving for immediate rollout, and Tesla started putting the system on the road on 22 December 2026. The Federal Ministry of Transport approved it by nationally recognizing the provisional type approval that the Dutch vehicle authority RDW granted in April 2026, under Article 39(4) and 39(5) of EU Regulation 2018/858. Tesla Europe posted on X the same day that the rollout starts now, with a video of a Tesla driving through Berlin, one day after Switzerland launched the system on 21 December 2026. Germany is Europe's largest market, and it chose not to wait for the Commission step expected in January 2027. The pictures here show a white Model Y by EU flags, a European old town, a European roundabout, a rainy night driving screen, a software-update screen and a highway screen with hands on the wheel. None of them is a photograph of the 22 December approval or of the Berlin rollout video. The approval is in force, and German drivers still cannot switch the system on until Tesla delivers the required software update.</p>\n<h2>What did Germany approve?</h2>\n<p><strong>Tesla Assisted Driving, with immediate effect, by nationally recognizing the Dutch RDW approval from April 2026.</strong> The ministry set that out in press release 118/2026, and Drive Tesla Canada reports the same decision. The legal basis is Article 39(4) and 39(5) of EU Regulation 2018/858. The Dutch RDW granted the provisional type approval in April 2026, and Germany recognized it for German roads at once. That national yes still leaves a practical gap, because approval on paper is not the same as software in the car.</p>\n<h2>When can German drivers actually use the system?</h2>\n<p><strong>Once Tesla delivers the required software update, and activation happens in stages.</strong> The ministry said drivers can use Tesla Assisted Driving only after that update arrives. Drive Tesla Canada, Not a Tesla App and teslamag.de all report that condition. Tesla Europe said on 22 December 2026 that the rollout starts now, and the video showed a Tesla driving through Berlin. teslamag.de reported that customers still need the software update. A staged activation means not every eligible car gets the feature at the same moment. Owners still have to wait for their car to receive it, and Germany also moved before the rest of the Union.</p>\n<h2>So why did Germany move ahead of the EU timeline?</h2>\n<p><strong>Because the member states had already voted to back EU-wide recognition, while the European Commission still has to adopt that decision.</strong> On 15 December 2026 the Technical Committee on Motor Vehicles voted to back EU-wide recognition of the Dutch RDW approval. The ministry's press release reports that vote. The Commission still has to formally adopt the decision, expected in January 2027, before the rest of the EU follows. <a href=\"/eu-approves-tesla-assisted-driving-for-all-members/\">An earlier report covered that member-state vote</a>. Germany chose not to wait for January and used the national recognition route. <a href=\"/switzerland-approves-tesla-assisted-driving/\">Switzerland launched the system on 21 December 2026</a>, and Germany followed one day later. Moving early still leaves the Commission decision unwritten for the remaining member states.</p>\n<h2>How far does Tesla Assisted Driving now reach in Europe?</h2>\n<p><strong>Germany is the 13th EU member state and the 14th European country to approve it, counting non-EU Switzerland.</strong> Not a Tesla App reports that count. The other 13 countries are the Netherlands, Lithuania, Estonia, Denmark, Belgium, Slovenia, Czechia, Croatia, Slovakia, Latvia, Finland, Italy and Switzerland. The 13 EU countries now cover roughly 47 percent of the EU population, up from 28.7 percent before Germany joined. A larger map still leaves much of the Union outside the national list until the Commission acts. For a German owner, price and hardware are still unsettled until the subscription terms are clear.</p>\n<h2>What does it cost, and which cars can use it?</h2>\n<p><strong>The German subscription costs €99 a month including VAT, and only cars with fourth-generation AI4 hardware are eligible.</strong> Drive Tesla Canada and teslamag.de both give that monthly price, matching other EU markets. Owners order it through the Upgrades section of the Tesla app. Before Tesla switched Europe to subscriptions in May 2026, the option sold for €7,500. Older HW3 vehicles are excluded for now, and no EU date has been announced for a Lite version. Eligible cars still do not become driverless, because the legal job stays with the person in the seat.</p>\n<h2>What must the driver still do, including on the Autobahn?</h2>\n<p><strong>The driver must monitor traffic at all times and bear full responsibility, because Tesla Assisted Driving remains a Level 2 driver-assistance system.</strong> Under the compromise Germany negotiated for EU approval, Tesla renamed Full Self-Driving (Supervised) to Tesla Assisted Driving, capped the adjustable speed offset at a maximum of 10 percent above the speed limit with driver confirmation before each drive, tightened Contextual Max Speed confirmation and notifications, and added driver monitoring measures. The ministry's press release reports those conditions. Drivers must also keep their hands on the steering wheel above 130 km/h, under the updated European RDW rules. Not a Tesla App reports that hands-on rule, which matters on Germany's unrestricted Autobahn stretches. Germany has cleared the rollout, the software still arrives in stages, and older HW3 cars remain excluded for now.</p>"
   },
   "nl": {
     "title": "Duitsland laat Tesla Assisted Driving al toe",
     "description": "Op 22 december 2026 keurde het Duitse federale ministerie van Verkeer Tesla Assisted Driving met onmiddellijke ingang goed, en Tesla begon de uitrol. Bestuurders hebben nog de software-update nodig, en alleen auto's met AI4-hardware komen in aanmerking.",
-    "body": "<p>Duitsland heeft Tesla Assisted Driving meteen toegelaten, en Tesla begon op 22 december 2026 met de uitrol. Het federale ministerie van Verkeer keurde het systeem goed door de voorlopige typegoedkeuring nationaal te erkennen die de Nederlandse RDW in april 2026 afgaf, op grond van artikel 39, lid 4 en 5, van EU-verordening 2018/858. Tesla Europe zette dezelfde dag op X dat de uitrol nu begint, met een video van een Tesla die door Berlijn rijdt, één dag nadat Zwitserland het systeem op 21 december 2026 lanceerde. Duitsland is de grootste markt van Europa, en het land koos ervoor niet te wachten op de stap van de Commissie die in januari 2027 wordt verwacht. De foto's tonen een Tesla-cabine op een Duitse autosnelweg, een rijscherm met de handen aan het stuur, een Europese rotonde, een Europese oude binnenstad, een rijscherm in de regen bij nacht en een scherm met een software-update. Geen ervan is een foto van de goedkeuring van 22 december of van de uitrolvideo uit Berlijn. De goedkeuring geldt, en Duitse bestuurders kunnen het systeem nog niet aanzetten tot Tesla de vereiste software-update levert.</p>\n<h2>Wat heeft Duitsland goedgekeurd?</h2>\n<p><strong>Tesla Assisted Driving, met onmiddellijke ingang, door de Nederlandse RDW-goedkeuring uit april 2026 nationaal te erkennen.</strong> Het ministerie zette dat in persbericht 118/2026, en Drive Tesla Canada meldt hetzelfde besluit. De juridische basis is artikel 39, lid 4 en 5, van EU-verordening 2018/858. De Nederlandse RDW gaf de voorlopige typegoedkeuring in april 2026, en Duitsland erkende die meteen voor de Duitse weg. Dat nationale ja laat nog een praktisch gat, want goedkeuring op papier is niet hetzelfde als software in de auto.</p>\n<h2>Wanneer kunnen Duitse bestuurders het systeem echt gebruiken?</h2>\n<p><strong>Pas als Tesla de vereiste software-update levert, en de activering gebeurt in fases.</strong> Het ministerie zei dat bestuurders Tesla Assisted Driving pas kunnen gebruiken nadat die update binnen is. Drive Tesla Canada, Not a Tesla App en teslamag.de melden die voorwaarde alle drie. Tesla Europe zei op 22 december 2026 dat de uitrol nu begint, en de video toonde een Tesla die door Berlijn rijdt. teslamag.de meldde dat klanten de software-update nog nodig hebben. Een uitrol in fases betekent dat niet elke geschikte auto de functie op hetzelfde moment krijgt. Eigenaren moeten nog wachten tot hun auto het ontvangt, en Duitsland bewoog ook eerder dan de rest van de unie.</p>\n<h2>Dus waarom ging Duitsland de EU-planning voor?</h2>\n<p><strong>Omdat de lidstaten al hadden gestemd voor erkenning in de hele unie, terwijl de Europese Commissie dat besluit nog moet aannemen.</strong> Op 15 december 2026 stemde het Technisch Comité motorvoertuigen voor EU-brede erkenning van de Nederlandse RDW-goedkeuring. Het persbericht van het ministerie meldt die stemming. De Commissie moet het besluit nog formeel aannemen, naar verwachting in januari 2027, voordat de rest van de EU volgt. <a href=\"/nl/eu-approves-tesla-assisted-driving-for-all-members/\">Een eerder verslag ging over die stemming van de lidstaten</a>. Duitsland koos ervoor niet op januari te wachten en gebruikte de nationale erkenningsroute. <a href=\"/nl/switzerland-approves-tesla-assisted-driving/\">Zwitserland lanceerde het systeem op 21 december 2026</a>, en Duitsland volgde één dag later. Wie vroeg beweegt, laat het besluit van de Commissie voor de overige lidstaten nog ongeschreven.</p>\n<h2>Hoe ver reikt Tesla Assisted Driving nu in Europa?</h2>\n<p><strong>Duitsland is de 13e EU-lidstaat en het 14e Europese land dat het goedkeurt, als je Zwitserland buiten de EU meetelt.</strong> Not a Tesla App meldt die telling. De andere 13 landen zijn Nederland, Litouwen, Estland, Denemarken, België, Slovenië, Tsjechië, Kroatië, Slowakije, Letland, Finland, Italië en Zwitserland. De 13 EU-landen dekken nu ongeveer 47 procent van de EU-bevolking, tegen 28,7 procent voordat Duitsland erbij kwam. Een grotere kaart laat nog een groot deel van de unie buiten de nationale lijst tot de Commissie handelt. Voor een Duitse eigenaar blijven prijs en hardware open tot de abonnementsvoorwaarden duidelijk zijn.</p>\n<h2>Wat kost het, en welke auto's kunnen het gebruiken?</h2>\n<p><strong>Het Duitse abonnement kost €99 per maand inclusief btw, en alleen auto's met AI4-hardware van de vierde generatie komen in aanmerking.</strong> Drive Tesla Canada en teslamag.de noemen die maandprijs allebei, gelijk aan andere EU-markten. Eigenaren bestellen het via het onderdeel Upgrades in de Tesla-app. Voordat Tesla Europa in mei 2026 op abonnementen overzette, kostte de optie €7.500. Oudere auto's met HW3 blijven voorlopig uitgesloten, en er is geen EU-datum genoemd voor een Lite-versie. Ook geschikte auto's worden niet zelfrijdend, want de wettelijke taak blijft bij de persoon op de bestuurdersstoel.</p>\n<h2>Wat moet de bestuurder nog doen, ook op de Autobahn?</h2>\n<p><strong>De bestuurder moet het verkeer de hele tijd in de gaten houden en de volle verantwoordelijkheid dragen, omdat Tesla Assisted Driving een rijhulpsysteem op niveau 2 blijft.</strong> In het compromis dat Duitsland voor de EU-goedkeuring bedong, hernoemde Tesla Full Self-Driving (Supervised) tot Tesla Assisted Driving, begrensde het de instelbare snelheidsafwijking tot maximaal 10 procent boven de limiet met bevestiging van de bestuurder voor elke rit, verscherpte het de bevestiging en meldingen van Contextual Max Speed, en voegde het maatregelen voor toezicht op de bestuurder toe. Het persbericht van het ministerie meldt die voorwaarden. Bestuurders moeten ook hun handen aan het stuur houden boven 130 km/u, volgens de bijgewerkte Europese RDW-regels. Not a Tesla App meldt die regel, en die telt op de stukken Autobahn zonder algemene limiet. Duitsland heeft de uitrol toegelaten, de software komt nog in fases, en oudere auto's met HW3 blijven voorlopig uitgesloten.</p>"
+    "body": "<p>Duitsland heeft Tesla Assisted Driving meteen toegelaten, en Tesla begon op 22 december 2026 met de uitrol. Het federale ministerie van Verkeer keurde het systeem goed door de voorlopige typegoedkeuring nationaal te erkennen die de Nederlandse RDW in april 2026 afgaf, op grond van artikel 39, lid 4 en 5, van EU-verordening 2018/858. Tesla Europe zette dezelfde dag op X dat de uitrol nu begint, met een video van een Tesla die door Berlijn rijdt, één dag nadat Zwitserland het systeem op 21 december 2026 lanceerde. Duitsland is de grootste markt van Europa, en het land koos ervoor niet te wachten op de stap van de Commissie die in januari 2027 wordt verwacht. De foto's tonen een witte Model Y bij EU-vlaggen, een Europese oude binnenstad, een Europese rotonde, een rijscherm in de regen bij nacht, een scherm met een software-update en een rijscherm op de snelweg met de handen aan het stuur. Geen ervan is een foto van de goedkeuring van 22 december of van de uitrolvideo uit Berlijn. De goedkeuring geldt, en Duitse bestuurders kunnen het systeem nog niet aanzetten tot Tesla de vereiste software-update levert.</p>\n<h2>Wat heeft Duitsland goedgekeurd?</h2>\n<p><strong>Tesla Assisted Driving, met onmiddellijke ingang, door de Nederlandse RDW-goedkeuring uit april 2026 nationaal te erkennen.</strong> Het ministerie zette dat in persbericht 118/2026, en Drive Tesla Canada meldt hetzelfde besluit. De juridische basis is artikel 39, lid 4 en 5, van EU-verordening 2018/858. De Nederlandse RDW gaf de voorlopige typegoedkeuring in april 2026, en Duitsland erkende die meteen voor de Duitse weg. Dat nationale ja laat nog een praktisch gat, want goedkeuring op papier is niet hetzelfde als software in de auto.</p>\n<h2>Wanneer kunnen Duitse bestuurders het systeem echt gebruiken?</h2>\n<p><strong>Pas als Tesla de vereiste software-update levert, en de activering gebeurt in fases.</strong> Het ministerie zei dat bestuurders Tesla Assisted Driving pas kunnen gebruiken nadat die update binnen is. Drive Tesla Canada, Not a Tesla App en teslamag.de melden die voorwaarde alle drie. Tesla Europe zei op 22 december 2026 dat de uitrol nu begint, en de video toonde een Tesla die door Berlijn rijdt. teslamag.de meldde dat klanten de software-update nog nodig hebben. Een uitrol in fases betekent dat niet elke geschikte auto de functie op hetzelfde moment krijgt. Eigenaren moeten nog wachten tot hun auto het ontvangt, en Duitsland bewoog ook eerder dan de rest van de unie.</p>\n<h2>Dus waarom ging Duitsland de EU-planning voor?</h2>\n<p><strong>Omdat de lidstaten al hadden gestemd voor erkenning in de hele unie, terwijl de Europese Commissie dat besluit nog moet aannemen.</strong> Op 15 december 2026 stemde het Technisch Comité motorvoertuigen voor EU-brede erkenning van de Nederlandse RDW-goedkeuring. Het persbericht van het ministerie meldt die stemming. De Commissie moet het besluit nog formeel aannemen, naar verwachting in januari 2027, voordat de rest van de EU volgt. <a href=\"/nl/eu-approves-tesla-assisted-driving-for-all-members/\">Een eerder verslag ging over die stemming van de lidstaten</a>. Duitsland koos ervoor niet op januari te wachten en gebruikte de nationale erkenningsroute. <a href=\"/nl/switzerland-approves-tesla-assisted-driving/\">Zwitserland lanceerde het systeem op 21 december 2026</a>, en Duitsland volgde één dag later. Wie vroeg beweegt, laat het besluit van de Commissie voor de overige lidstaten nog ongeschreven.</p>\n<h2>Hoe ver reikt Tesla Assisted Driving nu in Europa?</h2>\n<p><strong>Duitsland is de 13e EU-lidstaat en het 14e Europese land dat het goedkeurt, als je Zwitserland buiten de EU meetelt.</strong> Not a Tesla App meldt die telling. De andere 13 landen zijn Nederland, Litouwen, Estland, Denemarken, België, Slovenië, Tsjechië, Kroatië, Slowakije, Letland, Finland, Italië en Zwitserland. De 13 EU-landen dekken nu ongeveer 47 procent van de EU-bevolking, tegen 28,7 procent voordat Duitsland erbij kwam. Een grotere kaart laat nog een groot deel van de unie buiten de nationale lijst tot de Commissie handelt. Voor een Duitse eigenaar blijven prijs en hardware open tot de abonnementsvoorwaarden duidelijk zijn.</p>\n<h2>Wat kost het, en welke auto's kunnen het gebruiken?</h2>\n<p><strong>Het Duitse abonnement kost €99 per maand inclusief btw, en alleen auto's met AI4-hardware van de vierde generatie komen in aanmerking.</strong> Drive Tesla Canada en teslamag.de noemen die maandprijs allebei, gelijk aan andere EU-markten. Eigenaren bestellen het via het onderdeel Upgrades in de Tesla-app. Voordat Tesla Europa in mei 2026 op abonnementen overzette, kostte de optie €7.500. Oudere auto's met HW3 blijven voorlopig uitgesloten, en er is geen EU-datum genoemd voor een Lite-versie. Ook geschikte auto's worden niet zelfrijdend, want de wettelijke taak blijft bij de persoon op de bestuurdersstoel.</p>\n<h2>Wat moet de bestuurder nog doen, ook op de Autobahn?</h2>\n<p><strong>De bestuurder moet het verkeer de hele tijd in de gaten houden en de volle verantwoordelijkheid dragen, omdat Tesla Assisted Driving een rijhulpsysteem op niveau 2 blijft.</strong> In het compromis dat Duitsland voor de EU-goedkeuring bedong, hernoemde Tesla Full Self-Driving (Supervised) tot Tesla Assisted Driving, begrensde het de instelbare snelheidsafwijking tot maximaal 10 procent boven de limiet met bevestiging van de bestuurder voor elke rit, verscherpte het de bevestiging en meldingen van Contextual Max Speed, en voegde het maatregelen voor toezicht op de bestuurder toe. Het persbericht van het ministerie meldt die voorwaarden. Bestuurders moeten ook hun handen aan het stuur houden boven 130 km/u, volgens de bijgewerkte Europese RDW-regels. Not a Tesla App meldt die regel, en die telt op de stukken Autobahn zonder algemene limiet. Duitsland heeft de uitrol toegelaten, de software komt nog in fases, en oudere auto's met HW3 blijven voorlopig uitgesloten.</p>"
   },
   "short": {
     "hook": "claim",
     "hook_clip": false,
-    "hook_motion": "Traffic ahead keeps moving on the German motorway while the Tesla cabin holds the lane. The camera stays steady.",
+    "hook_motion": "The white Model Y stays centred in front of the EU flags while reflections shift on the wet street. The camera holds steady.",
     "yt_title_en": "Tesla Assisted Driving Just Launched in Germany",
     "yt_title_nl": "Duitsland liet Tesla Assisted Driving toe",
     "hooks": [
@@ -115,45 +116,44 @@
     ],
     "hook_pick": {
       "index": 0,
-      "why": "Germany clearing Assisted Driving is the claim, and the first frame is a Tesla cabin on a German motorway with the driving screen on."
+      "why": "Germany clearing Assisted Driving is the claim, and the first frame is a white Model Y in front of EU flags."
     },
     "loop": {
-      "last": "The rest of the EU still waits on January.",
-      "how": "The rest of the EU still waiting on January runs straight into Germany just clearing Tesla Assisted Driving when the Short restarts."
+      "last": "Fourteen EU countries still wait on January.",
+      "how": "Fourteen EU countries still waiting on January runs straight into Germany just clearing Tesla Assisted Driving when the Short restarts."
     },
     "proof": {
       "source": "BMV and Drive Tesla Canada, 22 December 2026",
       "why": "Both report that Germany approved Tesla Assisted Driving with immediate effect on 22 December 2026, and that Tesla began the rollout the same day."
     },
     "learning": {
-      "test": "Open on Germany clearing Tesla Assisted Driving, then pay it off with the rest of the EU still waiting on January."
+      "test": "Open on Germany clearing Tesla Assisted Driving, then pay it off with fourteen EU countries still waiting on January."
     },
     "signals": {
       "hook": "claim",
-      "note": "A national approval claim, paid off by the remaining EU wait for January."
+      "note": "A national approval claim, paid off by fourteen EU countries still waiting on January."
     },
-    "en": "Germany just cleared Tesla Assisted Driving. Tesla Europe said the rollout starts now, one day after Switzerland. Here's why: Germany recognized the Dutch April approval without waiting for January. That makes it the thirteenth EU country, covering about forty-seven percent of people. The subscription costs ninety-nine euros a month, and only AI4 cars qualify. Drivers still watch traffic and keep full responsibility. Above one hundred thirty kilometers per hour, hands stay on the wheel. The rest of the EU still waits on January.",
-    "nl": "Duitsland heeft Tesla Assisted Driving zojuist toegelaten. Tesla Europe zei dat de uitrol nu begint, één dag na Zwitserland. Daarom: Duitsland erkende de Nederlandse goedkeuring uit april, zonder op januari te wachten. Daarmee is het de dertiende EU-lidstaat, goed voor ongeveer zevenenveertig procent van de mensen. Het abonnement kost negenennegentig euro per maand, en alleen AI4-auto's komen in aanmerking. Bestuurders blijven het verkeer volgen en houden de volle verantwoordelijkheid. Boven honderddertig kilometer per uur blijven de handen aan het stuur. De rest van de EU wacht nog op januari.",
+    "en": "Germany just cleared Tesla Assisted Driving. One day after Switzerland, Tesla Europe started the rollout ahead of January. That makes Germany the thirteenth EU country, covering forty-seven percent of people. Owners pay ninety-nine euros a month, and only AI4 cars qualify. Drivers stay responsible, and above one hundred thirty kilometers per hour, hands stay on the wheel. Fourteen EU countries still wait on January.",
+    "nl": "Duitsland heeft Tesla Assisted Driving zojuist toegelaten. Eén dag na Zwitserland begon Tesla Europe de uitrol, eerder dan januari. Daarmee is Duitsland het dertiende EU-land, goed voor zevenenveertig procent van de mensen. Eigenaren betalen negenennegentig euro per maand, en alleen AI4-auto's komen in aanmerking. Bestuurders blijven verantwoordelijk, en boven honderddertig kilometer per uur blijven de handen aan het stuur. Veertien EU-landen wachten nog op januari.",
     "story": [
       {
         "part": "hook",
         "t": "0-2s",
         "text": "Germany just cleared Tesla Assisted Driving.",
         "overlay": "Germany cleared Assisted Driving",
-        "visual": "Tesla cabin on a German motorway, driving visualisation on the centre screen, German exit signs ahead.",
+        "visual": "A white Model Y driving past EU flags in Brussels on a wet street.",
         "img": [
-          "topics/fsd-3.jpg",
-          "lib/fsd-screen-highway.jpg"
+          "lib/eu-brussels-tesla.jpg"
         ],
-        "sfx": "tyres on a motorway",
+        "sfx": "tyres on a wet street",
         "stock": false
       },
       {
         "part": "tension",
-        "t": "2-6s",
-        "text": "Tesla Europe said the rollout starts now, one day after Switzerland.",
-        "overlay": "Rollout starts now",
-        "visual": "A European old-town street from the Tesla cabin, then a European roundabout with the blue path on the screen.",
+        "t": "2-7s",
+        "text": "One day after Switzerland, Tesla Europe started the rollout ahead of January.",
+        "overlay": "Rollout ahead of January",
+        "visual": "A European old-town street from the Tesla cabin, then a European roundabout with a hand on the wheel.",
         "img": [
           "lib/eu-oldtown-fsd.jpg",
           "topics/fsd-roundabout-eu.jpg"
@@ -162,73 +162,49 @@
       },
       {
         "part": "tension",
-        "t": "6-11s",
-        "text": "Here's why: Germany recognized the Dutch April approval without waiting for January.",
-        "overlay": "Dutch April approval recognized",
-        "visual": "A Tesla cabin on an Amsterdam canal street, then a white Model Y driving past EU flags in Brussels.",
+        "t": "7-12s",
+        "text": "That makes Germany the thirteenth EU country, covering forty-seven percent of people.",
+        "overlay": "13th EU country, 47%",
+        "visual": "A rainy night driving screen on a roundabout, then the European old-town cabin.",
         "img": [
-          "topics/fsd-4.jpg",
-          "lib/eu-brussels-tesla.jpg"
-        ],
-        "stock": false
-      },
-      {
-        "part": "tension",
-        "t": "11-16s",
-        "text": "That makes it the thirteenth EU country, covering about forty-seven percent of people.",
-        "overlay": "13th EU country, 47 percent",
-        "visual": "A European roundabout from the driver's seat, then a Tesla cabin on a rainy night with the driving path on the screen.",
-        "img": [
-          "topics/fsd-roundabout-eu.jpg",
-          "lib/fsd-screen-rain-night.jpg"
-        ],
-        "stock": false
-      },
-      {
-        "part": "tension",
-        "t": "16-21s",
-        "text": "The subscription costs ninety-nine euros a month, and only AI4 cars qualify.",
-        "overlay": "€99 a month, AI4 only",
-        "visual": "The Tesla software-update screen in the cabin, then a phone with the Tesla app in front of a white Model Y.",
-        "img": [
-          "lib/software-update-screen.jpg",
-          "lib/tesla-app-phone.jpg"
-        ],
-        "stock": false
-      },
-      {
-        "part": "tension",
-        "t": "21-25s",
-        "text": "Drivers still watch traffic and keep full responsibility.",
-        "overlay": "Drivers keep full responsibility",
-        "visual": "Hands on the wheel with the driving path on a highway screen, then a European old-town cabin with hands on the wheel.",
-        "img": [
-          "lib/fsd-screen-highway.jpg",
+          "lib/fsd-screen-rain-night.jpg",
           "lib/eu-oldtown-fsd.jpg"
         ],
         "stock": false
       },
       {
         "part": "tension",
-        "t": "25-29s",
-        "text": "Above one hundred thirty kilometers per hour, hands stay on the wheel.",
-        "overlay": "Hands on wheel above 130 km/h",
-        "visual": "The German motorway from the Tesla cabin, then the highway driving screen with both hands on the wheel.",
+        "t": "12-16s",
+        "text": "Owners pay ninety-nine euros a month, and only AI4 cars qualify.",
+        "overlay": "€99/mo, AI4 only",
+        "visual": "The Tesla software-update screen in the cabin, then the rainy night driving screen.",
         "img": [
-          "topics/fsd-3.jpg",
-          "lib/fsd-screen-highway.jpg"
+          "lib/software-update-screen.jpg",
+          "lib/fsd-screen-rain-night.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "16-22s",
+        "text": "Drivers stay responsible, and above one hundred thirty kilometers per hour, hands stay on the wheel.",
+        "overlay": "Hands on wheel above 130 km/h",
+        "visual": "Hands on the wheel with the driving path on a highway screen, then a European roundabout with a hand on the wheel.",
+        "img": [
+          "lib/fsd-screen-highway.jpg",
+          "topics/fsd-roundabout-eu.jpg"
         ],
         "stock": false
       },
       {
         "part": "payoff",
-        "t": "29-33s",
-        "text": "The rest of the EU still waits on January.",
-        "overlay": "Rest of the EU waits on January",
-        "visual": "A white Model Y on a wet European street by EU flags, then a European roundabout from the driver's seat. Distinct from the opening German motorway frame.",
+        "t": "22-26s",
+        "text": "Fourteen EU countries still wait on January.",
+        "overlay": "14 EU countries wait on January",
+        "visual": "The white Model Y by EU flags, then the highway cabin with hands on the wheel. Distinct from a third roundabout repeat.",
         "img": [
           "lib/eu-brussels-tesla.jpg",
-          "topics/fsd-roundabout-eu.jpg"
+          "lib/fsd-screen-highway.jpg"
         ],
         "stock": false
       }

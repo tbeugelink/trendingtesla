@@ -463,13 +463,13 @@ PAGES = {
         "en": ("Contact", "Write to TrendingTesla about a correction, a tip, advertising or a privacy request.",
                "<p>Use this form for a correction, a news tip, an advertising question, or a privacy request. Say which article or page you mean, and what you want changed or checked.</p>"
                "<p>How we research and correct articles is on the <a href=\"/editorial/\">editorial policy</a>. What we store, and how to ask for access or deletion, is in the <a href=\"/privacy/\">privacy policy</a>. Paid placements are described on the <a href=\"/advertise/\">advertise</a> page.</p>"
-               "<p>The form needs a name, an email address and a message. We use those details only to handle the message. This page does not list a street address, a phone number or a separate email address.</p>"
-               '<form class="cform" data-ok="Thanks! Your message has been sent." data-err="Sending failed. Please try again later."><label>Name<input name="name" maxlength="100" required autocomplete="name"></label><label>Email<input name="email" type="email" maxlength="200" required autocomplete="email"></label><label class="hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label><label>Message<textarea name="message" rows="7" maxlength="5000" required></textarea></label><button type="submit">Send message</button><p class="cstatus" role="status"></p></form>'),
+               "<p>The form needs a name, an email address and a message. We use those details only to handle the message. We handle all messages through this form.</p>"
+               '<form class="cform" data-ok="Thanks! Your message has been sent. We will reply as soon as we can." data-err="Sending failed. Please try again later."><label>Name<input name="name" maxlength="100" required autocomplete="name"></label><label>Email<input name="email" type="email" maxlength="200" required autocomplete="email"></label><label class="hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label><label>Message<textarea name="message" rows="7" maxlength="5000" required></textarea></label><button type="submit">Send message</button><p class="cstatus" role="status"></p></form>'),
         "nl": ("Contact", "Schrijf TrendingTesla over een correctie, een tip, adverteren of een privacyverzoek.",
-               "<p>Gebruik dit formulier voor een correctie, een nieuwstip, een vraag over adverteren, of een privacyverzoek. Zet erbij welk artikel of welke pagina je bedoelt, en wat je wilt laten aanpassen of nakijken.</p>"
-               "<p>Hoe we artikelen onderzoeken en verbeteren, staat in het <a href=\"/nl/editorial/\">redactiebeleid</a>. Wat we bewaren, en hoe je inzage of verwijdering vraagt, staat in het <a href=\"/nl/privacy/\">privacybeleid</a>. Betaalde plaatsingen staan op de pagina <a href=\"/nl/adverteren/\">adverteren</a>.</p>"
-               "<p>Het formulier vraagt een naam, een e-mailadres en een bericht. Die gegevens gebruiken we alleen om het bericht af te handelen. Deze pagina noemt geen straatadres, geen telefoonnummer en geen apart e-mailadres.</p>"
-               '<form class="cform" data-ok="Bedankt! Je bericht is verstuurd." data-err="Versturen is mislukt. Probeer het later nog eens."><label>Naam<input name="name" maxlength="100" required autocomplete="name"></label><label>E-mail<input name="email" type="email" maxlength="200" required autocomplete="email"></label><label class="hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label><label>Bericht<textarea name="message" rows="7" maxlength="5000" required></textarea></label><button type="submit">Verstuur bericht</button><p class="cstatus" role="status"></p></form>'),
+               "<p>Gebruik dit formulier voor een correctie, een nieuwstip, een vraag over adverteren of een privacyverzoek. Vermeld welk artikel of welke pagina je bedoelt, en wat je wilt laten aanpassen of nakijken.</p>"
+               "<p>Hoe we artikelen onderzoeken en verbeteren, staat in het <a href=\"/nl/editorial/\">redactiebeleid</a>. Wat we bewaren, en hoe je inzage of verwijdering aanvraagt, staat in het <a href=\"/nl/privacy/\">privacybeleid</a>. Betaalde plaatsingen staan op de pagina <a href=\"/nl/adverteren/\">adverteren</a>.</p>"
+               "<p>Het formulier vraagt een naam, een e-mailadres en een bericht. Die gegevens gebruiken we alleen om je bericht af te handelen. We behandelen alle berichten via dit formulier.</p>"
+               '<form class="cform" data-ok="Bedankt! Je bericht is verstuurd. We reageren zo snel mogelijk." data-err="Versturen is mislukt. Probeer het later nog eens."><label>Naam<input name="name" maxlength="100" required autocomplete="name"></label><label>E-mail<input name="email" type="email" maxlength="200" required autocomplete="email"></label><label class="hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label><label>Bericht<textarea name="message" rows="7" maxlength="5000" required></textarea></label><button type="submit">Verstuur bericht</button><p class="cstatus" role="status"></p></form>'),
     },
     "cookies": {
         "en": ("Cookie policy", "Which cookies and browser storage trendingtesla.com uses, and how to change your choice.",
@@ -8965,9 +8965,13 @@ def guide_body(doc, lang):
     introduced = False
     for kind, fields in doc["pieces"]:
         if kind == "prose":
-            text = fields.get(lang) or fields.get("en") or ""
-            if str(text).strip():
-                parts.append(f"<p>{_guide_text(str(text))}</p>")
+            text = str(fields.get(lang) or fields.get("en") or "").strip()
+            if text.startswith("### "):
+                parts.append(f"<h3>{_guide_text(text[4:].strip())}</h3>")
+            elif text.startswith("## "):
+                parts.append(f"<h2>{_guide_text(text[3:].strip())}</h2>")
+            elif text:
+                parts.append(f"<p>{_guide_text(text)}</p>")
             if not introduced:
                 parts.append(guide_quick_picks(doc, lang))
                 introduced = True
@@ -9020,7 +9024,7 @@ def contact_form(lang):
     """Same fields, honeypot and /api/contact handler as the contact page."""
     if lang == "nl":
         return (
-            '<form class="cform" data-ok="Bedankt! Je bericht is verstuurd." '
+            '<form class="cform" data-ok="Bedankt! Je bericht is verstuurd. We reageren zo snel mogelijk." '
             'data-err="Versturen is mislukt. Probeer het later nog eens.">'
             '<label>Naam<input name="name" maxlength="100" required autocomplete="name"></label>'
             '<label>E-mail<input name="email" type="email" maxlength="200" required autocomplete="email"></label>'
@@ -9028,7 +9032,7 @@ def contact_form(lang):
             '<label>Bericht<textarea name="message" rows="7" maxlength="5000" required></textarea></label>'
             '<button type="submit">Verstuur bericht</button><p class="cstatus" role="status"></p></form>')
     return (
-        '<form class="cform" data-ok="Thanks! Your message has been sent." '
+        '<form class="cform" data-ok="Thanks! Your message has been sent. We will reply as soon as we can." '
         'data-err="Sending failed. Please try again later.">'
         '<label>Name<input name="name" maxlength="100" required autocomplete="name"></label>'
         '<label>Email<input name="email" type="email" maxlength="200" required autocomplete="email"></label>'
@@ -9304,25 +9308,25 @@ def _calc_extra(key, lang):
                 "<p>The price per kWh and the kilometres a year move the yearly total the most. Consumption matters next, because every extra kWh per 100 km is multiplied by the year. Efficiency matters because a lower percentage means the meter sees more energy than the battery stores. Battery size changes only the full-charge line. It does not change the cost per 100 km.</p>"
                 "<h2>Questions</h2>"
                 "<h3>Why is the home year exactly 800 euro in the example?</h3>"
-                "<p>15,000 km is 150 blocks of 100 km. Each block needs 17.78 kWh at 0.30 euro, which is 5.33 euro. 150 × 5.33 is 800.</p>"
+                "<p>15,000 km is 150 blocks of 100 km. Each block needs 17.78 kWh at 0.30 euro, which is 5.333... euro, shown as 5.33. 150 × 5.333... is 800.</p>"
                 "<h3>Should I type the WLTP consumption?</h3>"
                 "<p>Type the consumption you actually see, or a figure you can source. The 16 kWh opening value is a round starting point, not a Tesla specification.</p>"
                 "<h3>Does a faster charger change the yearly cost?</h3>"
                 "<p>Not in this calculator. The yearly line uses kilometres, consumption, efficiency and price. Speed is not an input.</p>"
             )
         return (
-            "<h2>Een rekenvoorbeeld met de openingswaarden</h2>"
-            "<p>Laat het formulier op de openingswaarden staan: 16 kWh per 100 km, 15.000 km per jaar, een accu van 75 kWh, 90% laadrendement, en de drie prijzen 0,30, 0,45 en 0,40 euro per kWh. Die prijzen zijn startwaarden die je vervangt door je eigen contract. Het zijn geen gepubliceerde tarieven.</p>"
-            "<p>De calculator deelt het verbruik door het rendement, dus 16 kWh uit de accu vraagt 16 × 100 / 90 = 17,78 kWh van de aansluiting. Bij 0,30 euro kost 100 km thuis 5,33 euro. Een volle lading van 75 kWh kost 25,00 euro. Een jaar van 15.000 km kost 800,00 euro. Dezelfde kilometers bij 0,45 euro aan een Supercharger kosten 8,00 euro per 100 km, 37,50 euro voor een volle lading, en 1.200,00 euro per jaar. Publiek AC bij 0,40 euro kost 7,11 euro per 100 km, 33,33 euro voor een volle lading, en 1.066,67 euro per jaar.</p>"
-            "<h2>Welke invoer het resultaat verschuift</h2>"
-            "<p>De prijs per kWh en de kilometers per jaar verschuiven het jaartotaal het meest. Daarna telt het verbruik, want elke extra kWh per 100 km wordt met het jaar vermenigvuldigd. Het rendement telt omdat een lager percentage betekent dat de meter meer energie ziet dan de accu opslaat. De accugrootte verandert alleen de regel voor een volle lading. Die verandert de kosten per 100 km niet.</p>"
+            "<h2>Een rekenvoorbeeld met de startwaarden</h2>"
+            "<p>Laat het formulier op de startwaarden staan: 16 kWh per 100 km, 15.000 km per jaar, een accu van 75 kWh, 90 procent laadrendement, en de drie prijzen 0,30, 0,45 en 0,40 euro per kWh. Die prijzen vervang je door het tarief van je eigen contract. Het zijn geen gepubliceerde tarieven.</p>"
+            "<p>De calculator deelt het verbruik door het rendement. Voor 16 kWh uit de accu is dus 16 × 100 / 90 = 17,78 kWh uit het net nodig. Bij 0,30 euro kost 100 km thuis 5,33 euro. Een volle lading van 75 kWh kost 25,00 euro. Een jaar van 15.000 km kost 800,00 euro. Dezelfde kilometers aan een Supercharger van 0,45 euro kosten 8,00 euro per 100 km, 37,50 euro voor een volle lading en 1.200,00 euro per jaar. Openbaar laden op wisselstroom bij 0,40 euro kost 7,11 euro per 100 km, 33,33 euro voor een volle lading en 1.066,67 euro per jaar.</p>"
+            "<h2>Welke invoer de uitkomst het meest verandert</h2>"
+            "<p>De prijs per kWh en het aantal kilometers per jaar wegen het zwaarst in het jaartotaal. Daarna komt het verbruik, omdat elke extra kWh per 100 km over het hele jaar meetelt. Het rendement telt mee omdat een lager percentage betekent dat de meter meer energie ziet dan de accu opslaat. De accugrootte verandert alleen de regel voor een volle lading, niet de kosten per 100 km.</p>"
             "<h2>Vragen</h2>"
-            "<h3>Waarom is het thuisjaar in het voorbeeld precies 800 euro?</h3>"
-            "<p>15.000 km is 150 blokken van 100 km. Elk blok vraagt 17,78 kWh bij 0,30 euro, dat is 5,33 euro. 150 × 5,33 is 800.</p>"
+            "<h3>Waarom komt het thuisjaar in het voorbeeld precies op 800 euro?</h3>"
+            "<p>15.000 km is 150 keer 100 km. Elke 100 km vraagt 17,78 kWh bij 0,30 euro. Dat is 5,333... euro, afgerond 5,33. 150 × 5,333... is 800.</p>"
             "<h3>Moet ik het WLTP-verbruik invullen?</h3>"
-            "<p>Vul het verbruik in dat je zelf ziet, of een cijfer dat je kunt bronnen. De openingswaarde van 16 kWh is een rond startpunt, geen Tesla-specificatie.</p>"
+            "<p>Vul het verbruik in dat je zelf ziet, of een cijfer uit een betrouwbare bron. De startwaarde van 16 kWh is een rond beginpunt, geen specificatie van Tesla.</p>"
             "<h3>Verandert een snellere lader de jaarlijkse kosten?</h3>"
-            "<p>Niet in deze calculator. De jaarregel gebruikt kilometers, verbruik, rendement en prijs. Snelheid is geen invoer.</p>"
+            "<p>Niet in deze calculator. De jaarregel gebruikt kilometers, verbruik, rendement en prijs. De laadsnelheid vul je niet in.</p>"
         )
     if key == "petrol":
         if lang == "en":
@@ -9331,7 +9335,7 @@ def _calc_extra(key, lang):
                 "<p>Leave the form on 15,000 km a year, 16 kWh per 100 km, 0.30 euro per kWh, 90% efficiency, 7 litres per 100 km and 1.90 euro per litre. The electricity and petrol prices are starting values to replace. They are not a dated pump price or a household tariff.</p>"
                 "<p>Electricity for the year is 15,000 / 100 × 16 × 100 / 90 × 0.30 = 800.00 euro. Petrol for the year is 15,000 / 100 × 7 × 1.90 = 1,995.00 euro. The difference is 1,195.00 euro for one year. Five years at the same prices is 5,975.00 euro. The five-year line does not add inflation, maintenance or purchase price.</p>"
                 "<h2>Which inputs move the result</h2>"
-                "<p>Kilometres scale both sides. The gap grows when you drive more, as long as petrol stays dearer per kilometre. Petrol price and litres per 100 km set the fuel side. Electricity price, consumption and charging efficiency set the electric side. A small change in the petrol price moves the gap more than the same euro change in efficiency, because fuel is the larger yearly total in this example.</p>"
+                "<p>Kilometres scale both sides. The gap grows when you drive more, as long as petrol stays dearer per kilometre. Petrol price and litres per 100 km set the fuel side. Electricity price, consumption and charging efficiency set the electric side. At 15,000 km a year, each 0.10 euro change in the petrol price moves the yearly gap by 105 euro, while each 0.10 euro change per kWh moves it by about 267 euro.</p>"
                 "<h2>Questions</h2>"
                 "<h3>Why is the electric year the same 800 euro as the charging calculator?</h3>"
                 "<p>Both use the same opening kilometres, consumption, efficiency and home price. This page compares that electricity total with petrol.</p>"
@@ -9341,24 +9345,24 @@ def _calc_extra(key, lang):
                 "<p>No. The calculator compares energy only: electricity against petrol.</p>"
             )
         return (
-            "<h2>Een rekenvoorbeeld met de openingswaarden</h2>"
-            "<p>Laat het formulier op 15.000 km per jaar, 16 kWh per 100 km, 0,30 euro per kWh, 90% rendement, 7 liter per 100 km en 1,90 euro per liter. De stroom- en benzineprijs zijn startwaarden om te vervangen. Het zijn geen gedateerde pomp- of huishoudtarieven.</p>"
-            "<p>De stroom van het jaar is 15.000 / 100 × 16 × 100 / 90 × 0,30 = 800,00 euro. De benzine van het jaar is 15.000 / 100 × 7 × 1,90 = 1.995,00 euro. Het verschil is 1.195,00 euro voor één jaar. Vijf jaar bij dezelfde prijzen is 5.975,00 euro. De vijfjaarsregel telt geen inflatie, onderhoud of aanschafprijs mee.</p>"
-            "<h2>Welke invoer het resultaat verschuift</h2>"
-            "<p>Kilometers schalen beide kanten. Het verschil groeit als je meer rijdt, zolang benzine per kilometer duurder blijft. Benzineprijs en liters per 100 km zetten de brandstofkant. Stroomprijs, verbruik en laadrendement zetten de elektrische kant. Een kleine wijziging van de benzineprijs verschuift het verschil meer dan dezelfde eurowijziging in het rendement, omdat brandstof in dit voorbeeld het grotere jaartotaal is.</p>"
+            "<h2>Een rekenvoorbeeld met de startwaarden</h2>"
+            "<p>Laat het formulier op 15.000 km per jaar, 16 kWh per 100 km, 0,30 euro per kWh, 90 procent rendement, 7 liter per 100 km en 1,90 euro per liter. De stroomprijs en de benzineprijs zijn startwaarden die je zelf vervangt. Het zijn geen gedateerde pomp- of huishoudtarieven.</p>"
+            "<p>De stroom voor een jaar is 15.000 / 100 × 16 × 100 / 90 × 0,30 = 800,00 euro. De benzine voor een jaar is 15.000 / 100 × 7 × 1,90 = 1.995,00 euro. Het verschil is 1.195,00 euro in één jaar. Vijf jaar bij dezelfde prijzen is 5.975,00 euro. In die vijfjaarregel zitten geen inflatie, onderhoud of aanschafprijs.</p>"
+            "<h2>Welke invoer de uitkomst het meest verandert</h2>"
+            "<p>Het aantal kilometers werkt aan beide kanten door. Het verschil groeit als je meer rijdt, zolang benzine per kilometer duurder blijft. De benzineprijs en het verbruik in liters per 100 km bepalen de brandstofkant. De stroomprijs, het verbruik en het laadrendement bepalen de elektrische kant. Bij 15.000 km per jaar verschuift elke 0,10 euro op de benzineprijs het jaarverschil met 105 euro. Elke 0,10 euro per kWh verschuift het met ongeveer 267 euro.</p>"
             "<h2>Vragen</h2>"
             "<h3>Waarom is het elektrische jaar dezelfde 800 euro als bij de laadcalculator?</h3>"
-            "<p>Beide gebruiken dezelfde openingskilometers, hetzelfde verbruik, rendement en dezelfde thuisprijs. Deze pagina zet dat stroomtotaal naast benzine.</p>"
-            "<h3>Gaat de vijfjaarsregel ervan uit dat prijzen stil blijven?</h3>"
-            "<p>Ja. Hij vermenigvuldigt het jaarverschil met vijf. Vul nieuwe prijzen in als je een andere aanname wilt.</p>"
+            "<p>Beide rekenen met dezelfde startkilometers, hetzelfde verbruik, hetzelfde rendement en dezelfde thuisprijs. Deze pagina zet dat stroomtotaal naast de benzinekosten.</p>"
+            "<h3>Gaat de vijfjaarregel ervan uit dat de prijzen gelijk blijven?</h3>"
+            "<p>Ja. Hij vermenigvuldigt het jaarverschil met vijf. Vul nieuwe prijzen in als je van een andere aanname wilt uitgaan.</p>"
             "<h3>Zitten verzekering, belasting en onderhoud erin?</h3>"
-            "<p>Nee. De calculator vergelijkt alleen energie: stroom tegen benzine.</p>"
+            "<p>Nee. De calculator vergelijkt alleen de energiekosten: stroom tegenover benzine.</p>"
         )
     if lang == "en":
         return (
             "<h2>A worked example from the opening values</h2>"
             "<p>Leave the form on 500 km WLTP, 0 °C, 120 km/h, heat pump on, and preconditioning off. At 0 °C the temperature table takes off 18%. A heat pump keeps 62% of that loss, so 11.16% remains. Speed above 110 km/h takes another 0.5% per km/h, so 120 km/h takes 5%. The remaining share is 0.8884 × 0.95 = 0.844, shown as 84%. The estimated range is 422 km.</p>"
-            "<p>Turn preconditioning on and leave the other opening values. Preconditioning keeps 72% of the temperature loss that remains after the heat pump. The share becomes 87%, and the estimated range becomes 437 km. These percentages come from the formula on this page. They are not a measured winter test of a specific car.</p>"
+            "<p>Turn preconditioning on and leave the other opening values. Preconditioning keeps 72% of the temperature loss that remains after the heat pump. The share becomes 87%, and the estimated range becomes 437 km. The result is a formula-based estimate from the numbers you enter.</p>"
             "<h2>Which inputs move the result</h2>"
             "<p>The WLTP figure scales the whole result. Temperature matters most below freezing, because the table rises from 18% at 0 °C to 30% at −10 °C and 42% at −20 °C. Highway speed matters only above 110 km/h. The heat pump and preconditioning each keep part of the cold loss. The model name on the form does not change the formula. Type the WLTP range of your own car.</p>"
             "<h2>Questions</h2>"
@@ -9370,18 +9374,18 @@ def _calc_extra(key, lang):
             "<p>In the winter range article linked below. This calculator only applies the formula to the numbers you type.</p>"
         )
     return (
-        "<h2>Een rekenvoorbeeld met de openingswaarden</h2>"
-        "<p>Laat het formulier op 500 km WLTP, 0 °C, 120 km/u, warmtepomp aan, en voorverwarmen uit. Bij 0 °C haalt de temperatuurtabel er 18% af. Een warmtepomp houdt 62% van dat verlies over, dus blijft 11,16% over. Snelheid boven 110 km/u haalt er nog 0,5% per km/u af, dus 120 km/u haalt er 5% af. Het resterende deel is 0,8884 × 0,95 = 0,844, getoond als 84%. Het geschatte bereik is 422 km.</p>"
-        "<p>Zet voorverwarmen aan en laat de andere openingswaarden staan. Voorverwarmen houdt 72% over van het temperatuurverlies dat na de warmtepomp rest. Het deel wordt 87%, en het geschatte bereik wordt 437 km. Deze percentages komen uit de formule op deze pagina. Het is geen gemeten wintertest van een bepaalde auto.</p>"
-        "<h2>Welke invoer het resultaat verschuift</h2>"
-        "<p>Het WLTP-cijfer schaalt het hele resultaat. Temperatuur telt het zwaarst onder nul, omdat de tabel oploopt van 18% bij 0 °C naar 30% bij −10 °C en 42% bij −20 °C. Snelwegsnelheid telt alleen boven 110 km/u. De warmtepomp en voorverwarmen houden elk een deel van het koudeverlies over. De modelnaam op het formulier verandert de formule niet. Vul het WLTP-bereik van je eigen auto in.</p>"
+        "<h2>Een rekenvoorbeeld met de startwaarden</h2>"
+        "<p>Laat het formulier op 500 km WLTP, 0 °C, 120 km/u, warmtepomp aan en voorverwarmen uit. Bij 0 °C haalt de temperatuurtabel er 18 procent af. Een warmtepomp beperkt dat verlies tot 62 procent, zodat 11,16 procent overblijft. Boven 110 km/u gaat er nog 0,5 procent per km/u af, dus bij 120 km/u is dat 5 procent. Het resterende deel is 0,8884 × 0,95 = 0,844, getoond als 84 procent. Het geschatte bereik is 422 km.</p>"
+        "<p>Zet voorverwarmen aan en laat de andere startwaarden staan. Voorverwarmen houdt 72 procent over van het temperatuurverlies dat na de warmtepomp overblijft. Het aandeel wordt 87 procent, en het geschatte bereik 437 km. De uitkomst blijft een schatting op basis van de ingevulde waarden.</p>"
+        "<h2>Welke invoer de uitkomst het meest verandert</h2>"
+        "<p>Het WLTP-cijfer schaalt de hele uitkomst. De temperatuur weegt het zwaarst onder nul, omdat de tabel oploopt van 18 procent bij 0 °C naar 30 procent bij −10 °C en 42 procent bij −20 °C. De snelheid op de snelweg telt alleen boven 110 km/u. De warmtepomp en het voorverwarmen beperken elk een deel van het koudeverlies. De modelnaam op het formulier verandert de formule niet. Vul het WLTP-bereik van je eigen auto in.</p>"
         "<h2>Vragen</h2>"
-        "<h3>Waarom laat 20 °C het WLTP-cijfer ongemoeid?</h3>"
-        "<p>De temperatuurtabel begint bij 0% verlies bij 20 °C. Daaronder interpoleert de calculator tussen de genoemde punten.</p>"
+        "<h3>Waarom blijft het WLTP-cijfer bij 20 °C gelijk?</h3>"
+        "<p>De temperatuurtabel begint bij 0 procent verlies bij 20 °C. Daaronder rekent de calculator tussen de genoemde punten.</p>"
         "<h3>Haalt de warmtepomp het koudeverlies weg?</h3>"
-        "<p>Nee. Hij houdt 62% van het temperatuurverlies over. Er blijft verlies over.</p>"
-        "<h3>Waar staan wintertips voor het rijden?</h3>"
-        "<p>In het winterbereik-artikel hieronder. Deze calculator past alleen de formule toe op de getallen die je invult.</p>"
+        "<p>Nee. Hij beperkt het temperatuurverlies tot 62 procent. Er blijft verlies over.</p>"
+        "<h3>Waar staan tips voor rijden in de winter?</h3>"
+        "<p>In het artikel over winterbereik, hieronder gelinkt. Deze calculator past alleen de formule toe op de getallen die je invult.</p>"
     )
 
 
@@ -9413,8 +9417,8 @@ def tool_page(spec, lang):
             heads = ("", "Per 100 km", "Volle lading", "Per jaar")
             rows = (("Thuis", "home"), ("Supercharger", "super"), ("Publiek AC", "ac"))
             method = ("Deel de energie die de auto verbruikt door het rendement, en vermenigvuldig met de prijs per kWh. "
-                      "Per 100 km gebruikt het verbruik. Een volle lading gebruikt de accugrootte. "
-                      "Een jaar gebruikt de kilometers. De drie prijzen, en de 16 kWh, 15.000 km, 75 kWh en 90% waarmee de pagina opent, zijn waarden om te vervangen.")
+                      "De regel per 100 km gebruikt het verbruik. Een volle lading gebruikt de accugrootte. "
+                      "Een jaar gebruikt het aantal kilometers. De drie prijzen, en de 16 kWh, 15.000 km, 75 kWh en 90 procent waarmee de pagina opent, vervang je door je eigen cijfers.")
             links = (("Thuisladers", "gidsen/europe-home-chargers/"), ("Type 2-kabels", "gidsen/type-2-cables/"))
             method_h = "Hoe de getallen ontstaan"
         body_rows = "".join(
@@ -9443,10 +9447,10 @@ def tool_page(spec, lang):
         else:
             rows = (("Stroom, één jaar", "ev"), ("Benzine, één jaar", "ice"),
                     ("Verschil, één jaar", "year"), ("Verschil, vijf jaar", "five"))
-            method = ("De stroom van een jaar is de kilometers, maal kWh per 100 km, gedeeld door het laadrendement, maal de stroomprijs. "
-                      "De benzine van een jaar is de kilometers, maal liter per 100 km, maal de brandstofprijs. "
-                      "De vijfjaarsregel is het jaarverschil maal vijf, zonder prijsstijging. "
-                      "De openingscijfers zijn ronde startwaarden.")
+            method = ("De stroomkosten van een jaar zijn het aantal kilometers, maal kWh per 100 km, gedeeld door het laadrendement, maal de stroomprijs. "
+                      "De benzinekosten van een jaar zijn het aantal kilometers, maal liter per 100 km, maal de brandstofprijs. "
+                      "De vijfjaarregel is het jaarverschil maal vijf, zonder prijsstijging. "
+                      "De startcijfers zijn ronde beginwaarden.")
             links = (("Thuisladers", "gidsen/europe-home-chargers/"),
                      ("Laadkosten-calculator", "tools/laadkosten-calculator/"))
             method_h = "Hoe de getallen ontstaan"
@@ -9478,9 +9482,9 @@ def tool_page(spec, lang):
             fields += ('<label class="calc-check"><input type="checkbox" name="heat" checked> Warmtepomp</label>'
                        '<label class="calc-check"><input type="checkbox" name="pre"> Voorverwarmen aan de lader</label>')
             rows = (("Geschat bereik", "range"), ("Deel van het WLTP-cijfer", "keep"))
-            method = ("Begin bij de WLTP-kilometers die je invult. Onder 20 °C haalt een rechte lijn tussen 20 °C, 10 °C, 0 °C, −10 °C en −20 °C er 0%, 8%, 18%, 30% en 42% af. "
-                      "Een warmtepomp houdt 62% van dat temperatuurverlies over. Voorverwarmen aan de lader houdt 72% over van wat dan nog rest. "
-                      "Elke km/u boven 110 haalt er nog 0,5% af. De 500 km, 0 °C en 120 km/u aan het begin staan er zodat de pagina getallen heeft. Vul het WLTP-cijfer van je auto in.")
+            method = ("Begin bij de WLTP-kilometers die je invult. Onder 20 °C haalt een rechte lijn tussen 20 °C, 10 °C, 0 °C, −10 °C en −20 °C er 0, 8, 18, 30 en 42 procent af. "
+                      "Een warmtepomp beperkt dat temperatuurverlies tot 62 procent. Voorverwarmen aan de lader houdt 72 procent over van wat daarna nog rest. "
+                      "Elke km/u boven 110 haalt er nog 0,5 procent af. De 500 km, 0 °C en 120 km/u aan het begin staan er zodat de pagina meteen getallen toont. Vul het WLTP-cijfer van je eigen auto in.")
             links = (("Wintermatten", "gidsen/winter-mats-model-3-y/"),
                      ("Wintertips voor het bereik", "tesla-winter-range-tips-cold-weather/"))
             method_h = "Hoe de getallen ontstaan"

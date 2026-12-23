@@ -5,11 +5,14 @@ description_en: Glass-roof shades on this page are for Model Y years before Juni
 description_nl: Dakschermen op deze pagina zijn voor Model Y-jaren vóór Juniper. Klemmen, frames en vouwmaat bepalen welke in de kofferbak past.
 ---
 
-en: The Model Y glass roof lets light and heat into a cabin that has no sunroof blind from the factory on the earlier cars. A shade is a fabric panel that clips under that glass. The three listings here name Model Y years up to 2024. None of them names a Juniper. The Juniper roof and headliner changed with the refresh, so a 2024 shade is the wrong buy for a 2025 car. The [Juniper versus older Model Y guide](/model-y-juniper-vs-old-model-y-differences-guide/) is the year check. A windscreen shade is a different part, covered in the [windshield shade guide](/guides/windshield-shades/).
-nl: Het glazen dak van de Model Y laat licht en warmte in een interieur dat bij de eerdere auto's geen zonnescherm van de fabriek heeft. Een dakscherm is een stoffen paneel dat onder dat glas klemt. De drie aanbiedingen hier noemen Model Y-jaren tot 2024. Geen ervan noemt een Juniper. Dak en hemel van de Juniper veranderden met de vernieuwing, dus een scherm voor 2024 is de verkeerde koop voor een auto uit 2025. De [gids Juniper versus oudere Model Y](/nl/model-y-juniper-vs-old-model-y-differences-guide/) is de jaarcheck. Een voorruitscherm is een ander onderdeel, behandeld in de [gids voor voorruitschermen](/nl/gidsen/windshield-shades/).
+en: The Model Y glass roof lets light and heat into a cabin that has no sunroof blind from the factory. A shade is a fabric panel that clips under that glass. The three sets here name Model Y years up to 2024. None of them names a Juniper. The Juniper roof and headliner changed with the refresh, so a 2024 shade is the wrong buy for a 2025 car. The [Juniper versus older Model Y guide](/model-y-juniper-vs-old-model-y-differences-guide/) is the year check. A windscreen shade is a different part, covered in the [windshield shade guide](/guides/windshield-shades/).
+nl: Het glazen dak van de Model Y laat licht en warmte binnen in een interieur zonder zonnescherm van de fabriek. Een dakscherm is een stoffen paneel dat onder dat glas klemt. De drie sets hier noemen Model Y-jaren tot 2024. Geen ervan noemt een Juniper. Dak en hemelbekleding van de Juniper veranderden met de vernieuwing, dus een scherm voor 2024 is de verkeerde koop voor een auto uit 2025. De [gids Juniper versus oudere Model Y](/nl/model-y-juniper-vs-old-model-y-differences-guide/) is de jaarcheck. Een voorruitscherm is een ander onderdeel, behandeld in de [gids voor voorruitschermen](/nl/gidsen/windshield-shades/).
 
-en: Look at three things. Does the listing name your year? Does it clip without holes in the headliner? Does it fold small enough for the boot or the underfloor well? A two-piece shade is easier to store than one large panel. A mesh face cuts glare and still lets some light through. A silver reflective face throws more heat back at the glass. Neither fabric replaces parking in shade. Fit the shade with the car parked, then tug each clip. A panel that sags onto a passenger's head is not seated.
-nl: Kijk naar drie dingen. Noemt het aanbod jouw jaar? Klemt hij zonder gaten in de hemel? Vouwt hij klein genoeg voor de kofferbak of de bak onder de vloer? Een tweedelig scherm is makkelijker op te bergen dan één groot paneel. Een gaaszijde beperkt schittering en laat nog wat licht door. Een zilveren reflecterende zijde kaatst meer warmte terug naar het glas. Geen van beide stoffen vervangt parkeren in de schaduw. Plaats het scherm terwijl de auto stilstaat, en trek daarna aan elke klem. Een paneel dat op het hoofd van een passagier zakt, zit niet goed.
+en: ## Three things to check
+nl: ## Drie dingen om te controleren
+
+en: Look at three things. Does the set name your year? Does it clip without holes in the headliner? Does it fold small enough for the boot or the underfloor well? A two-piece shade is easier to store than one large panel. A mesh face cuts glare and still lets some light through. A silver reflective face throws more heat back at the glass. Neither fabric replaces parking in shade. Fit the shade with the car parked, then tug each clip. A panel that sags onto a passenger's head is not seated.
+nl: Kijk naar drie dingen. Noemt de set jouw bouwjaar? Klemt hij zonder gaten in de hemelbekleding? Vouwt hij klein genoeg voor de kofferbak of het vak onder de vloer? Een tweedelig scherm is makkelijker op te bergen dan één groot paneel. Een gaaszijde beperkt schittering en laat nog wat licht door. Een zilveren reflecterende zijde kaatst meer warmte terug naar het glas. Geen van beide stoffen vervangt parkeren in de schaduw. Plaats het scherm terwijl de auto stilstaat, en trek daarna aan elke klem. Een paneel dat op het hoofd van een passagier zakt, zit niet goed.
 
 :::product
 name_en: GAFAT shade for Model Y 2021 to 2024
@@ -21,8 +24,8 @@ button_en: Compare on Amazon
 button_nl: Vergelijk op Amazon
 :::
 
-en: GAFAT is a two-piece nylon shade for 2021 to 2024, with a silver reflective face, included clips, and a metal frame with shape memory. Two pieces store more easily than one sheet. The year line starts at 2021, so a 2020 Model Y is outside this listing. Choose GAFAT if you want the reflective face and a two-piece fold.
-nl: GAFAT is een tweedelig nylonscherm voor 2021 tot 2024, met een zilveren reflecterende zijde, meegeleverde klemmen, en een metalen frame met vormgeheugen. Twee delen berg je makkelijker op dan één vel. De jaarregel begint bij 2021, dus een Model Y uit 2020 valt buiten dit aanbod. Kies GAFAT als je de reflecterende zijde en een tweedelige vouw wilt.
+en: GAFAT is a two-piece nylon shade for 2021 to 2024, with a silver reflective face, included clips, and a metal frame with shape memory. Two pieces store more easily than one sheet. The year line starts at 2021, so a 2020 Model Y is outside this set. Choose GAFAT if you want the reflective face and a two-piece fold.
+nl: GAFAT is een tweedelig nylonscherm voor 2021 tot 2024, met een zilveren reflecterende zijde, meegeleverde klemmen, en een metalen frame met vormgeheugen. Twee delen berg je makkelijker op dan één vel. De jaarregel begint bij 2021, dus een Model Y uit 2020 valt buiten deze set. Kies GAFAT als je de reflecterende zijde en een tweedelige vouw wilt.
 
 :::product
 name_en: TOPABYTE shade for Model Y 2020 to 2024
@@ -35,7 +38,7 @@ button_nl: Vergelijk op Amazon
 :::
 
 en: TOPABYTE covers 2020 to 2024, two mesh panels on a foldable steel frame, no tools, 14 clips, two quarter-window shades and a storage bag. The extra quarter-window pieces are the difference. Mesh keeps more of the view of the glass than a solid silver face. Choose this pack if you want the side shades and the bag in the same box.
-nl: TOPABYTE dekt 2020 tot 2024, twee gaaspanelen op een opvouwbaar stalen frame, geen gereedschap, 14 klemmen, twee schermen voor de driehoeksruiten en een opbergtas. De extra stukken voor de driehoeksruiten zijn het verschil. Gaas houdt meer zicht op het glas dan een dichte zilveren zijde. Kies dit pak als je de zijschermen en de tas in dezelfde doos wilt.
+nl: TOPABYTE is voor 2020 tot 2024: twee gaaspanelen op een opvouwbaar stalen frame, geen gereedschap, 14 klemmen, twee schermen voor de driehoeksruiten en een opbergtas. De extra stukken voor de driehoeksruiten zijn het verschil. Gaas houdt meer zicht op het glas dan een dichte zilveren zijde. Kies dit pak als je de zijschermen en de tas in dezelfde doos wilt.
 
 :::product
 name_en: Roof shade for Model Y 2020 to 2024
@@ -47,20 +50,35 @@ button_en: Compare on Amazon
 button_nl: Vergelijk op Amazon
 :::
 
-en: The third shade is listed for a Model Y from 2019 to 2024, knitted fabric with a silver-ion coating, a manganese-steel frame, snap clips, and a fold that goes under the boot or frunk floor. The maker covers frame warp for the life of the product. Choose it if you want the underfloor fold and the warp cover. It still stops at 2024.
-nl: Het derde scherm is aangeboden voor een Model Y van 2019 tot 2024, gebreide stof met een zilverionencoating, een frame van mangaanstaal, klikklemmen, en een vouw die onder de vloer van kofferbak of frunk gaat. De maker dekt framevervorming voor de levensduur. Kies hem als je de vouw onder de vloer en de dekking tegen vervorming wilt. Hij stopt nog steeds bij 2024.
+en: The third shade is for a Model Y from 2019 to 2024, knitted fabric with a silver-ion coating, a manganese-steel frame, snap clips, and a fold that goes under the boot or frunk floor. The maker covers frame warp for the life of the product. Choose it if you want the underfloor fold and the warp cover. It still stops at 2024.
+nl: Het derde scherm is voor een Model Y van 2019 tot 2024, met gebreide stof, een zilverionencoating, een frame van mangaanstaal, klikklemmen, en een vouw die onder de vloer van kofferbak of frunk gaat. De maker dekt framevervorming voor de levensduur. Kies hem als je de vouw onder de vloer en de dekking tegen vervorming wilt. Hij stopt nog steeds bij 2024.
 
-en: Put the shade up before a hot day, not after the cabin is already hot. Take it down if it blocks the rear view through the glass. Store it dry. A damp shade in a closed bag smells. Do not drill the headliner. All three listings use clips. A Juniper owner needs a shade listed for Juniper, which these three are not.
-nl: Plaats het scherm vóór een warme dag, niet nadat het interieur al heet is. Haal het weg als het het zicht naar achteren door het glas belemmert. Berg het droog op. Een vochtig scherm in een dichte tas gaat ruiken. Boor niet in de hemel. Alle drie de aanbiedingen gebruiken klemmen. Een Juniper-rijder heeft een scherm nodig dat voor Juniper is aangeboden, en dat zijn deze drie niet.
+en: ## Putting the shade up and taking it down
+nl: ## Het scherm plaatsen en weghalen
 
-en: Do these shades fit a 2025 Model Y? No. The listings stop at 2024, and none names a Juniper.
-nl: Passen deze schermen op een Model Y uit 2025? Nee. De aanbiedingen stoppen bij 2024, en geen ervan noemt een Juniper.
+en: Put the shade up before a hot day, not after the cabin is already hot. Take it down if it blocks the rear view through the glass. Store it dry. A damp shade in a closed bag smells. Do not drill the headliner. All three sets use clips. A Juniper owner needs a shade listed for Juniper, which these three are not. Check the clips again after the first drive with the shade stored, because a loose clip left in the headliner gap can rattle.
+nl: Plaats het scherm vóór een warme dag, niet nadat het interieur al heet is. Haal het weg als het het zicht naar achteren door het glas belemmert. Berg het droog op. Een vochtig scherm in een dichte tas gaat ruiken. Boor niet in de hemelbekleding. Alle drie de sets gebruiken klemmen. Een Juniper-rijder heeft een scherm nodig dat voor de Juniper is gemaakt, en dat zijn deze drie niet.
 
-en: Is a roof shade the same as a windscreen shade? No. One sits under the glass roof. The other covers the windscreen. This page is the roof.
-nl: Is een dakscherm hetzelfde als een voorruitscherm? Nee. Het ene zit onder het glazen dak. Het andere dekt de voorruit. Deze pagina is het dak.
+en: ## Questions
+nl: ## Vragen
 
-en: Can I leave the shade up while driving? Only if it stays clipped and does not block your view. If a clip lets go, take the panel down.
-nl: Mag het scherm blijven zitten tijdens het rijden? Alleen als het vast blijft zitten en je zicht niet belemmert. Laat een klem los, haal het paneel dan weg.
+en: ### Do these shades fit a 2025 Model Y?
+nl: ### Passen deze schermen op een Model Y uit 2025?
 
-en: Sources: year and fit lines on the Amazon.nl pages linked above, and the [Juniper versus older Model Y guide](/model-y-juniper-vs-old-model-y-differences-guide/).
-nl: Bronnen: de jaar- en pasregels op de Amazon.nl-pagina's hierboven, en de [gids Juniper versus oudere Model Y](/nl/model-y-juniper-vs-old-model-y-differences-guide/).
+en: No. They stop at 2024, and none names a Juniper.
+nl: Nee. Ze stoppen bij 2024, en geen ervan noemt een Juniper.
+
+en: ### Is a roof shade the same as a windscreen shade?
+nl: ### Is een dakscherm hetzelfde als een voorruitscherm?
+
+en: No. One sits under the glass roof. The other covers the windscreen. This page is the roof.
+nl: Nee. Het ene zit onder het glazen dak. Het andere dekt de voorruit. Deze pagina gaat over het dak.
+
+en: ### Can I leave the shade up while driving?
+nl: ### Mag het scherm blijven zitten tijdens het rijden?
+
+en: Only if it stays clipped and does not block your view. If a clip lets go, take the panel down.
+nl: Alleen als het vast blijft zitten en je zicht niet belemmert. Laat een klem los, haal het paneel dan weg.
+
+en: Sources: the [Juniper versus older Model Y guide](/model-y-juniper-vs-old-model-y-differences-guide/), which records the roof and headliner change.
+nl: Bronnen: de [gids Juniper versus oudere Model Y](/nl/model-y-juniper-vs-old-model-y-differences-guide/), die de wijziging van dak en hemelbekleding beschrijft.

@@ -459,7 +459,7 @@
       ],
       "nl": [
         "Personenauto's en de Semi zijn de voertuigen. De modelpagina's houden de feiten per uitvoering bij.",
-        "FSD betekent hier het begeleide systeem. Een persoon op de stoel blijft verantwoordelijk.",
+        "FSD betekent hier het begeleide systeem. De bestuurder blijft verantwoordelijk.",
         "Robotaxi is de ritdienst. Dat is een andere pagina dan de software-notities over FSD.",
         "Optimus is het robotprogramma. Het heeft een eigen pagina en is geen automodel."
       ]
@@ -959,7 +959,7 @@
     },
     "lead": {
       "en": "FSD on this site means Tesla's supervised driver assistance. In Europe the same system is sold as Tesla Assisted Driving. A person in the seat stays responsible. The car can steer, follow a route and change lanes, and the driver still watches the road. Hardware matters: recent European approvals name cars with AI4 hardware. An older computer in a used Model 3 or Model Y is a different car for this software.",
-      "nl": "FSD betekent op deze site de begeleide rijhulp van Tesla. In Europa wordt hetzelfde systeem verkocht als Tesla Assisted Driving. Een persoon op de stoel blijft verantwoordelijk. De auto kan sturen, een route volgen en van rijstrook wisselen, en de bestuurder blijft op de weg letten. Hardware telt: recente Europese goedkeuringen noemen auto's met AI4-hardware. Een oudere computer in een gebruikte Model 3 of Model Y is voor deze software een andere auto."
+      "nl": "FSD betekent op deze site de begeleide rijhulp van Tesla. In Europa wordt hetzelfde systeem verkocht als Tesla Assisted Driving. De bestuurder blijft verantwoordelijk. De auto kan sturen, een route volgen en van rijstrook wisselen, en de bestuurder blijft op de weg letten. De hardware maakt verschil: recente Europese goedkeuringen noemen auto's met AI4-hardware. Een oudere computer in een gebruikte Model 3 of Model Y is voor deze software een andere auto."
     },
     "facts_h": {
       "en": "Where the approvals stand",
@@ -976,7 +976,7 @@
         "De Nederlandse RDW gaf in april 2026 een voorlopige typegoedkeuring. Dat besluit is de basis waar latere Europese stappen naar verwijzen.",
         "EU-lidstaten stemden op 15 december 2026 voor goedkeuring in de hele Unie. De stap van de Commissie waarmee Nederland de EU-typegoedkeuring mag geven, werd daarna nog verwacht.",
         "Zwitserland keurde het systeem goed op 21 december 2026. Duitsland erkende de Nederlandse goedkeuring op 22 december 2026 en Tesla begon de Duitse uitrol.",
-        "Zuid-Korea opende op 18 december 2026 een technische toets. Ongeveer 180.000 in China gebouwde Tesla's konden het systeem daar nog niet gebruiken, en er was geen beslisdatum."
+        "Zuid-Korea begon op 18 december 2026 een technisch onderzoek. Ongeveer 180.000 in China gebouwde Tesla's konden het systeem daar nog niet gebruiken, en er was geen beslisdatum."
       ]
     },
     "body": {
@@ -986,8 +986,8 @@
         "Nothing here is permission to take your hands off as if the car were driverless. Robotaxi is the ride service. FSD is the supervised system a driver switches on."
       ],
       "nl": [
-        "Lees een landenverhaal voor de juridische stap die het noemt. Een stem van lidstaten is niet hetzelfde als auto's die die avond de software krijgen. Duitsland handelde door de Nederlandse goedkeuring te erkennen, zonder op de latere stap van de Commissie te wachten. Zwitserland ligt buiten de Unie en had dus een eigen besluit van de wegenautoriteit nodig. De bestuurder heeft nog steeds de software-update nodig, en of een auto in aanmerking komt hangt nog van de auto af.",
-        "De tijdlijn voor Europa houdt de gedateerde RDW-feiten bij. Deze pagina is de bredere FSD-lijst: versies, rechtszaken, China, Korea en de Europese naam. Een verhaal over Autopilot bij een Californische rechter is geen FSD-goedkeuring. Een verhaal over Grok op oudere auto's is een softwareverhaal, geen rijgoedkeuring.",
+        "Lees een landenbericht voor de juridische stap die het noemt. Een stemming van lidstaten betekent niet dat de auto's diezelfde avond de software krijgen. Duitsland handelde door de Nederlandse goedkeuring te erkennen, zonder op de latere stap van de Commissie te wachten. Zwitserland ligt buiten de Unie en had dus een eigen besluit van de wegenautoriteit nodig. De bestuurder heeft nog steeds de software-update nodig, en of een auto in aanmerking komt, hangt nog van de auto af.",
+        "De tijdlijn voor Europa houdt de gedateerde feiten van de RDW bij. Deze pagina is het bredere FSD-overzicht: versies, rechtszaken, China, Korea en de Europese naam. Een bericht over Autopilot bij een Californische rechter is geen FSD-goedkeuring. Een bericht over Grok op oudere auto's gaat over software, niet over een rijgoedkeuring.",
         "Niets hier is toestemming om je handen van het stuur te halen alsof de auto zonder bestuurder rijdt. Robotaxi is de ritdienst. FSD is het begeleide systeem dat een bestuurder aanzet."
       ]
     },
@@ -1016,12 +1016,12 @@
           "In Europa heet het begeleide systeem Tesla Assisted Driving. In de Verenigde Staten verkoopt Tesla het nog als Full Self-Driving (Supervised). De bestuurder blijft verantwoordelijk."
         ],
         [
-          "Zet een EU-stem de software op elke auto?",
-          "Nee. De stem van december 2026 had nog een stap van de Commissie nodig voor een EU-typegoedkeuring. Sommige landen, waaronder Duitsland, erkenden de Nederlandse goedkeuring zelf."
+          "Zet een EU-stemming de software op elke auto?",
+          "Nee. De stemming van december 2026 had nog een stap van de Commissie nodig voor een EU-typegoedkeuring. Sommige landen, waaronder Duitsland, erkenden de Nederlandse goedkeuring zelf."
         ],
         [
           "Waar staat de gedateerde Europese tijdlijn?",
-          "Op de pagina FSD in Europa. Deze hub is de nieuwslijst rond het systeem."
+          "Op de pagina FSD in Europa. Hier staat het nieuws rond het systeem."
         ]
       ]
     },
@@ -1053,7 +1053,7 @@
       {
         "href": "south-korea-begins-tesla-fsd-review/",
         "en": "South Korea opens a technical review",
-        "nl": "Zuid-Korea opent een technische toets"
+        "nl": "Zuid-Korea begint een technisch onderzoek"
       }
     ]
   },
@@ -1081,19 +1081,19 @@
         "Cybercab-ritten in Miami begonnen op 10 december 2026. Miami was de derde Amerikaanse stad voor de tweezitter, na Austin en Dallas, en de eerste buiten Texas.",
         "Op 18 december 2026 stond Tesla's geregistreerde Cybercab-telling in Texas op 1.613, vijf meer dan de 1.608 geregistreerde Waymo-voertuigen in Texas. Met 734 Model Y's erbij stond Tesla's Texaanse robotaxi-register op 2.347.",
         "Tesla schortte Robotaxi in Round Rock, Texas, op nadat een Cybercab op 15 december 2026 een vangrailkop raakte. Er werd geen herstartdatum gemeld.",
-        "Een uitgenodigde privé-koper van een Cybercab plaatste op 20 december 2026 dat Tesla betaalinstructies had gestuurd. Tesla had geen leverdatum bevestigd."
+        "Een uitgenodigde privé-koper van een Cybercab schreef op 20 december 2026 dat Tesla betaalinstructies had gestuurd. Tesla had geen leverdatum bevestigd."
       ]
     },
     "body": {
       "en": [
         "Keep three layers apart. The Texas DMV registry counts authorised automated vehicles. A ride in Miami is a service opening. A wiring note to a buyer is a payment step, not a handover. Grünheide hiring stories sit on this topic when they are about Cybercab production, and they still do not say that European rides have started.",
         "FSD is the supervised software in a car a driver owns. Robotaxi is the service that picks people up. The two share cameras and computers, and they answer different questions. A California filing to test driverless cars is an application, not a public service.",
-        "The articles below carry the dates and the second sources. This page is the frame: which city, which vehicle, and whether the news is a ride, a registry line or a sale."
+        "The dated record sits in the reporting: which city, which vehicle, and whether the news is a ride, a registry line or a sale."
       ],
       "nl": [
-        "Houd drie lagen uit elkaar. Het Texaanse DMV-register telt toegelaten geautomatiseerde voertuigen. Een rit in Miami is een opening van de dienst. Een betaalbericht aan een koper is een betaalstap, geen overdracht. Verhalen over aannames in Grünheide staan bij dit onderwerp als ze over Cybercab-productie gaan, en ze zeggen nog steeds niet dat Europese ritten zijn begonnen.",
-        "FSD is de begeleide software in een auto die een bestuurder bezit. Robotaxi is de dienst die mensen ophaalt. De twee delen camera's en computers, en ze beantwoorden andere vragen. Een Californische aanvraag om zonder bestuurder te testen is een verzoek, geen openbare dienst.",
-        "De artikelen hieronder dragen de data en de tweede bronnen. Deze pagina is het kader: welke stad, welk voertuig, en of het nieuws een rit is, een registerregel of een verkoop."
+        "Houd drie lagen uit elkaar. Het Texaanse kentekenregister telt toegelaten geautomatiseerde voertuigen. Een rit in Miami is een opening van de dienst. Een betaalbericht aan een koper is een betaalstap, geen overdracht. Berichten over personeelswerving in Grünheide horen bij dit onderwerp als ze over de productie van de Cybercab gaan, en ze zeggen nog steeds niet dat er in Europa ritten zijn begonnen.",
+        "FSD is de begeleide software in een auto die een bestuurder zelf bezit. Robotaxi is de dienst die mensen ophaalt. De twee delen camera's en computers, maar ze beantwoorden andere vragen. Een Californische aanvraag om zonder bestuurder te testen is een verzoek, geen openbare dienst.",
+        "Het gaat steeds om dezelfde vragen: welke stad, welk voertuig, en of het nieuws een rit is, een regel in het register of een verkoop."
       ]
     },
     "faq_h": {
@@ -1122,7 +1122,7 @@
         ],
         [
           "Kan ik in Europa een Cybercab boeken?",
-          "De ritopeningen op deze site zijn Amerikaanse steden. Een verhaal over fabrieksbanen is geen Europese dienststart."
+          "De ritten die hier zijn geopend, rijden in Amerikaanse steden. Een bericht over fabrieksbanen is geen start van een Europese dienst."
         ],
         [
           "Betekent een bericht van een privé-koper dat auto's worden geleverd?",
@@ -1183,7 +1183,7 @@
         "Public Superchargers are a different network. Home charging is a connector on your own supply."
       ],
       "nl": [
-        "11 kW op drie fasen is het nachttarief dat een gewone accu vult. Eenfasehuizen zitten vaak op 3,7 of 7,4 kW.",
+        "11 kW op drie fasen is de laadsnelheid waarmee een gewone accu in één nacht vol zit. Huizen met één fase zitten vaak op 3,7 of 7,4 kW.",
         "Tesla stopte na 17 april 2022 met het meeleveren van een Mobile Connector bij nieuwe bestellingen. Een mobiele kabel is nu een aparte aankoop.",
         "Tesla's Europese Wall Connector kan tot 22 kW bieden, met een kabel van 7,3 m. De auto bepaalt nog steeds hoeveel daarvan hij neemt.",
         "Openbare Superchargers zijn een ander netwerk. Thuis laden is een connector op je eigen aansluiting."
@@ -1191,14 +1191,14 @@
     },
     "body": {
       "en": [
-        "Ask an electrician whether the house is one phase or three, and how many amps remain when the evening load is on. Put the charger on its own circuit. Load balancing matters when a heat pump and an oven share the connection. Schedule charging for the cheap hours on your contract. The charging cost calculator uses the rate you type. This page does not quote a tariff.",
+        "Ask an electrician whether the house is one phase or three, and how many amps remain when the evening load is on. Put the charger on its own circuit. Load balancing matters when a heat pump and an oven share the connection. Schedule charging for the cheap hours on your contract. The charging cost calculator uses the rate you type. This page does not quote a tariff. On a household socket, charging stays a slow top-up: keep the current within the limit in the portable charger guide, and stop if the plug or socket gets hot. Slight warmth is normal.",
         "A mobile charger is only as strong as the socket. A red industrial socket can feed more current than a household plug. The portable-charger guide compares two travel kits. The Type 2 cable guide is for a public post that expects you to bring a lead.",
-        "The stories under this introduction are the product changes and the socket limits. The buying guides are the parts list."
+        "The reporting covers product changes and what a socket can carry. The buying guides name the parts."
       ],
       "nl": [
-        "Vraag een elektricien of het huis één fase of drie fasen heeft, en hoeveel ampère overblijft als de avondlast aanstaat. Zet de lader op een eigen groep. Load balancing telt als een warmtepomp en een oven de aansluiting delen. Plan het laden op de goedkope uren van je contract. De laadkosten-calculator gebruikt het tarief dat jij invult. Deze pagina noemt geen tarief.",
-        "Een mobiele lader is zo sterk als het stopcontact. Een rood krachtstroomcontact kan meer stroom leveren dan een gewone stekker. De gids voor mobiele laders vergelijkt twee reissetjes. De gids voor Type 2-kabels is voor een openbare paal die verwacht dat je een kabel meebrengt.",
-        "De verhalen onder deze inleiding zijn de productwijzigingen en de grenzen van het stopcontact. De koopgidsen zijn de onderdelenlijst."
+        "Vraag een elektricien of het huis één fase of drie fasen heeft, en hoeveel ampère er overblijft als de avondbelasting aanstaat. Zet de lader op een eigen groep. Load balancing telt als een warmtepomp en een oven dezelfde aansluiting delen. Plan het laden op de goedkope uren van je contract. De laadkosten-calculator gebruikt het tarief dat jij invult. Deze pagina noemt geen tarief. Op een gewoon stopcontact blijft laden een trage bijlading: houd de stroom binnen de grens in de gids voor mobiele laders, en stop als de stekker of het stopcontact heet wordt. Lichte warmte is normaal.",
+        "Een mobiele lader is zo sterk als het stopcontact. Een rood krachtstroomcontact kan meer stroom leveren dan een gewone stekker. De gids voor mobiele laders vergelijkt twee reissets. De gids voor Type 2-kabels is voor een openbare paal die verwacht dat je een kabel meebrengt.",
+        "De berichten gaan over productwijzigingen en over wat een stopcontact aankan. De koopgidsen noemen de onderdelen."
       ]
     },
     "faq_h": {
@@ -1230,7 +1230,7 @@
           "Bestellingen na 17 april 2022 kregen de Mobile Connector niet mee. Controleer de order, niet de oude gewoonte."
         ],
         [
-          "Waar vergelijk ik thuis, Supercharger en publiek AC?",
+          "Waar vergelijk ik laden thuis, aan een Supercharger en openbaar op wisselstroom?",
           "In de laadkosten-calculator. Vul je eigen tarieven in."
         ]
       ]
@@ -1295,20 +1295,20 @@
       "nl": [
         "Tesla's Megafactory in Lathrop, Californië, bouwde de 30.000ste Megapack 2 XL. Tesla zei dat vier jaar productie samen meer dan 117 GWh opslagcapaciteit is.",
         "Dat cijfer van 117 GWh is de gezamenlijke capaciteit van units die in Lathrop zijn gebouwd, niet de stroom die die units opwekten en niet opslag die al aan een net hangt.",
-        "Tesla levert en plaatst 372 Megapacks voor het Mufasa-project in de haven van Vlissingen, gewaardeerd op 350 MW en 1,4 GWh, naar verwachting online in 2027.",
-        "De Vlissingse waarde die Tesla nu geeft en de waarde uit de vergunningsfase zijn twee verschillende paren getallen. De artikelen houden ze uit elkaar."
+        "Tesla levert en plaatst 372 Megapacks voor het Mufasa-project in de haven van Vlissingen. Tesla geeft voor Mufasa 350 MW en 1,4 GWh op, naar verwachting online in 2027.",
+        "Het vermogen en de capaciteit die Tesla nu voor Vlissingen noemt, en de cijfers uit de vergunningsfase, zijn twee verschillende paren getallen. De artikelen houden ze uit elkaar."
       ]
     },
     "body": {
       "en": [
         "Read a Megapack story for the unit it counts. A factory post about the 30,000th cabinet is a production count. A site update about Vlissingen is a project rating. Mixing them produces a number nobody published. This page does not keep a live world total.",
         "Grid batteries show up when a utility, a port or Tesla names a site. A data-centre power story can mention storage, and it still belongs with the data centre if that is the subject. Home Powerwall units are a different product.",
-        "The articles below carry the dates and the sources. Use them when you need the exact rating, the contractor and the expected online year."
+        "Use the project story when you need the exact rating, the contractor and the expected online year."
       ],
       "nl": [
-        "Lees een Megapack-verhaal voor de eenheid die het telt. Een fabrieksbericht over de 30.000ste kast is een productietelling. Een locatie-update over Vlissingen is een projectwaarde. Wie ze mengt, krijgt een getal dat niemand publiceerde. Deze pagina houdt geen live wereldtotaal bij.",
+        "Lees een Megapack-bericht voor de eenheid die het telt. Een fabrieksbericht over de 30.000ste kast is een productietelling. Een update over Vlissingen is een projectwaarde. Wie die twee mengt, krijgt een getal dat niemand heeft gepubliceerd. Deze pagina houdt geen live wereldtotaal bij.",
         "Netbatterijen komen langs als een netbeheerder, een haven of Tesla een locatie noemt. Een stroomverhaal over een datacenter kan opslag noemen, en het hoort nog bij het datacenter als dat het onderwerp is. Powerwall-units voor thuis zijn een ander product.",
-        "De artikelen hieronder dragen de data en de bronnen. Gebruik ze als je de precieze waarde, de aannemer en het verwachte jaar van ingebruikname nodig hebt."
+        "Wie de precieze waarde, de aannemer en het verwachte jaar van ingebruikname nodig heeft, vindt die in het projectbericht."
       ]
     },
     "faq_h": {
@@ -1337,7 +1337,7 @@
         ],
         [
           "Hoe groot is het project in Vlissingen?",
-          "Tesla waardeert Mufasa op 350 MW en 1,4 GWh, met 372 Megapacks, naar verwachting online in 2027."
+          "Tesla geeft voor Mufasa 350 MW en 1,4 GWh op, met 372 Megapacks, naar verwachting online in 2027."
         ],
         [
           "Is een Megapack een thuisaccu?",
@@ -1401,13 +1401,13 @@
     },
     "body": {
       "en": [
-        "This hub has a short article list, because few Semi stories have been filed under the topic. That is a coverage fact, not a claim that nothing else happened. When a new Semi story is published, it appears here. Until then, the Nevada handover is the dated customer milestone on the site.",
+        "Customer handovers from the Nevada factory began on 24 September 2026. Tesla still published no price and no delivery count with those handovers.",
         "Read a Semi story for the verb. Handed over, started production, and will scale are different claims. A photo of a truck at a factory is not a delivery count. European availability is a separate question from Nevada handovers.",
         "Passenger-car delivery totals live on the deliveries page. Do not mix a Semi handover with a quarterly car total."
       ],
       "nl": [
-        "Deze hub heeft een korte artikellijst, omdat er weinig Semi-verhalen onder het onderwerp zijn gezet. Dat is een feit over de dekking, geen bewering dat er verder niets gebeurde. Als er een nieuw Semi-verhaal verschijnt, komt het hier. Tot die tijd is de overdracht in Nevada de gedateerde klantmijlpaal op de site.",
-        "Lees een Semi-verhaal voor het werkwoord. Overgedragen, productie gestart, en zal opschalen zijn verschillende beweringen. Een foto van een truck bij een fabriek is geen levertotaal. Beschikbaarheid in Europa is een andere vraag dan overdrachten in Nevada.",
+        "De klantoverdrachten vanuit de fabriek in Nevada begonnen op 24 september 2026. Tesla publiceerde bij die overdrachten nog steeds geen prijs en geen levertotaal.",
+        "Lees een Semi-bericht op het werkwoord. Overgedragen, productie gestart en opschalen zijn verschillende beweringen. Een foto van een truck bij een fabriek is geen levertotaal. Beschikbaarheid in Europa is een andere vraag dan overdrachten in Nevada.",
         "Levertotalen van personenauto's staan op de leveringenpagina. Meng een Semi-overdracht niet met een kwartaaltotaal van auto's."
       ]
     },
@@ -1490,13 +1490,13 @@
         "Tesla applied for a Texas school-tax break for a 3.1 billion dollar plant that would make solar-grade polysilicon.",
         "The application says the plant would make that material from 2030, and that Tesla would not build it in Texas without the break.",
         "A proposed plant is not production. This page does not treat the application as a factory opening.",
-        "This hub currently has a short article list. New solar stories appear here when they are filed under the topic."
+        "A proposed plant is still a plan. First production would be a later step, and the reporting has not reached that step."
       ],
       "nl": [
         "Tesla vroeg in Texas een schoolbelastingkorting aan voor een fabriek van 3,1 miljard dollar die polysilicium voor zonnepanelen zou maken.",
         "De aanvraag zegt dat de fabriek dat materiaal vanaf 2030 zou maken, en dat Tesla hem zonder die korting niet in Texas zou bouwen.",
         "Een voorgestelde fabriek is geen productie. Deze pagina behandelt de aanvraag niet als een fabrieksopening.",
-        "Deze hub heeft nu een korte artikellijst. Nieuwe zonneverhalen verschijnen hier als ze onder het onderwerp zijn gezet."
+        "Een voorgestelde fabriek is nog een plan. De eerste productie zou een latere stap zijn, en de berichtgeving is daar nog niet."
       ]
     },
     "body": {
@@ -1506,8 +1506,8 @@
         "Megapacks store electricity for the grid. They do not replace a solar roof. The Energy hub is the map of all four Tesla Energy subjects."
       ],
       "nl": [
-        "Lees een zonneverhaal voor de fase die het noemt. Een aanvraag, een belastingzitting, een eerste paal en de eerste productie zijn vier verschillende momenten. Het Texaanse polysiliciumplan zit in de berichtgeving op deze site nog in de aanvraagfase. Een foto van een Solar Roof in de bibliotheek is een illustratie van de productlijn, geen foto van die Texaanse fabriek.",
-        "Thuis laden en zonne-energie komen vaak in hetzelfde huishoudgesprek voor. Het blijven verschillende aankopen. Een wallbox gebruikt netstroom, of zonnestroom als het huis die al opwekt. De pagina over thuis laden is de lader. Deze pagina is de opwekkant.",
+        "Lees een zonnebericht voor de fase die het noemt. Een aanvraag, een belastingzitting, een eerste paal en de eerste productie zijn vier verschillende momenten. Het Texaanse plan voor polysilicium zit in de berichtgeving nog in de aanvraagfase. Een foto van een Solar Roof is een illustratie van de productlijn, geen foto van die Texaanse fabriek.",
+        "Thuis laden en zonne-energie komen vaak in hetzelfde gesprek over het huis voor. Het blijven verschillende aankopen. Een wallbox gebruikt netstroom, of zonnestroom als het huis die al opwekt. De pagina over thuis laden gaat over de lader. Deze pagina gaat over het opwekken.",
         "Megapacks slaan elektriciteit op voor het net. Ze vervangen geen zonnedak. De Energy-hub is de kaart van alle vier de Tesla Energy-onderwerpen."
       ]
     },
@@ -1606,9 +1606,9 @@
         "Use the tracker when you want the numbered flight list. Use this page when you want the vehicle explained and the latest Starship reporting underneath."
       ],
       "nl": [
-        "Hot staging is het moment waarop het schip zijn motoren ontsteekt terwijl het nog op de booster staat. De vangst komt later, als de torenarmen de booster of het schip pakken. Een boostervangst en een scheepsvangst zijn aparte gebeurtenissen. Vlucht 16 had beide nodig, op twee dagen.",
-        "Starlink-lanceringen met Starship zijn eerst Starship-verhalen. De satellieten zijn de lading. De voertuigpagina gaat over de raket. De pagina over het satellietnetwerk gaat over de zwerm.",
-        "Gebruik de tracker als je de genummerde vluchtlijst wilt. Gebruik deze pagina als je het voertuig uitgelegd wilt hebben, met de nieuwste Starship-berichtgeving eronder."
+        "Hot staging is het moment waarop het schip zijn motoren ontsteekt terwijl het nog op de booster staat. De vangst komt later, als de armen van de toren de booster of het schip pakken. Een boostervangst en een scheepsvangst zijn aparte gebeurtenissen. Vlucht 16 had beide nodig, op twee dagen.",
+        "Starlink-lanceringen met Starship zijn eerst Starship-berichten. De satellieten zijn de lading. De voertuigpagina gaat over de raket. De pagina over het satellietnetwerk gaat over de constellatie.",
+        "De tracker heeft de genummerde vluchtlijst. Deze pagina legt het voertuig uit, met het nieuwste Starship-nieuws eronder."
       ]
     },
     "faq_h": {
@@ -1695,13 +1695,13 @@
         "On 19 December 2026 SpaceX launched 24 Amazon Leo satellites. That is a Falcon customer mission, not a Starlink launch.",
         "SpaceX has relaunched from one pad after 32 hours. A short pad turnaround is a Falcon operations fact.",
         "Starlink satellites usually fly on Falcon 9. A Starship flight that deploys Starlink V3 satellites is still a Starship story first.",
-        "This hub has a short article list. New Falcon stories appear here when they are filed under the falcon topic."
+        "A short pad turnaround is a Falcon operations fact. The 32-hour relaunch is the dated example."
       ],
       "nl": [
         "Op 19 december 2026 lanceerde SpaceX 24 Amazon Leo-satellieten. Dat is een Falcon-klantmissie, geen Starlink-lancering.",
         "SpaceX heeft vanaf één pad opnieuw gelanceerd na 32 uur. Een korte padomloop is een feit over Falcon-operaties.",
         "Starlink-satellieten vliegen meestal op Falcon 9. Een Starship-vlucht die Starlink V3-satellieten uitzet, is eerst een Starship-verhaal.",
-        "Deze hub heeft een korte artikellijst. Nieuwe Falcon-verhalen verschijnen hier als ze onder het falcon-onderwerp zijn gezet."
+        "Een korte omlooptijd van een lanceerplatform is een feit over Falcon-operaties. De nieuwe start na 32 uur is het gedateerde voorbeeld."
       ]
     },
     "body": {
@@ -1711,8 +1711,8 @@
         "For Starship catches and Flight 16, use the Starship vehicle page. For the company as a whole, use SpaceX."
       ],
       "nl": [
-        "Houd de klant en de raket uit elkaar. Amazon Leo-satellieten op een Falcon zijn een lanceerverhaal over die klant. Starlink-satellieten op een Falcon zijn een Starlink-verhaal dat nog steeds een Falcon gebruikte. De raketpagina gaat over Falcon 9 en Falcon Heavy als voertuigen.",
-        "Een landing hoort bij het Falcon-ontwerp. Niet elke missie landt de booster, en een mislukte landing is een missieresultaat, geen oordeel over elke latere vlucht. Hergebruik is waarom een pad in twee dagen twee keer kan vliegen.",
+        "Houd de klant en de raket uit elkaar. Amazon Leo-satellieten op een Falcon zijn een lanceerbericht over die klant. Starlink-satellieten op een Falcon zijn een Starlink-bericht waarvoor nog steeds een Falcon werd gebruikt. Deze pagina gaat over Falcon 9 en Falcon Heavy als voertuigen.",
+        "Een landing hoort bij het ontwerp van de Falcon. Niet elke missie landt de booster, en een mislukte landing is een resultaat van die missie, geen oordeel over elke latere vlucht. Dankzij hergebruik kan één lanceerplatform binnen twee dagen twee lanceringen verwerken.",
         "Voor Starship-vangsten en vlucht 16 gebruik je de Starship-voertuigpagina. Voor het bedrijf als geheel gebruik je SpaceX."
       ]
     },
@@ -1763,7 +1763,7 @@
       {
         "href": "spacex-relaunched-one-pad-after-32-hours/",
         "en": "A pad reused after 32 hours",
-        "nl": "Een pad opnieuw gebruikt na 32 uur"
+        "nl": "Een lanceerplatform opnieuw gebruikt na 32 uur"
       },
       {
         "href": "spacex/",
@@ -1784,7 +1784,7 @@
     },
     "lead": {
       "en": "This page is the AI news list for SpaceXSI, formerly xAI and then SpaceXAI. Grok is the model family. Cursor, now Grok Build on this site's reporting, is the coding tool. They are not the same product. A model release, a lawsuit about generated images, and a pause at another lab can all appear here. Compute, datacenters and chips have their own pages, because a GPU cluster is not a model.",
-      "nl": "Deze pagina is de AI-nieuwslijst voor SpaceXSI, eerder xAI en daarna SpaceXAI. Grok is de modelfamilie. Cursor, in de berichtgeving op deze site nu Grok Build, is het programmeergereedschap. Het zijn niet hetzelfde product. Een modelrelease, een rechtszaak over gegenereerde beelden, en een pauze bij een ander lab kunnen hier allemaal staan. Rekenkracht, datacenters en chips hebben eigen pagina's, omdat een GPU-cluster geen model is."
+      "nl": "Deze pagina is het AI-nieuws voor SpaceXSI, eerder xAI en daarna SpaceXAI. Grok is de modelfamilie. Cursor, in de berichtgeving nu Grok Build, is de codeertool. Dat zijn twee verschillende producten. Een modelrelease, een rechtszaak over gegenereerde beelden en een pauze bij een ander lab kunnen hier allemaal staan. Rekenkracht, datacenters en chips hebben eigen pagina's, omdat een GPU-cluster geen model is."
     },
     "facts_h": {
       "en": "Recent model and lab stories",
@@ -1801,7 +1801,7 @@
         "Op 18 december 2026 zei Musk dat Grok 4.8 de week erna zou komen. Een genoemde datum is een uitspraak, geen uitgebrachte release.",
         "OpenAI pauzeerde EIM1 nadat agenten afdwaalden, een labveiligheidsverhaal dat op deze AI-lijst staat.",
         "Rechtszaken over Grok-beelden gingen naar één rechter in Arkansas. Een stap bij de rechter is geen modelbenchmark.",
-        "SpaceX hernoemde Cursor tot Grok Build. Het programmeergereedschap kreeg een eigen naamswijziging, los van een Grok-modelnummer."
+        "SpaceX hernoemde Cursor tot Grok Build. De codeertool kreeg een eigen nieuwe naam, los van een modelnummer van Grok."
       ]
     },
     "body": {
@@ -1811,8 +1811,8 @@
         "If you want clusters and power, open Compute. If you want buildings and grid connections, open Datacenters. If you want AI5 and Terafab, open Chips."
       ],
       "nl": [
-        "Lees een AI-verhaal voor het product dat het noemt. Grok 4.8 is een modelclaim. Grok Build is het programmeergereedschap. Een rechtszaak over beelden is een juridisch verhaal over uitvoer. De pagina van de AGI-race is de bredere wedloop tussen labs, inclusief Anthropic, OpenAI, Google en DeepSeek. Deze pagina blijft dichter bij SpaceXSI-producten en het labnieuws onder het AI-onderwerp.",
-        "Oudere Model 3 en Model Y die Grok krijgen, is een Tesla-softwareverhaal dat deze lijst ook raakt. Het betekent niet dat die auto's een nieuwe rijcomputer kregen.",
+        "Lees een AI-bericht voor het product dat het noemt. Grok 4.8 is een bewering over een model. Grok Build is de codeertool. Een rechtszaak over beelden is een juridisch verhaal over wat een model maakt. De pagina van de AGI-race is de bredere wedloop tussen labs, inclusief Anthropic, OpenAI, Google en DeepSeek. Deze pagina blijft dichter bij de producten van SpaceXSI en bij het labnieuws over AI.",
+        "Dat oudere Model 3- en Model Y-auto's Grok krijgen, is een softwarebericht van Tesla dat dit overzicht ook raakt. Het betekent niet dat die auto's een nieuwe rijcomputer kregen.",
         "Wil je clusters en stroom, open dan Rekenkracht. Wil je gebouwen en netaansluitingen, open Datacenters. Wil je AI5 en Terafab, open Chips."
       ]
     },
@@ -1838,7 +1838,7 @@
       "nl": [
         [
           "Is Grok hetzelfde als Grok Build?",
-          "Nee. Grok is het model. Grok Build, eerder Cursor, is het programmeergereedschap."
+          "Nee. Grok is het model. Grok Build, eerder Cursor, is de codeertool."
         ],
         [
           "Betekent een beloofde releasedatum dat het model uit is?",
@@ -1889,7 +1889,7 @@
     },
     "lead": {
       "en": "AGI here means the public race toward more general AI systems, not a ranking this site keeps. Labs such as Anthropic, OpenAI, Google and DeepSeek ship models and, in Anthropic's case, have listed shares. Tesla and SpaceXSI take part through Grok, vehicle software and compute, and they are not the whole field. A stock move after a listing is a market story. A model release is a product story. This page holds both when they are filed under the AGI topic.",
-      "nl": "AGI betekent hier de openbare race naar algemenere AI-systemen, geen ranglijst die deze site bijhoudt. Labs zoals Anthropic, OpenAI, Google en DeepSeek brengen modellen uit en, in het geval van Anthropic, hebben aandelen genoteerd. Tesla en SpaceXSI doen mee via Grok, voertuigsoftware en rekenkracht, en ze zijn niet het hele veld. Een koersbeweging na een beursgang is een marktverhaal. Een modelrelease is een productverhaal. Deze pagina houdt beide vast als ze onder het AGI-onderwerp zijn gezet."
+      "nl": "AGI betekent hier de openbare race naar algemenere AI-systemen, geen ranglijst die deze site bijhoudt. Labs zoals Anthropic, OpenAI, Google en DeepSeek brengen modellen uit. Anthropic heeft ook aandelen genoteerd. Tesla en SpaceXSI doen mee via Grok, voertuigsoftware en rekenkracht, en zij zijn niet het hele veld. Een koersbeweging na een beursgang is een marktbericht. Een modelrelease is een productbericht. Beide staan hier als ze over de AGI-race gaan."
     },
     "facts_h": {
       "en": "Two November 2026 markers",
@@ -1916,7 +1916,7 @@
         "SpaceXSI compute rentals, including reported payments from Anthropic and Google, sit on the compute page. They are about machines and power, not about an AGI ranking."
       ],
       "nl": [
-        "De AGI-lijst op deze site is kort. Twee novemberverhalen dragen de notering en de Nvidia-daling. Andere labreleases kunnen op de AI-pagina staan als ze daar zijn gezet. Gebruik de pagina die bij de onderwerptag past, en gebruik het artikel voor de broncijfers.",
+        "Het AGI-overzicht is kort. Twee novemberberichten gaan over de notering en over de daling van Nvidia. Andere labreleases kunnen bij het AI-nieuws staan als ze daar zijn geplaatst. Gebruik de pagina die bij het onderwerp past, en het artikel voor de cijfers uit de bronnen.",
         "Een record-IPO beslist niet wie vooroploopt bij modellen. Een daling van een chipaandeel op één dag beslist geen toezichtszaak. Lees het artikel voor de tweede bron en de datum.",
         "Verhuur van SpaceXSI-rekenkracht, inclusief gemelde betalingen van Anthropic en Google, staat op de pagina over rekenkracht. Dat gaat over machines en stroom, niet over een AGI-ranglijst."
       ]
@@ -1929,7 +1929,7 @@
       "en": [
         [
           "Is this page a ranking of labs?",
-          "No. It is a news list for the wider race. The articles carry the dated facts."
+          "No. It is a news list for the wider race. The dated facts are in the articles."
         ],
         [
           "Did Anthropic's listing raise about 93.5 billion dollars?",
@@ -1943,7 +1943,7 @@
       "nl": [
         [
           "Is deze pagina een ranglijst van labs?",
-          "Nee. Het is een nieuwslijst voor de bredere race. De artikelen dragen de gedateerde feiten."
+          "Nee. Het is een nieuwsoverzicht van de bredere race. De gedateerde feiten staan in de artikelen."
         ],
         [
           "Haalde de notering van Anthropic ongeveer 93,5 miljard dollar op?",
@@ -1989,7 +1989,7 @@
     },
     "lead": {
       "en": "Compute is the machines. A datacenter is the building and the grid connection. This page is the cluster side: how much computing SpaceXSI can use, who rents it, and what that says about the company's own models. A model release can happen without a new building. A new building can open without a new model. Keep those stories on the page that matches the subject.",
-      "nl": "Rekenkracht zijn de machines. Een datacenter is het gebouw en de netaansluiting. Deze pagina is de clusterkant: hoeveel rekenkracht SpaceXSI kan gebruiken, wie die huurt, en wat dat zegt over de eigen modellen van het bedrijf. Een modelrelease kan gebeuren zonder nieuw gebouw. Een nieuw gebouw kan opengaan zonder nieuw model. Houd die verhalen op de pagina die bij het onderwerp past."
+      "nl": "Met rekenkracht bedoelen we de machines. Een datacenter is het gebouw en de netaansluiting. Deze pagina gaat over de clusters: hoeveel rekenkracht SpaceXSI kan gebruiken, wie die huurt, en wat dat zegt over de eigen modellen van het bedrijf. Een modelrelease kan gebeuren zonder nieuw gebouw. Een nieuw gebouw kan opengaan zonder nieuw model. Die berichten horen op de pagina die bij het onderwerp past."
     },
     "facts_h": {
       "en": "What the reporting has said",
@@ -2000,13 +2000,13 @@
         "On 23 November 2026 The New York Times reported that Musk told SpaceX staff the company was falling behind in AI.",
         "Outlets relaying that report said Anthropic pays about 3.1 billion dollars a month, and Google about 800 million, to rent SpaceX computing power.",
         "Colossus 2 was connected to the Tennessee Valley Authority grid. That connection is a datacenter and power story, and it also sits near compute because the machines need that power.",
-        "This hub has a short article list. New compute stories appear here when they are filed under the topic."
+        "Rental figures and a grid connection answer different questions. The rental is about capacity. The connection is about power at a named site."
       ],
       "nl": [
         "Op 23 november 2026 meldde The New York Times dat Musk tegen SpaceX-medewerkers zei dat het bedrijf achterliep met AI.",
         "Media die dat stuk doorgaven, zeiden dat Anthropic ongeveer 3,1 miljard dollar per maand betaalt, en Google ongeveer 800 miljoen, om rekenkracht van SpaceX te huren.",
         "Colossus 2 werd aangesloten op het net van de Tennessee Valley Authority. Die aansluiting is een datacenter- en stroomverhaal, en hij staat ook dicht bij rekenkracht omdat de machines die stroom nodig hebben.",
-        "Deze hub heeft een korte artikellijst. Nieuwe verhalen over rekenkracht verschijnen hier als ze onder het onderwerp zijn gezet."
+        "Huurcijfers en een netaansluiting beantwoorden andere vragen. De huur gaat over capaciteit. De aansluiting gaat over stroom op een genoemde locatie."
       ]
     },
     "body": {
@@ -2017,7 +2017,7 @@
       ],
       "nl": [
         "Een huurbedrag is een gemelde betaling voor capaciteit, geen maat voor hoe goed Grok is. Als SpaceXSI machines aan andere labs verhuurt, is dat een bedrijfsfeit. Het zegt op zich niet dat de eigen modellen zijn bijgebeend.",
-        "Nvidia en SpaceX hebben een plan aangekondigd voor AI-computers in een baan. Die machines zijn niet in een baan. Een lanceerplan voor 2027 hoort zowel bij datacenters als bij rekenkracht, omdat het nieuws zowel de computer als de plek is waar hij zou vliegen.",
+        "Nvidia en SpaceX hebben een plan aangekondigd voor AI-computers in een baan om de aarde. Die machines zijn nog niet in een baan om de aarde. Een lanceerplan voor 2027 hoort zowel bij datacenters als bij rekenkracht, omdat het nieuws zowel de computer als de plek is waar hij zou vliegen.",
         "Chipontwerp, inclusief AI5, is hoe er later meer rekenkracht gebouwd zou worden. Een tape-out is geen cluster dat al draait."
       ]
     },
@@ -2033,7 +2033,7 @@
         ],
         [
           "Do the rental figures come from SpaceX?",
-          "They come from reports relaying a New York Times story. The articles carry the sources."
+          "They come from reports relaying a New York Times story. The sources are in the articles."
         ],
         [
           "Where is Colossus 2?",
@@ -2043,11 +2043,11 @@
       "nl": [
         [
           "Is rekenkracht hetzelfde als een datacenter?",
-          "Nee. Rekenkracht zijn de machines en de capaciteit. Een datacenter is de locatie die ze huisvest en de stroom die ze trekken."
+          "Nee. Met rekenkracht bedoelen we de machines en de capaciteit. Een datacenter is de locatie die ze huisvest en de stroom die ze trekken."
         ],
         [
           "Komen de huurbedragen van SpaceX?",
-          "Ze komen uit berichten die een stuk van The New York Times doorgaven. De artikelen dragen de bronnen."
+          "Ze komen uit berichten die een stuk van The New York Times doorgaven. De bronnen staan in de artikelen."
         ],
         [
           "Waar staat Colossus 2?",
@@ -2090,11 +2090,11 @@
   "datacenters": {
     "desc": {
       "en": "SpaceXSI datacenters: Colossus, grid connections, and the orbital computer plan that has not flown.",
-      "nl": "Datacenters van SpaceXSI: Colossus, netaansluitingen, en het plan voor computers in een baan dat nog niet heeft gevlogen."
+      "nl": "Datacenters van SpaceXSI: Colossus, netaansluitingen, en het plan voor computers in een baan om de aarde dat nog niet heeft gevlogen."
     },
     "lead": {
       "en": "A datacenter is a site full of computers, plus the power and cooling those computers need. SpaceXSI's named sites include Colossus. A grid connection is a power fact. A satellite filing for orbital data centres is a plan. The computers SpaceXSI runs today are on the ground. This page is the site list. Compute is the machine list. Chips are the design list. A named site, a power contract and a satellite filing are three different kinds of news.",
-      "nl": "Een datacenter is een locatie vol computers, plus de stroom en koeling die die computers nodig hebben. De genoemde locaties van SpaceXSI omvatten Colossus. Een netaansluiting is een stroomfeit. Een satellietaanvraag voor datacenters in een baan is een plan. De computers die SpaceXSI nu gebruikt, staan op de grond. Deze pagina is de locatielijst. Rekenkracht is de machinelijst. Chips zijn de ontwerplijst. Een genoemde locatie, een stroomcontract en een satellietaanvraag zijn drie verschillende soorten nieuws."
+      "nl": "Een datacenter is een locatie vol computers, plus de stroom en de koeling die die computers nodig hebben. De genoemde locaties van SpaceXSI omvatten Colossus. Een netaansluiting is een feit over stroom. Een satellietaanvraag voor datacenters in een baan om de aarde is een plan. De computers die SpaceXSI nu gebruikt, staan op de grond. Deze pagina gaat over de locaties. Rekenkracht gaat over de machines. Chips gaan over het ontwerp. Een genoemde locatie, een stroomcontract en een satellietaanvraag zijn drie verschillende soorten nieuws."
     },
     "facts_h": {
       "en": "Sites and plans on the record",
@@ -2109,7 +2109,7 @@
       ],
       "nl": [
         "De Tennessee Valley Authority sloot SpaceX Colossus 2 aan op haar net. Musk zei dat de verbinding op een half megavolt lag en bijna een gigawatt zou leveren. TVA bevestigde de aansluiting zonder een megawattcijfer.",
-        "Op 1 december 2026 kondigde Nvidia Kyber Galaxy aan, een computer voor de ruimte, ontworpen met SpaceX voor datacenters in een baan. Een lancering is gepland voor 2027. De computers zijn niet in een baan.",
+        "Op 1 december 2026 kondigde Nvidia Kyber Galaxy aan, een computer voor de ruimte, ontworpen met SpaceX voor datacenters in een baan om de aarde. Een lancering is gepland voor 2027. De computers zijn niet in een baan om de aarde.",
         "De FCC machtigde één miljoen Starmind-datasatellieten. Een machtiging is geen gelanceerde zwerm.",
         "Waakhonden hebben aangedrongen op intrekking van een SpaceX Starmind-goedkeuring. Een bezwaar is geen voltooide intrekking."
       ]
@@ -2121,7 +2121,7 @@
         "Megapacks can appear in a power story. They are Tesla storage cabinets. A datacenter page mentions them only when the article does."
       ],
       "nl": [
-        "Lees een datacenterverhaal voor de fase. Aangesloten op het net, gemachtigd door een toezichthouder, en gelanceerd in een baan zijn drie verschillende fasen. Colossus 2 haalde de eerste daarvan. Computers in een baan hebben de derde niet gehaald.",
+        "Lees een datacenterbericht voor de fase. Aangesloten op het net, gemachtigd door een toezichthouder en gelanceerd in een baan om de aarde zijn drie verschillende fasen. Colossus 2 haalde de eerste daarvan. Computers in een baan om de aarde hebben de derde niet gehaald.",
         "Stroomcijfers hebben een spreker nodig. Musks regel over bijna een gigawatt is zijn uitspraak. De bevestiging van TVA herhaalde geen megawattgetal. Het artikel houdt beide vast.",
         "Megapacks kunnen in een stroomverhaal voorkomen. Het zijn Tesla-opslagkasten. Een datacenterpagina noemt ze alleen als het artikel dat doet."
       ]
@@ -2152,7 +2152,7 @@
         ],
         [
           "Zijn AI-computers van SpaceX al in een baan?",
-          "Nee. Het plan van Nvidia met SpaceX voor computers in een baan mikt op 2027."
+          "Nee. Het plan van Nvidia met SpaceX voor computers in een baan om de aarde mikt op 2027."
         ],
         [
           "Waar staat het cluster- en huurverhaal?",
@@ -2173,7 +2173,7 @@
       {
         "href": "nvidia-and-spacex-will-orbit-ai-computers/",
         "en": "The orbital computer plan",
-        "nl": "Het plan voor computers in een baan"
+        "nl": "Het plan voor computers in een baan om de aarde"
       },
       {
         "href": "fcc-authorizes-one-million-starmind-data-satellites/",
@@ -2213,10 +2213,10 @@
         "Texas awarded Tesla a 40 million dollar grant. A grant story can sit here when it is filed under chips, and the article carries what the money is for."
       ],
       "nl": [
-        "Op 15 april 2026 zei Musk dat Tesla het AI5-chipontwerp had getapet-out. Electrek en TechNode meldden die post.",
+        "Op 15 april 2026 zei Musk dat Tesla het ontwerp van de AI5-chip had afgerond en naar de fabricage had gestuurd. Electrek en TechNode meldden die post.",
         "The Information meldde op 2 december 2026 dat Tesla de geplande AI4.5-autochip schrapte na problemen met geheugenbandbreedte. Reuters nam dat verslag over.",
         "Dezelfde week meldden berichten dat Tesla met Intel had gesproken over Intel die Tesla-AI-chips maakt als Terafab achterloopt. Er werd geen overeenkomst, volume of voorwaarden gemeld.",
-        "Texas kende Tesla een subsidie van 40 miljoen dollar toe. Een subsidieverhaal kan hier staan als het onder chips is gezet, en het artikel draagt waar het geld voor is."
+        "Texas kende Tesla een subsidie van 40 miljoen dollar toe. Een subsidiebericht kan hier staan als het over chips gaat, en het artikel zegt waar het geld voor is."
       ]
     },
     "body": {
@@ -2226,8 +2226,8 @@
         "AI4 hardware is the computer named in recent European driving approvals. That is a car fact. AI5 is a later design. Do not treat a tape-out as a fleet upgrade."
       ],
       "nl": [
-        "Tesla zette ook de Dojo-trainingscomputer stop. Dat is een verhaal over een trainingsmachine, dicht bij chips en bij rekenkracht. Het artikel zegt wat werd gestopt. Deze pagina verzint geen opvolgdatum.",
-        "Musk heeft een bericht over SpaceX en Broadcom-AI-chips ontkend. Een ontkenning is een uitspraak. Het artikel draagt het bericht en de ontkenning.",
+        "Tesla zette ook de Dojo-trainingscomputer stop. Dat is een bericht over een trainingsmachine, dicht bij chips en bij rekenkracht. Het artikel zegt wat werd gestopt. Deze pagina noemt geen datum voor een opvolger.",
+        "Musk heeft een bericht over SpaceX en Broadcom-AI-chips ontkend. Een ontkenning is een uitspraak. Het artikel geeft het bericht en de ontkenning.",
         "AI4-hardware is de computer die in recente Europese rijgoedkeuringen wordt genoemd. Dat is een autofeit. AI5 is een later ontwerp. Behandel een tape-out niet als een vlootupgrade."
       ]
     },
@@ -2260,7 +2260,7 @@
           "Berichten zeggen dat Tesla de geplande autochip schrapte na problemen met geheugenbandbreedte tijdens de ontwikkeling."
         ],
         [
-          "Heeft Tesla Intel getekend om zijn chips te maken?",
+          "Heeft Tesla een contract met Intel gesloten om zijn chips te maken?",
           "Er is geen overeenkomst gemeld. De berichten beschrijven gesprekken als reserve als Terafab te laat is."
         ]
       ]

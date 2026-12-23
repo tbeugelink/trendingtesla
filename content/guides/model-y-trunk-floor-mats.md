@@ -6,7 +6,10 @@ description_nl: Een kofferbakmat en een vloerset zijn verschillende snitten. Mod
 ---
 
 en: The boot floor and the cabin floor are two purchases. A trunk mat catches shopping, a wet dog towel and grit from the tailgate. A floor mat catches what comes in on shoes. This page mixes both, so read the product name before the material. The [winter mats guide](/guides/winter-mats-model-3-y/) is the cabin-only page. The [trunk organizer guide](/guides/trunk-organizers/) is the box that sits on top of a liner, not instead of it.
-nl: De kofferbakvloer en de interieurvloer zijn twee aankopen. Een kofferbakmat vangt boodschappen, een natte hondenhanddoek en grit van de achterklep. Een vloermat vangt wat op schoenen binnenkomt. Deze pagina mengt beide, dus lees de productnaam vóór het materiaal. De [gids voor wintermatten](/nl/gidsen/winter-mats-model-3-y/) is de pagina alleen voor het interieur. De [gids voor kofferbakorganizers](/nl/gidsen/trunk-organizers/) is de bak die op een mat ligt, niet in plaats ervan.
+nl: De kofferbakvloer en de interieurvloer zijn twee aankopen. Een kofferbakmat vangt boodschappen, een natte hondenhanddoek en grit van de achterklep. Een vloermat vangt wat op schoenen binnenkomt. Deze pagina behandelt beide, dus lees de productnaam vóór het materiaal. De [gids voor wintermatten](/nl/gidsen/winter-mats-model-3-y/) gaat alleen over het interieur. De [gids voor kofferbakorganizers](/nl/gidsen/trunk-organizers/) gaat over de bak die op een mat ligt, niet in plaats ervan.
+
+en: ## Seat count and the Model Y boot
+nl: ## Aantal zitplaatsen en de kofferbak van de Model Y
 
 en: Seat count changes the Model Y boot. A five-seat car has a cargo floor the seven-seat car does not share, because the third row and its well take the space. Juniper kept a five-seat boot that many liners still cover from 2020 through 2026, while the cabin floor changed. That is why a trunk mat can fit an older Model Y and a Juniper, while a Juniper floor set does not fit the older cabin.
 nl: Het aantal zitplaatsen verandert de kofferbak van de Model Y. Een auto met vijf zitplaatsen heeft een laadvloer die de auto met zeven zitplaatsen niet deelt, omdat de derde rij en de bak daarvan de ruimte innemen. Juniper hield een kofferbak voor vijf zitplaatsen die veel matten nog dekken van 2020 tot en met 2026, terwijl de interieurvloer veranderde. Daarom kan een kofferbakmat op een oudere Model Y en een Juniper passen, terwijl een Juniper-vloerset niet in het oudere interieur past.
@@ -21,7 +24,7 @@ button_en: Compare on Amazon
 button_nl: Vergelijk op Amazon
 :::
 
-en: CYBERBEANS is the Model Y trunk mat: five seats, 2020 through 2026, including Juniper, Standard, Premium and Performance. TPE, raised edges, textured underside, wipe or rinse. It is not for the seven-seat car. Fold the rear seats and check that the mat still lies flat against the new floor line. If the seat backs pinch the edge, trim is not the answer. The mat is the wrong cut for that seat position.
+en: CYBERBEANS is the Model Y trunk mat: five seats, 2020 through 2026, including Juniper, Standard, Premium and Performance. TPE, raised edges, textured underside, wipe or rinse. It is not for the seven-seat car. Fold the rear seats and check that the mat still lies flat against the new floor line. If the seat backs pinch the edge, trimming is not the answer. The mat is the wrong cut for that seat position.
 nl: CYBERBEANS is de kofferbakmat voor de Model Y: vijf zitplaatsen, 2020 tot en met 2026, inclusief Juniper, Standard, Premium en Performance. TPE, opstaande randen, geruwde onderkant, vegen of afspoelen. Hij is niet voor de auto met zeven zitplaatsen. Klap de achterbank neer en kijk of de mat nog vlak tegen de nieuwe vloerlijn ligt. Knellen de rugleuningen de rand, dan is bijknippen niet het antwoord. De mat heeft de verkeerde snit voor die stoelstand.
 
 :::product
@@ -47,8 +50,8 @@ button_en: Check price on Amazon.nl
 button_nl: Bekijk prijs op Amazon.nl
 :::
 
-en: The Model S liner is listed from 2017 onward, with a 3D cut, an edge of about 3 to 4 cm, and a polymer you can lift to reach the well underneath. A Model S boot is a different shape from a Model Y boot. Do not order this liner for a Model 3 or a Model X. Lift it to reach the space below, then lay it back so the edges sit against the walls.
-nl: De Model S-mat is aangeboden vanaf 2017, met een 3D-snit, een rand van ongeveer 3 tot 4 cm, en een polymeer dat je optilt om bij de bak eronder te komen. Een Model S-kofferbak heeft een andere vorm dan een Model Y-kofferbak. Bestel deze mat niet voor een Model 3 of een Model X. Til hem op om bij de ruimte eronder te komen, en leg hem terug zodat de randen tegen de wanden zitten.
+en: The Model S liner is for 2017 onward, with a 3D cut, an edge of about 3 to 4 cm, and a polymer you can lift to reach the well underneath. A Model S boot is a different shape from a Model Y boot. Do not order this liner for a Model 3 or a Model X. Lift it to reach the space below, then lay it back so the edges sit against the walls.
+nl: De Model S-mat is voor auto's vanaf 2017, met een 3D-snit, een rand van ongeveer 3 tot 4 cm, en een polymeer dat je optilt om bij de bak eronder te komen. Een Model S-kofferbak heeft een andere vorm dan een Model Y-kofferbak. Bestel deze mat niet voor een Model 3 of een Model X. Til hem op om bij de ruimte eronder te komen, en leg hem terug zodat de randen tegen de wanden zitten.
 
 :::product
 name_en: Kovvar trunk mat for Model X
@@ -60,20 +63,35 @@ button_en: Check price on Amazon.nl
 button_nl: Bekijk prijs op Amazon.nl
 :::
 
-en: Kovvar is carpet for a five-seat Model X, covering frunk and trunk, listed for 2022 to 2024 and also offered from 2016 through 2025. Velour of 6 mm looks finished and needs a vacuum. It is a poor winter liner compared with TPE, because melt soaks in. Choose it for a dry cargo habit. Choose a waterproof liner if the boot carries wet kit. The listing names five seats, so a seven-seat Model X is a different floor.
-nl: Kovvar is tapijt voor een Model X met vijf zitplaatsen, voor frunk en kofferbak, aangeboden voor 2022 tot 2024 en ook van 2016 tot en met 2025. Velours van 6 mm oogt afgewerkt en vraagt een stofzuiger. Het is een slechte wintermat vergeleken met TPE, omdat smeltwater erin trekt. Kies het voor een droge bagagegewoonte. Kies een waterdichte mat als de kofferbak natte spullen draagt. Het aanbod noemt vijf zitplaatsen, dus een Model X met zeven zitplaatsen is een andere vloer.
+en: Kovvar is carpet for a five-seat Model X, covering frunk and trunk, for 2022 to 2024 and also offered from 2016 through 2025. Velour of 6 mm looks finished and needs a vacuum. It is a poor winter liner compared with TPE, because melt soaks in. Choose it for a dry cargo habit. Choose a waterproof liner if the boot carries wet kit. It is for five seats, so a seven-seat Model X is a different floor.
+nl: Kovvar is tapijt voor een Model X met vijf zitplaatsen, voor frunk en kofferbak, voor 2022 tot 2024 en ook van 2016 tot en met 2025. Velours van 6 mm oogt afgewerkt en vraagt een stofzuiger. Het is een slechte wintermat vergeleken met TPE, omdat smeltwater erin trekt. Kies het als je vooral droge bagage vervoert. Kies een waterdichte mat als de kofferbak natte spullen draagt. De set is voor vijf zitplaatsen, dus een Model X met zeven zitplaatsen heeft een andere vloer.
+
+en: ## Laying a trunk mat
+nl: ## Een kofferbakmat leggen
 
 en: Lay a trunk mat on a clean, dry floor. Tuck the edges into the corners. Put heavy bags on the mat, not beside it, or grit walks under the lip. Rinse TPE. Vacuum carpet. A liner that slides needs the textured underside facing down, and a boot that is free of the old mat underneath.
-nl: Leg een kofferbakmat op een schone, droge vloer. Stop de randen in de hoeken. Zet zware tassen op de mat, niet ernaast, anders loopt grit onder de lip. Spoel TPE af. Stofzuig tapijt. Een mat die schuift heeft de geruwde onderkant naar beneden nodig, en een kofferbak zonder de oude mat eronder.
+nl: Leg een kofferbakmat op een schone, droge vloer. Stop de randen in de hoeken. Zet zware tassen op de mat, niet ernaast, anders loopt grit onder de rand. Spoel TPE af. Stofzuig tapijt. Een mat die schuift, moet met de geruwde onderkant naar beneden liggen, en de oude mat mag er niet onder blijven liggen.
 
-en: Does the Model Y trunk mat fit a seven-seat car? The CYBERBEANS listing says five seats. The seven-seat boot is a different cut.
-nl: Past de kofferbakmat van de Model Y op een auto met zeven zitplaatsen? Het CYBERBEANS-aanbod zegt vijf zitplaatsen. De kofferbak met zeven zitplaatsen is een andere snit.
+en: ## Questions
+nl: ## Vragen
 
-en: Can I use a Juniper floor set in a 2021 Model Y? No. The cabin floor changed with Juniper. The trunk mat is the piece that can span 2020 to 2026 on a five-seat car.
-nl: Kan ik een Juniper-vloerset in een Model Y uit 2021 leggen? Nee. De interieurvloer veranderde met Juniper. De kofferbakmat is het stuk dat op een auto met vijf zitplaatsen van 2020 tot 2026 kan lopen.
+en: ### Does the Model Y trunk mat fit a seven-seat car?
+nl: ### Past de kofferbakmat van de Model Y op een auto met zeven zitplaatsen?
 
-en: Is a trunk organizer a trunk mat? No. An organizer is a box. A mat is the liner under it. The organizer guide covers the boxes.
-nl: Is een kofferbakorganizer een kofferbakmat? Nee. Een organizer is een bak. Een mat is de bekleding eronder. De gids voor organizers dekt de bakken.
+en: No. CYBERBEANS is for five seats. The seven-seat boot is a different cut.
+nl: Nee. CYBERBEANS is voor vijf zitplaatsen. De kofferbak met zeven zitplaatsen is een andere snit.
 
-en: Sources: trunk and floor fit lines on the Amazon.nl pages linked above, and the [Juniper versus older Model Y guide](/model-y-juniper-vs-old-model-y-differences-guide/).
-nl: Bronnen: de pasregels voor kofferbak en vloer op de Amazon.nl-pagina's hierboven, en de [gids Juniper versus oudere Model Y](/nl/model-y-juniper-vs-old-model-y-differences-guide/).
+en: ### Can I use a Juniper floor set in a 2021 Model Y?
+nl: ### Kan ik een Juniper-vloerset in een Model Y uit 2021 leggen?
+
+en: No. The cabin floor changed with Juniper. The trunk mat is the piece that can span 2020 to 2026 on a five-seat car.
+nl: Nee. De interieurvloer veranderde met Juniper. De kofferbakmat is het stuk dat op een auto met vijf zitplaatsen van 2020 tot 2026 kan passen.
+
+en: ### Is a trunk organizer a trunk mat?
+nl: ### Is een kofferbakorganizer een kofferbakmat?
+
+en: No. An organizer is a box. A mat is the liner under it. The organizer guide covers the boxes.
+nl: Nee. Een organizer is een bak. Een mat is de bekleding eronder. De gids voor organizers behandelt de bakken.
+
+en: Sources: the [Juniper versus older Model Y guide](/model-y-juniper-vs-old-model-y-differences-guide/), which sets out the cabin and boot changes between those cars.
+nl: Bronnen: de [gids Juniper versus oudere Model Y](/nl/model-y-juniper-vs-old-model-y-differences-guide/), die de verschillen in interieur en kofferbak tussen die auto's beschrijft.

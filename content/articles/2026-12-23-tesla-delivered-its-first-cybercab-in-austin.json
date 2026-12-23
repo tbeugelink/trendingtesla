@@ -99,8 +99,8 @@
     "hook": "first",
     "hook_clip": false,
     "hook_motion": "The gold Cybercab rolls forward on the Austin street while the skyline and Capitol stay still. The camera holds steady.",
-    "yt_title_en": "Cybercab Drove Itself to First Owner",
-    "yt_title_nl": "Cybercab reed zelf naar eerste eigenaar",
+    "yt_title_en": "Tesla's First Cybercab Delivered Itself",
+    "yt_title_nl": "Tesla's eerste Cybercab leverde zichzelf af",
     "hooks": [
       {
         "text": "Tesla's first Cybercab delivered itself.",
@@ -111,8 +111,8 @@
         "type": "claim"
       },
       {
-        "text": "Tesla's first Cybercab reached a buyer.",
-        "type": "first"
+        "text": "No steering wheel, and no pedals either.",
+        "type": "claim"
       }
     ],
     "hook_pick": {
@@ -120,98 +120,130 @@
       "why": "The self-delivery is the sharpest first-customer claim, and the opening frame is a gold Cybercab driving on an Austin street."
     },
     "loop": {
-      "last": "The first handover is done, and later owners still have to stay inside those streets.",
-      "how": "Later owners still having to stay inside those streets runs straight into Tesla's first Cybercab delivered itself when the Short restarts."
+      "last": "And it can't work as a taxi unless Tesla agrees in writing.",
+      "how": "The taxi limit runs straight into Tesla's first Cybercab delivered itself when the Short restarts."
     },
     "proof": {
       "source": "Business Insider, EVXL and Drive Tesla, 23 December 2026",
       "why": "All three report Tesla's first Cybercab delivery to an external private customer in Austin, with the car driving itself to the buyer's home."
     },
     "learning": {
-      "test": "Open on Tesla's first Cybercab delivering itself, then pay it off with later owners still limited to Tesla's mapped Robotaxi streets."
+      "test": "Open on Tesla's first Cybercab delivering itself, then pay it off with no taxi work unless Tesla agrees in writing."
     },
     "signals": {
       "hook": "first",
-      "note": "A first private Cybercab delivery, paid off by the remaining limits on where later owners can drive."
+      "note": "A first private Cybercab delivery, paid off by the remaining limits on subscription, mapped cities and taxi use."
     },
-    "en": "Tesla's first Cybercab delivered itself. It drove to an Austin buyer's home with no human driver inside. That buyer is Matt Holm, who posted Arrived as the car pulled up. Owners pay twenty-nine thousand nine hundred ninety dollars and two hundred ninety-nine dollars a month, or the car will not drive. Here's why: private Cybercabs can only run in Tesla Robotaxi areas around Austin, Dallas and Miami. The first handover is done, and later owners still have to stay inside those streets.",
-    "nl": "Tesla's eerste Cybercab leverde zichzelf af. Hij reed naar het huis van een koper in Austin, zonder menselijke bestuurder aan boord. Die koper is Matt Holm, die Arrived plaatste toen de auto voorreed. Eigenaren betalen negenentwintigduizend negenhonderdnegentig dollar en tweehonderdnegenennegentig dollar per maand, anders rijdt de auto niet. Daarom: particuliere Cybercabs mogen alleen rijden in Tesla's Robotaxi-gebieden rond Austin, Dallas en Miami. De eerste overdracht is rond, en latere eigenaren moeten nog binnen die straten blijven.",
+    "en": "Tesla's first Cybercab delivered itself. It drove to its buyer's home in Austin with nobody inside. There's no steering wheel and there are no pedals. The car starts at twenty-nine thousand nine hundred ninety dollars, plus two hundred ninety-nine a month, and without that subscription it won't drive. Owners can only use it in parts of Austin, Dallas and Miami. And it can't work as a taxi unless Tesla agrees in writing.",
+    "nl": "Tesla's eerste Cybercab leverde zichzelf af. Hij reed naar het huis van zijn koper in Austin, met niemand aan boord. Er is geen stuur en er zijn geen pedalen. De auto begint bij negenentwintigduizend negenhonderdnegentig dollar, plus tweehonderdnegenennegentig per maand, en zonder dat abonnement rijdt hij niet. Eigenaren kunnen hem alleen gebruiken in delen van Austin, Dallas en Miami. En hij mag niet als taxi werken tenzij Tesla schriftelijk akkoord gaat.",
     "story": [
       {
         "part": "hook",
-        "t": "0-2s",
+        "t": "0-2.5s",
         "text": "Tesla's first Cybercab delivered itself.",
         "overlay": "First Cybercab delivered itself",
-        "visual": "The gold Cybercab driving on an Austin street in daylight, front three-quarter, skyline and Capitol behind. Illustration of the car, not a photograph of Matt Holm or this handover.",
+        "visual": "The gold Cybercab driving on an Austin street in daylight, front three-quarter, skyline and Capitol behind. Thumbnail frame, no logo.",
         "lib": [
           "cybercab-street-day.jpg"
         ],
-        "sfx": "tyres on a city street",
         "stock": false
       },
       {
         "part": "tension",
-        "t": "2-7s",
-        "text": "It drove to an Austin buyer's home with no human driver inside.",
-        "overlay": "Drove home with no driver",
-        "visual": "A gold Cybercab on a highway at sunset, then a gold Cybercab on a city street at dusk. Clean full-car shots of the two-seater.",
+        "t": "2.5-5.5s",
+        "text": "It drove to its buyer's home in Austin with nobody inside.",
+        "overlay": "Drove home with nobody inside",
+        "visual": "The gold Tesla Cybercab with butterfly doors open on a city street at golden hour.",
         "lib": [
-          "cybercab-nap-highway.jpg"
+          "cybercab.jpg"
         ],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "5.5-7.8s",
+        "text": "There's no steering wheel and there are no pedals.",
+        "overlay": "No steering wheel, no pedals",
+        "visual": "Cybercab cabin: dashboard with the centre screen, two seats, no steering wheel.",
+        "lib": [
+          "cybercab-dash-install.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "7.8-9.8s",
+        "text": "The car starts at twenty-nine thousand nine hundred ninety dollars,",
+        "overlay": "$29,990 plus $299 a month",
+        "visual": "The gold Cybercab model photo, full car visible under the price caption.",
         "img": [
-          "models/cc-1.jpg"
+          "models/cybercab.jpg"
         ],
         "stock": false
       },
       {
         "part": "tension",
-        "t": "7-12s",
-        "text": "That buyer is Matt Holm, who posted Arrived as the car pulled up.",
-        "overlay": "Matt Holm posted Arrived",
-        "visual": "The gold Cybercab at a wet riverside kerb at night with both butterfly doors open, then gold Cybercabs parked with the Austin skyline. Not a photograph of Holm.",
+        "t": "9.8-11.7s",
+        "text": "plus two hundred ninety-nine a month,",
+        "overlay": "$29,990 plus $299 a month",
+        "visual": "Gold Cybercab seen from the front, hanging in a red overhead carrier on the assembly line.",
         "lib": [
-          "cybercab-doors-open.jpg"
+          "cybercab-line-front.jpg"
         ],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "11.7-13.8s",
+        "text": "and without that subscription it won't drive.",
+        "overlay": "No subscription, no driving",
+        "visual": "Gold Cybercab rear three-quarter in a fixture, battery pack being fitted from below.",
+        "lib": [
+          "cybercab-rear-battery.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "13.8-15.3s",
+        "text": "Owners can only use it in parts of",
+        "overlay": "Only parts of Austin, Dallas and Miami",
+        "visual": "Dozens of gold Cybercabs parked in rows, city skyline at dusk.",
+        "img": [
+          "topics/cybercab-fleet.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "15.3-17.1s",
+        "text": "Austin, Dallas and Miami.",
+        "overlay": "Only parts of Austin, Dallas and Miami",
+        "visual": "Gold Cybercab-style robotaxis on glowing blue wireless charging pads, Austin skyline at sunset.",
         "img": [
           "topics/wireless-hub-1.jpg"
         ],
         "stock": false
       },
       {
-        "part": "tension",
-        "t": "12-18s",
-        "text": "Owners pay twenty-nine thousand nine hundred ninety dollars and two hundred ninety-nine dollars a month, or the car will not drive.",
-        "overlay": "$29,990 plus $299 a month",
-        "visual": "The Cybercab cabin with two seats and the dashboard screen, no steering wheel, then a gold Cybercab at night on a wet city street.",
+        "part": "payoff",
+        "t": "17.1-18.9s",
+        "text": "And it can't work as a taxi unless Tesla",
+        "overlay": "No taxi work without Tesla's OK",
+        "visual": "The gold Cybercab at a wet riverside kerb at night, both butterfly doors swung up.",
         "lib": [
-          "cybercab-dash-install.jpg"
-        ],
-        "img": [
-          "models/cc-2.jpg"
-        ],
-        "stock": false
-      },
-      {
-        "part": "tension",
-        "t": "18-24s",
-        "text": "Here's why: private Cybercabs can only run in Tesla Robotaxi areas around Austin, Dallas and Miami.",
-        "overlay": "Only in Tesla Robotaxi areas",
-        "visual": "A silver Model Y Robotaxi next to a gold Cybercab with the Austin skyline, then dozens of gold Cybercabs parked in rows at dusk.",
-        "img": [
-          "topics/robotaxi-vs-cybercab.jpg",
-          "topics/cybercab-fleet.jpg"
+          "cybercab-doors-open.jpg"
         ],
         "stock": false
       },
       {
         "part": "payoff",
-        "t": "24-30s",
-        "text": "The first handover is done, and later owners still have to stay inside those streets.",
-        "overlay": "Later owners stay on mapped streets",
-        "visual": "Gold Cybercabs on glowing blue wireless charging pads with the Austin skyline at sunset, then a gold Cybercab driving on an Austin street. Distinct from a close crop of the opening frame.",
-        "img": [
-          "topics/wireless-hub-1.jpg",
-          "models/cc-3.jpg"
+        "t": "18.9-20.8s",
+        "text": "agrees in writing.",
+        "overlay": "No taxi work without Tesla's OK",
+        "visual": "The Cybercab at a riverside kerb at night with both doors open, arrived.",
+        "lib": [
+          "cybercab-nap-arrival.jpg"
         ],
         "stock": false
       }

@@ -101,7 +101,7 @@
       "why": "The 21 percent jump is the claim, and the first frame is a Cybertruck from behind with the red light bar on."
     },
     "loop": {
-      "last": "Until then, used buyers are already paying scarcity prices.",
+      "last": "Until then, buyers pay scarcity prices.",
       "how": "Scarcity prices run straight into used Cybertruck prices jumped 21 percent when the Short restarts."
     },
     "proof": {
@@ -113,10 +113,10 @@
     },
     "signals": {
       "hook": "claim",
-      "note": "A used-price jump claim, paid off by scarcity pricing while production still runs to summer 2027."
+      "note": "A used-price jump claim, paid off by scarcity pricing while production still runs to 2027."
     },
-    "en": "Used Cybertruck prices jumped 21%. Here's why: Tesla says production will wind down for Cybercab, and used values moved after that. Even wilder: a 2024 truck went from about $68,000 to $87,000. That means used Cyberbeasts now ask more than a new $114,990 order. Plug wholesale prices rose 15%, and 1 in 5 sales hit six figures. Asking prices are not closed sales, and production still runs to summer 2027. Until then, used buyers are already paying scarcity prices.",
-    "nl": "Tweedehands Cybertruckprijzen stegen 21%. Daarom: Tesla zegt dat de productie wordt afgebouwd voor de Cybercab, en de occasions werden daarna duurder. Nog gekker: een truck uit 2024 ging van ongeveer $68.000 naar $87.000. Dat betekent dat gebruikte Cyberbeasts nu meer vragen dan een nieuwe order van $114.990. De groothandelsprijzen bij Plug stegen 15%, en 1 op de 5 verkopen haalde zes cijfers. Vraagprijzen zijn geen afgesloten verkopen, en de productie loopt nog tot de zomer van 2027. Tot die tijd betalen kopers van occasions al schaarsteprijzen.",
+    "en": "Used Cybertruck prices jumped 21%. Here's why: Tesla says production will wind down for Cybercab. A 2024 truck then went from $68,000 to $87,000. Used Cyberbeasts now ask more than new. Plug prices rose 15%, and 1 in 5 hit six figures. Asking prices are not closed sales, and production runs to 2027. Until then, buyers pay scarcity prices.",
+    "nl": "Tweedehands Cybertruckprijzen stegen 21%. Daarom: Tesla zegt dat de productie wordt afgebouwd voor de Cybercab. Een truck uit 2024 ging toen van $68.000 naar $87.000. Gebruikte Cyberbeasts vragen nu meer dan nieuw. De prijzen bij Plug stegen 15%, en 1 op de 5 haalde zes cijfers. Vraagprijzen zijn geen afgesloten verkopen, en de productie loopt tot 2027. Tot die tijd betalen kopers schaarsteprijzen.",
     "story": [
       {
         "part": "hook",
@@ -133,9 +133,9 @@
       },
       {
         "part": "tension",
-        "t": "2-8s",
-        "text": "Here's why: Tesla says production will wind down for Cybercab, and used values moved after that.",
-        "overlay": "Production wind-down for Cybercab",
+        "t": "2-7s",
+        "text": "Here's why: Tesla says production will wind down for Cybercab.",
+        "overlay": "Wind-down for Cybercab",
         "visual": "Many Cybertrucks in rows at sunset, then a Cybertruck from the front three-quarter at sunset.",
         "img": [
           "topics/cybertruck-fleet.jpg",
@@ -145,8 +145,8 @@
       },
       {
         "part": "tension",
-        "t": "8-13s",
-        "text": "Even wilder: a 2024 truck went from about $68,000 to $87,000.",
+        "t": "7-12s",
+        "text": "A 2024 truck then went from $68,000 to $87,000.",
         "overlay": "From $68,000 to $87,000",
         "visual": "A Cybertruck towing a caravan at sunset, then a Cybertruck by a mountain lake with the bed open.",
         "img": [
@@ -157,50 +157,48 @@
       },
       {
         "part": "tension",
-        "t": "13-18s",
-        "text": "That means used Cyberbeasts now ask more than a new $114,990 order.",
+        "t": "12-16s",
+        "text": "Used Cyberbeasts now ask more than new.",
         "overlay": "Used Cyberbeast asks above new",
-        "visual": "A Cyberbeast on a dusty desert trail, then a Cybertruck on a wet city street at night.",
+        "visual": "A Cyberbeast on a dusty desert trail, then a Cybertruck from the front three-quarter at sunset.",
         "img": [
           "models/cb-2.jpg",
-          "models/ct-1.jpg"
+          "models/ct-3.jpg"
         ],
         "stock": false
       },
       {
         "part": "tension",
-        "t": "18-23s",
-        "text": "Plug wholesale prices rose 15%, and 1 in 5 sales hit six figures.",
+        "t": "16-20s",
+        "text": "Plug prices rose 15%, and 1 in 5 hit six figures.",
         "overlay": "1 in 5 Plug sales hit $100,000",
-        "visual": "Five Cybertrucks on cracked desert ground at sunset, then many Cybertrucks in rows.",
+        "visual": "Many Cybertrucks in rows at sunset, then a Cybertruck towing a caravan.",
         "img": [
-          "models/ct-5.jpg",
-          "topics/cybertruck-fleet.jpg"
+          "topics/cybertruck-fleet.jpg",
+          "models/ct-2.jpg"
         ],
         "stock": false
       },
       {
         "part": "tension",
-        "t": "23-29s",
-        "text": "Asking prices are not closed sales, and production still runs to summer 2027.",
+        "t": "20-25s",
+        "text": "Asking prices are not closed sales, and production runs to 2027.",
         "overlay": "Asks are not closed sales",
-        "visual": "A Cybertruck parked on a wet city street at dusk, then a Cybertruck from the front three-quarter at sunset.",
-        "lib": [
-          "cybertruck-front-city.jpg"
-        ],
+        "visual": "A Cybertruck by a mountain lake with the bed open, then a Cybertruck from the front three-quarter at sunset.",
         "img": [
+          "lib/cybertruck-bed-open.jpg",
           "models/ct-3.jpg"
         ],
         "stock": false
       },
       {
         "part": "payoff",
-        "t": "29-34s",
-        "text": "Until then, used buyers are already paying scarcity prices.",
-        "overlay": "Buyers already pay scarcity",
-        "visual": "A Cybertruck by a mountain lake with the bed open, then the rear light bar from the opening.",
+        "t": "25-28s",
+        "text": "Until then, buyers pay scarcity prices.",
+        "overlay": "Buyers pay scarcity prices",
+        "visual": "A Cyberbeast on a dusty desert trail, then the rear light bar from the opening.",
         "img": [
-          "lib/cybertruck-bed-open.jpg"
+          "models/cb-2.jpg"
         ],
         "lib": [
           "cybertruck-rear-light.jpg"

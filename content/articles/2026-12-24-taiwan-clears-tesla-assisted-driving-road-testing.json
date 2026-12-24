@@ -1,0 +1,243 @@
+{
+  "slug": "taiwan-clears-tesla-assisted-driving-road-testing",
+  "date": "2026-12-24",
+  "time": "08:31",
+  "category": "fsd",
+  "models": [
+    "model-3",
+    "model-y"
+  ],
+  "layer": "tesla",
+  "topic": "fsd",
+  "card": {
+    "en": "Taiwan clears Tesla Assisted Driving road testing",
+    "nl": "Taiwan keurt wegtests Tesla Assisted Driving goed"
+  },
+  "image": "topics/fsd-2.jpg",
+  "image_lock": true,
+  "images": [
+    "topics/fsd-2.jpg",
+    "lib/fsd-screen-city.jpg",
+    "lib/fsd-screen-rain-night.jpg",
+    "topics/fsd-camera-view.jpg",
+    "topics/camera-rain.jpg",
+    "models/m3h-1.jpg"
+  ],
+  "real_photos": [
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:20260115_154806_Tesla_Model_3_demo.jpg",
+      "describe": "a grey Tesla Model 3 demo car inside a shopping mall in Taichung, Taiwan, in January 2026, not a photograph of the 24 December 2026 approval or of road testing"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:20260115_154817_Taichung_Tesla_Model_Y_demo.jpg",
+      "describe": "a white Tesla Model Y demo car with the front trunk open inside a shopping mall in Taichung, Taiwan, in January 2026, not a photograph of the 24 December 2026 approval or of road testing"
+    }
+  ],
+  "credits": [
+    {
+      "credit": "TrendingTesla library images of a Tesla cabin on a city street with the driving screen, of a city driving visualisation at dusk, of a rainy roundabout visualisation, of a side camera on a wet Tesla, of a windscreen camera in rain, and of a red Model 3 on a wet city street. Wikimedia Commons CC0 photographs of a grey Model 3 demo car and a white Model Y demo car in a Taichung shopping mall in January 2026. Not photographs of the 24 December 2026 Taiwan approval or of the road testing",
+      "page": "https://trendingtesla.com/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "MOTC — 交通部核定智慧輔助駕駛系統道路測試計畫 (115.12.24)",
+      "url": "https://x.com/dAAAb/status/2135999847341654050"
+    },
+    {
+      "title": "Tesla Taiwan — TAD on-road testing announcement, 24 December 2026",
+      "url": "https://x.com/ryanwang/status/2135997101142061207"
+    },
+    {
+      "title": "ETtoday — 交通部核准特斯拉TAD在台灣道路測試 須先跑5600公里",
+      "url": "https://www.ettoday.net/news/20261224/3294249.htm"
+    },
+    {
+      "title": "CNA — Tesla在台申請FSD駕駛監督系統 推全自動輔助駕駛上路",
+      "url": "https://www.cna.com.tw/news/afe/202606160117.aspx"
+    },
+    {
+      "title": "CNA — 特斯拉輔助駕駛獲歐盟成員國支持 可望全境推出",
+      "url": "https://www.cna.com.tw/news/aopl/202612150296.aspx"
+    }
+  ],
+  "label": {
+    "style": "c",
+    "en": {
+      "sub": "TAIWAN",
+      "text": "ROAD TESTS"
+    },
+    "nl": {
+      "sub": "TAIWAN",
+      "text": "WEGTESTS"
+    }
+  },
+  "gen_image": {
+    "prompt": "Editorial illustration of the same Tesla cabin as the city reference, left-hand drive, driver's hands on the wheel, centre screen showing a blue driving path through a dense Asian city street with cars and scooters ahead, traffic lights far ahead with no readable text, the cabin large and sharp in the horizontal centre, calm dashboard in the lower-left third, daylight, no faces, no logos other than the wheel mark, no text, no licence plate. An illustration of assisted driving in mixed city traffic, not a photograph of the 24 December 2026 Taiwan approval or of any person.",
+    "subject": "Tesla cabin, left-hand drive, hands on the wheel, blue driving path on a dense city street, as in the city reference",
+    "refs": [
+      {
+        "src": "lib/fsd-screen-city.jpg"
+      },
+      {
+        "src": "lib/fsd-screen-rain-night.jpg"
+      }
+    ],
+    "profile": "editorial",
+    "category": "A",
+    "describe": "Illustration of a Tesla cabin in dense city traffic with hands on the wheel. Not a photograph of the 24 December 2026 Taiwan approval.",
+    "extra": [
+      {
+        "prompt": "Inside the same Tesla, left-hand drive, the driver's hands on the wheel, the centre screen showing a blue driving path through a rainy city roundabout, daylight through the windscreen, no readable text on the screen, no faces, no logos other than the wheel mark",
+        "describe": "The same Tesla cabin, hands on the wheel, blue driving path on a rainy city roundabout"
+      },
+      {
+        "prompt": "A grey Tesla Model 3 seen from the front three-quarter on a dense city street, left-hand drive, right side of the road, the car large in the horizontal centre, calm asphalt in the lower-left third, no people, no faces, no readable signs, no text, no licence plate",
+        "describe": "A grey Model 3 on a city street, front three-quarter view, right side of the road"
+      }
+    ]
+  },
+  "en": {
+    "title": "Taiwan clears Tesla Assisted Driving road testing",
+    "description": "On 24 December 2026 Taiwan's Ministry of Transportation and Communications approved domestic on-road testing for Tesla Assisted Driving. Testing starts on 28 December 2026, and owners still cannot switch the system on.",
+    "body": "<p>Taiwan has cleared Tesla Assisted Driving for domestic on-road testing, and Tesla Taiwan says the tests start on 28 December 2026. On 24 December 2026 the Ministry of Transportation and Communications approved the domestic test plan for the system, which Tesla will brand locally as TESLA 智慧輔助駕駛, or TESLA Smart Assisted Driving. That name follows the global shift from FSD to Tesla Assisted Driving. The ministry expects about 5,600 kilometres of real-world driving on local roads. Tesla Taiwan expects the work to finish in the first quarter of 2027, after which the results go to the authorities for final review. The approval is strictly for on-road testing. It does not yet open the system to general customers or owners.</p>\n<h2>What did Taiwan approve?</h2>\n<p><strong>A domestic on-road testing plan for Tesla Assisted Driving, and nothing more.</strong> The ministry's Department of Public Transportation and Supervision issued the approval on 24 December 2026, and Tesla Taiwan announced the same decision the same day. ETtoday reports that the ministry formally approved the plan and stressed that the scope is limited to road testing. Taiwan Tesla submitted the application on 15 June 2026, and CNA reported Tesla Taiwan's public announcement of that filing on 16 June 2026. The Vehicle Safety Certification Center held expert technical review meetings in July and September 2026. Tesla Taiwan says it submitted the final revised test plan, with added safety indicators, in November 2026. Approval of a test plan still leaves the customer question open, because a cleared test is not a cleared product.</p>\n<h2>When do the road tests start, and how far must the cars drive?</h2>\n<p><strong>Tesla Taiwan says on-road testing begins on 28 December 2026, with expected completion in the first quarter of 2027.</strong> The ministry set an expected distance of 5,600 kilometres of real-world road testing on local roads. Tesla Taiwan says that after the tests finish, the results will be submitted to the authorities for final review before any rollout decision. A start date and a kilometre target still do not put the software in owners' cars. The tests also have to prove the system on Taiwan's own streets, where the traffic mix is the next problem the plan has to meet.</p>\n<h2>So what must the test cars cover on Taiwanese roads?</h2>\n<p><strong>The ministry requires complex local traffic, including multi-branch intersections, asymmetric offset intersections and unsignalized intersections, plus objective metrics that compare human driving with driving while the system is enabled.</strong> Tesla Taiwan describes two pillars, performance and safety. Its plan uses 40 representative Taiwanese scenarios, including construction zones and multi-branch intersections, and four test routes covering highways, city alleys and mountain roads. The routes are designed to validate recognition of local traffic signals, road markings, pedestrians, and mixed car and motorcycle traffic. Those local checks still need independent eyes in the car, because the ministry also set a separate monitoring plan.</p>\n<h2>How is safety monitored during the tests?</h2>\n<p><strong>The ministry approved an independent monitoring plan from the Vehicle Safety Certification Center at the same time: trained monitors ride along, record video throughout, and do not intervene in vehicle operation.</strong> If a traffic accident happens during testing, it must be reported immediately to the Vehicle Safety Certification Center and the ministry, and the operator must submit a written report within 24 hours. Independent monitoring covers the test period. It does not decide whether customers may later use the system. That decision still sits after the kilometres are done.</p>\n<h2>What happens after the tests finish?</h2>\n<p><strong>Tesla must submit its test report together with the monitoring report from the Vehicle Safety Certification Center for expert technical review, and then return to the ministry for a final decision on customer availability.</strong> The ministry and Tesla Taiwan both describe that sequence. Until that review is done, owners in Taiwan still wait. The local rename also continues in the meantime: Tesla Taiwan says the website and local documentation will be renamed progressively to TESLA Smart Assisted Driving. A finished test report still leaves Taiwan outside the markets where the system is already rolling out.</p>\n<h2>How does this sit next to Europe?</h2>\n<p><strong>Tesla cites Taiwan's similar regulatory framework and testing basis to the European Union, where 27 EU member states backed EU-wide expansion on 15 December 2026.</strong> CNA reported that member-state support. <a href=\"/eu-approves-tesla-assisted-driving-for-all-members/\">An earlier report covered that EU vote</a>. <a href=\"/germany-approves-tesla-assisted-driving/\">Germany later cleared Tesla Assisted Driving for rollout</a>, while Taiwan has cleared testing only. <a href=\"/south-korea-begins-tesla-fsd-review/\">South Korea has opened a technical review of Tesla FSD</a>, a different stage from Taiwan's approved road tests. In Taiwan the tests can start, the 5,600 kilometres still have to be driven, and customers cannot use the system yet.</p>"
+  },
+  "nl": {
+    "title": "Taiwan keurt wegtests Tesla Assisted Driving goed",
+    "description": "Op 24 december 2026 keurde het Taiwanese ministerie van Verkeer en Communicatie binnenlandse wegtests voor Tesla Assisted Driving goed. De tests beginnen op 28 december 2026, en eigenaren kunnen het systeem nog niet aanzetten.",
+    "body": "<p>Taiwan heeft Tesla Assisted Driving toegelaten voor binnenlandse wegtests, en Tesla Taiwan zegt dat die tests op 28 december 2026 beginnen. Op 24 december 2026 keurde het ministerie van Verkeer en Communicatie het binnenlandse testplan goed voor het systeem, dat Tesla lokaal TESLA 智慧輔助駕駛 noemt, oftewel TESLA Smart Assisted Driving. Die naam volgt de wereldwijde verschuiving van FSD naar Tesla Assisted Driving. Het ministerie verwacht ongeveer 5.600 kilometer echte ritten op lokale wegen. Tesla Taiwan verwacht dat het werk in het eerste kwartaal van 2027 klaar is, waarna de resultaten naar de autoriteiten gaan voor een laatste beoordeling. De goedkeuring geldt strikt voor wegtests. Het systeem gaat nog niet open voor gewone klanten of eigenaren.</p>\n<h2>Wat heeft Taiwan goedgekeurd?</h2>\n<p><strong>Een binnenlands plan voor wegtests van Tesla Assisted Driving, en verder niets.</strong> De afdeling Openbaar vervoer en toezicht van het ministerie gaf de goedkeuring op 24 december 2026, en Tesla Taiwan maakte hetzelfde besluit dezelfde dag bekend. ETtoday meldt dat het ministerie het plan formeel goedkeurde en benadrukte dat de reikwijdte beperkt blijft tot wegtests. Taiwan Tesla diende de aanvraag in op 15 juni 2026, en CNA meldde de openbare aankondiging van Tesla Taiwan over die indiening op 16 juni 2026. Het Vehicle Safety Certification Center hield in juli en september 2026 technische beoordelingsvergaderingen met experts. Tesla Taiwan zegt dat het in november 2026 het definitieve herziene testplan indiende, met extra veiligheidsindicatoren. Goedkeuring van een testplan laat de vraag van de klant nog open, want een toegelaten test is nog geen toegelaten product.</p>\n<h2>Wanneer beginnen de wegtests, en hoe ver moeten de auto's rijden?</h2>\n<p><strong>Tesla Taiwan zegt dat de wegtests op 28 december 2026 beginnen, met een verwachte afronding in het eerste kwartaal van 2027.</strong> Het ministerie zette een verwachte afstand van 5.600 kilometer echte wegtests op lokale wegen. Tesla Taiwan zegt dat de resultaten na afloop naar de autoriteiten gaan voor een laatste beoordeling, voordat er een besluit over uitrol valt. Een startdatum en een kilometradoel zetten de software nog niet in de auto van de eigenaar. De tests moeten het systeem ook op de eigen straten van Taiwan bewijzen, waar de verkeersmix het volgende probleem is dat het plan moet aankunnen.</p>\n<h2>Dus wat moeten de testauto's op Taiwanese wegen aankunnen?</h2>\n<p><strong>Het ministerie eist complex lokaal verkeer, waaronder kruispunten met meerdere takken, asymmetrische verschoven kruispunten en kruispunten zonder verkeerslichten, plus objectieve maatstaven die menselijk rijden vergelijken met rijden terwijl het systeem aanstaat.</strong> Tesla Taiwan beschrijft twee pijlers: prestaties en veiligheid. Het plan gebruikt 40 representatieve Taiwanese scenario's, waaronder wegwerkzaamheden en kruispunten met meerdere takken, en vier testroutes over snelwegen, stadsteegjes en bergwegen. De routes moeten aantonen dat het systeem lokale verkeersborden, wegmarkeringen, voetgangers en gemengd auto- en scooterverkeer herkent. Die lokale controles hebben nog onafhankelijke ogen in de auto nodig, want het ministerie zette ook een apart toezichtsplan vast.</p>\n<h2>Hoe wordt de veiligheid tijdens de tests bewaakt?</h2>\n<p><strong>Het ministerie keurde tegelijk een onafhankelijk toezichtsplan van het Vehicle Safety Certification Center goed: getrainde toezichthouders rijden mee, nemen de hele rit op video op en grijpen niet in de bediening van de auto in.</strong> Als er tijdens de tests een verkeersongeval gebeurt, moet dat meteen worden gemeld aan het Vehicle Safety Certification Center en het ministerie, en de uitvoerder moet binnen 24 uur een schriftelijk rapport indienen. Onafhankelijk toezicht dekt de testperiode. Het beslist niet of klanten het systeem later mogen gebruiken. Dat besluit komt pas nadat de kilometers zijn gereden.</p>\n<h2>Wat gebeurt er als de tests klaar zijn?</h2>\n<p><strong>Tesla moet het testrapport samen met het toezichtsrapport van het Vehicle Safety Certification Center indienen voor een technische beoordeling door experts, en daarna terug naar het ministerie voor een eindbesluit over beschikbaarheid voor klanten.</strong> Het ministerie en Tesla Taiwan beschrijven die volgorde allebei. Tot die beoordeling klaar is, wachten eigenaren in Taiwan nog. De lokale naamswijziging loopt intussen door: Tesla Taiwan zegt dat de website en lokale documentatie geleidelijk worden hernoemd naar TESLA Smart Assisted Driving. Een afgerond testrapport laat Taiwan nog buiten de markten waar het systeem al wordt uitgerold.</p>\n<h2>Hoe verhoudt dit zich tot Europa?</h2>\n<p><strong>Tesla wijst op het vergelijkbare regelgevingskader en de testbasis van Taiwan en de Europese Unie, waar 27 EU-lidstaten op 15 december 2026 een uitbreiding in de hele unie steunden.</strong> CNA meldde die steun van de lidstaten. <a href=\"/nl/eu-approves-tesla-assisted-driving-for-all-members/\">Een eerder verslag ging over die EU-stemming</a>. <a href=\"/nl/germany-approves-tesla-assisted-driving/\">Duitsland liet Tesla Assisted Driving later toe voor de uitrol</a>, terwijl Taiwan alleen tests heeft toegelaten. <a href=\"/nl/south-korea-begins-tesla-fsd-review/\">Zuid-Korea is begonnen aan een technische beoordeling van Tesla FSD</a>, een andere fase dan de goedgekeurde wegtests in Taiwan. In Taiwan kunnen de tests beginnen, moeten de 5.600 kilometer nog worden gereden, en kunnen klanten het systeem nog niet gebruiken.</p>"
+  },
+  "short": {
+    "hook": "claim",
+    "hook_clip": false,
+    "hook_motion": "Traffic moves on the city street ahead while the Tesla cabin stays centred. The camera holds steady.",
+    "yt_title_en": "Taiwan Cleared Tesla Assisted Driving Tests",
+    "yt_title_nl": "Taiwan keurde Tesla-wegtests goed",
+    "hooks": [
+      {
+        "text": "Taiwan just cleared Tesla road testing.",
+        "type": "claim"
+      },
+      {
+        "text": "Tesla must drive 5,600 kilometres in Taiwan.",
+        "type": "number"
+      },
+      {
+        "text": "Taiwan owners still cannot use Assisted Driving.",
+        "type": "consequence"
+      }
+    ],
+    "hook_pick": {
+      "index": 0,
+      "why": "Taiwan clearing road testing is the claim, and the first frame is a Tesla cabin on a city street with the driving screen."
+    },
+    "loop": {
+      "last": "After that, Tesla still needs a final review before any customer rollout.",
+      "how": "The final review before any customer rollout runs straight into Taiwan just clearing Tesla road testing when the Short restarts."
+    },
+    "proof": {
+      "source": "MOTC, Tesla Taiwan and ETtoday, 24 December 2026",
+      "why": "All three report that Taiwan approved Tesla Assisted Driving for on-road testing only, with about 5,600 kilometres of local driving, and that owners still cannot use the system."
+    },
+    "learning": {
+      "test": "Open on Taiwan clearing Tesla road testing, then pay it off with a final review still required before any customer rollout."
+    },
+    "signals": {
+      "hook": "claim",
+      "note": "A testing-only approval claim, paid off by a final review still standing before any customer rollout."
+    },
+    "en": "Taiwan just cleared Tesla road testing. That means the cars can go on local roads from December twenty-eighth, while owners still cannot switch the system on. Here's why the wait continues: Tesla must drive about five thousand six hundred kilometres on local roads. Those routes cover highways, city alleys and mountain roads, including mixed car and motorcycle traffic. Trained monitors ride along and record video throughout, and they do not take over the car. After that, Tesla still needs a final review before any customer rollout.",
+    "nl": "Taiwan heeft zojuist wegtests voor Tesla goedgekeurd. Dat betekent dat de auto's vanaf achtentwintig december de lokale weg op kunnen, terwijl eigenaren het systeem nog niet kunnen aanzetten. Daarom blijft het wachten: Tesla moet ongeveer vijfduizend zeshonderd kilometer op lokale wegen rijden. Die routes gaan over snelwegen, stadsteegjes en bergwegen, inclusief gemengd auto- en scooterverkeer. Getrainde toezichthouders rijden mee en nemen alles op video op, en ze nemen de auto niet over. Daarna heeft Tesla nog een laatste beoordeling nodig voordat klanten het systeem kunnen gebruiken.",
+    "story": [
+      {
+        "part": "hook",
+        "t": "0-2s",
+        "text": "Taiwan just cleared Tesla road testing.",
+        "overlay": "Taiwan cleared Tesla road testing",
+        "visual": "A Tesla cabin on a city street, left-hand drive, with the driving screen. Illustration of assisted driving, not a photograph of the Taiwan approval.",
+        "img": [
+          "topics/fsd-2.jpg"
+        ],
+        "sfx": "tyres on a city street",
+        "lock": true,
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "2-8s",
+        "text": "That means the cars can go on local roads from December twenty-eighth, while owners still cannot switch the system on.",
+        "overlay": "Owners still cannot switch it on",
+        "visual": "A city cabin at dusk with the driving visualisation, then a grey Model 3 demo car in a Taichung mall in January 2026.",
+        "img": [
+          "lib/fsd-screen-city.jpg"
+        ],
+        "photo": [
+          {
+            "q": [
+              "Tesla Model 3 demo Taichung",
+              "20260115 Tesla Model 3 demo"
+            ],
+            "want": "a grey Tesla Model 3 demo car inside a shopping mall in Taichung, Taiwan, not a photograph of road testing"
+          }
+        ],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "8-14s",
+        "text": "Here's why the wait continues: Tesla must drive about five thousand six hundred kilometres on local roads.",
+        "overlay": "5,600 km of local road tests",
+        "visual": "A rainy roundabout visualisation, then a windscreen camera in rain.",
+        "img": [
+          "lib/fsd-screen-rain-night.jpg",
+          "topics/camera-rain.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "14-19s",
+        "text": "Those routes cover highways, city alleys and mountain roads, including mixed car and motorcycle traffic.",
+        "overlay": "Highways, alleys, mountain roads",
+        "visual": "A side camera on a wet Tesla, then a red Model 3 on a wet city street.",
+        "img": [
+          "topics/fsd-camera-view.jpg",
+          "models/m3h-1.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "19-24s",
+        "text": "Trained monitors ride along and record video throughout, and they do not take over the car.",
+        "overlay": "Monitors ride along, no takeover",
+        "visual": "A Tesla cabin on a city street with the driving screen, then a city driving visualisation at dusk.",
+        "img": [
+          "topics/fsd-2.jpg",
+          "lib/fsd-screen-city.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "payoff",
+        "t": "24-29s",
+        "text": "After that, Tesla still needs a final review before any customer rollout.",
+        "overlay": "Final review before any rollout",
+        "visual": "A white Model Y demo car in a Taichung mall in January 2026, then the city cabin from the opening.",
+        "photo": [
+          {
+            "q": [
+              "Taichung Tesla Model Y demo",
+              "20260115 Taichung Tesla Model Y"
+            ],
+            "want": "a white Tesla Model Y demo car with the front trunk open inside a shopping mall in Taichung, Taiwan, not a photograph of road testing"
+          }
+        ],
+        "img": [
+          "topics/fsd-2.jpg"
+        ],
+        "stock": false
+      }
+    ]
+  }
+}

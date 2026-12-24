@@ -25,7 +25,7 @@
   ],
   "credits": [
     {
-      "credit": "TrendingTesla library photos of a Cybertruck. Not photographs of a used-car listing or of the production wind-down.",
+      "credit": "TrendingTesla",
       "page": "https://trendingtesla.com/"
     }
   ],
@@ -35,16 +35,28 @@
       "url": "https://www.reuters.com/business/autos-transportation/tesla-wind-down-cybertruck-production-texas-gigafactory-next-year-musk-says-2026-11-06/"
     },
     {
+      "title": "CNET — Tesla to End Cybertruck Production in 2027",
+      "url": "https://www.cnet.com/home/electric-vehicles/tesla-ends-cybertruck-production-2027/"
+    },
+    {
+      "title": "Not a Tesla App — Tesla Raises Cyberbeast Price Again, Ends Cybertruck Leases",
+      "url": "https://www.notateslaapp.com/news/5079/tesla-raises-cyberbeast-price-again-ends-cybertruck-leases"
+    },
+    {
       "title": "Transport Topics / Bloomberg — Used Cybertrucks command high prices",
       "url": "https://www.ttnews.com/articles/used-cybertrucks-high-prices"
     },
     {
-      "title": "CBS News — Used Cybertruck prices jump as Tesla production end nears",
-      "url": "https://www.cbsnews.com/news/used-cybertruck-prices-jump-tesla-production-end/"
-    },
-    {
       "title": "EVXL — Used Cybertruck prices up 21 percent after Tesla wind-down",
       "url": "https://evxl.co/2026/12/20/used-cybertruck-prices-21-percent-after-tesla-wind-down/"
+    },
+    {
+      "title": "EVXL — Cybertruck US sales total 70,788",
+      "url": "https://evxl.co/2026/12/02/cybertruck-all-time-sales/"
+    },
+    {
+      "title": "CBS News — Used Cybertruck prices jump as Tesla production end nears",
+      "url": "https://www.cbsnews.com/news/used-cybertruck-prices-jump-tesla-production-end/"
     },
     {
       "title": "Yahoo Finance / Benzinga — Elon Musk may be pulling the plug on the Cybertruck",
@@ -53,6 +65,18 @@
     {
       "title": "Visor.vin — Used Tesla Cybertruck prices",
       "url": "https://visor.vin/research/used-car-prices/tesla/cybertruck"
+    },
+    {
+      "title": "Visor.vin — Used Ford F-150 Lightning prices",
+      "url": "https://visor.vin/research/used-car-prices/ford/f-150-lightning"
+    },
+    {
+      "title": "iSeeCars — Tesla’s Cybertruck Is the Fastest-Selling Used Truck",
+      "url": "https://www.iseecars.com/articles/teslas-cybertruck-is-the-fastest-selling-used-truck"
+    },
+    {
+      "title": "Engadget — Tesla’s Cybertruck is winding down in production but gearing up in the used market",
+      "url": "https://www.engadget.com/2345261/tesla-cybertruck-used-market-growth/"
     }
   ],
   "label": {
@@ -68,13 +92,13 @@
   },
   "en": {
     "title": "Used Cybertruck prices climbed up to 21%",
-    "description": "Average used Cybertruck prices in the United States rose as much as 21% after Tesla said it would wind down production. Five trackers do not measure the same thing, and asking prices are not closed sales.",
-    "body": "<p>Used Cybertruck prices in the United States climbed as much as 21% since Elon Musk said Tesla would wind down production. Exponential Markets, via Bloomberg and EVXL, puts that surge after the early-November announcement. A 2024 Cybertruck near $68,000 six months earlier now sits near $87,000. On 6 November 2026 Musk posted on X that Tesla would wind down Cybertruck production at Gigafactory Texas around mid-2027 for more Cybercab production. Reuters and CNET reported that post. Tesla later pushed the planned end to the end of summer 2027 to finish the backlog, according to Not a Tesla App and EVXL. The jump still depends on what each tracker counts.</p><h2>How far have used prices moved?</h2><p><strong>Used prices have moved by double digits, and the jump depends on whether the figure is a sale, a wholesale auction, or an asking price.</strong> Our calculation from the Exponential Markets series is $87,000 minus $68,000, or $19,000, a 27.9% rise in about six months. Recharged, reported by CBS News, says advertised retail prices in mid-December were about 17% higher than before the November announcement. Plug reported on 21 December that wholesale prices are up 15%, and 1 in 5 recent Cybertruck sales there fetched $100,000 or more. The wider used-car market was not rising similarly.</p><h2>What do the five trackers actually measure?</h2><p><strong>They do not measure the same thing, so 21% is one reading among several.</strong> Exponential Markets tracks a used-car index. Plug tracks wholesale sales. Recharged reports advertised retail prices. CarGurus and Visor.vin report dealer asking prices, not closed sales.</p><table class=\"gtable\"><caption>Five used Cybertruck price trackers</caption><thead><tr><th>Tracker</th><th>Type</th><th>Price/Move</th><th>Note</th></tr></thead><tbody><tr><td>Exponential Markets</td><td>Sales index</td><td>+21%; about $68,000 to $87,000</td><td>Bloomberg and EVXL, one dataset</td></tr><tr><td>Recharged</td><td>Advertised retail</td><td>About 17% higher</td><td>CBS News, mid-December</td></tr><tr><td>Plug</td><td>Wholesale</td><td>+15%; 1 in 5 sales at $100,000+</td><td>CBS News and Transport Topics</td></tr><tr><td>CarGurus</td><td>Dealer asking</td><td>$97,047; +8.12% / 30 days; +21.48% / 90 days</td><td>Used-car index fell 1.67% in a month</td></tr><tr><td>Visor.vin</td><td>Dealer asking</td><td>$102,778; 463 listings; +6.1%</td><td>24 December 2026, 25,425 average miles</td></tr></tbody></table><p>Yahoo Finance and Benzinga reported CarGurus, while EVXL cited an earlier $96,952. Asking prices can sit above what a buyer pays, and Tesla still plans to build until summer 2027.</p><h2>So why are used trucks now near new prices?</h2><p><strong>Used Cybertrucks trade near, and sometimes above, the remaining new-order price because new supply is narrowing.</strong> On 24 November 2026 Tesla raised the US Cyberbeast price by $5,000 from $109,990 to $114,990 before fees and taxes, stopped leases on new orders, and kept Cyberbeast as the only trim open for new US orders, with deliveries estimated from March to June 2027. Not a Tesla App and EVXL reported those changes. CBS News cites Tesla's site listing a dual-motor truck around $82,000 beside Cyberbeast near $115,000. Bloomberg and Transport Topics note that $87,000 used is roughly $5,000 above a new version in the fall. Visor's used Cyberbeast average is $121,892 across 81 listings. Our calculation: $121,892 minus $114,990 is $6,902, or 6.0% above a new order. Recharged's CBS example lists a 2024 truck with about 2,000 miles at $93,579 in December 2024, against $96,408 this month with about 32,000 miles. Our calculation: that is $2,829, or 3.02%, despite 30,000 more miles. The used fleet itself is still small.</p><h2>How scarce is the Cybertruck on the used market?</h2><p><strong>The US fleet is small relative to Tesla's earlier volume target, and used trucks already left lots quickly.</strong> Kelley Blue Book and Cox Automotive estimate 70,788 US Cybertrucks sold from January 2024 through September 2026: 38,965 in 2024, 20,237 in 2025, down 48.1%, and 11,586 through September 2026, down 28.0% versus 16,097. EVXL, CBS News and Transport Topics report those figures. Musk targeted roughly 250,000 a year by 2025 in October 2023. Our calculation: 70,788 divided by 250,000 is 28.3% of one planned year. iSeeCars, analysing more than 1.1 million used sales in October 2026, found the Cybertruck the fastest-selling used truck, at 39.1 days versus 65.5 overall. Our calculation: that is 26.4 fewer days, or 40.3% faster. iSeeCars published that study on 20 November 2026, and Engadget reported it on 20 December. A Ford comparison shows this move is not automatic.</p><h2>So how does the F-150 Lightning compare?</h2><p><strong>Ford's discontinued F-150 Lightning is not showing the same surge now.</strong> Bloomberg and Transport Topics note that Ford discontinued the Lightning late last year and initially saw a similar surge. Visor live data on 24 December 2026 puts used Lightning asking prices at $49,080 across 903 listings, down 1.0% versus a month ago. Our calculation: $102,778 divided by $49,080 is 2.09 times the Cybertruck average, with 463 versus 903 listings. Europe still has no legal new Cybertruck sale.</p><h2>What does this mean for European buyers?</h2><p><strong>The Cybertruck is still not sold officially in Europe, so higher US used prices land on top of grey-market costs.</strong> <a href=\"/can-you-buy-tesla-cybertruck-in-europe/\">An earlier guide covers buying a Cybertruck in Europe</a>. <a href=\"/tesla-raises-the-cyberbeast-price-to-114990/\">Tesla also raised Cyberbeast pricing to $114,990 in November 2026</a>, and <a href=\"/tesla-cancels-every-cybertruck-reservation-in-taiwan/\">retired Cybertruck plans in other markets</a>. For European and Dutch buyers, higher US used prices add on top of grey-market shipping, import taxes and road-approval barriers. Asking prices are not closed sales, and Tesla still plans to build trucks until summer 2027. Rising asks do not guarantee collector returns. A used Cybertruck in the United States is already priced as scarce, while a buyer in Europe still cannot order one from Tesla.</p>"
+    "description": "Average used Cybertruck prices in the United States rose 21% after Tesla said it would wind down production. A used Cyberbeast is listed above the price of a new one.",
+    "body": "<p>Used Cybertruck prices in the United States climbed 21% on average after Elon Musk said Tesla would wind down production. That 21% is the average used Cybertruck since the early-November announcement, from the Exponential Markets used-car index reported by Bloomberg and EVXL. Separately, a 2024 Cybertruck that went for about $68,000 six months earlier now goes for about $87,000. On 6 November 2026 Musk posted on X that Tesla would wind down Cybertruck production at Gigafactory Texas around mid-2027 to make room for more Cybercab production. Reuters and CNET reported that post. Tesla later pushed the planned end to the end of summer 2027 to finish the backlog, according to Not a Tesla App and EVXL. Those two readings are separate.</p><h2>How far have used prices moved?</h2><p><strong>Used prices have moved by double digits, depending on whether the figure is a sale, a wholesale auction, or an asking price.</strong> Our calculation for the 2024 truck alone is $87,000 minus $68,000, or $19,000, a 27.9% rise over about six months. Recharged, reported by CBS News, says advertised retail prices in mid-December were about 17% higher than before the November announcement. Plug reported on 21 December that wholesale prices are up 15%, and 1 in 5 recent Cybertruck sales there fetched $100,000 or more. The wider used-car market did not rise with it.</p><h2>What do the five price trackers measure?</h2><p><strong>They measure different things, so the 21% figure is only one of several readings.</strong> Exponential Markets tracks a used-car index. Plug tracks wholesale sales. Recharged reports advertised retail prices. CarGurus and Visor.vin report dealer asking prices. Asking prices are not closed sales.</p><table class=\"gtable\"><caption>Five used Cybertruck price trackers</caption><thead><tr><th>Tracker</th><th>Type</th><th>Price/Move</th><th>Note</th></tr></thead><tbody><tr><td>Exponential Markets</td><td>Used-car index</td><td>+21% since early November</td><td>Bloomberg and EVXL; Bloomberg gives no sample size or method</td></tr><tr><td>Recharged</td><td>Advertised retail</td><td>About 17% higher</td><td>CBS News, mid-December</td></tr><tr><td>Plug</td><td>Wholesale</td><td>+15%; 1 in 5 sales at $100,000+</td><td>CBS News and Transport Topics</td></tr><tr><td>CarGurus</td><td>Dealer asking</td><td>$97,047; +8.12% / 30 days; +21.48% / 90 days</td><td>Used-car index fell 1.67% in a month</td></tr><tr><td>Visor.vin</td><td>Dealer asking</td><td>$102,778; 463 listings; +6.1%</td><td>24 December 2026, 25,425 average miles</td></tr></tbody></table><p>Yahoo Finance and Benzinga reported the CarGurus reading, while EVXL cited an earlier $96,952. Tesla still plans to build until summer 2027.</p><h2>So why are used trucks now near new prices?</h2><p><strong>Used Cybertrucks trade near, and sometimes above, the remaining new-order price because new supply is narrowing.</strong> On 24 November 2026 Tesla raised the US Cyberbeast price by $5,000 to $114,990 before fees and taxes, stopped leases on new orders, and kept Cyberbeast as the only trim open for new US orders, with delivery estimated from March to June 2027. Not a Tesla App and EVXL reported those changes. EVXL says the Dual Motor AWD at $82,490 and the Premium AWD at $97,490 still appear in Tesla's configurator, grayed out, and only the Cyberbeast takes new orders. Bloomberg and Transport Topics note that $87,000 used is roughly $5,000 above what a new Cybertruck went for in the fall. EVXL says that comparison is with those cheaper trims that can no longer be ordered, not with the Cyberbeast. Visor's used Cyberbeast average is $121,892 across 81 listings. Our calculation: $121,892 minus $114,990 is $6,902, or 6.0% above a new Cyberbeast order. Recharged's CBS example lists a 2024 truck with about 2,000 miles at $93,579 in December 2024, against $96,408 this month with about 32,000 miles. Our calculation: $2,829, or 3.02%, despite 30,000 more miles.</p><h2>How scarce is the Cybertruck on the used market?</h2><p><strong>The US fleet is small next to Tesla's earlier volume target, and used trucks already left lots quickly.</strong> EVXL reports Cox Automotive estimates of 70,788 US Cybertrucks sold from January 2024 through September 2026: 38,965 in 2024, 20,237 in 2025, down 48.1%, and 11,586 through September 2026, down 28.0% versus 16,097. Musk targeted roughly 250,000 a year by 2025 in October 2023. Our calculation: 70,788 divided by 250,000 is 28.3% of one planned year. iSeeCars, analysing more than 1.1 million used sales in October 2026, found the Cybertruck the fastest-selling used truck, at 39.1 days versus 65.5 overall. Our calculation: that is 26.4 fewer days, or 40.3% faster. iSeeCars published that study on 20 November 2026, and Engadget reported it on 20 December.</p><h2>So how does the F-150 Lightning compare?</h2><p><strong>A similar market mania has developed for Ford's F-150 Lightning since Ford scrapped it late last year.</strong> Bloomberg and Transport Topics report that Lightning mania. Visor on 24 December 2026 is a separate reading: used Lightning asking prices average $49,080 across 903 listings, down 1.0% in a month. Our calculation: $102,778 divided by $49,080 is 2.09 times the Cybertruck average asking price, with 463 versus 903 listings. Europe still has no legal new Cybertruck sale.</p><h2>What does this mean for European buyers?</h2><p><strong>The Cybertruck is still not sold officially in Europe, so higher US used prices land on top of grey-market costs.</strong> <a href=\"/can-you-buy-tesla-cybertruck-in-europe/\">An earlier guide covers buying a Cybertruck in Europe</a>. <a href=\"/tesla-raises-the-cyberbeast-price-to-114990/\">Tesla also raised Cyberbeast pricing to $114,990 in November 2026</a>, and <a href=\"/tesla-cancels-every-cybertruck-reservation-in-taiwan/\">Tesla cancelled every Cybertruck reservation in Taiwan</a>. For European and Dutch buyers, higher US used prices add on top of shipping, import taxes and road approval. Tesla still plans to build until summer 2027. A used Cybertruck in the United States is already priced as scarce, while Europe still cannot order one from Tesla.</p>"
   },
   "nl": {
     "title": "Tweedehands Cybertrucks werden tot 21 procent duurder",
-    "description": "De gemiddelde prijs van een gebruikte Cybertruck in de Verenigde Staten steeg tot 21 procent nadat Tesla zei de productie af te bouwen. Vijf meters tellen niet hetzelfde, en vraagprijzen zijn geen afgesloten verkopen.",
-    "body": "<p>Tweedehands Cybertrucks in de VS zijn tot 21 procent duurder geworden sinds Elon Musk zei dat Tesla de productie zou afbouwen. Exponential Markets, via Bloomberg en EVXL, zet die stijging na de aankondiging begin november. Een Cybertruck uit 2024 van rond de 68.000 dollar staat nu rond de 87.000 dollar. Op 6 november 2026 schreef Musk op X dat Tesla de productie in Gigafactory Texas rond medio 2027 zou afbouwen voor meer Cybercabs. Reuters en CNET meldden dat. Tesla schoof het geplande einde later naar het einde van de zomer van 2027 om de achterstand af te werken, volgens Not a Tesla App en EVXL. Die sprong hangt nog af van wat elke meter telt.</p><h2>Hoe ver zijn de occasionprijzen opgelopen?</h2><p><strong>De prijzen zijn met dubbele cijfers gestegen, en de sprong hangt af van verkoop, veiling of vraagprijs.</strong> Onze berekening is 87.000 min 68.000 dollar, oftewel 19.000 dollar, plus 27,9 procent in ongeveer zes maanden. Recharged, via CBS News, zegt dat winkelprijzen half december ongeveer 17 procent hoger lagen dan vlak voor de aankondiging. Plug meldde op 21 december groothandelsprijzen 15 procent hoger, en dat 1 op de 5 recente Cybertruck-verkopen 100.000 dollar of meer opbracht. De bredere occasionmarkt steeg niet zo.</p><h2>Wat meten de vijf meters eigenlijk?</h2><p><strong>Ze meten niet hetzelfde, dus 21 procent is één lezing tussen meerdere.</strong> Exponential Markets volgt een occasionindex. Plug volgt groothandelsverkopen. Recharged meldt geadverteerde winkelprijzen. CarGurus en Visor.vin melden vraagprijzen, geen afgesloten verkopen.</p><table class=\"gtable\"><caption>Vijf meters voor de prijs van een gebruikte Cybertruck</caption><thead><tr><th>Meter</th><th>Type</th><th>Prijs of beweging</th><th>Toelichting</th></tr></thead><tbody><tr><td>Exponential Markets</td><td>Verkoopindex</td><td>+21%; ongeveer $68.000 naar $87.000</td><td>Bloomberg en EVXL, één dataset</td></tr><tr><td>Recharged</td><td>Winkelprijs</td><td>Ongeveer 17% hoger</td><td>CBS News, half december</td></tr><tr><td>Plug</td><td>Groothandel</td><td>+15%; 1 op de 5 verkopen boven $100.000</td><td>CBS News en Transport Topics</td></tr><tr><td>CarGurus</td><td>Vraagprijs</td><td>$97.047; +8,12% / 30 dagen; +21,48% / 90 dagen</td><td>Occasionindex daalde 1,67% in een maand</td></tr><tr><td>Visor.vin</td><td>Vraagprijs</td><td>$102.778; 463 advertenties; +6,1%</td><td>24 december 2026, gemiddeld 25.425 mijl</td></tr></tbody></table><p>Yahoo Finance en Benzinga meldden de CarGurus-stand, terwijl EVXL een iets eerdere 96.952 dollar noemde. Vraagprijzen kunnen boven de echte koopprijs liggen, en Tesla bouwt nog tot de zomer van 2027.</p><h2>Dus waarom liggen occasions nu dicht bij de nieuwprijs?</h2><p><strong>Gebruikte Cybertrucks liggen dicht bij, en soms boven, de nieuwprijs, omdat het nieuwe aanbod smaller wordt.</strong> Op 24 november 2026 zette Tesla de Amerikaanse Cyberbeast-prijs 5.000 dollar hoger, van 109.990 naar 114.990 dollar vóór kosten en belastingen, stopte met leasen bij nieuwe orders, en hield de Cyberbeast als enige uitvoering open, met levering van maart tot juni 2027. Not a Tesla App en EVXL meldden dat. CBS News citeert Tesla's site met een uitvoering met twee motoren rond 82.000 dollar naast de Cyberbeast rond 115.000 dollar. Bloomberg en Transport Topics merken op dat 87.000 dollar tweedehands ongeveer 5.000 dollar boven een nieuwe najaarsversie ligt. Visor zet de gebruikte Cyberbeast op gemiddeld 121.892 dollar over 81 advertenties. Onze berekening: 121.892 min 114.990 is 6.902 dollar, oftewel 6,0 procent boven een nieuwe order. Het voorbeeld van Recharged bij CBS: een truck uit 2024 met ongeveer 2.000 mijl voor 93.579 dollar in december 2024, tegenover 96.408 dollar deze maand met ongeveer 32.000 mijl. Onze berekening: dat is 2.829 dollar, oftewel 3,02 procent, ondanks 30.000 extra mijlen. Het occasionpark zelf is nog klein.</p><h2>Hoe schaars is de Cybertruck op de occasionmarkt?</h2><p><strong>Het Amerikaanse park is klein tegenover Tesla's eerdere volumedoel, en gebruikte trucks gingen al snel weg.</strong> Kelley Blue Book en Cox Automotive schatten 70.788 verkopen in de VS van januari 2024 tot en met september 2026: 38.965 in 2024, 20.237 in 2025, min 48,1 procent, en 11.586 tot september 2026, min 28,0 procent tegenover 16.097. EVXL, CBS News en Transport Topics melden die cijfers. Musk mikte in oktober 2023 op ongeveer 250.000 per jaar tegen 2025. Onze berekening: 70.788 gedeeld door 250.000 is 28,3 procent van één gepland jaar. iSeeCars, met meer dan 1,1 miljoen occasionverkopen in oktober 2026, vond de Cybertruck de snelst verkopende gebruikte truck, met 39,1 dagen tegenover 65,5 in het algemeen. Onze berekening: 26,4 dagen minder, oftewel 40,3 procent sneller. iSeeCars publiceerde die studie op 20 november 2026, en Engadget berichtte erover op 20 december. Een Ford-vergelijking laat zien dat deze beweging niet vanzelf geldt.</p><h2>Dus hoe verhoudt de F-150 Lightning zich hiertoe?</h2><p><strong>De stopgezette Ford F-150 Lightning laat nu niet dezelfde prijssprong zien.</strong> Bloomberg en Transport Topics merken op dat Ford de Lightning eind vorig jaar stopzette en eerst een vergelijkbare sprong zag. Visor zette op 24 december 2026 de vraagprijs van een gebruikte Lightning op 49.080 dollar over 903 advertenties, 1,0 procent lager dan een maand eerder. Onze berekening: 102.778 gedeeld door 49.080 is 2,09 keer het Cybertruck-gemiddelde, met 463 tegenover 903 advertenties. In Europa is er nog geen legale nieuwverkoop.</p><h2>Wat betekent dit voor Europese kopers?</h2><p><strong>De Cybertruck wordt in Europa nog niet officieel verkocht, dus hogere Amerikaanse occasionprijzen komen boven op de grijze markt.</strong> <a href=\"/nl/can-you-buy-tesla-cybertruck-in-europe/\">Een eerdere gids behandelt een Cybertruck kopen in Europa</a>. <a href=\"/nl/tesla-raises-the-cyberbeast-price-to-114990/\">Tesla zette de Cyberbeast in november 2026 ook op 114.990 dollar</a>, en <a href=\"/nl/tesla-cancels-every-cybertruck-reservation-in-taiwan/\">schrapte Cybertruck-plannen in andere markten</a>. Voor Europese en Nederlandse kopers komen hogere Amerikaanse occasionprijzen boven op verscheping, invoerheffingen en toelating op de weg. Vraagprijzen zijn geen afgesloten verkopen, en Tesla bouwt nog tot de zomer van 2027. Stijgende vraagprijzen garanderen geen rendement als verzamelobject. Een gebruikte Cybertruck in de VS is al schaars geprijsd, terwijl een koper in Europa er nog geen bij Tesla kan bestellen.</p>"
+    "description": "De gemiddelde prijs van een gebruikte Cybertruck in de Verenigde Staten steeg 21 procent nadat Tesla zei de productie af te bouwen. Een gebruikte Cyberbeast staat te koop boven de prijs van een nieuwe.",
+    "body": "<p>Tweedehands Cybertrucks in de VS werden gemiddeld 21 procent duurder nadat Elon Musk zei dat Tesla de productie zou afbouwen. Die 21 procent is de gemiddelde gebruikte Cybertruck sinds de aankondiging begin november, volgens de occasionindex van Exponential Markets, zoals Bloomberg en EVXL die melden. Los daarvan ging een Cybertruck uit 2024 een halfjaar eerder voor ongeveer 68.000 dollar, en nu voor ongeveer 87.000 dollar. Op 6 november 2026 schreef Musk op X dat Tesla de productie in Gigafactory Texas rond medio 2027 zou afbouwen voor meer Cybercabs. Reuters en CNET meldden dat bericht. Tesla schoof het einde later naar het einde van de zomer van 2027, volgens Not a Tesla App en EVXL. Die twee cijfers staan los van elkaar.</p><h2>Hoe ver zijn de occasionprijzen opgelopen?</h2><p><strong>De prijzen stegen flink, en het verschil hangt af van verkoop, veiling of vraagprijs.</strong> Onze berekening voor alleen de truck uit 2024 is 87.000 min 68.000 dollar, oftewel 19.000 dollar, een stijging van 27,9 procent in ongeveer zes maanden. Recharged, via CBS News, zegt dat winkelprijzen half december ongeveer 17 procent hoger lagen dan voor de aankondiging. Plug meldde op 21 december dat groothandelsprijzen 15 procent hoger liggen, en dat 1 op de 5 recente Cybertruck-verkopen daar 100.000 dollar of meer opbracht. De rest van de occasionmarkt steeg niet mee.</p><h2>Wat laten de vijf prijsvergelijkers zien?</h2><p><strong>Ze meten iets anders, dus die 21 procent is maar één van meerdere cijfers.</strong> Exponential Markets volgt een occasionindex. Plug volgt groothandelsverkopen. Recharged meldt geadverteerde winkelprijzen. CarGurus en Visor.vin tonen vraagprijzen van dealers. Een vraagprijs is niet hetzelfde als een afgesloten verkoop.</p><table class=\"gtable\"><caption>Vijf prijsvergelijkers voor een gebruikte Cybertruck</caption><thead><tr><th>Bron</th><th>Soort</th><th>Prijs of beweging</th><th>Toelichting</th></tr></thead><tbody><tr><td>Exponential Markets</td><td>Occasionindex</td><td>+21% sinds begin november</td><td>Bloomberg en EVXL; Bloomberg noemt geen steekproef of methode</td></tr><tr><td>Recharged</td><td>Winkelprijs</td><td>Ongeveer 17% hoger</td><td>CBS News, half december</td></tr><tr><td>Plug</td><td>Groothandel</td><td>+15%; 1 op de 5 verkopen boven $100.000</td><td>CBS News en Transport Topics</td></tr><tr><td>CarGurus</td><td>Vraagprijs</td><td>$97.047; +8,12% / 30 dagen; +21,48% / 90 dagen</td><td>Occasionindex daalde 1,67% in een maand</td></tr><tr><td>Visor.vin</td><td>Vraagprijs</td><td>$102.778; 463 advertenties; +6,1%</td><td>24 december 2026, gemiddeld 25.425 mijl</td></tr></tbody></table><p>Yahoo Finance en Benzinga meldden CarGurus, terwijl EVXL eerder 96.952 dollar noemde. Tesla bouwt nog tot de zomer van 2027.</p><h2>Dus waarom liggen occasions nu dicht bij de nieuwprijs?</h2><p><strong>Gebruikte Cybertrucks liggen dicht bij, en soms boven, de nieuwprijs, omdat er minder nieuwe trucks bijkomen.</strong> Op 24 november 2026 zette Tesla de Cyberbeast 5.000 dollar hoger, naar 114.990 dollar vóór kosten en belastingen, stopte met leasen, en laat alleen nog de Cyberbeast nieuw bestellen, met levering van maart tot juni 2027. Not a Tesla App en EVXL meldden dat. EVXL schrijft dat de Dual Motor AWD van 82.490 dollar en de Premium AWD van 97.490 dollar nog grijs in de configurator staan, en dat alleen de Cyberbeast nieuwe orders aanneemt. Bloomberg en Transport Topics zeggen dat 87.000 dollar tweedehands ongeveer 5.000 dollar boven de najaarsprijs van een nieuwe Cybertruck ligt. Volgens EVXL gaat die vergelijking over de goedkopere uitvoeringen die niet meer te bestellen zijn, niet over de Cyberbeast. Visor zet de gebruikte Cyberbeast op gemiddeld 121.892 dollar over 81 advertenties. Onze berekening: 121.892 min 114.990 is 6.902 dollar, oftewel 6,0 procent boven een nieuwe Cyberbeast. Bij CBS staat het voorbeeld van Recharged: een truck uit 2024 met ongeveer 2.000 mijl voor 93.579 dollar in december 2024, tegenover 96.408 dollar nu met ongeveer 32.000 mijl. Onze berekening: 2.829 dollar, oftewel 3,02 procent, ondanks 30.000 extra mijlen.</p><h2>Hoe schaars is de Cybertruck op de occasionmarkt?</h2><p><strong>Er zijn weinig Cybertrucks in de VS, en gebruikte exemplaren gingen al snel weg.</strong> EVXL meldt schattingen van Cox Automotive: 70.788 verkochte Cybertrucks in de VS van januari 2024 tot en met september 2026, waarvan 38.965 in 2024, 20.237 in 2025, 48,1 procent minder, en 11.586 tot september 2026, 28,0 procent minder dan 16.097. Musk mikte in oktober 2023 op ongeveer 250.000 per jaar tegen 2025. Onze berekening: 70.788 gedeeld door 250.000 is 28,3 procent van één gepland jaar. iSeeCars, met meer dan 1,1 miljoen occasionverkopen in oktober 2026, zag de Cybertruck als snelst verkopende gebruikte truck, met 39,1 dagen tegenover 65,5 in het algemeen. Onze berekening: 26,4 dagen minder, oftewel 40,3 procent sneller. iSeeCars publiceerde die studie op 20 november 2026, en Engadget schreef erover op 20 december.</p><h2>Dus hoe zit het met de F-150 Lightning?</h2><p><strong>Sinds Ford de F-150 Lightning eind vorig jaar schrapte, is daar een vergelijkbare run op de occasionmarkt ontstaan.</strong> Bloomberg en Transport Topics melden die run. Visor is een apart cijfer: op 24 december 2026 lag de vraagprijs van een gebruikte Lightning op gemiddeld 49.080 dollar over 903 advertenties, 1,0 procent lager dan een maand eerder. Onze berekening: 102.778 gedeeld door 49.080 is 2,09 keer de gemiddelde vraagprijs van de Cybertruck, met 463 tegenover 903 advertenties. In Europa is er nog geen legale nieuwverkoop.</p><h2>Wat betekent dit voor Europese kopers?</h2><p><strong>De Cybertruck wordt in Europa nog niet officieel verkocht, dus hogere Amerikaanse occasionprijzen komen boven op de grijze markt.</strong> <a href=\"/nl/can-you-buy-tesla-cybertruck-in-europe/\">Een eerdere gids gaat over een Cybertruck kopen in Europa</a>. <a href=\"/nl/tesla-raises-the-cyberbeast-price-to-114990/\">Tesla zette de Cyberbeast in november 2026 ook op 114.990 dollar</a>, en <a href=\"/nl/tesla-cancels-every-cybertruck-reservation-in-taiwan/\">Tesla annuleerde elke Cybertruck-reservering in Taiwan</a>. Voor kopers in Europa en Nederland komen hogere Amerikaanse prijzen boven op verscheping, invoerheffingen en toelating. Tesla bouwt nog tot de zomer van 2027. Een gebruikte Cybertruck in de VS is al schaars geprijsd, terwijl je er in Europa nog geen bij Tesla bestelt.</p>"
   },
   "short": {
     "hook": "claim",
@@ -92,7 +116,7 @@
         "type": "number"
       },
       {
-        "text": "Used Cyberbeasts ask more than new.",
+        "text": "A used Cyberbeast is listed above a new one.",
         "type": "consequence"
       }
     ],
@@ -101,22 +125,22 @@
       "why": "The 21 percent jump is the claim, and the first frame is a Cybertruck from behind with the red light bar on."
     },
     "loop": {
-      "last": "Until then, buyers pay scarcity prices.",
-      "how": "Scarcity prices run straight into used Cybertruck prices jumped 21 percent when the Short restarts."
+      "last": "So buyers who won't wait are going used.",
+      "how": "Buyers going used runs straight into used Cybertruck prices jumped 21 percent when the Short restarts."
     },
     "proof": {
       "source": "Exponential Markets via Bloomberg/Transport Topics and EVXL, December 2026",
-      "why": "Both reports put the average used Cybertruck price up 21 percent since Musk's early-November production wind-down announcement."
+      "why": "The 21 percent figure is the average used Cybertruck since the early-November announcement. The $68,000 to $87,000 move is a separate six-month reading for a 2024 truck."
     },
     "learning": {
-      "test": "Open on the 21 percent used-price jump, then pay it off with scarcity prices already showing up before the line closes."
+      "test": "Open on the 21 percent jump, keep the six-month 2024 price separate, and end on buyers going used because a new order waits until 2027."
     },
     "signals": {
       "hook": "claim",
-      "note": "A used-price jump claim, paid off by scarcity pricing while production still runs to 2027."
+      "note": "A used-price jump, then the six-month 2024 price, then buyers going used while new delivery waits."
     },
-    "en": "Used Cybertruck prices jumped 21%. Here's why: Tesla says production will wind down for Cybercab. A 2024 truck then went from $68,000 to $87,000. Used Cyberbeasts now ask more than new. Plug prices rose 15%, and 1 in 5 hit six figures. Asking prices are not closed sales, and production runs to 2027. Until then, buyers pay scarcity prices.",
-    "nl": "Tweedehands Cybertruckprijzen stegen 21%. Daarom: Tesla zegt dat de productie wordt afgebouwd voor de Cybercab. Een truck uit 2024 ging toen van $68.000 naar $87.000. Gebruikte Cyberbeasts vragen nu meer dan nieuw. De prijzen bij Plug stegen 15%, en 1 op de 5 haalde zes cijfers. Vraagprijzen zijn geen afgesloten verkopen, en de productie loopt tot 2027. Tot die tijd betalen kopers schaarsteprijzen.",
+    "en": "Used Cybertruck prices jumped 21%. That's since Elon Musk said production will end, to make room for the Cybercab. Six months ago, a 2024 truck went for about $68,000. Now it's about $87,000. A used Cyberbeast is even listed for more than a new one. But order new, and Tesla's delivery estimate is March to June. So buyers who won't wait are going used.",
+    "nl": "Tweedehands Cybertruckprijzen stegen 21%. Dat is sinds Elon Musk zei dat de productie stopt, om ruimte te maken voor de Cybercab. Een halfjaar geleden ging een truck uit 2024 voor ongeveer $68.000. Nu is dat ongeveer $87.000. Een gebruikte Cyberbeast staat zelfs te koop voor meer dan een nieuwe. Maar wie nieuw bestelt, krijgt van Tesla een leverschatting van maart tot juni. Dus kopers die niet willen wachten, gaan tweedehands.",
     "story": [
       {
         "part": "hook",
@@ -134,71 +158,59 @@
       {
         "part": "tension",
         "t": "2-7s",
-        "text": "Here's why: Tesla says production will wind down for Cybercab.",
-        "overlay": "Wind-down for Cybercab",
-        "visual": "Many Cybertrucks in rows at sunset, then a Cybertruck from the front three-quarter at sunset.",
+        "text": "That's since Elon Musk said production will end, to make room for the Cybercab.",
+        "overlay": "Production ending for Cybercab",
+        "visual": "Many Cybertrucks in rows at sunset, then a Cybertruck on a wet city street at dusk.",
         "img": [
           "topics/cybertruck-fleet.jpg",
-          "models/ct-3.jpg"
+          "lib/cybertruck-front-city.jpg"
         ],
         "stock": false
       },
       {
         "part": "tension",
-        "t": "7-12s",
-        "text": "A 2024 truck then went from $68,000 to $87,000.",
+        "t": "7-13s",
+        "text": "Six months ago, a 2024 truck went for about $68,000. Now it's about $87,000.",
         "overlay": "From $68,000 to $87,000",
-        "visual": "A Cybertruck towing a caravan at sunset, then a Cybertruck by a mountain lake with the bed open.",
+        "visual": "A Cybertruck by a mountain lake with the bed open, then a Cybertruck on a wet city street at night.",
         "img": [
-          "models/ct-2.jpg",
-          "lib/cybertruck-bed-open.jpg"
+          "lib/cybertruck-bed-open.jpg",
+          "models/ct-1.jpg"
         ],
         "stock": false
       },
       {
         "part": "tension",
-        "t": "12-16s",
-        "text": "Used Cyberbeasts now ask more than new.",
-        "overlay": "Used Cyberbeast asks above new",
-        "visual": "A Cyberbeast on a dusty desert trail, then a Cybertruck from the front three-quarter at sunset.",
+        "t": "13-16s",
+        "text": "A used Cyberbeast is even listed for more than a new one.",
+        "overlay": "Used Cyberbeast above new",
+        "visual": "A Cyberbeast on a dusty desert trail, then a Cyberbeast in a desert landscape at dusk.",
         "img": [
           "models/cb-2.jpg",
-          "models/ct-3.jpg"
+          "models/cb-1.jpg"
         ],
         "stock": false
       },
       {
         "part": "tension",
         "t": "16-20s",
-        "text": "Plug prices rose 15%, and 1 in 5 hit six figures.",
-        "overlay": "1 in 5 Plug sales hit $100,000",
-        "visual": "Many Cybertrucks in rows at sunset, then a Cybertruck towing a caravan.",
+        "text": "But order new, and Tesla's delivery estimate is March to June.",
+        "overlay": "New delivery March to June",
+        "visual": "Five Cybertrucks on cracked desert ground at sunset, then a Cybertruck in a lit tunnel.",
         "img": [
-          "topics/cybertruck-fleet.jpg",
-          "models/ct-2.jpg"
-        ],
-        "stock": false
-      },
-      {
-        "part": "tension",
-        "t": "20-25s",
-        "text": "Asking prices are not closed sales, and production runs to 2027.",
-        "overlay": "Asks are not closed sales",
-        "visual": "A Cybertruck by a mountain lake with the bed open, then a Cybertruck from the front three-quarter at sunset.",
-        "img": [
-          "lib/cybertruck-bed-open.jpg",
-          "models/ct-3.jpg"
+          "models/ct-5.jpg",
+          "topics/tunnel-2.jpg"
         ],
         "stock": false
       },
       {
         "part": "payoff",
-        "t": "25-28s",
-        "text": "Until then, buyers pay scarcity prices.",
-        "overlay": "Buyers pay scarcity prices",
-        "visual": "A Cyberbeast on a dusty desert trail, then the rear light bar from the opening.",
+        "t": "20-24s",
+        "text": "So buyers who won't wait are going used.",
+        "overlay": "Buyers who won't wait go used",
+        "visual": "A Cybertruck from the front three-quarter at sunset, then the rear light bar from the opening.",
         "img": [
-          "models/cb-2.jpg"
+          "models/ct-3.jpg"
         ],
         "lib": [
           "cybertruck-rear-light.jpg"

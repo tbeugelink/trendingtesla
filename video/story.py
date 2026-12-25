@@ -851,9 +851,17 @@ def make_shots(beats, pool, rnd):
                     nxt = next((c for c in cuts[q + 1:] if c is not None), b["_t0"] + b["_dur"])
                     cuts[q] = (cuts[q - 1] + nxt) / 2
             cuts = sorted(cuts) + [b["_t0"] + b["_dur"]]
+            spans = [(cuts[q], cuts[q + 1]) for q in range(len(own))]
+            # Named photos stay on screen. Close anchors ("lights" then "fridge") used to
+            # drop the middle photo when its span fell under 0.4s. Equal shares keep every
+            # named file visible; a very short beat uses b["_dur"] / len(own) as the floor.
+            if any(en - st < 0.5 for st, en in spans):
+                n = len(own)
+                share = (b["_dur"] / n) if n else b["_dur"]
+                spans = [(b["_t0"] + q * share, b["_t0"] + (q + 1) * share) for q in range(n)]
             for q, im in enumerate(own):
-                st, en = cuts[q], cuts[q + 1]
-                if en - st < 0.4:
+                st, en = spans[q]
+                if en <= st:
                     continue
                 mv = "punch" if bi == 0 and q == 0 else MOVES[(len(shots) + rnd.randrange(2)) % len(MOVES)]
                 shots.append({"img": im, "f": 0, "move": mv, "shake": bool(b.get("shake")), "fx": FOCUS.get(im, 0.5),

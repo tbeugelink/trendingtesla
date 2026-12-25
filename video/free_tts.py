@@ -236,7 +236,7 @@ def tts_free(text, out_mp3, speed=None, voice=None, preset=None):
     """Kokoro speech for `text` -> out_mp3. Returns (chars, starts, ends) like short.tts_elevenlabs.
 
     `speed` from a story beat is the picture pace, not the voice. FREE_TTS_SPEED (default 1.0) is what is spoken.
-    Comma-grouped numbers are spoken as words (spoken_numbers); the captions keep the digits.
+    Comma-grouped numbers and simple decimals are spoken as words (spoken_numbers); the captions keep the digits.
     """
     import numpy as np
     import soundfile as sf

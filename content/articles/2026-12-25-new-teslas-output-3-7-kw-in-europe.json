@@ -1,0 +1,212 @@
+{
+  "slug": "new-teslas-output-3-7-kw-in-europe",
+  "date": "2026-12-25",
+  "time": "09:39",
+  "category": "models",
+  "also": [
+    "charging",
+    "energy"
+  ],
+  "models": [
+    "model-3",
+    "model-y"
+  ],
+  "layer": "tesla",
+  "topic": "cars",
+  "card": {
+    "en": "New Teslas Output 3.7 kW in Europe",
+    "nl": "Nieuwe Tesla's leveren 3,7 kW in Europa"
+  },
+  "image": "lib/charge-port-open-alt.jpg",
+  "image_lock": true,
+  "images": [
+    "lib/charge-port-open-alt.jpg",
+    "models/myj-9.jpg",
+    "models/m3h-4.jpg",
+    "topics/charge-port-2.jpg",
+    "lib/tesla-app-phone.jpg",
+    "lib/software-update-screen.jpg"
+  ],
+  "credits": [
+    {
+      "credit": "TrendingTesla library photos of an open Tesla charge port at dusk, a white Model Y on a Dutch polder road, a white Model 3 on a coastal road, a white Model 3 with a cable in the rear charge port, a phone showing a car app in front of a white Model Y, and a Tesla software-update screen. Not photographs of the 22 December 2026 Tesla Europe post or of the Outlet Adapter.",
+      "page": "https://trendingtesla.com/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "electrive.com — New Tesla Model Y and Model 3 in Europe are now V2L-capable",
+      "url": "https://www.electrive.com/2026/12/23/new-tesla-model-y-and-model-3-are-now-v2l-capable/"
+    },
+    {
+      "title": "EVXL — Tesla V2L Hits Europe at 3.7 kW, but Only for Late-2026 Model 3 and Y",
+      "url": "https://evxl.co/2026/12/23/tesla-model-3-model-y-vehicle-to-load-europe-3-7-kw-adapter/"
+    },
+    {
+      "title": "Autoblog.nl — Tesla is eindelijk eens bij de tijd",
+      "url": "https://www.autoblog.nl/nieuws/vanaf-januari-kun-je-iets-nieuws-met-je-tesla"
+    },
+    {
+      "title": "Paperjam — Tesla turns its vehicles into mobile power sources in Luxembourg",
+      "url": "https://en.paperjam.lu/article/tesla-turns-its-vehicles-into-mobile-power-sources-in-luxembourg"
+    },
+    {
+      "title": "Electrek — Tesla adds 2.4 kW vehicle-to-load to Model Y Premium with $80 adapter",
+      "url": "https://electrek.co/2026/08/15/tesla-model-y-premium-vehicle-to-load-2-4-kw-adapter/"
+    }
+  ],
+  "label": {
+    "style": "n",
+    "en": {
+      "sub": "EUROPE",
+      "text": "3.7 kW"
+    },
+    "nl": {
+      "sub": "EUROPA",
+      "text": "3,7 kW"
+    }
+  },
+  "en": {
+    "title": "New Teslas Output 3.7 kW in Europe",
+    "description": "Late-2026 Model 3 and Model Y cars in mainland Europe can send 3.7 kW out of the charge port. The Outlet Adapter is due in Tesla's shop in January 2027, and older cars get no retrofit.",
+    "body": "<p>New Tesla Model 3 and Model Y cars in mainland Europe can now send 3.7 kW out through the charge port. Tesla Europe, Middle East and Africa posted that on X on 22 December 2026: \"Model 3 &amp; Y can now power your devices, lights or tools\". The post listed 3/3.7 kW, with 13 A at 230 V in the UK, Ireland and the UAE, and 16 A at 230 V elsewhere. TeslaNorth, EVXL, Drive Tesla Canada, Teslant and Not a Tesla App reported that announcement. The Outlet Adapter is not on sale yet. Tesla said it arrives on the Tesla Shop next month, in January 2027.</p><h2>Which cars can actually use this output?</h2><p><strong>Tesla's European shop pages say the adapter fits only Model 3 and Model Y vehicles produced from late 2026.</strong> Those listings name no exact cutoff month, and Tesla offers no upgrade or retrofit for older cars. Owners check the touchscreen under Software, then Additional Vehicle Info, for \"Powershare Support: Enabled\". The feature also needs software 2026.42.3 or later, according to electrive.com and Paperjam. A compatible screen message still leaves one gap. The car can be ready while the socket adapter is still missing from the shop.</p><h2>How much power comes out in each region?</h2><p><strong>Mainland Europe, including the Netherlands, Germany and Luxembourg, gets 3.7 kW at 16 A and 230 V, while the UK, Ireland and the UAE get 3 kW at 13 A and 230 V.</strong> The adapter plugs directly into the charge port, with a Schuko socket in mainland Europe and Germany and a 13 A socket in the UK, so no Mobile Connector is needed. The price is €115 in the Netherlands, Germany and Ireland, and £100 in the UK. EVXL, Autoblog.nl, Teslant and electrive.com report those prices and the January 2027 shop date. electrive.com also says Tesla Service Centres will sell it. Usage is free of charge: Tesla Germany told electrive.com that only a sufficient state of charge is required. Owners can set a discharge limit and monitor remaining time in the Tesla app or on the touchscreen. The 3.7 kW figure is a ceiling. Owners still need a runtime figure before they treat the car as a campsite battery.</p><h2>So how long can a Model Y keep devices running?</h2><p><strong>On our calculation, a Model Y Long Range with 75.0 kWh usable capacity can spare 60.0 kWh from 100 percent down to a 20 percent reserve, which is 16.2 hours at a full 3.7 kW draw.</strong> The inputs are 75.0 kWh usable from EV Database and EVStats, a 15.0 kWh reserve, and 60.0 kWh left to use. We ignore inverter losses, so real-world runtime will be slightly lower. These hours are our arithmetic, not a Tesla claim. Ten percent of the pack is 7.5 kWh, and 7.5 divided by 3.7 is about 2.0 hours.</p><table class=\"gtable\"><caption>Our theoretical runtime from 60.0 kWh, inverter losses ignored</caption><thead><tr><th>Load</th><th>Inputs</th><th>Runtime</th></tr></thead><tbody><tr><td>3.7 kW mainland Europe max</td><td>60.0 / 3.7</td><td>16.2 hours; about 2.0 hours per 10% / 7.5 kWh</td></tr><tr><td>3.0 kW UK, Ireland, UAE max</td><td>60.0 / 3.0</td><td>20.0 hours</td></tr><tr><td>1.5 kW mixed household or camping load</td><td>60.0 / 1.5</td><td>40.0 hours</td></tr><tr><td>0.5 kW essentials: fridge, freezer, modem, LED lights, phone charging</td><td>60.0 / 0.5</td><td>120 hours, or 5 days</td></tr></tbody></table><p>Reported uses include lights, heaters, e-bikes, power tools, small appliances and fridges, plus slow emergency vehicle-to-vehicle charging for another EV. This is device-level vehicle-to-load only. Whole-home backup, or V2H, is not announced for Model 3 or Model Y in Europe. Runtime shows how long a load can last. The other practical number is the adapter cost per kilowatt.</p><h2>What does the adapter cost per kilowatt of output?</h2><p><strong>On our calculation, the mainland European adapter works out at about €31 per kW, because €115 divided by 3.7 kW is 31.08.</strong> In the UK, £100 divided by 3.0 kW is about £33 per kW. In the United States, Model Y Premium and Performance cars and the Cybertruck top out at 2.4 kW, from 120 V and 20 A, through an $80 Outlet Adapter that must clip onto a Gen 3 Mobile Connector sold separately for $300. Our calculation: $80 divided by 2.4 kW is about $33 per kW for the adapter alone, and $380 divided by 2.4 kW is about $158 per kW if the connector is not already owned. Hyundai Ioniq 5 and Kia EV6 have offered up to 3.6 kW in Europe since 2021. Our calculation: 3.7 kW is 0.1 kW above that rival ceiling.</p><table class=\"gtable\"><caption>Vehicle-to-load output and adapter cost, reported figures plus our division</caption><thead><tr><th>Market</th><th>Max output</th><th>Adapter</th><th>Our cost per kW</th></tr></thead><tbody><tr><td>Mainland Europe, incl. NL, DE, LU</td><td>3.7 kW, 16 A / 230 V</td><td>€115, plugs into the charge port</td><td>€115 / 3.7 ≈ €31 per kW</td></tr><tr><td>UK, Ireland, UAE</td><td>3 kW, 13 A / 230 V</td><td>£100 in the UK; €115 in Ireland</td><td>£100 / 3.0 ≈ £33 per kW</td></tr><tr><td>United States, Model Y Premium/Performance and Cybertruck</td><td>2.4 kW, 120 V / 20 A</td><td>$80 adapter plus Gen 3 Mobile Connector at $300 if needed</td><td>$80 / 2.4 ≈ $33; $380 / 2.4 ≈ $158</td></tr><tr><td>Hyundai Ioniq 5 and Kia EV6 in Europe</td><td>Up to 3.6 kW since 2021</td><td>Rival V2L already on sale</td><td>Tesla's 3.7 kW is 0.1 kW higher</td></tr></tbody></table><p>Tesla's UK shop page warns that the vehicle warranty does not cover damage caused by third-party bidirectional adapters or chargers. The price per kilowatt helps only if the car is actually eligible. Owners still need a short checklist before the January shop date.</p><h2>So what should European owners check before January?</h2><p><strong>Check the touchscreen first, then the software version, then wait for the official adapter rather than a third-party plug.</strong></p><ul><li>Open Software, then Additional Vehicle Info, and look for \"Powershare Support: Enabled\".</li><li>Confirm software 2026.42.3 or later.</li><li>Wait for the January 2027 Outlet Adapter, at €115 in the Netherlands, Germany and Ireland, and £100 in the UK.</li><li>Use the official adapter in the charge port, because third-party bidirectional adapters sit outside the warranty if they cause damage.</li><li>Whole-home backup is still not announced, and cars from before late 2026 have no retrofit.</li></ul><p>A late-2026 Model 3 or Model Y in the Netherlands can become a 3.7 kW socket once the adapter is on sale. Older cars stay outside that offer, and the house itself is still not on Tesla's European backup list.</p>"
+  },
+  "nl": {
+    "title": "Nieuwe Tesla's leveren 3,7 kW in Europa",
+    "description": "Model 3 en Model Y van eind 2026 kunnen in continentaal Europa 3,7 kW uit de laadpoort leveren. De Outlet Adapter komt in januari 2027 in de Tesla-shop, en oudere auto's krijgen geen retrofit.",
+    "body": "<p>Nieuwe Tesla Model 3 en Model Y in continentaal Europa kunnen nu 3,7 kW uit de laadpoort leveren. Tesla Europe, Middle East and Africa zette dat op 22 december 2026 op X: \"Model 3 &amp; Y can now power your devices, lights or tools\". Het bericht noemde 3/3,7 kW, met 13 A bij 230 V in het Verenigd Koninkrijk, Ierland en de VAE, en 16 A bij 230 V elders. TeslaNorth, EVXL, Drive Tesla Canada, Teslant en Not a Tesla App meldden die aankondiging. De Outlet Adapter is nog niet te koop. Tesla zei dat hij volgende maand in de Tesla Shop komt, in januari 2027.</p><h2>Welke auto's kunnen dit vermogen echt gebruiken?</h2><p><strong>Op de Europese shoppagina's van Tesla staat dat de adapter alleen past op Model 3 en Model Y die vanaf eind 2026 zijn geproduceerd.</strong> Die pagina's noemen geen exacte afkapmaand, en Tesla biedt geen upgrade of retrofit voor oudere auto's. Eigenaren kijken op het touchscreen bij Software, daarna Additional Vehicle Info, naar \"Powershare Support: Enabled\". De functie vraagt ook software 2026.42.3 of later, volgens electrive.com en Paperjam. Een geschikte melding op het scherm laat nog één gat open. De auto kan klaar zijn terwijl de stopcontactadapter nog niet in de shop ligt.</p><h2>Hoeveel vermogen komt er per regio uit?</h2><p><strong>Continentaal Europa, inclusief Nederland, Duitsland en Luxemburg, krijgt 3,7 kW bij 16 A en 230 V, terwijl het Verenigd Koninkrijk, Ierland en de VAE 3 kW krijgen bij 13 A en 230 V.</strong> De adapter gaat rechtstreeks in de laadpoort, met een Schuko-stopcontact in continentaal Europa en Duitsland en een 13 A-stopcontact in het Verenigd Koninkrijk, dus zonder Mobile Connector. De prijs is €115 in Nederland, Duitsland en Ierland, en £100 in het Verenigd Koninkrijk. EVXL, Autoblog.nl, Teslant en electrive.com melden die prijzen en de shopdatum in januari 2027. electrive.com schrijft ook dat Tesla Service Centers hem verkopen. Het gebruik is gratis: Tesla Duitsland liet electrive.com weten dat alleen voldoende lading nodig is. Eigenaren kunnen een ontlaadlimiet instellen en de resterende tijd volgen in de Tesla-app of op het touchscreen. Die 3,7 kW is een plafond. Eigenaren hebben nog een looptijd nodig voordat ze de auto als campingaccu zien.</p><h2>Dus hoe lang houdt een Model Y apparaten draaiende?</h2><p><strong>Volgens onze berekening kan een Model Y Long Range met 75,0 kWh bruikbare capaciteit 60,0 kWh missen van 100 procent tot een reserve van 20 procent, en dat is 16,2 uur bij een volle trek van 3,7 kW.</strong> De invoer is 75,0 kWh bruikbaar volgens EV Database en EVStats, een reserve van 15,0 kWh, en 60,0 kWh die overblijft. We negeren omvormerverliezen, dus in de praktijk ligt de looptijd iets lager. Deze uren zijn onze rekensom, geen Tesla-claim. Tien procent van het pakket is 7,5 kWh, en 7,5 gedeeld door 3,7 is ongeveer 2,0 uur.</p><table class=\"gtable\"><caption>Onze theoretische looptijd uit 60,0 kWh, zonder omvormerverliezen</caption><thead><tr><th>Belasting</th><th>Invoer</th><th>Looptijd</th></tr></thead><tbody><tr><td>3,7 kW maximum continentaal Europa</td><td>60,0 / 3,7</td><td>16,2 uur; ongeveer 2,0 uur per 10% / 7,5 kWh</td></tr><tr><td>3,0 kW maximum VK, Ierland, VAE</td><td>60,0 / 3,0</td><td>20,0 uur</td></tr><tr><td>1,5 kW gemengde huishoud- of campinglast</td><td>60,0 / 1,5</td><td>40,0 uur</td></tr><tr><td>0,5 kW basislast: koelkast, vriezer, modem, ledlampen, telefoon laden</td><td>60,0 / 0,5</td><td>120 uur, oftewel 5 dagen</td></tr></tbody></table><p>Gemelde toepassingen zijn lampen, kachels, e-bikes, elektrisch gereedschap, kleine apparaten en koelkasten, plus langzaam noodladen van een andere elektrische auto. Dit is alleen vehicle-to-load op apparaatniveau. Noodstroom voor het hele huis, oftewel V2H, is voor Model 3 of Model Y in Europa niet aangekondigd. De looptijd zegt hoe lang een last kan blijven draaien. Het andere praktische getal is de adapterprijs per kilowatt.</p><h2>Wat kost de adapter per kilowatt vermogen?</h2><p><strong>Volgens onze berekening komt de adapter in continentaal Europa uit op ongeveer €31 per kW, omdat €115 gedeeld door 3,7 kW 31,08 is.</strong> In het Verenigd Koninkrijk is £100 gedeeld door 3,0 kW ongeveer £33 per kW. In de Verenigde Staten komen Model Y Premium en Performance en de Cybertruck uit op 2,4 kW, via 120 V en 20 A, met een Outlet Adapter van $80 die op een Gen 3 Mobile Connector moet, die apart $300 kost. Onze berekening: $80 gedeeld door 2,4 kW is ongeveer $33 per kW voor alleen de adapter, en $380 gedeeld door 2,4 kW is ongeveer $158 per kW als de connector nog niet in huis is. De Hyundai Ioniq 5 en Kia EV6 bieden in Europa sinds 2021 tot 3,6 kW. Onze berekening: 3,7 kW ligt 0,1 kW boven dat rivaliserende plafond.</p><table class=\"gtable\"><caption>Vehicle-to-load-vermogen en adapterkosten, gemelde cijfers plus onze deling</caption><thead><tr><th>Markt</th><th>Maximaal vermogen</th><th>Adapter</th><th>Onze prijs per kW</th></tr></thead><tbody><tr><td>Continentaal Europa, incl. NL, DE, LU</td><td>3,7 kW, 16 A / 230 V</td><td>€115, rechtstreeks in de laadpoort</td><td>€115 / 3,7 ≈ €31 per kW</td></tr><tr><td>VK, Ierland, VAE</td><td>3 kW, 13 A / 230 V</td><td>£100 in het VK; €115 in Ierland</td><td>£100 / 3,0 ≈ £33 per kW</td></tr><tr><td>Verenigde Staten, Model Y Premium/Performance en Cybertruck</td><td>2,4 kW, 120 V / 20 A</td><td>Adapter van $80 plus Gen 3 Mobile Connector van $300 indien nodig</td><td>$80 / 2,4 ≈ $33; $380 / 2,4 ≈ $158</td></tr><tr><td>Hyundai Ioniq 5 en Kia EV6 in Europa</td><td>Tot 3,6 kW sinds 2021</td><td>Rivaliserende V2L al te koop</td><td>Tesla's 3,7 kW ligt 0,1 kW hoger</td></tr></tbody></table><p>Op de Britse shoppagina van Tesla staat dat de autogarantie geen schade dekt door bidirectionele adapters of laders van derden. De prijs per kilowatt helpt alleen als de auto echt geschikt is. Eigenaren hebben nog een korte checklist nodig voor de shopdatum in januari.</p><h2>Dus wat moeten Europese eigenaren voor januari controleren?</h2><p><strong>Kijk eerst op het touchscreen, daarna naar de softwareversie, en wacht daarna op de officiële adapter in plaats van een stekker van derden.</strong></p><ul><li>Open Software, daarna Additional Vehicle Info, en zoek \"Powershare Support: Enabled\".</li><li>Controleer software 2026.42.3 of later.</li><li>Wacht op de Outlet Adapter in januari 2027, voor €115 in Nederland, Duitsland en Ierland, en £100 in het Verenigd Koninkrijk.</li><li>Gebruik de officiële adapter in de laadpoort, omdat bidirectionele adapters van derden buiten de garantie vallen als ze schade veroorzaken.</li><li>Noodstroom voor het hele huis is nog niet aangekondigd, en auto's van vóór eind 2026 hebben geen retrofit.</li></ul><p>Een Model 3 of Model Y van eind 2026 in Nederland kan een stopcontact van 3,7 kW worden zodra de adapter te koop is. Oudere auto's blijven buiten dat aanbod, en het huis zelf staat nog niet op Tesla's Europese noodstroomlijst.</p>"
+  },
+  "short": {
+    "hook": "claim",
+    "hook_clip": false,
+    "hook_motion": "Rain beads slide down the white rear quarter while the red tail light stays lit and the open European charge port holds still.",
+    "yt_title_en": "Tesla Model 3 and Y Output 3.7 kW",
+    "yt_title_nl": "Model 3 en Y leveren 3,7 kW",
+    "hooks": [
+      {
+        "text": "New Teslas output 3.7 kilowatts.",
+        "type": "claim"
+      },
+      {
+        "text": "The European Outlet Adapter hits 3.7 kW.",
+        "type": "number"
+      },
+      {
+        "text": "Late-2026 Model 3 and Y can power tools.",
+        "type": "consequence"
+      }
+    ],
+    "hook_pick": {
+      "index": 0,
+      "why": "The 3.7 kilowatt output is the claim, and the first frame is an open European charge port on a white Tesla at dusk."
+    },
+    "loop": {
+      "last": "So check Powershare Support before waiting for that socket.",
+      "how": "Checking Powershare Support runs straight into new Teslas outputting 3.7 kilowatts when the Short restarts."
+    },
+    "proof": {
+      "source": "Tesla Europe post via TeslaNorth, EVXL, electrive.com and Not a Tesla App, 22-23 December 2026",
+      "why": "Mainland Europe gets 3.7 kW at 16 A and 230 V. The UK, Ireland and the UAE get 3 kW. The adapter is due in January 2027 and only fits Model 3 and Model Y produced from late 2026."
+    },
+    "learning": {
+      "test": "Open on the 3.7 kW European output, keep the UK 3 kW and US 2.4 kW figures separate, and end on checking Powershare Support before the January adapter."
+    },
+    "signals": {
+      "hook": "claim",
+      "note": "A hard European output number, then the charge-port adapter, then the late-2026 eligibility check."
+    },
+    "en": "New Teslas output 3.7 kilowatts. That's the European vehicle-to-load rating for late-2026 Model 3 and Y. Here's why it matters: the Outlet Adapter plugs straight into the charge port with a Schuko socket. That means lights, tools, a fridge, or a slow top-up for another EV. In the UK, Ireland and the UAE it tops out at 3 kilowatts, while US Model Y stays at 2.4. The adapter hits Tesla's shop in January, and older cars get no retrofit. So check Powershare Support before waiting for that socket.",
+    "nl": "Nieuwe Tesla's leveren 3,7 kilowatt. Dat is het Europese vehicle-to-load-vermogen voor Model 3 en Model Y van eind 2026. Daarom is het belangrijk: de Outlet Adapter gaat rechtstreeks in de laadpoort, met een Schuko-stopcontact. Dat betekent lampen, gereedschap, een koelkast, of langzaam bijladen van een andere elektrische auto. In het Verenigd Koninkrijk, Ierland en de VAE blijft het steken op 3 kilowatt, terwijl de Amerikaanse Model Y op 2,4 blijft. De adapter komt in januari in de Tesla-shop, en oudere auto's krijgen geen retrofit. Dus check Powershare Support voordat je op dat stopcontact wacht.",
+    "story": [
+      {
+        "part": "hook",
+        "t": "0-2s",
+        "text": "New Teslas output 3.7 kilowatts.",
+        "overlay": "New Teslas output 3.7 kW",
+        "visual": "Close-up of an open European charge port in the tail light of a white Tesla at dusk, rain on the body, Superchargers behind.",
+        "lib": [
+          "charge-port-open-alt.jpg"
+        ],
+        "sfx": "rain on a wet car body",
+        "lock": true,
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "2-7s",
+        "text": "That's the European vehicle-to-load rating for late-2026 Model 3 and Y.",
+        "overlay": "Late-2026 Model 3 and Model Y",
+        "visual": "A white Model Y on a Dutch polder road, then a white Model 3 on a coastal road.",
+        "img": [
+          "models/myj-9.jpg",
+          "models/m3h-4.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "7-13s",
+        "text": "Here's why it matters: the Outlet Adapter plugs straight into the charge port with a Schuko socket.",
+        "overlay": "Adapter plugs into the charge port",
+        "visual": "A white Model 3 with a cable in the rear charge port, then the open European charge port from the opening.",
+        "img": [
+          "topics/charge-port-2.jpg"
+        ],
+        "lib": [
+          "charge-port-open-alt.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "13-18s",
+        "text": "That means lights, tools, a fridge, or a slow top-up for another EV.",
+        "overlay": "Lights, tools, fridge, another EV",
+        "visual": "A hand holding a phone with a car app in front of a white Model Y, then a white Model Y driving away from a Supercharger.",
+        "lib": [
+          "tesla-app-phone.jpg",
+          "modely-drive-away.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "18-24s",
+        "text": "In the UK, Ireland and the UAE it tops out at 3 kilowatts, while US Model Y stays at 2.4.",
+        "overlay": "UK 3 kW, US Model Y 2.4",
+        "visual": "Inside a Model Y with the centre screen on, then a Tesla software-update screen in a garage at night.",
+        "lib": [
+          "screen-modely.jpg",
+          "software-update-screen.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "payoff",
+        "t": "24-29s",
+        "text": "The adapter hits Tesla's shop in January, and older cars get no retrofit.",
+        "overlay": "January adapter, no retrofit",
+        "visual": "A Tesla software-update screen, then a white Model Y on a Dutch polder road.",
+        "lib": [
+          "software-update-screen.jpg"
+        ],
+        "img": [
+          "models/myj-9.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "payoff",
+        "t": "29-34s",
+        "text": "So check Powershare Support before waiting for that socket.",
+        "overlay": "Check Powershare Support first",
+        "visual": "A Tesla centre screen from the rear seat, then the open European charge port from the opening.",
+        "lib": [
+          "screen-modely.jpg",
+          "charge-port-open-alt.jpg"
+        ],
+        "stock": false
+      }
+    ]
+  }
+}

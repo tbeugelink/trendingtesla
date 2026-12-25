@@ -1,15 +1,15 @@
 {
-  "updated": "2026-11-17",
+  "updated": "2026-12-25",
   "note": "Full-stack Starship flights only. Each row has two sources. build.py renders this file; edit the JSON to update the page. Next flight stays 'not announced' until SpaceX posts a date.",
   "next": {
     "announced": false,
     "note": {
-      "en": "SpaceX has not announced a date, window or vehicles for Flight 16. The SpaceX launches page lists no Starship flight after Flight 15.",
-      "nl": "SpaceX heeft geen datum, venster of voertuigen aangekondigd voor vlucht 16. Op de lanceerpagina van SpaceX staat geen Starship-vlucht na vlucht 15."
+      "en": "SpaceX has not announced a date, window or vehicles for Flight 17. The SpaceX launches page lists no Starship flight after Flight 16.",
+      "nl": "SpaceX heeft geen datum, venster of voertuigen aangekondigd voor vlucht 17. Op de lanceerpagina van SpaceX staat geen Starship-vlucht na vlucht 16."
     },
     "sources": [
-      {"title": "SpaceX launches", "url": "https://www.spacex.com/launches/starship"},
-      {"title": "The Space Road, 15 November 2026", "url": "https://thespaceroad.com/articles/when-is-starship-flight-16/"}
+      {"title": "SpaceX launches", "url": "https://www.spacex.com/launches/"},
+      {"title": "SpaceX, Flight 16", "url": "https://www.spacex.com/launches/starship-flight-16"}
     ]
   },
   "flights": [
@@ -237,6 +237,22 @@
       "sources": [
         {"title": "SpaceX, Flight 15", "url": "https://www.spacex.com/launches/starship-flight-15/"},
         {"title": "Space.com, 14 November 2026", "url": "https://www.space.com/news/live/spacex-starship-flight-15-live-updates-nov-14-2026-starship-first-double-landing-attempt"}
+      ]
+    },
+    {
+      "number": 16,
+      "date": "2026-12-21",
+      "end_date": "2026-12-22",
+      "booster_catch": true,
+      "ship_catch": true,
+      "payload": {"en": "24 Starlink V3 satellites", "nl": "24 Starlink V3-satellieten"},
+      "outcome": {
+        "en": "First full recovery. Booster 23 caught about 6.5 minutes after liftoff. Ship 43 caught after about 22.5 hours.",
+        "nl": "Eerste volledige berging. Booster 23 gevangen ongeveer 6,5 minuut na de start. Schip 43 gevangen na ongeveer 22,5 uur."
+      },
+      "sources": [
+        {"title": "SpaceX, Flight 16", "url": "https://www.spacex.com/launches/starship-flight-16"},
+        {"title": "NASASpaceflight, 22 December 2026", "url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/"}
       ]
     }
   ]

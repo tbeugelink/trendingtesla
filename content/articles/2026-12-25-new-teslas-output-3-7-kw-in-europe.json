@@ -32,6 +32,18 @@
     {
       "credit": "TrendingTesla",
       "page": "https://trendingtesla.com/"
+    },
+    {
+      "credit": "neelam279 via Pixabay",
+      "page": "https://pixabay.com/photos/cutting-granite-stones-bending-work-8028375/"
+    },
+    {
+      "credit": "sakulich via Pixabay",
+      "page": "https://pixabay.com/photos/merry-christmas-light-bulb-lamp-4297386/"
+    },
+    {
+      "credit": "jarmoluk via Pixabay",
+      "page": "https://pixabay.com/photos/kitchen-kitchenette-apartment-room-2094738/"
     }
   ],
   "sources": [
@@ -124,8 +136,8 @@
       "hook": "claim",
       "note": "A concrete use, then the mainland European output, runtime, 115 euro adapter, and the screen check."
     },
-    "en": "New Teslas can power your tools. Late-2026 Model 3 and Model Y cars in mainland Europe put out 3.7 kilowatts through the charge port. That runs lights, a fridge, or a heater. By our math, a Model Y can do that for sixteen hours at full power, and keep twenty percent. The adapter costs 115 euros and arrives in January. Older cars don't get it, so check your screen for Powershare Support.",
-    "nl": "Nieuwe Tesla's kunnen je gereedschap voeden. Model 3 en Model Y van eind 2026 leveren in continentaal Europa 3,7 kilowatt via de laadpoort. Dat voedt lampen, een koelkast of een kachel. Volgens onze berekening houdt een Model Y dat zestien uur vol op vol vermogen, met twintig procent reserve. De adapter kost 115 euro en komt in januari. Oudere auto's krijgen dit niet, dus check je scherm op Powershare Support.",
+    "en": "New Teslas can power your tools. Late-2026 Model 3 and Model Y cars in mainland Europe put out 3.7 kilowatts through the charge port. That runs a grinder, lights and a fridge at once. By our math, a Model Y can do that for sixteen hours at full power, and keep twenty percent. The adapter costs 115 euros and arrives in January. Older cars don't get it, so check your screen for Powershare Support.",
+    "nl": "Nieuwe Tesla's leveren stroom voor je gereedschap. Model 3 en Model Y van eind 2026 leveren in continentaal Europa 3,7 kilowatt via de laadpoort. Daar draaien een slijptol, lampen en een koelkast tegelijk op. Volgens onze berekening houdt een Model Y dat zestien uur vol op vol vermogen, met twintig procent reserve. De adapter kost 115 euro en komt in januari. Oudere auto's krijgen dit niet, dus check je scherm op Powershare Support.",
     "story": [
       {
         "part": "hook",
@@ -156,33 +168,14 @@
       {
         "part": "tension",
         "t": "7-10s",
-        "text": "That runs lights, a fridge, or a heater.",
-        "overlay": "Lights, a fridge or a heater",
-        "visual": "A corded circular saw cutting wood, a portable refrigerator, and a lit LED bulb.",
-        "photo": [
-          {
-            "q": [
-              "DeWalt circular saw in use",
-              "circular saw"
-            ],
-            "want": "a corded circular saw cutting wood, with the power cord visible"
-          },
-          {
-            "q": [
-              "Ventilated portable refrigerator",
-              "portable refrigerator"
-            ],
-            "want": "a portable refrigerator or camping cool box"
-          },
-          {
-            "q": [
-              "Led light bulb",
-              "LED light bulb"
-            ],
-            "want": "a lit light bulb or lamp, clearly a light"
-          }
+        "text": "That runs a grinder, lights and a fridge at once.",
+        "overlay": "Grinder, lights and a fridge",
+        "visual": "A corded angle grinder on paving stone, then a lit bulb, then a whole steel fridge.",
+        "lib": [
+          "v2l-grinder.jpg",
+          "v2l-bulb.jpg",
+          "v2l-fridge.jpg"
         ],
-        "whole": true,
         "stock": false
       },
       {
@@ -190,9 +183,8 @@
         "t": "10-16s",
         "text": "By our math, a Model Y can do that for sixteen hours at full power, and keep twenty percent.",
         "overlay": "16 hours, keep 20 percent",
-        "visual": "A Tesla cabin screen showing a battery level, then a white Model Y.",
+        "visual": "A white Model Y from the front three-quarter on a wet city street.",
         "img": [
-          "topics/guide-battery.jpg",
           "lib/modely-front.jpg"
         ],
         "pop": [

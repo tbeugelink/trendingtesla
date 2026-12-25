@@ -89,112 +89,148 @@
     "hook": "claim",
     "hook_clip": false,
     "hook_motion": "Rain beads slide down the white rear quarter while the red tail light stays lit and the open European charge port holds still.",
-    "yt_title_en": "Tesla Model 3 and Y Output 3.7 kW",
-    "yt_title_nl": "Model 3 en Y leveren 3,7 kW",
+    "yt_title_en": "New Teslas Can Power Your Tools",
+    "yt_title_nl": "Nieuwe Tesla's leveren stroom voor gereedschap",
     "hooks": [
       {
-        "text": "New Teslas output 3.7 kilowatts.",
+        "text": "New Teslas can power your tools.",
         "type": "claim"
       },
       {
-        "text": "The European Outlet Adapter hits 3.7 kW.",
+        "text": "Late-2026 Model 3 and Y put out 3.7 kilowatts.",
         "type": "number"
       },
       {
-        "text": "Late-2026 Model 3 and Y can power tools.",
+        "text": "The charge port can run your tools.",
         "type": "consequence"
       }
     ],
     "hook_pick": {
       "index": 0,
-      "why": "The 3.7 kilowatt output is the claim, and the first frame is an open European charge port on a white Tesla at dusk."
+      "why": "Powering tools is the concrete use of 3.7 kilowatts from the charge port."
     },
     "loop": {
-      "last": "So check Powershare Support on the car screen first.",
-      "how": "Checking Powershare Support on the screen runs straight into new Teslas outputting 3.7 kilowatts when the Short restarts."
+      "last": "Older cars don't get it, so check your screen for Powershare Support.",
+      "how": "Checking Powershare Support on the screen runs straight into new Teslas powering your tools when the Short restarts."
     },
     "proof": {
-      "source": "Tesla Europe post via EVXL and electrive.com, 22-23 December 2026",
-      "why": "Mainland Europe gets 3.7 kW at 16 A and 230 V. The adapter is due in January 2027 and only fits Model 3 and Model Y produced from late 2026."
+      "source": "Tesla Europe post via EVXL, electrive.com and Autoblog.nl, 22-23 December 2026",
+      "why": "Mainland Europe gets 3.7 kW at 16 A and 230 V. The adapter costs 115 euros in Germany, the Netherlands and Ireland, arrives in January 2027, and only fits late-2026 Model 3 and Model Y."
     },
     "learning": {
-      "test": "Open on the 3.7 kW European output, keep the Short near 20 to 25 seconds, and end on checking Powershare Support before the January adapter."
+      "test": "Open on powering tools, show the 3.7 kilowatt charge-port output and the sixteen-hour runtime, and end on checking Powershare Support."
     },
     "signals": {
       "hook": "claim",
-      "note": "A hard European output number, then the charge-port adapter, then the late-2026 eligibility check."
+      "note": "A concrete use, then the mainland European output, runtime, 115 euro adapter, and the screen check."
     },
-    "en": "New Teslas output 3.7 kilowatts. That's the new European vehicle-to-load rating for Model 3 and Model Y cars produced from late 2026. The adapter plugs into the charge port. Follow remaining time in the Tesla app. Tesla Service Centres sell it in January. So check Powershare Support on the car screen first.",
-    "nl": "Nieuwe Tesla's leveren 3,7 kilowatt. Dat is het nieuwe Europese vehicle-to-load-vermogen voor Model 3 en Model Y die vanaf eind 2026 zijn gebouwd. De adapter gaat in de laadpoort. Volg de resterende tijd in de Tesla-app. Tesla Service Centers verkopen hem in januari. Dus check eerst Powershare Support op het autoscherm.",
+    "en": "New Teslas can power your tools. Late-2026 Model 3 and Model Y cars in mainland Europe put out 3.7 kilowatts through the charge port. That runs lights, a fridge, or a heater. By our math, a Model Y can do that for sixteen hours at full power, and keep twenty percent. The adapter costs 115 euros and arrives in January. Older cars don't get it, so check your screen for Powershare Support.",
+    "nl": "Nieuwe Tesla's kunnen je gereedschap voeden. Model 3 en Model Y van eind 2026 leveren in continentaal Europa 3,7 kilowatt via de laadpoort. Dat voedt lampen, een koelkast of een kachel. Volgens onze berekening houdt een Model Y dat zestien uur vol op vol vermogen, met twintig procent reserve. De adapter kost 115 euro en komt in januari. Oudere auto's krijgen dit niet, dus check je scherm op Powershare Support.",
     "story": [
       {
         "part": "hook",
         "t": "0-2s",
-        "text": "New Teslas output 3.7 kilowatts.",
-        "overlay": "New Teslas output 3.7 kW",
+        "text": "New Teslas can power your tools.",
+        "overlay": "New Teslas can power your tools",
         "visual": "Close-up of an open European charge port in the tail light of a white Tesla at dusk, rain on the body, Superchargers behind.",
         "lib": [
           "charge-port-open-alt.jpg"
         ],
         "sfx": "rain on a wet car body",
-        "lock": true,
+        "hold": true,
         "stock": false
       },
       {
         "part": "tension",
         "t": "2-7s",
-        "text": "That's the new European vehicle-to-load rating for Model 3 and Model Y cars produced from late 2026.",
-        "overlay": "Late-2026 Model 3 and Model Y",
-        "visual": "A white Model Y on a Dutch polder road, then a white Model 3 on a coastal road.",
+        "text": "Late-2026 Model 3 and Model Y cars in mainland Europe put out 3.7 kilowatts through the charge port.",
+        "overlay": "3.7 kilowatts from the charge port",
+        "visual": "A whole white Model Y on a Dutch polder road, then a whole white Model 3 on a coastal road.",
         "img": [
           "models/myj-9.jpg",
           "models/m3h-4.jpg"
         ],
+        "whole": true,
         "stock": false
       },
       {
         "part": "tension",
-        "t": "7-12s",
-        "text": "The adapter plugs into the charge port.",
-        "overlay": "Adapter plugs into the charge port",
-        "visual": "A white Model 3 with a cable in the rear charge port by the tail light.",
+        "t": "7-10s",
+        "text": "That runs lights, a fridge, or a heater.",
+        "overlay": "Lights, a fridge or a heater",
+        "visual": "A corded circular saw cutting wood, a portable refrigerator, and a lit LED bulb.",
+        "photo": [
+          {
+            "q": [
+              "DeWalt circular saw in use",
+              "circular saw"
+            ],
+            "want": "a corded circular saw cutting wood, with the power cord visible"
+          },
+          {
+            "q": [
+              "Ventilated portable refrigerator",
+              "portable refrigerator"
+            ],
+            "want": "a portable refrigerator or camping cool box"
+          },
+          {
+            "q": [
+              "Led light bulb",
+              "LED light bulb"
+            ],
+            "want": "a lit light bulb or lamp, clearly a light"
+          }
+        ],
+        "whole": true,
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "10-16s",
+        "text": "By our math, a Model Y can do that for sixteen hours at full power, and keep twenty percent.",
+        "overlay": "16 hours, keep 20 percent",
+        "visual": "A Tesla cabin screen showing a battery level, then a white Model Y.",
         "img": [
-          "topics/charge-port-2.jpg"
+          "topics/guide-battery.jpg",
+          "lib/modely-front.jpg"
         ],
-        "stock": false
-      },
-      {
-        "part": "tension",
-        "t": "12-16s",
-        "text": "Follow remaining time in the Tesla app.",
-        "overlay": "Remaining time in the Tesla app",
-        "visual": "A hand holding a phone with a car app in front of a white new Model Y.",
-        "lib": [
-          "tesla-app-phone.jpg"
+        "pop": [
+          {
+            "say": "sixteen",
+            "show": "16"
+          },
+          {
+            "say": "twenty",
+            "show": "20"
+          }
         ],
+        "whole": true,
         "stock": false
       },
       {
         "part": "payoff",
-        "t": "16-21s",
-        "text": "Tesla Service Centres sell it in January.",
-        "overlay": "Service centres sell it in January",
+        "t": "16-19s",
+        "text": "The adapter costs 115 euros and arrives in January.",
+        "overlay": "115 euros, arrives in January",
         "visual": "A Tesla Service Center at dusk with a white Model Y in front of the open bays.",
         "lib": [
           "service-center.jpg"
         ],
+        "hold": true,
         "stock": false
       },
       {
         "part": "payoff",
-        "t": "21-25s",
-        "text": "So check Powershare Support on the car screen first.",
-        "overlay": "Check Powershare Support first",
-        "visual": "A Tesla centre screen from the rear seat, then the open European charge port from the opening.",
+        "t": "19-24s",
+        "text": "Older cars don't get it, so check your screen for Powershare Support.",
+        "overlay": "Check Powershare Support on screen",
+        "visual": "A Tesla centre touchscreen from the rear seat, then the open European charge port from the opening.",
         "lib": [
           "screen-modely.jpg",
           "charge-port-open-alt.jpg"
         ],
+        "whole": true,
         "stock": false
       }
     ]

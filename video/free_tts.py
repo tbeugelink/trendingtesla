@@ -29,9 +29,9 @@ import urllib.request
 from pathlib import Path
 
 try:
-    from spoken_numbers import speak_token
+    from spoken_numbers import spoken_groups
 except ImportError:  # imported as video.free_tts
-    from video.spoken_numbers import speak_token
+    from video.spoken_numbers import spoken_groups
 
 CACHE = Path(os.environ.get("FREE_TTS_CACHE") or Path.home() / ".cache/trendingtesla-tts")
 BASE = "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/"
@@ -237,6 +237,7 @@ def tts_free(text, out_mp3, speed=None, voice=None, preset=None):
 
     `speed` from a story beat is the picture pace, not the voice. FREE_TTS_SPEED (default 1.0) is what is spoken.
     Comma-grouped numbers and simple decimals are spoken as words (spoken_numbers); the captions keep the digits.
+    A currency amount and the scale word after it can share one spoken phrase, and each script word still keeps its own time span.
     """
     import numpy as np
     import soundfile as sf
@@ -244,7 +245,8 @@ def tts_free(text, out_mp3, speed=None, voice=None, preset=None):
     out_mp3 = Path(out_mp3)
     words = text.split()
     # Each script word may become several spoken words (600,000 -> six hundred thousand).
-    groups = [[p for x in speak_token(w).split() for p in _say(x).split()] or [w] for w in words]
+    # spoken_groups keeps one group per script word when a unit moves onto the next token.
+    groups = [[p for x in g for p in _say(x).split()] or [w] for w, g in zip(words, spoken_groups(text))]
     said = " ".join(x for g in groups for x in g)
     kokoro_voice = voice if (voice and voice.startswith(("am_", "af_", "bm_", "bf_"))) else VOICE
     audio, sr = _synthesize(said, kokoro_voice, SPEED)

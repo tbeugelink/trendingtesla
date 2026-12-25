@@ -1,349 +1,334 @@
 {
-  "fetched": "2026-12-24T22:24:25+01:00",
+  "fetched": "2026-12-25T22:29:07+01:00",
   "rate": {
     "usd_per_eur": 1.0695,
     "date": "2026-12-24",
-    "fetched": "2026-12-24T22:24:25+01:00"
+    "fetched": "2026-12-25T22:29:07+01:00"
   },
   "prices": {
-    "B084BNC3FG": {
-      "eur": 34.99,
-      "fetched": "2026-12-24T22:24:25+01:00",
-      "source": "amazon.nl"
-    },
     "B0FL2M1F4Q": {
       "eur": 34.99,
-      "fetched": "2026-12-24T22:24:25+01:00",
+      "fetched": "2026-12-25T22:29:07+01:00",
       "source": "amazon.nl"
     },
-    "B0FPJ6RYFN": {
-      "eur": 37.99,
-      "fetched": "2026-12-24T22:24:25+01:00",
+    "B084BNC3FG": {
+      "eur": 34.99,
+      "fetched": "2026-12-25T22:29:07+01:00",
       "source": "amazon.nl"
     },
     "B0DZ5JB22G": {
       "eur": 119.98,
-      "fetched": "2026-12-24T22:24:25+01:00",
-      "source": "amazon.nl"
-    },
-    "B0DG1WVDKP": {
-      "eur": 16.35,
-      "fetched": "2026-12-24T22:24:25+01:00",
+      "fetched": "2026-12-25T22:29:07+01:00",
       "source": "amazon.nl"
     },
     "B0FLQ76FVW": {
       "eur": 56.99,
-      "fetched": "2026-12-24T22:24:25+01:00",
+      "fetched": "2026-12-25T22:29:07+01:00",
+      "source": "amazon.nl"
+    },
+    "B0DG1WVDKP": {
+      "eur": 16.35,
+      "fetched": "2026-12-25T22:29:07+01:00",
       "source": "amazon.nl"
     },
     "B0CS6234MR": {
       "eur": 299.95,
-      "fetched": "2026-12-24T22:24:25+01:00",
+      "fetched": "2026-12-25T22:29:07+01:00",
       "source": "amazon.nl"
     },
     "B0GV1CMHFK": {
       "eur": 39.99,
-      "fetched": "2026-12-24T22:24:25+01:00",
+      "fetched": "2026-12-25T22:29:07+01:00",
       "source": "amazon.nl"
     },
     "B0GCJ3PTFB": {
       "eur": 24.99,
-      "fetched": "2026-12-24T22:24:25+01:00",
+      "fetched": "2026-12-25T22:29:07+01:00",
       "source": "amazon.nl"
     },
     "B0GKNPSHWW": {
       "eur": 35.98,
-      "fetched": "2026-12-24T22:24:25+01:00",
+      "fetched": "2026-12-25T22:29:07+01:00",
       "source": "amazon.nl"
     },
     "B0FKG2Q2MX": {
       "eur": 51.76,
-      "fetched": "2026-12-24T22:24:25+01:00",
+      "fetched": "2026-12-25T22:29:07+01:00",
       "source": "amazon.nl"
     },
     "B0H1BLC3D3": {
       "eur": 34.99,
-      "fetched": "2026-12-24T22:24:25+01:00",
+      "fetched": "2026-12-25T22:29:07+01:00",
       "source": "amazon.nl"
     },
     "B0DNW8TQ27": {
       "eur": 18.99,
-      "fetched": "2026-12-24T22:24:25+01:00",
+      "fetched": "2026-12-25T22:29:07+01:00",
       "source": "amazon.nl"
     },
     "B0DTGPFNFK": {
       "eur": 159.0,
-      "fetched": "2026-12-24T22:24:25+01:00",
+      "fetched": "2026-12-25T22:29:07+01:00",
       "source": "amazon.nl"
     },
     "B0H3ZZ37J1": {
       "eur": 39.99,
-      "fetched": "2026-12-24T22:24:25+01:00",
+      "fetched": "2026-12-25T22:29:07+01:00",
       "source": "amazon.nl"
     },
     "B0FCSGJ6GV": {
       "eur": 119.99,
-      "fetched": "2026-12-24T22:24:25+01:00",
+      "fetched": "2026-12-25T22:29:07+01:00",
       "source": "amazon.nl"
     },
     "B0DD7GMH71": {
       "eur": 10.99,
-      "fetched": "2026-12-24T22:24:25+01:00",
+      "fetched": "2026-12-25T22:29:07+01:00",
       "source": "amazon.nl"
     },
     "B0FK4CP262": {
       "eur": 105.99,
-      "fetched": "2026-12-24T22:24:25+01:00",
+      "fetched": "2026-12-25T22:29:07+01:00",
       "source": "amazon.nl"
     },
     "B0BNBR336V": {
       "eur": 179.95,
-      "fetched": "2026-12-24T22:24:25+01:00",
+      "fetched": "2026-12-25T22:29:07+01:00",
       "source": "amazon.nl"
     },
     "B0BH7SFTYZ": {
       "eur": 20.99,
-      "fetched": "2026-12-24T22:24:25+01:00",
+      "fetched": "2026-12-25T22:29:07+01:00",
       "source": "amazon.nl"
     },
     "B0D1Y832ZK": {
       "eur": 39.99,
-      "fetched": "2026-12-24T22:24:25+01:00",
+      "fetched": "2026-12-25T22:29:07+01:00",
       "source": "amazon.nl"
     },
     "B0H834D5C9": {
       "eur": 39.99,
-      "fetched": "2026-12-24T22:24:25+01:00",
+      "fetched": "2026-12-25T22:29:07+01:00",
       "source": "amazon.nl"
     },
     "B073VB41W3": {
       "eur": 34.99,
-      "fetched": "2026-12-24T22:24:25+01:00",
+      "fetched": "2026-12-25T22:29:07+01:00",
       "source": "amazon.nl"
     },
     "B0FLRDQYV3": {
       "eur": 25.99,
-      "fetched": "2026-12-24T22:24:25+01:00",
+      "fetched": "2026-12-25T22:29:07+01:00",
       "source": "amazon.nl"
     },
     "B0G4KTV9QY": {
       "eur": 339.99,
-      "fetched": "2026-12-24T22:24:25+01:00",
+      "fetched": "2026-12-25T22:29:07+01:00",
       "source": "amazon.nl"
     },
     "B0DR1Y8NNZ": {
       "eur": 39.99,
-      "fetched": "2026-12-24T22:24:25+01:00",
+      "fetched": "2026-12-25T22:29:07+01:00",
       "source": "amazon.nl"
     },
     "B0FRFRYHTX": {
       "eur": 52.99,
-      "fetched": "2026-12-24T22:24:25+01:00",
+      "fetched": "2026-12-25T22:29:07+01:00",
       "source": "amazon.nl"
     },
     "B09SWFCTFQ": {
       "eur": 109.99,
-      "fetched": "2026-12-24T22:24:25+01:00",
+      "fetched": "2026-12-25T22:29:07+01:00",
       "source": "amazon.nl"
     },
     "B00P8XQPY4": {
       "eur": 19.95,
-      "fetched": "2026-12-24T22:24:25+01:00",
+      "fetched": "2026-12-25T22:29:07+01:00",
       "source": "amazon.nl"
     },
     "B0H833HBGP": {
       "eur": 29.99,
-      "fetched": "2026-12-24T22:24:25+01:00",
+      "fetched": "2026-12-25T22:29:07+01:00",
       "source": "amazon.nl"
     },
     "B0G8DLPLKY": {
       "eur": 27.36,
-      "fetched": "2026-12-24T22:24:25+01:00",
-      "source": "amazon.nl"
-    },
-    "B08T69QZZX": {
-      "eur": 22.3,
-      "fetched": "2026-12-24T22:24:25+01:00",
+      "fetched": "2026-12-25T22:29:07+01:00",
       "source": "amazon.nl"
     },
     "B08FHQMF9B": {
       "eur": 38.76,
-      "fetched": "2026-12-24T22:24:25+01:00",
+      "fetched": "2026-12-25T22:29:07+01:00",
+      "source": "amazon.nl"
+    },
+    "B08T69QZZX": {
+      "eur": 22.3,
+      "fetched": "2026-12-25T22:29:07+01:00",
       "source": "amazon.nl"
     },
     "B0GXFS3CBT": {
       "eur": 37.67,
-      "fetched": "2026-12-24T22:24:25+01:00",
+      "fetched": "2026-12-25T22:29:07+01:00",
       "source": "amazon.nl"
     },
     "B0D417KB5H": {
       "eur": 55.0,
-      "fetched": "2026-12-24T22:24:25+01:00",
+      "fetched": "2026-12-25T22:29:07+01:00",
       "source": "amazon.nl"
     },
     "B0CBMWHRMG": {
       "eur": 49.99,
-      "fetched": "2026-12-24T22:24:25+01:00",
+      "fetched": "2026-12-25T22:29:07+01:00",
       "source": "amazon.nl"
     },
     "B0D93KH2YP": {
       "eur": 49.99,
-      "fetched": "2026-12-24T22:24:25+01:00",
+      "fetched": "2026-12-25T22:29:07+01:00",
       "source": "amazon.nl"
     },
     "B0D482CTSQ": {
       "eur": 79.95,
-      "fetched": "2026-12-24T22:24:25+01:00",
-      "source": "amazon.nl"
-    },
-    "B003AW3C7I": {
-      "eur": 9.99,
-      "fetched": "2026-12-24T22:24:25+01:00",
+      "fetched": "2026-12-25T22:29:07+01:00",
       "source": "amazon.nl"
     },
     "B0FVJW98P7": {
       "eur": 27.99,
-      "fetched": "2026-12-24T22:24:25+01:00",
+      "fetched": "2026-12-25T22:29:07+01:00",
+      "source": "amazon.nl"
+    },
+    "B003AW3C7I": {
+      "eur": 9.99,
+      "fetched": "2026-12-25T22:29:07+01:00",
       "source": "amazon.nl"
     },
     "B0D86ZNG7P": {
       "eur": 89.99,
-      "fetched": "2026-12-24T22:24:25+01:00",
-      "source": "amazon.nl"
-    },
-    "B0CSP8BL53": {
-      "eur": 26.99,
-      "fetched": "2026-12-24T22:24:25+01:00",
+      "fetched": "2026-12-25T22:29:07+01:00",
       "source": "amazon.nl"
     },
     "B0D6WHB248": {
       "eur": 49.95,
-      "fetched": "2026-12-24T22:24:25+01:00",
+      "fetched": "2026-12-25T22:29:07+01:00",
       "source": "amazon.nl"
     },
     "B0H6MBKQQK": {
       "eur": 32.99,
-      "fetched": "2026-12-24T22:24:25+01:00",
+      "fetched": "2026-12-25T22:29:07+01:00",
+      "source": "amazon.nl"
+    },
+    "B0CSP8BL53": {
+      "eur": 26.99,
+      "fetched": "2026-12-25T22:29:07+01:00",
       "source": "amazon.nl"
     },
     "B0F1DVKFLH": {
       "eur": 45.99,
-      "fetched": "2026-12-24T22:24:25+01:00",
-      "source": "amazon.nl"
-    },
-    "B0DRM8SX2F": {
-      "eur": 200.21,
-      "fetched": "2026-12-24T22:24:25+01:00",
+      "fetched": "2026-12-25T22:29:07+01:00",
       "source": "amazon.nl"
     },
     "B0DM5Y23SX": {
       "eur": 59.99,
-      "fetched": "2026-12-24T22:24:25+01:00",
+      "fetched": "2026-12-25T22:29:07+01:00",
+      "source": "amazon.nl"
+    },
+    "B0DRM8SX2F": {
+      "eur": 153.4,
+      "fetched": "2026-12-25T22:29:07+01:00",
       "source": "amazon.nl"
     },
     "B0GKHNS82Q": {
       "eur": 19.99,
-      "fetched": "2026-12-24T22:24:25+01:00",
-      "source": "amazon.nl"
-    },
-    "B0FVRTFD9Q": {
-      "eur": 99.99,
-      "fetched": "2026-12-24T22:24:25+01:00",
+      "fetched": "2026-12-25T22:29:07+01:00",
       "source": "amazon.nl"
     },
     "B0FWBHBRD4": {
       "eur": 10.99,
-      "fetched": "2026-12-24T22:24:25+01:00",
+      "fetched": "2026-12-25T22:29:07+01:00",
+      "source": "amazon.nl"
+    },
+    "B0FVRTFD9Q": {
+      "eur": 99.99,
+      "fetched": "2026-12-25T22:29:07+01:00",
       "source": "amazon.nl"
     },
     "B0FS6VH16G": {
       "eur": 89.99,
-      "fetched": "2026-12-24T22:24:25+01:00",
+      "fetched": "2026-12-25T22:29:07+01:00",
       "source": "amazon.nl"
     },
     "B09TRRXNZC": {
       "eur": 29.99,
-      "fetched": "2026-12-24T22:24:25+01:00",
-      "source": "amazon.nl"
-    },
-    "B097GV574W": {
-      "eur": 34.99,
-      "fetched": "2026-12-24T22:24:25+01:00",
+      "fetched": "2026-12-25T22:29:07+01:00",
       "source": "amazon.nl"
     },
     "B0FX4MMD6V": {
       "eur": 89.99,
-      "fetched": "2026-12-24T22:24:25+01:00",
+      "fetched": "2026-12-25T22:29:07+01:00",
+      "source": "amazon.nl"
+    },
+    "B097GV574W": {
+      "eur": 34.99,
+      "fetched": "2026-12-25T22:29:07+01:00",
       "source": "amazon.nl"
     },
     "B0HC5N1WJ3": {
       "eur": 209.99,
-      "fetched": "2026-12-24T22:24:25+01:00",
+      "fetched": "2026-12-25T22:29:07+01:00",
       "source": "amazon.nl"
     },
     "B009NPLQCY": {
       "eur": 194.0,
-      "fetched": "2026-12-24T22:24:25+01:00",
+      "fetched": "2026-12-25T22:29:07+01:00",
       "source": "amazon.nl"
     },
     "B009NPLQCE": {
       "eur": 144.0,
-      "fetched": "2026-12-24T22:24:25+01:00",
+      "fetched": "2026-12-25T22:29:07+01:00",
       "source": "amazon.nl"
     },
     "B0GY6GB73J": {
       "eur": 37.99,
-      "fetched": "2026-12-24T22:24:25+01:00",
+      "fetched": "2026-12-25T22:29:07+01:00",
       "source": "amazon.nl"
     },
     "B0DZG765RZ": {
       "eur": 564.95,
-      "fetched": "2026-12-24T22:24:25+01:00",
+      "fetched": "2026-12-25T22:29:07+01:00",
       "source": "amazon.nl"
     },
     "B09H6RQG96": {
       "eur": 265.0,
-      "fetched": "2026-12-24T22:24:25+01:00",
-      "source": "amazon.nl"
-    },
-    "B0191XTFBG": {
-      "eur": 195.98,
-      "fetched": "2026-12-24T22:24:25+01:00",
+      "fetched": "2026-12-25T22:29:07+01:00",
       "source": "amazon.nl"
     },
     "B0GFBG4VH2": {
       "eur": 39.99,
-      "fetched": "2026-12-24T22:24:25+01:00",
+      "fetched": "2026-12-25T22:29:07+01:00",
       "source": "amazon.nl"
     },
-    "B0GJS7C2Z1": {
-      "eur": 162.71,
-      "fetched": "2026-12-24T22:24:25+01:00",
-      "source": "amazon.nl"
-    },
-    "B009E281B0": {
-      "eur": 190.5,
-      "fetched": "2026-12-24T22:24:25+01:00",
+    "B0191XTFBG": {
+      "eur": 195.98,
+      "fetched": "2026-12-25T22:29:07+01:00",
       "source": "amazon.nl"
     },
     "B0C6QLT3XP": {
       "eur": 13.99,
-      "fetched": "2026-12-24T22:24:25+01:00",
+      "fetched": "2026-12-25T22:29:07+01:00",
       "source": "amazon.nl"
     },
-    "B018S8U0T6": {
-      "eur": 179.0,
-      "fetched": "2026-12-24T22:24:25+01:00",
+    "B009E281B0": {
+      "eur": 190.5,
+      "fetched": "2026-12-25T22:29:07+01:00",
       "source": "amazon.nl"
     },
     "B0H6S8FSY2": {
       "eur": 27.99,
-      "fetched": "2026-12-24T22:24:25+01:00",
+      "fetched": "2026-12-25T22:29:07+01:00",
       "source": "amazon.nl"
     },
     "B0FZFDM4TJ": {
       "eur": 42.99,
-      "fetched": "2026-12-24T22:24:25+01:00",
+      "fetched": "2026-12-25T22:29:07+01:00",
       "source": "amazon.nl"
     },
     "ali:1005010376504158": {
@@ -372,19 +357,13 @@
     }
   },
   "ratings": {
-    "B084BNC3FG": {
-      "score": 4.5,
-      "count": 15419,
-      "fetched": "2026-11-24T22:38:54+01:00",
-      "source": "amazon.nl"
-    },
     "B0FL2M1F4Q": {
       "score": 4.4,
       "count": 8,
       "fetched": "2026-11-24T22:38:54+01:00",
       "source": "amazon.nl"
     },
-    "B0FPJ6RYFN": {
+    "B084BNC3FG": {
       "score": 4.5,
       "count": 15419,
       "fetched": "2026-11-24T22:38:54+01:00",
@@ -396,15 +375,15 @@
       "fetched": "2026-11-25T01:15:00+01:00",
       "source": "amazon.nl"
     },
-    "B0DG1WVDKP": {
-      "score": 3.7,
-      "count": 66,
-      "fetched": "2026-11-25T01:15:00+01:00",
-      "source": "amazon.nl"
-    },
     "B0FLQ76FVW": {
       "score": 4.3,
       "count": 166,
+      "fetched": "2026-11-25T01:15:00+01:00",
+      "source": "amazon.nl"
+    },
+    "B0DG1WVDKP": {
+      "score": 3.7,
+      "count": 66,
       "fetched": "2026-11-25T01:15:00+01:00",
       "source": "amazon.nl"
     },
@@ -510,6 +489,12 @@
       "fetched": "2026-11-24T23:25:00+01:00",
       "source": "amazon.nl"
     },
+    "B0FPJ6RYFN": {
+      "score": 4.5,
+      "count": 15419,
+      "fetched": "2026-11-24T22:38:54+01:00",
+      "source": "amazon.nl"
+    },
     "B0G4KTV9QY": {
       "score": 4.2,
       "count": 69,
@@ -552,16 +537,16 @@
       "fetched": "2026-11-25T01:40:00+01:00",
       "source": "amazon.nl"
     },
-    "B08T69QZZX": {
-      "score": 4.7,
-      "count": 257,
-      "fetched": "2026-11-25T01:30:00+01:00",
-      "source": "amazon.nl"
-    },
     "B08FHQMF9B": {
       "score": 4.3,
       "count": 5,
       "fetched": "2026-11-25T02:10:00+01:00",
+      "source": "amazon.nl"
+    },
+    "B08T69QZZX": {
+      "score": 4.7,
+      "count": 257,
+      "fetched": "2026-11-25T01:30:00+01:00",
       "source": "amazon.nl"
     },
     "B0GXFS3CBT": {
@@ -594,28 +579,22 @@
       "fetched": "2026-11-25T02:10:00+01:00",
       "source": "amazon.nl"
     },
-    "B003AW3C7I": {
-      "score": 4.5,
-      "count": 8095,
-      "fetched": "2026-11-25T01:30:00+01:00",
-      "source": "amazon.nl"
-    },
     "B0FVJW98P7": {
       "score": 4.7,
       "count": 142,
       "fetched": "2026-11-25T09:05:00+01:00",
       "source": "amazon.nl"
     },
+    "B003AW3C7I": {
+      "score": 4.5,
+      "count": 8095,
+      "fetched": "2026-11-25T01:30:00+01:00",
+      "source": "amazon.nl"
+    },
     "B0D86ZNG7P": {
       "score": 4.3,
       "count": 17,
       "fetched": "2026-11-25T02:10:00+01:00",
-      "source": "amazon.nl"
-    },
-    "B0CSP8BL53": {
-      "score": 4.4,
-      "count": 496,
-      "fetched": "2026-11-25T09:05:00+01:00",
       "source": "amazon.nl"
     },
     "B0D6WHB248": {
@@ -630,9 +609,21 @@
       "fetched": "2026-11-25T09:05:00+01:00",
       "source": "amazon.nl"
     },
+    "B0CSP8BL53": {
+      "score": 4.4,
+      "count": 496,
+      "fetched": "2026-11-25T09:05:00+01:00",
+      "source": "amazon.nl"
+    },
     "B0F1DVKFLH": {
       "score": 4.5,
       "count": 37,
+      "fetched": "2026-11-25T09:05:00+01:00",
+      "source": "amazon.nl"
+    },
+    "B0DM5Y23SX": {
+      "score": 4.4,
+      "count": 14,
       "fetched": "2026-11-25T09:05:00+01:00",
       "source": "amazon.nl"
     },
@@ -642,34 +633,22 @@
       "fetched": "2026-11-25T02:10:00+01:00",
       "source": "amazon.nl"
     },
-    "B0DM5Y23SX": {
-      "score": 4.4,
-      "count": 14,
-      "fetched": "2026-11-25T09:05:00+01:00",
-      "source": "amazon.nl"
-    },
-    "B0BW16BBKQ": {
-      "score": 4.6,
-      "count": 832,
-      "fetched": "2026-11-24T22:38:54+01:00",
-      "source": "amazon.nl"
-    },
     "B0GKHNS82Q": {
       "score": 3.0,
       "count": 12,
       "fetched": "2026-11-25T10:40:00+01:00",
       "source": "amazon.nl"
     },
-    "B0FVRTFD9Q": {
-      "score": 4.1,
-      "count": 66,
-      "fetched": "2026-11-25T09:05:00+01:00",
-      "source": "amazon.nl"
-    },
     "B0FWBHBRD4": {
       "score": 4.4,
       "count": 34,
       "fetched": "2026-12-03T11:41:05+01:00",
+      "source": "amazon.nl"
+    },
+    "B0FVRTFD9Q": {
+      "score": 4.1,
+      "count": 66,
+      "fetched": "2026-11-25T09:05:00+01:00",
       "source": "amazon.nl"
     },
     "B0FS6VH16G": {
@@ -684,15 +663,15 @@
       "fetched": "2026-11-25T10:40:00+01:00",
       "source": "amazon.nl"
     },
-    "B097GV574W": {
-      "score": 4.4,
-      "count": 16,
-      "fetched": "2026-11-25T10:40:00+01:00",
-      "source": "amazon.nl"
-    },
     "B0FX4MMD6V": {
       "score": 3.4,
       "count": 27,
+      "fetched": "2026-11-25T10:40:00+01:00",
+      "source": "amazon.nl"
+    },
+    "B097GV574W": {
+      "score": 4.4,
+      "count": 16,
       "fetched": "2026-11-25T10:40:00+01:00",
       "source": "amazon.nl"
     },
@@ -708,16 +687,22 @@
       "fetched": "2026-12-03T11:41:05+01:00",
       "source": "amazon.nl"
     },
-    "B009E281B0": {
-      "score": 4.7,
-      "count": 1167,
-      "fetched": "2026-12-03T11:41:05+01:00",
+    "B0BW16BBKQ": {
+      "score": 4.6,
+      "count": 832,
+      "fetched": "2026-11-24T22:38:54+01:00",
       "source": "amazon.nl"
     },
     "B0C6QLT3XP": {
       "score": 4.1,
       "count": 55,
       "fetched": "2026-12-17T21:42:52+01:00",
+      "source": "amazon.nl"
+    },
+    "B009E281B0": {
+      "score": 4.7,
+      "count": 1167,
+      "fetched": "2026-12-03T11:41:05+01:00",
       "source": "amazon.nl"
     },
     "B0H6S8FSY2": {
@@ -738,16 +723,16 @@
       "fetched": "2026-12-17T21:42:52+01:00",
       "source": "amazon.nl"
     },
-    "B07D1KF73V": {
-      "score": 4.6,
-      "count": 9638,
-      "fetched": "2026-11-24T22:38:54+01:00",
-      "source": "amazon.nl"
-    },
     "B0CKFCFZZH": {
       "score": 4.4,
       "count": 45,
       "fetched": "2026-12-23T22:28:28+01:00",
+      "source": "amazon.nl"
+    },
+    "B07D1KF73V": {
+      "score": 4.6,
+      "count": 9638,
+      "fetched": "2026-11-24T22:38:54+01:00",
       "source": "amazon.nl"
     },
     "B0GHRJ99TY": {

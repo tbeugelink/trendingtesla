@@ -1,0 +1,282 @@
+{
+  "slug": "softbank-signs-deal-for-starlink-mobile-v2",
+  "date": "2026-12-25",
+  "time": "20:32",
+  "updated": "2026-12-25T20:32:46+01:00",
+  "category": "starlink",
+  "also": [
+    "spacex"
+  ],
+  "layer": "starlink",
+  "topic": "starlink",
+  "card": {
+    "en": "SoftBank signs deal for Starlink Mobile V2",
+    "nl": "SoftBank tekent deal voor Starlink Mobile V2"
+  },
+  "image": "topics/starlink-phone-mountain.jpg",
+  "image_lock": true,
+  "images": [
+    "topics/starlink-phone-mountain.jpg",
+    "topics/starlink-2.jpg",
+    "topics/starlink-1.jpg",
+    "topics/starlink-launch-stack.jpg",
+    "topics/cell-tower.jpg",
+    "lib/starship-launch.jpg"
+  ],
+  "credits": [
+    {
+      "credit": "TrendingTesla",
+      "page": "https://trendingtesla.com/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "SoftBank — Agreement with SpaceX on next-generation Starlink Mobile V2, 24 December 2026",
+      "url": "https://www.softbank.jp/corp/news/press/sbkk/2026/20261224_01/"
+    },
+    {
+      "title": "Drive Tesla Canada — SoftBank and SpaceX sign Starlink Mobile V2 deal for Japan",
+      "url": "https://driveteslacanada.ca/news/softbank-spacex-starlink-mobile-v2-japan/"
+    },
+    {
+      "title": "ITmedia Mobile — SoftBank signs Starlink Mobile V2 agreement, 24 December 2026",
+      "url": "https://www.itmedia.co.jp/mobile/articles/2612/24/news071.html"
+    },
+    {
+      "title": "CNET Japan — SoftBank signs for Starlink Mobile V2 in Japan",
+      "url": "https://japan.cnet.com/article/35256944/"
+    },
+    {
+      "title": "SoftBank — SoftBank Starlink Direct launch, 10 April 2026",
+      "url": "https://www.softbank.jp/corp/news/press/sbkk/2026/20260410_03/"
+    },
+    {
+      "title": "Innovatopia — SoftBank Starlink Direct features, price and V2 timing note",
+      "url": "https://innovatopia.jp/spacetechnology/spacetechnology-news/124044/"
+    },
+    {
+      "title": "KDDI — au Starlink Direct launch, 10 April 2025",
+      "url": "https://newsroom.kddi.com/news/detail/kddi_nr-533_3815.html"
+    },
+    {
+      "title": "Satellite Today — FCC grants SpaceX approval for 15,000 direct-to-device satellites",
+      "url": "https://www.satellitetoday.com/connectivity/2026/10/07/fcc-grants-spacex-approval-for-15000-direct-to-device-satellites-in-mss-spectrum/"
+    },
+    {
+      "title": "Stock Titan — SpaceX Starlink Mobile phone service targeted for early 2028",
+      "url": "https://www.stocktitan.net/articles/spacex-starlink-mobile-phone-service-early-2028"
+    },
+    {
+      "title": "European Commission — Europe Council agrees position on new rules for 2 GHz satellite spectrum",
+      "url": "https://digital-strategy.ec.europa.eu/en/miscellaneous/europe-council-agrees-position-new-rules-2-gigahertz-satellite-spectrum"
+    },
+    {
+      "title": "Reuters — European telecom groups mull joint bid for mobile satellite spectrum",
+      "url": "https://www.reuters.com/business/aerospace-defense/european-telecom-groups-mull-joint-bid-mobile-satellite-spectrum-2026-10-19/"
+    },
+    {
+      "title": "WaveRate — EUR to JPY reference rate",
+      "url": "https://waverate.app/rates/eur-to-jpy"
+    }
+  ],
+  "label": {
+    "style": "n",
+    "en": {
+      "sub": "STARLINK",
+      "text": "20x FASTER"
+    },
+    "nl": {
+      "sub": "STARLINK",
+      "text": "20x SNELLER"
+    }
+  },
+  "gen_image": {
+    "prompt": "Editorial illustration of a train of flat Starlink satellites in low Earth orbit, the same kind of satellite string as the reference, one satellite large and sharp in the horizontal centre with its solar array catching sunlight, the night-side curve of Earth low in the frame, calm dark sky in the lower-left third, no people, no phones, no flags, no buildings, no readable text, no logos. An illustration of the satellites, not a photograph of a signing ceremony or any person.",
+    "subject": "a train of flat Starlink satellites, each with one long solar array, as in the reference",
+    "refs": [
+      {
+        "src": "topics/starlink-launch-stack.jpg"
+      }
+    ],
+    "profile": "editorial",
+    "category": "A",
+    "describe": "Illustration of Starlink satellites above the night side of Earth. Not a photograph of the SoftBank agreement.",
+    "extra": [
+      {
+        "prompt": "The same train of flat Starlink satellites closer to the day-night line, one satellite still large at the centre with its solar array, calm dark sky in the lower left, no people, no phones, no text, no flags",
+        "describe": "The same Starlink satellites above Earth's day-night line"
+      },
+      {
+        "prompt": "The same flat Starlink satellites as a longer line of bright points above the night side of Earth, one satellite still readable as a flat craft with a solar array near the centre, empty dark sky in the lower left, no people, no phones, no text, no flags",
+        "describe": "A longer line of the same Starlink satellites above Earth"
+      }
+    ]
+  },
+  "en": {
+    "title": "SoftBank signs deal for Starlink Mobile V2",
+    "description": "On 24 December 2026 SoftBank signed with SpaceX to use next-generation Starlink Mobile V2 satellites for phones in Japan. SoftBank cites about 20 times the throughput of today's first-generation satellites, while launch timing and pricing stay undisclosed.",
+    "body": "<p>On 24 December 2026, SoftBank Corp. signed an agreement with Space Exploration Technologies Corp. (SpaceX) to use next-generation Starlink Mobile V2 satellites in Japan for direct satellite-to-smartphone service. SoftBank, citing SpaceX published figures as of that day, says those V2 satellites deliver roughly 20 times the throughput performance of the first-generation satellites used today, and it notes that actual connection speeds are not guaranteed. SoftBank plans high-speed data first once commercial V2 service begins in Japan, then voice calls and direct links with compatible IoT devices in mountains, on remote islands and at sea. SoftBank Starlink Direct, the first-generation service already live in Japan, still has no voice calls and no emergency calls.</p><h2>What did SoftBank sign with SpaceX?</h2><p><strong>SoftBank signed to use next-generation Starlink Mobile V2 satellites in Japan so ordinary smartphones can connect directly to the satellites.</strong> SoftBank published the agreement on 24 December 2026, and Drive Tesla Canada, ITmedia Mobile and CNET Japan reported the same deal. SpaceX VP of Starlink Sales Stephanie Bednarek welcomed the expanded partnership and described V2 as designed for a high-speed broadband mobile experience supporting voice calls and connectivity across Japan's mountains, remote islands and at sea. See <a href=\"/how-starlink-works-satellites-lasers-dish-explained/\">how Starlink works</a>. SoftBank did not disclose commercial launch timing, pricing or service terms. ITmedia Mobile first mentioned timing by the end of 2027, then corrected that on 24 December 2026 at 16:00 JST, so that date is not a confirmed launch. Japan still has only the first-generation service.</p><h2>What can SoftBank Starlink Direct do today?</h2><p><strong>SoftBank Starlink Direct today carries messages and a short list of light apps, with no voice calls and no emergency calls.</strong> It launched on 10 April 2026 across SoftBank, Y!mobile and LINEMO. Overseas roaming started on 28 September 2026 and, as of 24 December 2026, covers the United States, Canada, Australia, New Zealand and the Philippines. Features are SMS, MMS (not on LINEMO), RCS, international SMS, some emergency alerts such as earthquake early warnings, and limited app data. LINE is limited to text and location, with no stickers, emoji, images, video or calls. PayPay and Yahoo! JAPAN are also listed. The phone needs open sky outdoors. The service is free on eligible SoftBank, Y!mobile and LINEMO plans. On other Y!mobile and LINEMO plans it costs 1,650 yen a month including tax, with corporate LINEMO excluded. At the 25 December 2026 reference rate of 1 euro = 173.13 yen, 1,650 divided by 173.13 equals €9.53 a month. Voice calls are still missing.</p><table class=\"gtable\"><caption>SoftBank Starlink Direct today versus Starlink Mobile V2 goals</caption><thead><tr><th></th><th>Gen 1 today</th><th>Starlink Mobile V2 goals</th></tr></thead><tbody><tr><td>Data</td><td>LINE text and location, plus PayPay and Yahoo! JAPAN. No images, video or calls.</td><td>High-speed data first. About 20 times Gen 1 throughput, speeds not guaranteed. SpaceX/Starlink states 100 times the data density, aimed at apps and streaming.</td></tr><tr><td>Voice</td><td>No voice calls.</td><td>Voice calls planned after high-speed data.</td></tr><tr><td>IoT</td><td>Not listed among current features.</td><td>Compatible IoT devices, including sensors and remote monitoring in mountains, on remote islands and at sea.</td></tr><tr><td>Emergency calls</td><td>No emergency calls. Some alerts, such as earthquake early warnings.</td><td>V2 emergency-call terms not disclosed.</td></tr><tr><td>Pricing</td><td>Free on eligible plans. Otherwise 1,650 yen a month. Our calculation: 1,650 / 173.13 = €9.53 a month.</td><td>V2 pricing not disclosed.</td></tr><tr><td>Launch status</td><td>Live in Japan since 10 April 2026. Roaming in five countries since 28 September 2026.</td><td>Deal signed 24 December 2026. Launch timing not disclosed.</td></tr></tbody></table><p>Price and launch date for V2 are still blank.</p><h2>How much faster is Starlink Mobile V2 meant to be?</h2><p><strong>SoftBank, citing SpaceX figures as of 24 December 2026, says V2 satellites deliver roughly 20 times the throughput of the first-generation satellites used today.</strong> SoftBank notes that actual connection speeds are not guaranteed. SpaceX/Starlink separately states that the V2 network will deliver 100 times the data density of the first-generation network, aimed at native voice calls, high-speed apps and streaming. Drive Tesla Canada reports both figures. A 20 times throughput claim still leaves open when Japanese customers can use it, and what it will cost.</p><h2>How does SoftBank's timeline compare with KDDI and SpaceX?</h2><p><strong>KDDI reached phones first, SoftBank followed a year later, and SpaceX's own US carrier service is now aimed at early 2028.</strong> KDDI launched au Starlink Direct on 10 April 2025, Japan's first direct-to-smartphone satellite service, and added au Starlink Direct for IoT on 23 April 2026. SoftBank launched on 10 April 2026, added overseas roaming on 28 September 2026, and signed the V2 deal on 24 December 2026. In October 2026, approved on 6 October and reported on 7 October, the FCC approved SpaceX to deploy 15,000 direct-to-device satellites at 326 to 335 km across nine shells, using EchoStar MSS spectrum and SCS wireless spectrum. SpaceX now targets early 2028 for its own US Starlink Mobile carrier service, shifted from an August 2026 target of late 2027, pending Mobile V2 launches on Starship in 2027 and closing of the EchoStar spectrum deal. See <a href=\"/starlink-mobile-fcc-spectrum-what-it-could-mean-for-tesla-connectivity/\">our note on Starlink Mobile spectrum</a>.</p><table class=\"gtable\"><caption>KDDI, SoftBank and SpaceX phone-satellite timelines</caption><thead><tr><th>Who</th><th>Date</th><th>Step</th></tr></thead><tbody><tr><td>KDDI</td><td>10 April 2025</td><td>au Starlink Direct launched, Japan's first direct-to-smartphone satellite service</td></tr><tr><td>KDDI</td><td>23 April 2026</td><td>au Starlink Direct for IoT added</td></tr><tr><td>SoftBank</td><td>10 April 2026</td><td>SoftBank Starlink Direct launched</td></tr><tr><td>SoftBank</td><td>28 September 2026</td><td>Overseas roaming launched; five countries as of 24 December 2026</td></tr><tr><td>SoftBank</td><td>24 December 2026</td><td>Starlink Mobile V2 agreement signed; timing and pricing not disclosed</td></tr><tr><td>SpaceX, US</td><td>6-7 October 2026</td><td>FCC approved 15,000 direct-to-device satellites at 326 to 335 km</td></tr><tr><td>SpaceX, US</td><td>2027</td><td>Mobile V2 launches on Starship pending</td></tr><tr><td>SpaceX, US</td><td>Early 2028 target</td><td>Own US Starlink Mobile carrier service, pending those launches and the EchoStar closing</td></tr></tbody></table><p>SpaceX's own US carrier plan still waits on Starship launches and a spectrum closing.</p><h2>So what does this mean for Europe?</h2><p><strong>Europe is still settling who may use the 2 GHz mobile-satellite band after current rights expire in May 2027, while Japan already has live Gen 1 service and a SoftBank V2 deal.</strong> EU 2 GHz rights held by Viasat and EchoStar, covering 1,980-2,010 MHz and 2,170-2,200 MHz, expire in May 2027. On 19 October 2026, Deutsche Telekom, Orange, Telefónica and Vodafone signed a letter of intent to explore a joint bid for that spectrum without Starlink. In late 2026, EU telecom ministers agreed the Council position: reserve one third of the 2 GHz band for secure governmental communications, propose a conditional three-year extension for incumbent rights versus two years in Parliament's mandate, and require commercial licensees to cover at least 95% of the population in each member state within five years. SoftBank's V2 deal does not give Europe a V2 service or a European price. The open question in Europe is who holds the 2 GHz rights after May 2027, under a Council position that keeps one third for government use and asks commercial licensees for 95% population coverage.</p>"
+  },
+  "nl": {
+    "title": "SoftBank tekent deal voor Starlink Mobile V2",
+    "description": "Op 24 december 2026 tekende SoftBank met SpaceX om in Japan Starlink Mobile V2-satellieten van de volgende generatie te gebruiken voor telefoons. SoftBank noemt ongeveer 20 keer de doorvoer van de huidige satellieten van de eerste generatie. Startdatum en prijs zijn niet bekendgemaakt.",
+    "body": "<p>Op 24 december 2026 tekende SoftBank Corp. een overeenkomst met Space Exploration Technologies Corp. (SpaceX) om in Japan Starlink Mobile V2-satellieten van de volgende generatie te gebruiken voor rechtstreekse verbindingen met smartphones. SoftBank zegt, op basis van gepubliceerde cijfers van SpaceX per die dag, dat die V2-satellieten ongeveer 20 keer de doorvoer leveren van de satellieten van de eerste generatie die nu worden gebruikt, en merkt op dat werkelijke snelheden niet worden gegarandeerd. SoftBank wil eerst snelle data aanbieden zodra de commerciële V2-dienst in Japan begint, daarna spraakoproepen en rechtstreekse koppelingen met geschikte IoT-apparaten in de bergen, op afgelegen eilanden en op zee. SoftBank Starlink Direct, de dienst van de eerste generatie die in Japan al draait, heeft nog geen spraakoproepen en geen noodoproepen.</p><h2>Wat heeft SoftBank met SpaceX getekend?</h2><p><strong>SoftBank tekende om in Japan Starlink Mobile V2-satellieten van de volgende generatie te gebruiken, zodat gewone smartphones rechtstreeks met de satellieten kunnen verbinden.</strong> Drive Tesla Canada, ITmedia Mobile en CNET Japan meldden dezelfde deal van 24 december 2026. Stephanie Bednarek van SpaceX verwelkomde het partnerschap en beschreef V2 als ontworpen voor snelle mobiele breedband met spraakoproepen in de Japanse bergen, op afgelegen eilanden en op zee. Zie <a href=\"/nl/how-starlink-works-satellites-lasers-dish-explained/\">hoe Starlink werkt</a>. SoftBank maakte geen commerciële startdatum, prijs of dienstvoorwaarden bekend. ITmedia Mobile noemde eerst eind 2027 en corrigeerde dat op 24 december 2026 om 16.00 uur Japanse tijd, dus die datum is geen bevestigde start. Japan heeft nog alleen de dienst van de eerste generatie.</p><h2>Wat kan SoftBank Starlink Direct vandaag?</h2><p><strong>SoftBank Starlink Direct stuurt vandaag berichten en een korte lijst lichte apps, zonder spraakoproepen en zonder noodoproepen.</strong> De dienst startte op 10 april 2026 voor SoftBank, Y!mobile en LINEMO. Roaming in het buitenland begon op 28 september 2026 en dekt per 24 december 2026 de Verenigde Staten, Canada, Australië, Nieuw-Zeeland en de Filipijnen. De functies zijn sms, mms (niet op LINEMO), RCS, internationale sms, sommige noodmeldingen zoals vroege aardbevingswaarschuwingen, en beperkte app-data. LINE is beperkt tot tekst en locatie, zonder stickers, emoji, afbeeldingen, video of gesprekken. PayPay en Yahoo! JAPAN staan ook op de lijst. Buiten is vrij zicht op de hemel nodig. De dienst is gratis op geschikte abonnementen van SoftBank, Y!mobile en LINEMO. Op andere abonnementen van Y!mobile en LINEMO kost hij 1.650 yen per maand inclusief belasting, waarbij zakelijk LINEMO is uitgesloten. Bij de referentiekoers van 25 december 2026, 1 euro = 173,13 yen, is 1.650 gedeeld door 173,13 gelijk aan € 9,53 per maand. Spraakoproepen ontbreken nog.</p><table class=\"gtable\"><caption>SoftBank Starlink Direct vandaag tegenover de doelen van Starlink Mobile V2</caption><thead><tr><th></th><th>Gen 1 vandaag</th><th>Doelen van Starlink Mobile V2</th></tr></thead><tbody><tr><td>Data</td><td>LINE-tekst en locatie, plus PayPay en Yahoo! JAPAN. Geen afbeeldingen, video of gesprekken.</td><td>Eerst snelle data. Ongeveer 20 keer de doorvoer van gen 1, snelheden niet gegarandeerd. SpaceX/Starlink stelt 100 keer de datadichtheid, gericht op apps en streaming.</td></tr><tr><td>Spraak</td><td>Geen spraakoproepen.</td><td>Spraakoproepen gepland na snelle data.</td></tr><tr><td>IoT</td><td>Niet genoemd bij de huidige functies.</td><td>Geschikte IoT-apparaten, waaronder sensoren en bewaking op afstand in de bergen, op afgelegen eilanden en op zee.</td></tr><tr><td>Noodoproepen</td><td>Geen noodoproepen. Wel sommige meldingen, zoals vroege aardbevingswaarschuwingen.</td><td>V2-voorwaarden voor noodoproepen niet bekendgemaakt.</td></tr><tr><td>Prijs</td><td>Gratis op geschikte abonnementen. Anders 1.650 yen per maand. Onze berekening: 1.650 / 173,13 = € 9,53 per maand.</td><td>V2-prijs niet bekendgemaakt.</td></tr><tr><td>Start</td><td>Live in Japan sinds 10 april 2026. Roaming in vijf landen sinds 28 september 2026.</td><td>Deal getekend op 24 december 2026. Startdatum niet bekendgemaakt.</td></tr></tbody></table><p>Prijs en startdatum van V2 zijn nog open.</p><h2>Hoeveel sneller moet Starlink Mobile V2 worden?</h2><p><strong>SoftBank zegt, op basis van cijfers van SpaceX per 24 december 2026, dat V2-satellieten ongeveer 20 keer de doorvoer leveren van de satellieten van de eerste generatie die nu worden gebruikt.</strong> Werkelijke snelheden worden niet gegarandeerd. SpaceX/Starlink stelt apart dat het V2-netwerk 100 keer de datadichtheid van het netwerk van de eerste generatie krijgt, gericht op gewone spraakoproepen, snelle apps en streaming. Drive Tesla Canada meldt beide cijfers. Een claim van 20 keer de doorvoer laat nog open wanneer Japanse klanten het kunnen gebruiken, en wat het gaat kosten.</p><h2>Hoe verhoudt de planning van SoftBank zich tot KDDI en SpaceX?</h2><p><strong>KDDI bereikte telefoons als eerste, SoftBank volgde een jaar later, en de eigen Amerikaanse provider-dienst van SpaceX mikt nu op begin 2028.</strong> KDDI startte au Starlink Direct op 10 april 2025, de eerste Japanse satellietdienst rechtstreeks naar smartphones, en voegde au Starlink Direct for IoT toe op 23 april 2026. SoftBank startte op 10 april 2026, voegde roaming in het buitenland toe op 28 september 2026, en tekende de V2-deal op 24 december 2026. In oktober 2026, goedgekeurd op 6 oktober en gemeld op 7 oktober, gaf de FCC SpaceX toestemming om 15.000 satellieten voor rechtstreekse verbinding met apparaten te brengen, op 326 tot 335 km in negen schillen, met MSS-spectrum van EchoStar en SCS-spectrum voor draadloos verkeer. SpaceX mikt nu op begin 2028 voor de eigen Amerikaanse Starlink Mobile-dienst, verschoven van een doel in augustus 2026 van eind 2027, in afwachting van V2-lanceringen met Starship in 2027 en de afronding van de EchoStar-spectrumdeal. Zie <a href=\"/nl/starlink-mobile-fcc-spectrum-what-it-could-mean-for-tesla-connectivity/\">ons stuk over spectrum voor Starlink Mobile</a>.</p><table class=\"gtable\"><caption>Planning van KDDI, SoftBank en SpaceX voor satellieten naar telefoons</caption><thead><tr><th>Wie</th><th>Datum</th><th>Stap</th></tr></thead><tbody><tr><td>KDDI</td><td>10 april 2025</td><td>au Starlink Direct gestart, de eerste Japanse satellietdienst rechtstreeks naar smartphones</td></tr><tr><td>KDDI</td><td>23 april 2026</td><td>au Starlink Direct for IoT toegevoegd</td></tr><tr><td>SoftBank</td><td>10 april 2026</td><td>SoftBank Starlink Direct gestart</td></tr><tr><td>SoftBank</td><td>28 september 2026</td><td>Roaming in het buitenland gestart; vijf landen per 24 december 2026</td></tr><tr><td>SoftBank</td><td>24 december 2026</td><td>Overeenkomst voor Starlink Mobile V2 getekend; startdatum en prijs niet bekendgemaakt</td></tr><tr><td>SpaceX, VS</td><td>6-7 oktober 2026</td><td>FCC keurde 15.000 satellieten goed voor rechtstreekse verbinding met apparaten, op 326 tot 335 km</td></tr><tr><td>SpaceX, VS</td><td>2027</td><td>Mobile V2-lanceringen met Starship nog nodig</td></tr><tr><td>SpaceX, VS</td><td>Doel begin 2028</td><td>Eigen Amerikaanse Starlink Mobile-providerdienst, in afwachting van die lanceringen en de EchoStar-afronding</td></tr></tbody></table><p>Het eigen Amerikaanse providerplan van SpaceX wacht nog op Starship-lanceringen en een spectrumafronding.</p><h2>Dus wat betekent dit voor Europa?</h2><p><strong>Europa is nog aan het uitzoeken wie de 2 GHz-band voor mobiele satellieten mag gebruiken nadat de huidige rechten in mei 2027 aflopen, terwijl Japan al een live dienst van de eerste generatie heeft en SoftBank een V2-deal.</strong> De EU-rechten van Viasat en EchoStar, voor 1.980-2.010 MHz en 2.170-2.200 MHz, lopen in mei 2027 af. Op 19 oktober 2026 tekenden Deutsche Telekom, Orange, Telefónica en Vodafone een intentieverklaring om een gezamenlijk bod op dat spectrum te verkennen, zonder Starlink. Eind 2026 kwamen de Europese telecomministers tot het standpunt van de Raad: een derde van de 2 GHz-band reserveren voor beveiligde overheidscommunicatie, een voorwaardelijke verlenging van drie jaar voorstellen voor de huidige rechten, tegenover twee jaar in het mandaat van het Parlement, en commerciële vergunninghouders verplichten om binnen vijf jaar minstens 95% van de bevolking in elke lidstaat te dekken. De V2-deal van SoftBank geeft Europa geen V2-dienst en geen Europese prijs. De open vraag in Europa is wie de 2 GHz-rechten na mei 2027 houdt, onder een Raadsstandpunt dat een derde voor overheidsgebruik houdt en van commerciële vergunninghouders 95% bevolkingsdekking vraagt.</p>"
+  },
+  "short": {
+    "hook": "claim",
+    "hook_clip": false,
+    "hook_motion": "The climber holds the phone steady on the snowy ridge while the satellite trail stays fixed in the purple sky.",
+    "yt_title_en": "SoftBank Signs Up for 20x Faster Starlink",
+    "yt_title_nl": "SoftBank tekent voor 20x sneller Starlink",
+    "hooks": [
+      {
+        "text": "SoftBank wants Starlink twenty times faster.",
+        "type": "claim"
+      },
+      {
+        "text": "SoftBank signed for Starlink Mobile V two.",
+        "type": "news"
+      },
+      {
+        "text": "Japan's next satellite link is meant to be twenty times faster.",
+        "type": "number"
+      }
+    ],
+    "hook_pick": {
+      "index": 0,
+      "why": "Twenty times faster is the concrete claim SoftBank attached to Starlink Mobile V2."
+    },
+    "loop": {
+      "last": "Japan already has a thin satellite link, and the next step is a faster one.",
+      "how": "A faster next step runs straight into SoftBank wanting Starlink twenty times faster when the Short restarts."
+    },
+    "proof": {
+      "source": "SoftBank press release, Drive Tesla Canada, ITmedia Mobile and CNET Japan, 24 December 2026",
+      "why": "SoftBank signed for Starlink Mobile V2 in Japan and, citing SpaceX figures, said the new satellites deliver roughly 20 times the throughput of the first-generation satellites used today, with actual speeds not guaranteed."
+    },
+    "learning": {
+      "test": "Open on twenty times faster, show the V2 deal, today's missing voice calls, and the mountain, island and sea use, then end on the faster next step."
+    },
+    "signals": {
+      "hook": "claim",
+      "note": "A speed claim, then the Japan deal, today's limits, and the V2 data-density goal."
+    },
+    "en": "SoftBank wants Starlink twenty times faster. On 24 December SoftBank signed for Starlink Mobile V two in Japan. SoftBank says those satellites deliver roughly twenty times today's throughput. Today's service still has no voice calls and no emergency calls. V two aims at high-speed data first, then voice, then sensors in mountains, on islands, and at sea. SpaceX says the network gets one hundred times the data density, with no launch date or price yet. Japan already has a thin satellite link, and the next step is a faster one.",
+    "nl": "SoftBank wil Starlink twintig keer sneller. Op 24 december tekende SoftBank voor Starlink Mobile V two in Japan. SoftBank zegt dat die satellieten ongeveer twintig keer de huidige doorvoer leveren. De dienst van vandaag heeft nog geen spraakoproepen en geen noodoproepen. V two mikt eerst op snelle data, daarna op spraak, en daarna op sensoren in de bergen, op eilanden en op zee. SpaceX zegt dat het netwerk honderd keer de datadichtheid krijgt, nog zonder startdatum of prijs. Japan heeft al een dunne satellietverbinding, en de volgende stap is een snellere.",
+    "story": [
+      {
+        "part": "hook",
+        "t": "0-2s",
+        "text": "SoftBank wants Starlink twenty times faster.",
+        "overlay": "SoftBank wants 20x faster Starlink",
+        "visual": "A climber on a snowy mountain ridge holding a phone toward a satellite trail in a purple sky.",
+        "img": [
+          {
+            "src": "topics/starlink-phone-mountain.jpg",
+            "x": 160,
+            "w": 529
+          }
+        ],
+        "sfx": "wind on a snowy mountain ridge",
+        "hold": true,
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "2-6s",
+        "text": "On 24 December SoftBank signed for Starlink Mobile V two in Japan.",
+        "overlay": "Signed for Starlink Mobile V2",
+        "visual": "A close-up Starlink satellite above Earth, then a wider constellation of satellites.",
+        "img": [
+          "topics/starlink-2.jpg",
+          "topics/starlink-1.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "6-10s",
+        "text": "SoftBank says those satellites deliver roughly twenty times today's throughput.",
+        "overlay": "20 times today's throughput",
+        "visual": "A stack of flat satellites leaving an upper stage above Earth, then a close-up satellite.",
+        "img": [
+          "topics/starlink-launch-stack.jpg",
+          "topics/starlink-2.jpg"
+        ],
+        "pop": [
+          {
+            "say": "twenty",
+            "show": "20"
+          }
+        ],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "10-14s",
+        "text": "Today's service still has no voice calls and no emergency calls.",
+        "overlay": "No voice or emergency calls",
+        "visual": "A mobile phone mast in a wheat field, then the climber holding a phone under open sky.",
+        "img": [
+          "topics/cell-tower.jpg",
+          {
+            "src": "topics/starlink-phone-mountain.jpg",
+            "x": 160,
+            "w": 529
+          }
+        ],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "14-20s",
+        "text": "V two aims at high-speed data first, then voice, then sensors in mountains, on islands, and at sea.",
+        "overlay": "Data, voice, then sensors",
+        "visual": "The climber with a phone in the mountains, then satellites above Earth for remote islands and sea coverage.",
+        "img": [
+          {
+            "src": "topics/starlink-phone-mountain.jpg",
+            "x": 160,
+            "w": 529
+          },
+          "topics/starlink-1.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "payoff",
+        "t": "20-26s",
+        "text": "SpaceX says the network gets one hundred times the data density, with no launch date or price yet.",
+        "overlay": "100 times the data density",
+        "visual": "Starship lifting off, then a stack of satellites being released above Earth.",
+        "img": [
+          "lib/starship-launch.jpg",
+          "topics/starlink-launch-stack.jpg"
+        ],
+        "pop": [
+          {
+            "say": "hundred",
+            "show": "100"
+          }
+        ],
+        "stock": false
+      },
+      {
+        "part": "payoff",
+        "t": "26-31s",
+        "text": "Japan already has a thin satellite link, and the next step is a faster one.",
+        "overlay": "Next step is a faster link",
+        "visual": "A constellation of satellites above Earth, then the climber with a phone on the mountain ridge.",
+        "img": [
+          "topics/starlink-1.jpg",
+          {
+            "src": "topics/starlink-phone-mountain.jpg",
+            "x": 160,
+            "w": 529
+          }
+        ],
+        "stock": false
+      }
+    ]
+  }
+}

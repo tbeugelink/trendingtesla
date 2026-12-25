@@ -17,11 +17,13 @@
   "image_lock": true,
   "images": [
     "topics/starlink-phone-mountain.jpg",
-    "topics/starlink-2.jpg",
-    "topics/starlink-1.jpg",
     "topics/starlink-launch-stack.jpg",
+    "lib/starlink-satellites.jpg",
     "topics/cell-tower.jpg",
-    "lib/starship-launch.jpg"
+    "lib/starship-launch.jpg",
+    "topics/spacex-6.jpg",
+    "lib/starship-pad.jpg",
+    "lib/starlink-dish-car.jpg"
   ],
   "credits": [
     {
@@ -147,33 +149,33 @@
       "why": "Twenty times faster is the concrete claim SoftBank attached to Starlink Mobile V2."
     },
     "loop": {
-      "last": "Japan already has a thin satellite link, and the next step is a faster one.",
-      "how": "A faster next step runs straight into SoftBank wanting Starlink twenty times faster when the Short restarts."
+      "last": "SoftBank has named no launch date or price, and the next step is a faster link.",
+      "how": "A faster next link runs straight into SoftBank wanting Starlink twenty times faster when the Short restarts."
     },
     "proof": {
       "source": "SoftBank press release, Drive Tesla Canada, ITmedia Mobile and CNET Japan, 24 December 2026",
       "why": "SoftBank signed for Starlink Mobile V2 in Japan and, citing SpaceX figures, said the new satellites deliver roughly 20 times the throughput of the first-generation satellites used today, with actual speeds not guaranteed."
     },
     "learning": {
-      "test": "Open on twenty times faster, show the V2 deal, today's missing voice calls, and the mountain, island and sea use, then end on the faster next step."
+      "test": "Open on twenty times faster, keep the no-call line on a cell mast, and stay inside one Kokoro pass."
     },
     "signals": {
       "hook": "claim",
       "note": "A speed claim, then the Japan deal, today's limits, and the V2 data-density goal."
     },
-    "en": "SoftBank wants Starlink twenty times faster. On 24 December SoftBank signed for Starlink Mobile V two in Japan. SoftBank says those satellites deliver roughly twenty times today's throughput. Today's service still has no voice calls and no emergency calls. V two aims at high-speed data first, then voice, then sensors in mountains, on islands, and at sea. SpaceX says the network gets one hundred times the data density, with no launch date or price yet. Japan already has a thin satellite link, and the next step is a faster one.",
-    "nl": "SoftBank wil Starlink twintig keer sneller. Op 24 december tekende SoftBank voor Starlink Mobile V two in Japan. SoftBank zegt dat die satellieten ongeveer twintig keer de huidige doorvoer leveren. De dienst van vandaag heeft nog geen spraakoproepen en geen noodoproepen. V two mikt eerst op snelle data, daarna op spraak, en daarna op sensoren in de bergen, op eilanden en op zee. SpaceX zegt dat het netwerk honderd keer de datadichtheid krijgt, nog zonder startdatum of prijs. Japan heeft al een dunne satellietverbinding, en de volgende stap is een snellere.",
+    "en": "SoftBank wants Starlink twenty times faster. On December twenty-fourth it signed with SpaceX for Starlink Mobile V two in Japan. Those satellites are meant to deliver roughly twenty times today's throughput. Today's service still cannot place voice or emergency calls. The next network is meant to carry a hundred times the data density across mountains, islands, and the sea. SoftBank has named no launch date or price, and the next step is a faster link.",
+    "nl": "SoftBank wil Starlink twintig keer sneller. Op vierentwintig december tekende het met SpaceX voor Starlink Mobile V two in Japan. Die satellieten moeten ongeveer twintig keer de huidige doorvoer leveren. De dienst van vandaag kan nog geen spraak- of noodoproepen plaatsen. Het volgende netwerk moet honderd keer de datadichtheid krijgen, over bergen, eilanden en de zee. SoftBank heeft nog geen startdatum of prijs genoemd, en de volgende stap is een snellere verbinding.",
     "story": [
       {
         "part": "hook",
         "t": "0-2s",
         "text": "SoftBank wants Starlink twenty times faster.",
         "overlay": "SoftBank wants 20x faster Starlink",
-        "visual": "A climber on a snowy mountain ridge holding a phone toward a satellite trail in a purple sky.",
+        "visual": "A climber on a snowy mountain ridge holding a phone, with the full hand and phone kept inside the frame.",
         "img": [
           {
             "src": "topics/starlink-phone-mountain.jpg",
-            "x": 160,
+            "x": 120,
             "w": 529
           }
         ],
@@ -184,24 +186,24 @@
       {
         "part": "tension",
         "t": "2-6s",
-        "text": "On 24 December SoftBank signed for Starlink Mobile V two in Japan.",
+        "text": "On December twenty-fourth it signed with SpaceX for Starlink Mobile V two in Japan.",
         "overlay": "Signed for Starlink Mobile V2",
-        "visual": "A close-up Starlink satellite above Earth, then a wider constellation of satellites.",
+        "visual": "Flat Starlink satellites leaving an upper stage above Earth, then Starship waiting on the pad.",
         "img": [
-          "topics/starlink-2.jpg",
-          "topics/starlink-1.jpg"
+          "topics/starlink-launch-stack.jpg",
+          "lib/starship-pad.jpg"
         ],
         "stock": false
       },
       {
         "part": "tension",
         "t": "6-10s",
-        "text": "SoftBank says those satellites deliver roughly twenty times today's throughput.",
+        "text": "Those satellites are meant to deliver roughly twenty times today's throughput.",
         "overlay": "20 times today's throughput",
-        "visual": "A stack of flat satellites leaving an upper stage above Earth, then a close-up satellite.",
+        "visual": "A train of Starlink satellites across the night sky, then flat satellites above Earth.",
         "img": [
-          "topics/starlink-launch-stack.jpg",
-          "topics/starlink-2.jpg"
+          "lib/starlink-satellites.jpg",
+          "topics/starlink-launch-stack.jpg"
         ],
         "pop": [
           {
@@ -214,44 +216,24 @@
       {
         "part": "tension",
         "t": "10-14s",
-        "text": "Today's service still has no voice calls and no emergency calls.",
+        "text": "Today's service still cannot place voice or emergency calls.",
         "overlay": "No voice or emergency calls",
-        "visual": "A mobile phone mast in a wheat field, then the climber holding a phone under open sky.",
+        "visual": "A mobile phone mast in a wheat field, then open sea, with no phone and no active call on screen.",
         "img": [
           "topics/cell-tower.jpg",
-          {
-            "src": "topics/starlink-phone-mountain.jpg",
-            "x": 160,
-            "w": 529
-          }
+          "topics/spacex-6.jpg"
         ],
         "stock": false
       },
       {
         "part": "tension",
-        "t": "14-20s",
-        "text": "V two aims at high-speed data first, then voice, then sensors in mountains, on islands, and at sea.",
-        "overlay": "Data, voice, then sensors",
-        "visual": "The climber with a phone in the mountains, then satellites above Earth for remote islands and sea coverage.",
+        "t": "14-19s",
+        "text": "The next network is meant to carry a hundred times the data density across mountains, islands, and the sea.",
+        "overlay": "A hundred times the data density",
+        "visual": "A Starlink dish by a mountain lake, then a Falcon booster landing on a drone ship at sea.",
         "img": [
-          {
-            "src": "topics/starlink-phone-mountain.jpg",
-            "x": 160,
-            "w": 529
-          },
-          "topics/starlink-1.jpg"
-        ],
-        "stock": false
-      },
-      {
-        "part": "payoff",
-        "t": "20-26s",
-        "text": "SpaceX says the network gets one hundred times the data density, with no launch date or price yet.",
-        "overlay": "100 times the data density",
-        "visual": "Starship lifting off, then a stack of satellites being released above Earth.",
-        "img": [
-          "lib/starship-launch.jpg",
-          "topics/starlink-launch-stack.jpg"
+          "lib/starlink-dish-car.jpg",
+          "topics/spacex-6.jpg"
         ],
         "pop": [
           {
@@ -263,17 +245,13 @@
       },
       {
         "part": "payoff",
-        "t": "26-31s",
-        "text": "Japan already has a thin satellite link, and the next step is a faster one.",
+        "t": "19-25s",
+        "text": "SoftBank has named no launch date or price, and the next step is a faster link.",
         "overlay": "Next step is a faster link",
-        "visual": "A constellation of satellites above Earth, then the climber with a phone on the mountain ridge.",
+        "visual": "Starship lifting off, then a train of Starlink satellites across the night sky.",
         "img": [
-          "topics/starlink-1.jpg",
-          {
-            "src": "topics/starlink-phone-mountain.jpg",
-            "x": 160,
-            "w": 529
-          }
+          "lib/starship-launch.jpg",
+          "lib/starlink-satellites.jpg"
         ],
         "stock": false
       }

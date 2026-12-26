@@ -1,0 +1,278 @@
+{
+  "slug": "tesla-fsd-15-2-grok-voice-tap-to-go",
+  "date": "2026-12-26",
+  "time": "09:36",
+  "category": "fsd",
+  "also": [
+    "software",
+    "xai"
+  ],
+  "models": [
+    "model-s",
+    "model-3",
+    "model-x",
+    "model-y",
+    "cybertruck"
+  ],
+  "layer": "tesla",
+  "topic": "fsd",
+  "card": {
+    "en": "Grok can now start Tesla FSD 15.2",
+    "nl": "Grok kan Tesla FSD 15.2 nu starten"
+  },
+  "image": "lib/grok-screen-closeup.jpg",
+  "image_lock": true,
+  "images": [
+    "lib/grok-screen-closeup.jpg",
+    "lib/grok-screen-drive.jpg",
+    "lib/fsd-screen-city.jpg",
+    "topics/fsd.jpg",
+    "lib/software-update-screen.jpg",
+    "lib/modely-front.jpg"
+  ],
+  "credits": [
+    {
+      "credit": "TrendingTesla images of a Tesla centre screen with a voice-assistant orb, of a driver talking in a Tesla cabin, of an FSD visualisation on a city street, of a finger on a Tesla navigation screen, of a software-update screen, and of a white Model Y on a wet city street. Not captures of Tesla's 24 December 2026 video or of build 2026.44.25.15.",
+      "page": "https://trendingtesla.com/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tesla on X — Tap to Go preview in Reality View, 24 December 2026",
+      "url": "https://x.com/Tesla/status/2136175152350286205"
+    },
+    {
+      "title": "Not a Tesla App — 2026.44.25.15 release notes",
+      "url": "https://www.notateslaapp.com/software-updates/version/2026.44.25.15/release-notes"
+    },
+    {
+      "title": "Self-Driving Updates — Tesla FSD (Supervised) 15.2",
+      "url": "https://selfdrivingupdates.com/systems/tesla-fsd-supervised/versions/15-2/"
+    },
+    {
+      "title": "TeslaNorth — Tesla FSD v15.2 rollout, Grok voice and Tap to Go, 25 December 2026",
+      "url": "https://teslanorth.com/2026/12/25/tesla-fsd-v15-2-rollout-grok-voice-tap-to-go/"
+    },
+    {
+      "title": "BASENOR — Tesla update 2026.44.25.15",
+      "url": "https://www.basenor.com/blogs/news/tesla-update-2026-44-25-15"
+    },
+    {
+      "title": "Sawyer Merritt on X — downloading 2026.44.25.15 on a Model Y",
+      "url": "https://x.com/SawyerMerritt/status/2136641930968941027"
+    },
+    {
+      "title": "EVXL — Tesla FSD v15.2 Tap to Park in Reality View, 25 December 2026",
+      "url": "https://evxl.co/2026/12/25/tesla-fsd-v15-2-tap-to-park-reality-view-back-in/"
+    },
+    {
+      "title": "Drive Tesla Canada — Tesla FSD v15.2 Reality View tap to park",
+      "url": "https://driveteslacanada.ca/news/tesla-fsd-v15-2-reality-view-tap-to-park/"
+    },
+    {
+      "title": "Drive Tesla Canada — Tesla Grok works without Premium Connectivity, 15 December 2026",
+      "url": "https://driveteslacanada.ca/news/tesla-grok-works-without-premium-connectivity/"
+    },
+    {
+      "title": "Self-Driving Updates — Tesla FSD (Supervised) system news",
+      "url": "https://selfdrivingupdates.com/news/system/tesla-fsd-supervised/"
+    }
+  ],
+  "label": {
+    "style": "a",
+    "en": {
+      "sub": "FSD 15.2",
+      "text": "GROK STARTS IT"
+    },
+    "nl": {
+      "sub": "FSD 15.2",
+      "text": "GROK START HET"
+    }
+  },
+  "gen_image": {
+    "prompt": "Inside a current left-hand-drive Tesla on a city street, driving on the right, dusk, the centre screen showing a glowing blue voice-assistant orb like the Grok reference, a driver's hand on the steering wheel, the screen large and sharp in the horizontal centre, calm dark dashboard in the lower-left third, no faces, no logos, no readable text, no licence plate. An illustration of talking to the car, not a photograph of the 24 December 2026 teaser or of build 2026.44.25.15.",
+    "subject": "a current Tesla centre screen with a glowing blue voice-assistant orb, left-hand drive, as in the Grok reference",
+    "refs": [
+      {
+        "src": "lib/grok-screen-closeup.jpg"
+      },
+      {
+        "src": "lib/fsd-screen-city.jpg"
+      }
+    ],
+    "profile": "editorial",
+    "category": "A",
+    "describe": "Illustration of a Tesla cabin with a voice-assistant orb on the centre screen. Not a photograph of FSD 15.2.",
+    "extra": [
+      {
+        "prompt": "Closer view of the same Tesla centre screen at night, left-hand drive, a fingertip touching one spot on a simple driving visualisation of a parking space, no readable text, no logos, no face, calm darkness in the lower-left third",
+        "describe": "The same centre screen closer, a fingertip on one parking space in a simple driving view"
+      },
+      {
+        "prompt": "From the driver's seat of the same left-hand-drive Tesla at a parking-lot entrance at dusk, driving on the right, centre screen with a simple driving visualisation, no readable text, no logos, no face, lower-left kept calm",
+        "describe": "The same Tesla cabin at a parking-lot entrance, driving visualisation on the centre screen"
+      }
+    ]
+  },
+  "en": {
+    "title": "Grok can now start Tesla FSD 15.2",
+    "description": "FSD (Supervised) v15.2 in software 2026.44.25.15 lets Early Access testers start Self-Driving by asking Grok, and adds Tap to Go in Reality View. The driver still has to watch the road.",
+    "body": "<p>Grok can now start Tesla FSD 15.2. Official release notes for software 2026.44.25.15 add the voice command \"Start Self-Driving\", which Tesla's teaser of 24 December 2026 did not mention. Drivers can also ask Grok to adjust the speed profile, change the navigation route, add a stop, or update a destination. The same build names Tap to Go: a driver taps anywhere in Reality View to park in a specific spot, pull over at a curb, or get out of a garage. The rollout started reaching Early Access testers on HW4 (AI4) cars on 25 December 2026 Pacific Time, which is 26 December in UTC. Early Access still leaves most owners waiting for the build, and Europe has no date.</p>\n<h2>Which cars are getting FSD 15.2?</h2>\n<p><strong>Early Access testers on HW4 (AI4) Model S, Model 3, Model X, Model Y and Cybertruck cars.</strong> FSD (Supervised) v15.2 is part of the 2026 Holiday Update. Not a Tesla App, Self-Driving Updates, TeslaNorth and BASENOR tie the features to build 2026.44.25.15. Sawyer Merritt reported downloading that build on his Model Y. Both Tap to Go and Start Self-Driving with Grok require HW4 (AI4). HW3 cars cannot show Reality View or run FSD v15.2. In Australia and New Zealand, HW3 cars separately received FSD 14 Lite, also called 14.3 Lite, in December 2026. See <a href=\"/fsd-v14-lite-hw3-what-older-teslas-get/\">what older HW3 cars get with FSD 14 Lite</a>. Hardware still leaves open what a tap on the screen can do.</p>\n<h2>What does Tap to Go actually do?</h2>\n<p><strong>The driver taps anywhere in Reality View to park in a specific spot, pull over at a curb, or get out of a garage.</strong> Tesla posted that preview on X on 24 December 2026 at 19:00 UTC. A see-through blue holographic car marks the parking spot, and tapping it flips the orientation, forward or reverse. EVXL and Drive Tesla Canada reported the same teaser. Official notes then named the feature Tap to Go and added limits the X video omitted: available below 15 mph (25 km/h) on roads with speed limits of 25 mph (40 km/h) or less. Those metric figures already sit in the 2026.44.25.15 notes. On 27 November 2026, Elon Musk wrote on X that pointing to a spot in Reality View was \"a week or two\" away, as covered in <a href=\"/tesla-fsd-v15-gets-tap-to-drive/\">our report on tap-to-drive in FSD V15</a>. A parking tap still does not start the drive. The next control is the voice command.</p>\n<h2>What can a driver ask Grok to do?</h2>\n<p><strong>A driver can ask Grok to \"Start Self-Driving\", adjust the speed profile, change the navigation route, add a stop, or update a destination.</strong> Official examples for a route change are \"take the Page Mill exit\" or \"stay on Main Street\". Not a Tesla App, Self-Driving Updates, TeslaNorth and BASENOR report those notes. The system remains FSD (Supervised), so the driver still has to watch the road and be ready to take over. Earlier in December 2026, on software 2026.44.25 or later, Tesla updated its Grok support page to say Grok works without Premium Connectivity, $9.99 a month in the US and $13.99 a month in Canada, or Wi-Fi. Drive Tesla Canada reported that on 15 December 2026, and TeslaNorth repeated it on 25 December 2026. See <a href=\"/grok-in-tesla-what-it-can-do-europe/\">what Grok in a Tesla could already do</a>. Voice control still depends on the car receiving this Holiday Update build, and Model S and Model X get extra cabin changes in the same software.</p>\n<h2>So what changes on Model S and Model X?</h2>\n<p><strong>On AI4 Model S and Model X, driving visualization and Self-Driving controls now appear on the center display, and the rear view camera can be viewed in Drive.</strong> The driver can swipe down from the top of the touchscreen, press and hold the camera button on the steering wheel, or set the camera to Auto. Not a Tesla App and BASENOR both report those notes in 2026.44.25.15. The Holiday Update itself is covered in <a href=\"/holiday-update-adds-cabin-controls-on-screen/\">our earlier Holiday Update report</a>. Cabin changes still do not answer how late this FSD point release arrived after the November estimate.</p>\n<h2>How late is FSD 15.2 after the November estimate?</h2>\n<p><strong>FSD v15.2 reached Early Access on 25 December 2026 Pacific Time, 28 days after Musk's 27 November estimate.</strong> The count is 3 remaining days in November plus 25 days in December, which is 28 days, or 14 days past 11 December, the end of his two-week window. FSD (Supervised) v15 first began rolling out to Early Access Program testers on 21 November 2026 in 2026.38.6.11, as covered in <a href=\"/tesla-starts-rolling-out-fsd-v15-to-testers/\">the first FSD v15 tester rollout</a>. Later steps sit in the table below. A late Early Access build still leaves European owners without a date for the same two features.</p>\n<table class=\"gtable\"><caption>Verified FSD 15 rollout timeline, November to December 2026</caption><thead><tr><th>Date</th><th>Step</th><th>Build or note</th></tr></thead><tbody><tr><td>21 November 2026</td><td>FSD (Supervised) v15 begins rolling out to Early Access Program testers</td><td>2026.38.6.11</td></tr><tr><td>27 November 2026</td><td>Musk writes that pointing to a spot in Reality View is \"a week or two\" away</td><td>Window ends 11 December 2026</td></tr><tr><td>14 December 2026</td><td>FSD v15.1.1 begins rolling out with the 2026 Holiday Update</td><td>2026.44.25.6</td></tr><tr><td>17 December 2026</td><td>FSD v15.1.3</td><td>2026.44.25.8</td></tr><tr><td>22 December 2026</td><td>FSD v15.1.4</td><td>2026.44.25.11</td></tr><tr><td>23 December 2026</td><td>FSD v15.1.6; AI4 Model S and Model X join FSD 15</td><td>2026.44.25.12</td></tr><tr><td>24 December 2026</td><td>Tesla previews Tap to Go on X</td><td>19:00 UTC</td></tr><tr><td>25 December 2026 PT / 26 December UTC</td><td>FSD v15.2 reaches Early Access</td><td>2026.44.25.15; 28 days after 27 November</td></tr></tbody></table>\n<p>The table records the late arrival. European owners still have a separate question.</p>\n<h2>What does this mean for European Tesla owners?</h2>\n<p><strong>Verified fact: Switzerland launched Tesla Assisted Driving on 21 December 2026 at 99 Swiss francs a month, and Germany approved it on 22 December 2026 for AI4 (HW4) cars only.</strong> Germany's Federal Ministry of Transport did that by nationally recognizing the April 2026 Dutch RDW provisional type approval under Article 39(4) and 39(5) of EU Regulation 2018/858. Those decisions are covered in <a href=\"/switzerland-approves-tesla-assisted-driving/\">Switzerland's launch</a> and <a href=\"/germany-approves-tesla-assisted-driving/\">Germany's approval</a>. The 2026.44.25.15 notes already carry metric Tap to Go limits: below 25 km/h on roads of 40 km/h or less. <strong>Analysis:</strong> as of 26 December 2026, 2026.44.25.15 is in Early Access outside Europe, and Tesla has announced no European release date for Tap to Go or Start Self-Driving with Grok. European owners can read the metric limits in the notes, and they still have no confirmed day when those two controls will reach their cars.</p>"
+  },
+  "nl": {
+    "title": "Grok kan Tesla FSD 15.2 nu starten",
+    "description": "FSD (Supervised) v15.2 in software 2026.44.25.15 laat Early Access-testers Self-Driving starten door het aan Grok te vragen, en voegt Tap to Go in Reality View toe. De bestuurder moet de weg blijven volgen.",
+    "body": "<p>Grok kan Tesla FSD 15.2 nu starten. De officiële release notes van software 2026.44.25.15 voegen het spraakcommando \"Start Self-Driving\" toe, dat Tesla in de teaser van 24 december 2026 niet noemde. Bestuurders kunnen Grok ook vragen het snelheidsprofiel aan te passen, de navigatieroute te wijzigen, een stop toe te voegen of een bestemming bij te werken. Dezelfde build noemt Tap to Go: de bestuurder tikt ergens in Reality View om op een bepaalde plek te parkeren, langs de stoeprand te stoppen of een garage uit te rijden. De uitrol bereikte Early Access-testers met HW4 (AI4) op 25 december 2026 Pacific Time, in UTC 26 december. Early Access laat de meeste eigenaren nog wachten, en Europa heeft geen datum.</p>\n<h2>Welke auto's krijgen FSD 15.2?</h2>\n<p><strong>Early Access-testers met een Model S, Model 3, Model X, Model Y of Cybertruck op HW4 (AI4).</strong> FSD (Supervised) v15.2 hoort bij de Holiday Update van 2026. Not a Tesla App, Self-Driving Updates, TeslaNorth en BASENOR koppelen de functies aan 2026.44.25.15. Sawyer Merritt downloadde die build op zijn Model Y. Zowel Tap to Go als Start Self-Driving with Grok vragen HW4 (AI4). Auto's met HW3 kunnen Reality View niet tonen en FSD v15.2 niet draaien. In Australië en Nieuw-Zeeland kregen auto's met HW3 in december 2026 apart FSD 14 Lite, ook 14.3 Lite genoemd. Zie <a href=\"/nl/fsd-v14-lite-hw3-what-older-teslas-get/\">wat oudere auto's met HW3 van FSD 14 Lite krijgen</a>. De hardware laat nog open wat een tik op het scherm kan doen.</p>\n<h2>Wat doet Tap to Go precies?</h2>\n<p><strong>De bestuurder tikt ergens in Reality View om op een bepaalde plek te parkeren, langs de stoeprand te stoppen of een garage uit te rijden.</strong> Tesla zette die preview op 24 december 2026 om 19.00 uur UTC op X. Een doorschijnende blauwe holografische auto markeert de parkeerplek, en een tik draait de stand om, vooruit of achteruit. EVXL en Drive Tesla Canada meldden dezelfde teaser. De officiële notes noemden de functie daarna Tap to Go en voegden limieten toe die de video op X wegliet: beschikbaar onder 15 mijl/u (25 km/u) op wegen met een limiet van 25 mijl/u (40 km/u) of lager. Die metrische cijfers staan al in de notes van 2026.44.25.15. Op 27 november 2026 schreef Elon Musk op X dat het aanwijzen van een plek in Reality View \"een week of twee\" zou duren, zoals beschreven in <a href=\"/nl/tesla-fsd-v15-gets-tap-to-drive/\">ons stuk over tikken-en-rijden in FSD V15</a>. Een parkeertik start de rit nog niet. De volgende bediening is het spraakcommando.</p>\n<h2>Wat kan een bestuurder aan Grok vragen?</h2>\n<p><strong>Een bestuurder kan Grok vragen \"Start Self-Driving\" uit te voeren, het snelheidsprofiel aan te passen, de navigatieroute te wijzigen, een stop toe te voegen of een bestemming bij te werken.</strong> De officiële voorbeelden voor een routewijziging zijn \"take the Page Mill exit\" of \"stay on Main Street\". Die notes staan bij Not a Tesla App, Self-Driving Updates, TeslaNorth en BASENOR. Het systeem blijft FSD (Supervised), dus de bestuurder volgt de weg en moet kunnen ingrijpen. Eerder in december 2026, op software 2026.44.25 of later, paste Tesla de Grok-supportpagina aan: Grok werkt zonder Premium Connectivity, in de VS $ 9,99 per maand en in Canada $ 13,99 per maand, en zonder wifi. Drive Tesla Canada meldde dat op 15 december 2026, en TeslaNorth herhaalde het op 25 december 2026. Zie <a href=\"/nl/grok-in-tesla-what-it-can-do-europe/\">wat Grok in een Tesla al kon</a>. Spraakbediening hangt nog af van deze Holiday Update-build in de auto, en Model S en Model X krijgen in dezelfde software extra wijzigingen in het interieur.</p>\n<h2>Dus wat verandert er op Model S en Model X?</h2>\n<p><strong>Op Model S en Model X met AI4 verschijnen de rijvisualisatie en de Self-Driving-bediening nu op het middenscherm, en de achteruitrijcamera is in Drive te zien.</strong> De bestuurder veegt omlaag vanaf de bovenkant van het scherm, houdt de cameraknop op het stuur ingedrukt, of zet de camera op Auto. Not a Tesla App en BASENOR melden die notes allebei. De Holiday Update zelf staat in <a href=\"/nl/holiday-update-adds-cabin-controls-on-screen/\">ons eerdere stuk over de Holiday Update</a>. Wijzigingen in het interieur zeggen nog niet hoe laat deze FSD-puntrelease kwam na de schatting van november.</p>\n<h2>Hoe laat is FSD 15.2 na de schatting van november?</h2>\n<p><strong>FSD v15.2 bereikte Early Access op 25 december 2026 Pacific Time, 28 dagen na de schatting van Musk op 27 november.</strong> De telling is 3 resterende dagen in november plus 25 dagen in december, samen 28 dagen, of 14 dagen na 11 december, het einde van zijn venster van twee weken. FSD (Supervised) v15 begon op 21 november 2026 uit te rollen naar testers van het Early Access-programma in 2026.38.6.11, zoals beschreven in <a href=\"/nl/tesla-starts-rolling-out-fsd-v15-to-testers/\">de eerste uitrol van FSD v15 naar testers</a>. De latere stappen staan in de tabel hieronder. Een late Early Access-build laat Europese eigenaren nog zonder datum voor dezelfde twee functies.</p>\n<table class=\"gtable\"><caption>Geverifieerde uitrol van FSD 15, november tot december 2026</caption><thead><tr><th>Datum</th><th>Stap</th><th>Build of toelichting</th></tr></thead><tbody><tr><td>21 november 2026</td><td>FSD (Supervised) v15 begint uit te rollen naar testers van het Early Access-programma</td><td>2026.38.6.11</td></tr><tr><td>27 november 2026</td><td>Musk schrijft dat een plek aanwijzen in Reality View \"een week of twee\" duurt</td><td>Venster eindigt op 11 december 2026</td></tr><tr><td>14 december 2026</td><td>FSD v15.1.1 begint mee te rollen met de Holiday Update van 2026</td><td>2026.44.25.6</td></tr><tr><td>17 december 2026</td><td>FSD v15.1.3</td><td>2026.44.25.8</td></tr><tr><td>22 december 2026</td><td>FSD v15.1.4</td><td>2026.44.25.11</td></tr><tr><td>23 december 2026</td><td>FSD v15.1.6; Model S en Model X met AI4 komen bij FSD 15</td><td>2026.44.25.12</td></tr><tr><td>24 december 2026</td><td>Tesla toont Tap to Go op X</td><td>19.00 uur UTC</td></tr><tr><td>25 december 2026 PT / 26 december UTC</td><td>FSD v15.2 bereikt Early Access</td><td>2026.44.25.15; 28 dagen na 27 november</td></tr></tbody></table>\n<p>De tabel legt de late komst vast. Voor Europese eigenaren blijft een andere vraag open.</p>\n<h2>Wat betekent dit voor Europese Tesla-eigenaren?</h2>\n<p><strong>Geverifieerd feit: Zwitserland lanceerde Tesla Assisted Driving op 21 december 2026 voor 99 Zwitserse frank per maand, en Duitsland keurde het op 22 december 2026 goed, alleen voor auto's met AI4 (HW4).</strong> Het Duitse federale ministerie van Verkeer deed dat door de voorlopige typegoedkeuring van de Nederlandse RDW uit april 2026 nationaal te erkennen, op grond van artikel 39, lid 4 en 5, van EU-verordening 2018/858. Die besluiten staan in <a href=\"/nl/switzerland-approves-tesla-assisted-driving/\">de lancering in Zwitserland</a> en <a href=\"/nl/germany-approves-tesla-assisted-driving/\">de goedkeuring in Duitsland</a>. De release notes van 2026.44.25.15 noemen al metrische limieten voor Tap to Go: onder 25 km/u op wegen van 40 km/u of lager. <strong>Analyse:</strong> per 26 december 2026 zit 2026.44.25.15 in Early Access buiten Europa, en Tesla heeft geen Europese releasedatum genoemd voor Tap to Go of Start Self-Driving with Grok. Europese eigenaren kunnen de metrische limieten in de notes lezen, en ze hebben nog geen bevestigde dag waarop die twee bedieningen hun auto bereiken.</p>"
+  },
+  "short": {
+    "hook": "claim",
+    "hook_clip": false,
+    "hook_motion": "The blue voice orb stays centred on the Tesla screen while the city lights shimmer through the windscreen. The finger on the wheel button stays still.",
+    "yt_title_en": "You Can Now Start FSD With Grok",
+    "yt_title_nl": "Je kunt FSD nu starten met Grok",
+    "hooks": [
+      {
+        "text": "Ask Grok to start Self-Driving.",
+        "type": "claim"
+      },
+      {
+        "text": "You can now start FSD with Grok.",
+        "type": "claim"
+      },
+      {
+        "text": "Tap a parking spot and the Tesla goes.",
+        "type": "claim"
+      }
+    ],
+    "hook_pick": {
+      "index": 0,
+      "why": "The new voice command is the claim, and the first frame is the Grok orb on a Tesla centre screen."
+    },
+    "loop": {
+      "last": "Europe still has no release date, so the next command is still waiting.",
+      "how": "The next command still waiting runs straight into asking Grok to start Self-Driving when the Short restarts."
+    },
+    "proof": {
+      "source": "Not a Tesla App 2026.44.25.15 release notes, Self-Driving Updates 15.2, TeslaNorth, 25 December 2026",
+      "why": "The notes add Start Self-Driving with Grok and Tap to Go, with Tap to Go below 15 mph on roads limited to 25 mph, while FSD remains supervised."
+    },
+    "learning": {
+      "test": "Open on the Grok start command, then pay off Tap to Go, the speed limits, and the missing European date."
+    },
+    "signals": {
+      "hook": "claim",
+      "note": "A voice-start claim, then tap-to-park, the 25 and 40 km/h limits, supervised driving, and no European date."
+    },
+    "en": "Ask Grok to start Self-Driving. FSD fifteen point two also lets you tap a parking spot on the screen. That tap works below twenty-five kilometers per hour, on roads limited to forty. You can also change the route or the destination by voice, and add a stop. The driver still has to watch the road, because this remains supervised. Early Access testers started getting it twenty-eight days after the two-week window. Europe still has no release date, so the next command is still waiting.",
+    "nl": "Vraag Grok om Self-Driving te starten. FSD fifteen point two laat je ook een parkeerplek op het scherm aantikken. Die tik werkt onder vijfentwintig kilometer per uur, op wegen met een limiet van veertig. Je kunt ook de route of de bestemming met je stem wijzigen, en een stop toevoegen. De bestuurder moet de weg blijven volgen, omdat dit onder toezicht blijft. Early Access-testers kregen het achtentwintig dagen na het venster van twee weken. Europa heeft nog geen releasedatum, dus het volgende commando wacht nog.",
+    "story": [
+      {
+        "part": "hook",
+        "t": "0-2s",
+        "text": "Ask Grok to start Self-Driving.",
+        "overlay": "Ask Grok to start Self-Driving",
+        "visual": "A Tesla centre screen at night with a glowing blue voice-assistant orb, a finger on the steering-wheel button.",
+        "img": [
+          "lib/grok-screen-closeup.jpg"
+        ],
+        "sfx": "a finger on the steering-wheel button",
+        "hold": true,
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "2-6s",
+        "text": "FSD fifteen point two also lets you tap a parking spot on the screen.",
+        "overlay": "Tap a parking spot on screen",
+        "visual": "A fingertip about to tap a Tesla touchscreen, then the FSD visualisation on a city street.",
+        "img": [
+          "lib/finger-tap-screen.jpg",
+          "lib/fsd-screen-city.jpg"
+        ],
+        "pop": [
+          {
+            "say": "fifteen",
+            "show": "15.2"
+          }
+        ],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "6-11s",
+        "text": "That tap works below twenty-five kilometers per hour, on roads limited to forty.",
+        "overlay": "Below 25 km/h, roads of 40",
+        "visual": "The Tesla cabin with the FSD visualisation in city traffic, then a white Model Y on a wet city street.",
+        "img": [
+          "lib/fsd-screen-city.jpg",
+          "lib/modely-front.jpg"
+        ],
+        "pop": [
+          {
+            "say": "twenty-five",
+            "show": "25"
+          },
+          {
+            "say": "forty",
+            "show": "40"
+          }
+        ],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "11-16s",
+        "text": "You can also change the route or the destination by voice, and add a stop.",
+        "overlay": "Change route or destination",
+        "visual": "A driver talking in a Tesla cabin with the voice orb on the screen, then the Model Y centre screen with a map.",
+        "img": [
+          "lib/grok-screen-drive.jpg",
+          "lib/screen-modely.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "16-21s",
+        "text": "The driver still has to watch the road, because this remains supervised.",
+        "overlay": "Driver still watches the road",
+        "visual": "Both hands on the Tesla wheel on a highway, FSD visualisation on the centre screen.",
+        "img": [
+          "lib/fsd-screen-highway.jpg",
+          "topics/fsd-3.jpg"
+        ],
+        "stock": false
+      },
+      {
+        "part": "tension",
+        "t": "21-26s",
+        "text": "Early Access testers started getting it twenty-eight days after the two-week window.",
+        "overlay": "28 days after the window",
+        "visual": "The Tesla software-update screen in the cabin, then a white Model Y on a wet city street.",
+        "img": [
+          "lib/software-update-screen.jpg",
+          "lib/modely-front.jpg"
+        ],
+        "pop": [
+          {
+            "say": "twenty-eight",
+            "show": "28"
+          }
+        ],
+        "stock": false
+      },
+      {
+        "part": "payoff",
+        "t": "26-31s",
+        "text": "Europe still has no release date, so the next command is still waiting.",
+        "overlay": "Europe still has no date",
+        "visual": "The driver talking to the Tesla cabin at dusk, voice orb on the centre screen.",
+        "img": [
+          "lib/grok-screen-drive.jpg",
+          "lib/grok-screen-closeup.jpg"
+        ],
+        "stock": false
+      }
+    ]
+  }
+}

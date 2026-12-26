@@ -132,7 +132,7 @@
     "yt_title_nl": "Je kunt FSD nu starten met Grok",
     "hooks": [
       {
-        "text": "Ask Grok to start Self-Driving.",
+        "text": "You can now just ask Grok.",
         "type": "claim"
       },
       {
@@ -146,31 +146,31 @@
     ],
     "hook_pick": {
       "index": 0,
-      "why": "The new voice command is the claim, and the first frame is the Grok orb on a Tesla centre screen."
+      "why": "The opening claim is that a driver can just ask Grok, and the first frame is the Grok orb on a Tesla centre screen."
     },
     "loop": {
-      "last": "Europe still has no release date, so the next command is still waiting.",
-      "how": "The next command still waiting runs straight into asking Grok to start Self-Driving when the Short restarts."
+      "last": "Hardware Four testers get it first, while Europe has no release date and drivers wait for that next command.",
+      "how": "Waiting for that next command runs straight into being able to just ask Grok when the Short restarts."
     },
     "proof": {
       "source": "Not a Tesla App 2026.44.25.15 release notes, Self-Driving Updates 15.2, TeslaNorth, 25 December 2026",
       "why": "The notes add Start Self-Driving with Grok and Tap to Go, with Tap to Go below 15 mph on roads limited to 25 mph, while FSD remains supervised."
     },
     "learning": {
-      "test": "Open on the Grok start command, then pay off Tap to Go, the speed limits, and the missing European date."
+      "test": "Open on asking Grok, then pay off Tap to Go, twenty-eight days after the estimate, and the missing European date."
     },
     "signals": {
       "hook": "claim",
-      "note": "A voice-start claim, then tap-to-park, the 25 and 40 km/h limits, supervised driving, and no European date."
+      "note": "A voice-start claim, then tap-to-park, supervised driving, twenty-eight days after the estimate, and no European date."
     },
-    "en": "Ask Grok to start Self-Driving. FSD fifteen point two also lets you tap a parking spot on the screen. That tap works below twenty-five kilometers per hour, on roads limited to forty. You can also change the route or the destination by voice, and add a stop. The driver still has to watch the road, because this remains supervised. Early Access testers started getting it twenty-eight days after the two-week window. Europe still has no release date, so the next command is still waiting.",
-    "nl": "Vraag Grok om Self-Driving te starten. FSD fifteen point two laat je ook een parkeerplek op het scherm aantikken. Die tik werkt onder vijfentwintig kilometer per uur, op wegen met een limiet van veertig. Je kunt ook de route of de bestemming met je stem wijzigen, en een stop toevoegen. De bestuurder moet de weg blijven volgen, omdat dit onder toezicht blijft. Early Access-testers kregen het achtentwintig dagen na het venster van twee weken. Europa heeft nog geen releasedatum, dus het volgende commando wacht nog.",
+    "en": "You can now just ask Grok to start Self-Driving, because FSD fifteen point two adds voice control for speed, routes, and stops. Tap to Go lets you tap a parking spot below twenty-five kilometers per hour on roads limited to forty, and flip reverse or forward parking. This is still supervised, so keep watching the road. It arrived twenty-eight days after Elon Musk said a week or two, two weeks past that window. Hardware Four testers get it first, while Europe has no release date and drivers wait for that next command.",
+    "nl": "Je kunt Grok nu gewoon vragen om Self-Driving te starten, want FSD vijftien punt twee krijgt spraakbediening voor snelheid, routes en stops. Met Tap to Go tik je onder vijfentwintig kilometer per uur op wegen tot veertig kilometer per uur een parkeerplek aan en kies je achteruit of vooruit inparkeren. Het blijft begeleid rijden, dus houd de weg in de gaten. De functie kwam achtentwintig dagen nadat Elon Musk een week of twee noemde, twee weken na dat venster. Testers met Hardware vier krijgen hem eerst, terwijl Europa nog geen releasedatum heeft en rijders wachten op dat volgende commando.",
     "story": [
       {
         "part": "hook",
         "t": "0-2s",
-        "text": "Ask Grok to start Self-Driving.",
-        "overlay": "Ask Grok to start Self-Driving",
+        "text": "You can now just ask Grok",
+        "overlay": "You can now just ask Grok",
         "visual": "A Tesla centre screen at night with a glowing blue voice-assistant orb, a finger on the steering-wheel button.",
         "img": [
           "lib/grok-screen-closeup.jpg"
@@ -181,12 +181,12 @@
       },
       {
         "part": "tension",
-        "t": "2-6s",
-        "text": "FSD fifteen point two also lets you tap a parking spot on the screen.",
-        "overlay": "Tap a parking spot on screen",
-        "visual": "A fingertip about to tap a Tesla touchscreen, then the FSD visualisation on a city street.",
+        "t": "2-8s",
+        "text": "to start Self-Driving, because FSD fifteen point two adds voice control for speed, routes, and stops.",
+        "overlay": "Voice control for FSD 15.2",
+        "visual": "A driver talking in a Tesla cabin with the voice orb on the screen, then the FSD visualisation on a city street.",
         "img": [
-          "lib/finger-tap-screen.jpg",
+          "lib/grok-screen-drive.jpg",
           "lib/fsd-screen-city.jpg"
         ],
         "pop": [
@@ -199,13 +199,13 @@
       },
       {
         "part": "tension",
-        "t": "6-11s",
-        "text": "That tap works below twenty-five kilometers per hour, on roads limited to forty.",
-        "overlay": "Below 25 km/h, roads of 40",
-        "visual": "The Tesla cabin with the FSD visualisation in city traffic, then a white Model Y on a wet city street.",
+        "t": "8-14s",
+        "text": "Tap to Go lets you tap a parking spot below twenty-five kilometers per hour on roads limited to forty,",
+        "overlay": "Tap a spot below 25 km/h",
+        "visual": "A fingertip about to tap a Tesla touchscreen, then the FSD visualisation in city traffic.",
         "img": [
-          "lib/fsd-screen-city.jpg",
-          "lib/modely-front.jpg"
+          "lib/finger-tap-screen.jpg",
+          "lib/fsd-screen-city.jpg"
         ],
         "pop": [
           {
@@ -221,21 +221,21 @@
       },
       {
         "part": "tension",
-        "t": "11-16s",
-        "text": "You can also change the route or the destination by voice, and add a stop.",
-        "overlay": "Change route or destination",
-        "visual": "A driver talking in a Tesla cabin with the voice orb on the screen, then the Model Y centre screen with a map.",
+        "t": "14-17s",
+        "text": "and flip reverse or forward parking.",
+        "overlay": "Flip reverse or forward",
+        "visual": "A finger on the Tesla navigation screen, then a white Model Y on a wet city street.",
         "img": [
-          "lib/grok-screen-drive.jpg",
-          "lib/screen-modely.jpg"
+          "topics/fsd.jpg",
+          "lib/modely-front.jpg"
         ],
         "stock": false
       },
       {
         "part": "tension",
-        "t": "16-21s",
-        "text": "The driver still has to watch the road, because this remains supervised.",
-        "overlay": "Driver still watches the road",
+        "t": "17-21s",
+        "text": "This is still supervised, so keep watching the road.",
+        "overlay": "Keep watching the road",
         "visual": "Both hands on the Tesla wheel on a highway, FSD visualisation on the centre screen.",
         "img": [
           "lib/fsd-screen-highway.jpg",
@@ -245,9 +245,9 @@
       },
       {
         "part": "tension",
-        "t": "21-26s",
-        "text": "Early Access testers started getting it twenty-eight days after the two-week window.",
-        "overlay": "28 days after the window",
+        "t": "21-28s",
+        "text": "It arrived twenty-eight days after Elon Musk said a week or two, two weeks past that window.",
+        "overlay": "28 days after that estimate",
         "visual": "The Tesla software-update screen in the cabin, then a white Model Y on a wet city street.",
         "img": [
           "lib/software-update-screen.jpg",
@@ -263,16 +263,17 @@
       },
       {
         "part": "payoff",
-        "t": "26-31s",
-        "text": "Europe still has no release date, so the next command is still waiting.",
+        "t": "28-35s",
+        "text": "Hardware Four testers get it first, while Europe has no release date and drivers wait for that next command.",
         "overlay": "Europe still has no date",
-        "visual": "The driver talking to the Tesla cabin at dusk, voice orb on the centre screen.",
+        "visual": "A white Model Y on a wet city street, then the Grok orb on the Tesla centre screen.",
         "img": [
-          "lib/grok-screen-drive.jpg",
+          "lib/modely-front.jpg",
           "lib/grok-screen-closeup.jpg"
         ],
         "stock": false
       }
     ]
-  }
+  },
+  "updated": "2026-12-26T09:47:46+01:00"
 }

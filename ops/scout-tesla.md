@@ -1,40 +1,40 @@
 # What works at other Tesla / SpaceX / xAI channels
 
-Updated 2026-12-27 11:08 UTC by tools/scout.py (videos from the last 7 days, 33 judged, 461 API units). Do not edit by hand.
+Updated 2026-12-28 13:00 UTC by tools/scout.py (videos from the last 7 days, 32 judged, 459 API units). Do not edit by hand.
 
 Outlier = views divided by what that channel normally gets for the same kind of video. A 5x video shows a topic or angle that pulls viewers, regardless of channel size.
 
 ## Outliers
 
-- **733.5x** (1.0M views vs 1K usual, short, Visplained., 5K subs) - [Historic Rocketry Feat | SpaceX | Starship Catch](https://youtu.be/NqO1X39gzz0)
-- **638.1x** (189K views vs 296 usual, short, Jeff Kobernus | El Dorado Hills Real Estate , 550 subs) - [$100k houses are coming ?? This could get wild 👀👀](https://youtu.be/YuZamYhTtIE)
-- **490.3x** (758K views vs 2K usual, short, JaredVideos, 675 subs) - [The future is no longer tomorow #Antistarmind #space #spacexstarship #spacex](https://youtu.be/Y_4YS2zpOhI)
-- **282.2x** (865K views vs 3K usual, short, Tanishq Pruthi, 2K subs) - [Elon musk starship will take you from delhi to usa in 40 min #spacex #starship #elonmusk](https://youtu.be/SNNbZiCMscQ)
-- **189.5x** (260K views vs 1K usual, short, Tesla Uncut, 10K subs) - [Tesla FSD 15.1.3 — Why I Took Over at the Speed Camera](https://youtu.be/hFCnXG2YikE)
-- **152.0x** (322K views vs 2K usual, short, Aerospace Pizza, 689 subs) - [The First One on Mars Never Comes Home](https://youtu.be/z9lWEMi7sFA)
-- **134.3x** (1.8M views vs 14K usual, short, Associated Press, 4.8M subs) - [SpaceX recovers its entire Starship rocket for the first time with a dramatic double catch](https://youtu.be/9M3JJT3Dv68)
-- **132.3x** (817K views vs 6K usual, short, SPACE AFFAIRS, 148K subs) - [SpaceX - Starship Flight 16 - Lift Off - December 21, 2026](https://youtu.be/ha6EaTCwMgA)
-- **128.6x** (2.7M views vs 21K usual, short, WebKnower, 122K subs) - [SpaceX Engineers Face A Critical Starship Decision #shorts #spacex #elonmusk #tesla #starship](https://youtu.be/DE6KWBHjztE)
-- **75.9x** (930K views vs 12K usual, long, KTVU FOX 2 San Francisco, 397K subs) - [CHP officer killed in hit-and-run on Pittsburg highway, suspected DUI driver arrested | KTVU](https://youtu.be/-wcTmTmS8ww)
-- **72.6x** (982K views vs 14K usual, long, Associated Press, 4.8M subs) - [LIVE: SpaceX Starship Flight 16 launch and booster catch](https://youtu.be/DWlRPs8MSBM)
-- **67.1x** (10.9M views vs 162K usual, short, Everyday Astronaut, 2.0M subs) - [Incredible footage of Starship S43 being caught by the “Mechazilla” chopsticks!](https://youtu.be/DpK7YjT7sKg)
+- **860.1x** (268K views vs 312 usual, short, Jeff Kobernus | El Dorado Hills Real Estate , 729 subs) - [$100k houses are coming ?? This could get wild 👀👀](https://youtu.be/YuZamYhTtIE)
+- **485.5x** (272K views vs 560 usual, short, Clear Momentum, 1K subs) - [Robots in 2035?](https://youtu.be/R6Zp__w2Up0)
+- **472.7x** (1.0M views vs 2K usual, short, Visplained., 5K subs) - [Historic Rocketry Feat | SpaceX | Starship Catch](https://youtu.be/NqO1X39gzz0)
+- **325.6x** (430K views vs 1K usual, short, Ministry of Machines, 1K subs) - [8 things coming in 2027 that sound like science fiction](https://youtu.be/SahgZdwtNS4)
+- **318.0x** (937K views vs 3K usual, short, Tanishq Pruthi, 2K subs) - [Elon musk starship will take you from delhi to usa in 40 min #spacex #starship #elonmusk](https://youtu.be/SNNbZiCMscQ)
+- **238.1x** (435K views vs 2K usual, short, Humanoid HQ, 1K subs) - [Somebody get Optimus a ladder before OSHA shows up 😂 #optimus #robot #tech #tesla #fyp](https://youtu.be/pklQMgE2kcA)
+- **224.7x** (353K views vs 2K usual, short, Aerospace Pizza, 787 subs) - [The First One on Mars Never Comes Home](https://youtu.be/z9lWEMi7sFA)
+- **200.6x** (367K views vs 2K usual, short, Humanoid HQ, 1K subs) - [Would you let Optimus pave your driveway? 🧱 #Optimus #Tesla #Tech #Robot #fyp](https://youtu.be/GCrwG2yV34o)
+- **110.4x** (852K views vs 8K usual, short, SPACE AFFAIRS, 148K subs) - [SpaceX - Starship Flight 16 - Lift Off - December 21, 2026](https://youtu.be/ha6EaTCwMgA)
+- **100.0x** (183K views vs 2K usual, short, Humanoid HQ, 1K subs) - [Optimus builds a house from scratch #optimus #robot #tech #tesla #fyp](https://youtu.be/RZ9UP7y2dls)
+- **71.0x** (3.4M views vs 48K usual, short, WebKnower, 123K subs) - [SpaceX Engineers Face A Critical Starship Decision #shorts #spacex #elonmusk #tesla #starship](https://youtu.be/DE6KWBHjztE)
+- **67.9x** (11.1M views vs 163K usual, short, Everyday Astronaut, 2.0M subs) - [Incredible footage of Starship S43 being caught by the “Mechazilla” chopsticks!](https://youtu.be/DpK7YjT7sKg)
 
 ## Questions viewers asked that the creator did not answer
 
 Each is a possible article or video with proven interest (check first that it is still open and that the answer is factual and current).
 
-- "What makes them think because Contruction costs will be lower that homebuilders would reduce the price? More likely to happen, they keep the additional profits and home prices stay the same" (455 likes, under [$100k houses are coming ?? This could get wild 👀👀](https://youtu.be/YuZamYhTtIE))
-- "How are you going to get your money to buy a house if the robots have all the jobs and you can't earn an income?" (259 likes, under [$100k houses are coming ?? This could get wild 👀👀](https://youtu.be/YuZamYhTtIE))
-- "who is going to buy the houses? builders, electricians, plumbers without jobs" (11 likes, under [$100k houses are coming ?? This could get wild 👀👀](https://youtu.be/YuZamYhTtIE))
-- "Don't the companies have to pay big bucks for those robots ? So how does that lower the cost?" (6 likes, under [$100k houses are coming ?? This could get wild 👀👀](https://youtu.be/YuZamYhTtIE))
-- "In school zones if the sign says 20 miles an hour when children are present... if they're in the schoolyard behind the fence and you can see them does that count as being present ?...." (2 likes, under [Tesla FSD 15.1.3 — Why I Took Over at the Speed Camera](https://youtu.be/hFCnXG2YikE))
+- "What makes them think because Contruction costs will be lower that homebuilders would reduce the price? More likely to happen, they keep the additional profits and home prices stay the same" (690 likes, under [$100k houses are coming ?? This could get wild 👀👀](https://youtu.be/YuZamYhTtIE))
+- "How are you going to get your money to buy a house if the robots have all the jobs and you can't earn an income?" (381 likes, under [$100k houses are coming ?? This could get wild 👀👀](https://youtu.be/YuZamYhTtIE))
+- "What happened to the cure for cancer?" (157 likes, under [8 things coming in 2027 that sound like science fiction](https://youtu.be/SahgZdwtNS4))
+- "Why do tech companies want us to constantly watch screens? They know that a lot of us are dissatisfied with our actual reality that we are looking for more ways to escape it. When in actuality it is our perceptions of reality that causes dissatisfaction. Really is actually beautiful" (52 likes, under [8 things coming in 2027 that sound like science fiction](https://youtu.be/SahgZdwtNS4))
+- "who is going to buy the houses? builders, electricians, plumbers without jobs" (49 likes, under [$100k houses are coming ?? This could get wild 👀👀](https://youtu.be/YuZamYhTtIE))
+- "Don't the companies have to pay big bucks for those robots ? So how does that lower the cost?" (7 likes, under [$100k houses are coming ?? This could get wild 👀👀](https://youtu.be/YuZamYhTtIE))
+- "Why can’t Claude create less generic videos? It’s painfully obvious when something is generated by Claude." (2 likes, under [8 things coming in 2027 that sound like science fiction](https://youtu.be/SahgZdwtNS4))
 - "Erhm, have you' ve seen the robots making an omelet or doing the dishes lately? Ok." (1 likes, under [$100k houses are coming ?? This could get wild 👀👀](https://youtu.be/YuZamYhTtIE))
-- "That bit about the future being right now has been around for at least ninety years. "Today is the Tomorrow What? You worried about yesterday?"" (1 likes, under [The future is no longer tomorow #Antistarmind #space #spacexstarship #spacex](https://youtu.be/Y_4YS2zpOhI))
-- "Why does my Roomba still struggle to complete a mapping schedule? 😅" (0 likes, under [$100k houses are coming ?? This could get wild 👀👀](https://youtu.be/YuZamYhTtIE))
-- "Does the US not have time limits on school zone speeds? Like here its only 8-10am to 2-4pm" (0 likes, under [Tesla FSD 15.1.3 — Why I Took Over at the Speed Camera](https://youtu.be/hFCnXG2YikE))
-- "Are there laws you do follow? Just consider that there is always someone willing to ignore a law you yourself never would." (0 likes, under [Tesla FSD 15.1.3 — Why I Took Over at the Speed Camera](https://youtu.be/hFCnXG2YikE))
-- "It sounds like you want to get a ticket. What is wrong with you? You know where the camera is. You know where the speed sign is and you're still going 32" (0 likes, under [Tesla FSD 15.1.3 — Why I Took Over at the Speed Camera](https://youtu.be/hFCnXG2YikE))
-- "Send the ticket to Elon?" (0 likes, under [Tesla FSD 15.1.3 — Why I Took Over at the Speed Camera](https://youtu.be/hFCnXG2YikE))
+- "What happens to the people that have already invested in homes when the robots drive the prices down?" (0 likes, under [$100k houses are coming ?? This could get wild 👀👀](https://youtu.be/YuZamYhTtIE))
+- "Did they humans wear like robots? Wow, his is a mazing" (0 likes, under [Robots in 2035?](https://youtu.be/R6Zp__w2Up0))
+- "I was going to share this video with my high school students. Cool video, good energy. Did you have to cuss at the end? Did that make it better?" (0 likes, under [Historic Rocketry Feat | SpaceX | Starship Catch](https://youtu.be/NqO1X39gzz0))
+- "How the hell will these be cheaper then a new car???" (0 likes, under [8 things coming in 2027 that sound like science fiction](https://youtu.be/SahgZdwtNS4))
 
 ## How to use this
 

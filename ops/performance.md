@@ -1,6 +1,6 @@
 # What works on the TrendingTesla YouTube channel
 
-Updated 2027-01-01 12:45 UTC by tools/learn.py from daily YouTube statistics (110 videos at least 48 hours old). Do not edit by hand.
+Updated 2027-01-02 11:26 UTC by tools/learn.py from daily YouTube statistics (110 videos at least 48 hours old). Do not edit by hand.
 
 - Shorts: 79 videos, typical 574 views after 48 hours.
 - Long videos: 31 videos, typical 26 views after 48 hours.
@@ -26,11 +26,11 @@ Views after 48 hours compared with a typical video of the same kind (1.0x = typi
 - roadster: 1.4x views, watched -8 pts vs typical (n=3)
 - model-s, model-s-classic, model-s-plaid: 1.3x views, watched -16 pts vs typical (n=1)
 - model-3-classic: 0.6x views, watched -1 pts vs typical (n=2)
-- no (company-wide): 0.5x views, watched +7 pts vs typical (n=75)
+- no (company-wide): 0.5x views, watched +6 pts vs typical (n=75)
 - semi: 0.5x views, watched +1 pts vs typical (n=7)
 - cybercab, model-y: 0.2x views, watched +8 pts vs typical (n=3)
 - cybercab: 0.1x views, watched +9 pts vs typical (n=8)
-- cybertruck, cybertruck-cyberbeast: 0.0x views, watched -1 pts vs typical (n=1)
+- cybertruck, cybertruck-cyberbeast: 0.0x views, watched -2 pts vs typical (n=1)
 - model-3, model-y: 0.0x views, watched +25 pts vs typical (n=2)
 - model-y: 0.0x views, watched +15 pts vs typical (n=1)
 
@@ -49,7 +49,7 @@ Views after 48 hours compared with a typical video of the same kind (1.0x = typi
 **label type**
 - c (yellow + red block): 0.5x views, watched +4 pts vs typical (n=56)
 - a (red kicker + yellow line): 0.4x views, watched +3 pts vs typical (n=38)
-- n (number): 0.2x views, watched +13 pts vs typical (n=15)
+- n (number): 0.2x views, watched +12 pts vs typical (n=15)
 - r (negative news, red): 0.1x views, watched +19 pts vs typical (n=1)
 
 **published**
@@ -97,7 +97,7 @@ Does well (prefer this when two stories are about equally newsworthy, and use th
 - topic: starlink (people keep watching longer: +19 pts, n=4)
 - Short hook type: first (people keep watching longer: +15 pts, n=11)
 - topic: robotaxi (people keep watching longer: +13 pts, n=14)
-- label type: n (number) (people keep watching longer: +13 pts, n=14)
+- label type: n (number) (people keep watching longer: +12 pts, n=14)
 - label starts with a number: yes (people keep watching longer: +12 pts, n=18)
 Does less well (still cover it when it is the important news, but give it a sharper hook):
 - Short hook type: claim (0.0x, n=9)
@@ -115,41 +115,41 @@ Does less well (still cover it when it is the important news, but give it a shar
 
 ## What works at other Tesla / SpaceX / xAI channels
 
-Updated 2027-01-01 12:45 UTC by tools/scout.py (videos from the last 7 days, 34 judged, 467 API units). Do not edit by hand.
+Updated 2027-01-02 11:25 UTC by tools/scout.py (videos from the last 7 days, 32 judged, 465 API units). Do not edit by hand.
 
 Outlier = views divided by what that channel normally gets for the same kind of video. A 5x video shows a topic or angle that pulls viewers, regardless of channel size.
 
 ### Outliers
 
-- **2054.3x** (179K views vs 87 usual, short, Pakistan Matters, 9K subs) - [Why Didn't Tesla Brake? Inside the Dr. Syed Imam Autopilot Lawsuit | Pakistan Matters](https://youtu.be/m4_1tLD5JfI)
-- **849.3x** (1.9M views vs 2K usual, short, Clear Momentum, 7K subs) - [Robots in 2035?](https://youtu.be/R6Zp__w2Up0)
-- **327.7x** (399K views vs 1K usual, short, Mitch, 200 subs) - [What they said about Elon Musk vs. Starship Flight 16 🚀](https://youtu.be/56F44jDejco)
-- **278.3x** (319K views vs 1K usual, short, Everything Elon, 9K subs) - [Elon Musk in 2007: We Have No Serious Competition 🚀](https://youtu.be/lNXYE1bnfKg)
-- **230.4x** (485K views vs 2K usual, short, WhyPlus+, 12K subs) - [How Was Starship's Booster Caught With a Dead Engine? #Shorts](https://youtu.be/Mr0rF3vv290)
-- **189.3x** (577K views vs 3K usual, short, Orbelyon, 3K subs) - [Starship's 1-Hour Turnaround: Fact or Fiction? #science #spacexstarship #elonmusk](https://youtu.be/Boquu9RwGDk)
-- **168.3x** (193K views vs 1K usual, short, Everything Elon, 9K subs) - [He Said This Was Impossible 🤣](https://youtu.be/U3wa86pTnIE)
-- **106.2x** (174K views vs 2K usual, short, SpaceX Daily, 370 subs) - [Elon Musk would bet on this: a billion robots](https://youtu.be/cYWSG2ldNVw)
-- **103.4x** (204K views vs 2K usual, long, Aris, 3K subs) - [Tesla “Bet” is Embarrassing…](https://youtu.be/OEl3_X2LGA4)
-- **95.6x** (1.6M views vs 17K usual, short, One Mechanism a Day, 3K subs) - [How SpaceX Welds Rocket Tanks Without Melting Them](https://youtu.be/s7oGdCDjbGc)
-- **90.2x** (209K views vs 2K usual, long, MeshPeek, 1K subs) - [The Real Reason Starship Has 33 Engines](https://youtu.be/zFwEO90E_C8)
-- **85.7x** (348K views vs 4K usual, short, BizTalk, 429 subs) - [The Question That Made Elon Musk Go SILENT #elonmusk #spacex #starship #business #entrepreneur](https://youtu.be/FdaWkvbBNcY)
+- **838.6x** (1.9M views vs 2K usual, short, Clear Momentum, 7K subs) - [Robots in 2035?](https://youtu.be/R6Zp__w2Up0)
+- **230.7x** (640K views vs 3K usual, long, Farzad, 494K subs) - [If Elon Cracks This, SpaceX Owns Mars](https://youtu.be/g_mFK59rLp4)
+- **199.2x** (196K views vs 986 usual, short, Dr. Shane Ross, 29K subs) - [Why SpaceX's Lunarlink Orbits Look So Strange](https://youtu.be/iPNboPaHLtY)
+- **188.0x** (579K views vs 3K usual, short, Orbelyon, 3K subs) - [Starship's 1-Hour Turnaround: Fact or Fiction? #science #spacexstarship #elonmusk](https://youtu.be/Boquu9RwGDk)
+- **176.7x** (203K views vs 1K usual, short, Everything Elon, 9K subs) - [He Said This Was Impossible 🤣](https://youtu.be/U3wa86pTnIE)
+- **171.7x** (361K views vs 2K usual, long, REC Anything, 335K subs) - [All New 2027 Tesla Optimus Gen 3 robot - World Premiere and First Look](https://youtu.be/xnLcGFhSt4k)
+- **93.8x** (384K views vs 4K usual, long, Ryan Shaw, 353K subs) - [Tesla's Optimus Gen 3 Just Crossed Into Sci-Fi Territory | We Should Be Worried](https://youtu.be/hVnMLT4TzQU)
+- **73.2x** (203K views vs 3K usual, long, Farzad, 494K subs) - [Tesla's Cybercab Factory Is Game Over](https://youtu.be/uq9GLEOxqS0)
+- **69.5x** (193K views vs 3K usual, long, Farzad, 494K subs) - [Tesla's Optimus Gen 3 Breakthrough Is HUGE](https://youtu.be/EAzGx65lo7A)
+- **52.9x** (217K views vs 4K usual, long, Ryan Shaw, 353K subs) - [Tesla's New Update Is A Game Changer | Futuristic New Features Are Here](https://youtu.be/v7_iBY6bYjg)
+- **51.2x** (195K views vs 4K usual, short, Yahoo Finance, 1.6M subs) - [Tesla reveals Optimus Gen 3 robots for the first time](https://youtu.be/hWCAdM_RvDM)
+- **44.6x** (293K views vs 7K usual, short, Sahid SK, 5K subs) - [Nikola Tesla vs Thomas Edison Mushaira | AI Parody](https://youtu.be/gSdPcZ2S8Us)
 
 ### Questions viewers asked that the creator did not answer
 
 Each is a possible article or video with proven interest (check first that it is still open and that the answer is factual and current).
 
-- "Ok and a... what exactly have they done in the engineering field?" (22 likes, under [What they said about Elon Musk vs. Starship Flight 16 🚀](https://youtu.be/56F44jDejco))
-- "Idk man, whatever the realities are; maneuvering oneself to be the richest man on earth, be transparent about bleeding edge rocket science, and have a massive influence is definitely the sign of a winner to me? No?" (6 likes, under [What they said about Elon Musk vs. Starship Flight 16 🚀](https://youtu.be/56F44jDejco))
-- "Musk is certainly right as far as Space-X is concerned, it's light-years ahead of any competition. Can that situation change in the future? Sure, but I personally am not inclined to bet against Elon in this race!" (4 likes, under [Elon Musk in 2007: We Have No Serious Competition 🚀](https://youtu.be/lNXYE1bnfKg))
-- "Watch next: Why Does Starship Lean Right Before It's Caught? https://youtube.com/shorts/cVAQKWGxIS4" (3 likes, under [How Was Starship's Booster Caught With a Dead Engine? #Shorts](https://youtu.be/Mr0rF3vv290))
-- "Will they hang out at Home Depot?? I dowoner: machines break down, how much will maintenance cost, parts & software !!" (1 likes, under [Robots in 2035?](https://youtu.be/R6Zp__w2Up0))
+- "I remember when SpaceX mentioned "maybe we should catch it on a big tower with moveable arms" and everyone thought, what the hell are these guys smoking? Well, apparently they were smoking sanity." (96 likes, under [If Elon Cracks This, SpaceX Owns Mars](https://youtu.be/g_mFK59rLp4))
+- "What's the reason for all of this? Why can't they just have a direct link between satelites in earth orbit and satelites in lunar orbit?" (8 likes, under [Why SpaceX's Lunarlink Orbits Look So Strange](https://youtu.be/iPNboPaHLtY))
+- "Keep and resupply a BIG fuel tank in geostationary orbit on the dark side of earth so no heat from sun?" (4 likes, under [If Elon Cracks This, SpaceX Owns Mars](https://youtu.be/g_mFK59rLp4))
+- "Will the Speed Of Light ever be surpassed?....."NO!!! That can not happen!"........" (4 likes, under [He Said This Was Impossible 🤣](https://youtu.be/U3wa86pTnIE))
+- "And how do we handle all the space debris that’s going to be created?" (3 likes, under [Why SpaceX's Lunarlink Orbits Look So Strange](https://youtu.be/iPNboPaHLtY))
+- "What do you have to send up there every hour?" (3 likes, under [Starship's 1-Hour Turnaround: Fact or Fiction? #science #spacexstarship #elonmusk](https://youtu.be/Boquu9RwGDk))
+- "As if you can't build more than one launchpad?" (3 likes, under [Starship's 1-Hour Turnaround: Fact or Fiction? #science #spacexstarship #elonmusk](https://youtu.be/Boquu9RwGDk))
+- "A stable three body problem ?" (2 likes, under [Why SpaceX's Lunarlink Orbits Look So Strange](https://youtu.be/iPNboPaHLtY))
+- "Log hi nhi rhnge to ghar kiske liye?😅" (1 likes, under [Robots in 2035?](https://youtu.be/R6Zp__w2Up0))
 - "Those fruits and vegetables who will buy?" (1 likes, under [Robots in 2035?](https://youtu.be/R6Zp__w2Up0))
-- "What did u guys ever invent, or build?" (1 likes, under [What they said about Elon Musk vs. Starship Flight 16 🚀](https://youtu.be/56F44jDejco))
-- "Why is the lawyer interviewing Elon? He should be preparing for his duel with Charlie." (1 likes, under [Elon Musk in 2007: We Have No Serious Competition 🚀](https://youtu.be/lNXYE1bnfKg))
-- "I do like that all three Billionaires are going for Spacecraft Recycling unlike NASA … when will Grocer Jeff get his big Spacecraft into orbit ? What’s been happening with Sir Rich’s project ? SpaceX is certainly lifting some next level Tonnage ! Starlink Plus !" (1 likes, under [Elon Musk in 2007: We Have No Serious Competition 🚀](https://youtu.be/lNXYE1bnfKg))
-- "Khud brake q nai lagai time pe?" (0 likes, under [Why Didn't Tesla Brake? Inside the Dr. Syed Imam Autopilot Lawsuit | Pakistan Matters](https://youtu.be/m4_1tLD5JfI))
-- "Dr sb ne Chars pi hui thi ?" (0 likes, under [Why Didn't Tesla Brake? Inside the Dr. Syed Imam Autopilot Lawsuit | Pakistan Matters](https://youtu.be/m4_1tLD5JfI))
-- "Dr. Sab nashay main tha jab Nazar araha tha to phalay break ku nahi lagai, actually why you rely on computer totally?? Even technology whatever good can't be 100%" (0 likes, under [Why Didn't Tesla Brake? Inside the Dr. Syed Imam Autopilot Lawsuit | Pakistan Matters](https://youtu.be/m4_1tLD5JfI))
+- "Will they hang out at Home Depot?? I dowoner: machines break down, how much will maintenance cost, parts & software !!" (1 likes, under [Robots in 2035?](https://youtu.be/R6Zp__w2Up0))
+- "I once read about a plan to build a monorail around the moons surface to be used as a catapult for deep space launches. I wonder what the feasibility is for a scheme like that?" (1 likes, under [If Elon Cracks This, SpaceX Owns Mars](https://youtu.be/g_mFK59rLp4))
 
 ### How to use this
 
